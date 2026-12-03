@@ -1,0 +1,71 @@
+{
+ "page": {
+  "name": "Portfel",
+  "handle": "@portfel.news"
+ },
+ "theme": {
+  "bg": "#0B3A2B",
+  "fg": "#F8F8F0",
+  "accent": "#D6A419",
+  "muted": "#9BB3A8",
+  "mark": [
+   "port",
+   "fel",
+   1
+  ],
+  "note": "Maliyyə məsləhəti deyil"
+ },
+ "style": "photo",
+ "swipe": "Sürüşdür →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Davamı profildə ↑"
+ },
+ "finance": true,
+ "stories": [
+  {
+   "tag": "BAZAR",
+   "headline": "Bayraktar: Türkiyə *LNG-nin qapısı* ola bilər",
+   "image": "assets/photos/shared/pexels_1105766.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "TRT Haber",
+   "sub": "Nazir LNG-ni Türkiyəni regional qaz mərkəzinə çevirmənin əsas vasitəsi hesab edir",
+   "layout": "duotone"
+  },
+  {
+   "tag": "BAZAR",
+   "headline": "Togg T10X *4 aydır* zirvədədir",
+   "image": "assets/photos/shared/pexels_681335.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "TRT Haber",
+   "points": [
+    "Noyabrda 4 min 265 ədədlə Türkiyədə ən çox seçilən avtomobil olub",
+    "Yanvar-noyabrda avtomobil və yüngül kommersiya bazarı 16,91 faiz daralıb"
+   ]
+  },
+  {
+   "tag": "BAZAR",
+   "headline": "INMerge zirvəsi *Bakıda* keçirildi",
+   "image": "assets/photos/shared/pexels_2041627.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Habertürk",
+   "points": [
+    "PAŞA Holdinqin ev sahibliyi ilə keçdi",
+    "70 ölkədən 5 500-dən çox iştirakçı, 200-dən çox spiker",
+    "Zirvədə 3 investisiya elan olundu"
+   ]
+  }
+ ],
+ "closing_title": "Daha çoxu üçün izlə",
+ "closing_sub": "Hər gün bazar xəbərləri",
+ "caption": "Türkiyənin Energetika naziri Alparslan Bayraktar LNG-ni Türkiyəni güclü regional təbii qaz mərkəzinə çevirmənin əsas vasitələrindən biri hesab etdiklərini bildirib. Bayraktar-a görə Türkiyə LNG-nin Avropaya açılan qapısı ola bilər.\n\nTRT Haber-ə görə Togg T10X noyabrda 4 min 265 ədəd satışla Türkiyədə ən çox seçilən avtomobil olub və liderliyini ardıcıl dördüncü aya daşıyıb. Eyni məlumatlara görə yanvar-noyabr dövründə avtomobil və yüngül kommersiya nəqliyyatı satışları illik əsasda 16,91 faiz azalaraq 977 min 818 olub.\n\nHabertürk-ə görə INMerge İstanbulda başlatdığı 2026 beynəlxalq tədbirlər seriyasının əsas zirvəsini Bakıda keçirdi. PAŞA Holdinqin ev sahibliyi etdiyi zirvədə 70 ölkədən 5 500-dən çox iştirakçı və 200-dən çox spiker çıxış etdi; 3 investisiya elan olundu.\n\nRegionda hansı sahə daha sürətlə böyüyür?\n\n#türkiyə #lng #togg #bakı #inmerge\n\n⚠️ Maliyyə məsləhəti deyil. Yalnız məlumat xarakterlidir."
+}
