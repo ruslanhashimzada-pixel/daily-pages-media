@@ -618,7 +618,18 @@
       ],
       "story": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/bullbyte/2026-12-03-07-sanayi/story.jpg",
       "publish_at": "2026-12-03T22:55:00+03:00",
-      "status": "pending"
+      "status": "done",
+      "result": {
+        "post": {
+          "id": "18139236487680489",
+          "link": "https://www.instagram.com/p/Dgf7gBRGNUM/"
+        },
+        "story": {
+          "id": "17888366625626663",
+          "link": "https://www.instagram.com/stories/bullbyte.daily/4044212760371648385"
+        }
+      },
+      "at": "2026-12-03T19:56:04+00:00"
     },
     {
       "id": "byteline-07-altyapi",
@@ -634,7 +645,18 @@
       ],
       "story": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-03-07-altyapi/story.jpg",
       "publish_at": "2026-12-03T22:55:00+03:00",
-      "status": "pending"
+      "status": "done",
+      "result": {
+        "post": {
+          "id": "18058881899592790",
+          "link": "https://www.instagram.com/p/Dgf7k5kDRpO/"
+        },
+        "story": {
+          "id": "17898028554438229",
+          "link": "https://www.instagram.com/stories/byteline.daily/4044213126542723787"
+        }
+      },
+      "at": "2026-12-03T19:56:47+00:00"
     },
     {
       "id": "portfel-07-region",
