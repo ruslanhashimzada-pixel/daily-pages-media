@@ -1,0 +1,72 @@
+{
+ "page": {
+  "name": "Portfel",
+  "handle": "@portfel.news"
+ },
+ "theme": {
+  "bg": "#0B3A2B",
+  "fg": "#F8F8F0",
+  "accent": "#D6A419",
+  "muted": "#9BB3A8",
+  "mark": [
+   "port",
+   "fel",
+   1
+  ],
+  "note": "Maliyyə məsləhəti deyil"
+ },
+ "style": "photo",
+ "swipe": "Sürüşdür →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Davamı profildə ↑"
+ },
+ "finance": true,
+ "stories": [
+  {
+   "tag": "BAZAR",
+   "headline": "ABŞ pul bazarı fondları *8,5 trilyon dolları* ötdü",
+   "image": "assets/photos/shared/pexels_6801648.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Bloomberg HT",
+   "sub": "ABŞ-də pul bazarı fondlarının aktivləri 8,5 trilyon dolları ötdü.",
+   "number": "8,5 trilyon $",
+   "number_label": "ABŞ pul bazarı fondlarındakı aktivlər",
+   "layout": "number"
+  },
+  {
+   "tag": "BAZAR",
+   "headline": "Avro Zonasında işsizlik *6,6%-ə* çatıb",
+   "image": "assets/photos/shared/pexels_3183197.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "TRT Haber",
+   "points": [
+    "Oktyabrda işsizlik səviyyəsi əvvəlki aya görə 0,1 punkt artıb",
+    "Göstərici mövsümi təsirlərdən təmizlənib"
+   ]
+  },
+  {
+   "tag": "BAZAR",
+   "headline": "Noyabr inflyasiyası *bu gün* açıqlanır",
+   "image": "assets/photos/shared/pexels_6770610.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "TRT Haber",
+   "points": [
+    "Oktyabrda aylıq inflyasiya 2,58 faiz olmuşdu",
+    "İllik inflyasiya oktyabrda 29,77 faiz idi"
+   ]
+  }
+ ],
+ "closing_title": "Daha çoxu üçün izlə",
+ "closing_sub": "Hər gün bazar xəbərləri",
+ "caption": "Bloomberg HT-yə görə ABŞ-də pul bazarı fondlarının idarə etdiyi aktivlər 1 dekabrda başa çatan həftədə təxminən 94 milyard dollar artaraq 8,5 trilyon dolları ötüb.\n\nTRT Haber-ə görə Avro Zonasında mövsümi təsirlərdən təmizlənmiş işsizlik səviyyəsi oktyabrda əvvəlki aya görə 0,1 punkt artaraq 6,6 faizə çatıb.\n\nTürkiyədə noyabr ayının inflyasiya rəqəmləri bu gün açıqlanacaq. TRT Haber-ə görə İstehlak Qiymətləri İndeksi oktyabrda əvvəlki aya görə 2,58 faiz, illik əsasda 29,77 faiz artmışdı.\n\nABŞ pul bazarı fondlarındakı artım sizə nə düşündürür?\n\n#pulbazarı #avro #inflyasiya #türkiyə #bazar\n\n⚠️ Maliyyə məsləhəti deyil. Yalnız məlumat xarakterlidir."
+}
