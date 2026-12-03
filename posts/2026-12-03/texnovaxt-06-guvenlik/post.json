@@ -1,0 +1,68 @@
+{
+ "page": {
+  "name": "TexnoVaxt",
+  "handle": "@texnovaxt"
+ },
+ "theme": {
+  "bg": "#0B2342",
+  "fg": "#FFFFFF",
+  "accent": "#F5B400",
+  "muted": "#8FA3BF",
+  "mark": [
+   "texno",
+   "vaxt",
+   1
+  ]
+ },
+ "style": "photo",
+ "swipe": "Sürüşdür →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Davamı profildə ↑"
+ },
+ "finance": false,
+ "stories": [
+  {
+   "tag": "TEXNOLOGİYA",
+   "headline": "Apple *19 saxta Meta tətbiqini* sildi",
+   "image": "assets/photos/shared/pexels_2882552.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "9to5Mac",
+   "sub": "Təhlükəsizlik araşdırması 19 saxta Meta Ads Manager tətbiqini üzə çıxardı; Apple hamısını sildi."
+  },
+  {
+   "tag": "TEXNOLOGİYA",
+   "headline": "NSA-dan *kvantdan sonrakı şifrələmə* çağırışı",
+   "image": "assets/photos/shared/pexels_207580.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Gizmodo",
+   "points": [
+    "Qurum milli təhlükəsizlik sistemlərinin sahib və operatorlarını keçidi dərhal sürətləndirməyə çağırdı",
+    "Gizmodo xəbərdarlığı qeyri-müəyyən hesab edir"
+   ]
+  },
+  {
+   "tag": "TEXNOLOGİYA",
+   "headline": "Kanadada *dövlət saytları* bağlana bilər",
+   "image": "assets/photos/shared/pexels_325229.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "BBC",
+   "points": [
+    "Ottava veb əsaslı sistemdən təxminən 125 min faylın ələ keçirildiyini bildirdi",
+    "Süni intellekt mənşəli kiber təhdidlər səbəbindən bəzi saytlar oflayn qala bilər"
+   ]
+  }
+ ],
+ "closing_title": "Daha çoxu üçün izlə",
+ "closing_sub": "Hər gün texnologiya xəbərləri",
+ "caption": "Təhlükəsizlik araşdırması 19 saxta Meta Ads Manager tətbiqinin App Review-dan keçdiyini ortaya qoydu. 9to5Mac-ə görə Apple tətbiqlərin hamısını App Store-dan silib.\n\nNSA milli təhlükəsizlik sistemlərinin sahib, operator və təchizatçılarını kvantdan sonrakı şifrələməyə keçidi “dərhal sürətləndirməyə” çağırdı. Gizmodo xəbərdarlığı qeyri-müəyyən hesab edir.\n\nBBC-yə görə Kanada hökuməti veb əsaslı sistemdən təxminən 125 min faylın ələ keçirildiyini açıqlayıb. Süni intellekt mənşəli kiber təhdidlər səbəbindən bəzi dövlət saytlarının oflayn qala biləcəyi bildirilib.\n\nKvantdan sonrakı şifrələməyə hazır olduğumuzu düşünürsünüz?\n\n#kiber #təhlükəsizlik #apple #nsa #texnologiya"
+}
