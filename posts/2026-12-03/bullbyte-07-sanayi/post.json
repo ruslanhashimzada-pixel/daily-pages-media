@@ -1,0 +1,70 @@
+{
+ "page": {
+  "name": "BullByte",
+  "handle": "@bullbyte.daily"
+ },
+ "theme": {
+  "bg": "#0F1B2D",
+  "fg": "#F5F5F0",
+  "accent": "#2DB563",
+  "muted": "#8C96A3",
+  "mark": [
+   "bull",
+   "byte",
+   0
+  ],
+  "note": "Yatırım tavsiyesi değildir"
+ },
+ "style": "photo",
+ "swipe": "Kaydır →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Devamı profilde ↑"
+ },
+ "finance": true,
+ "stories": [
+  {
+   "tag": "PİYASA",
+   "headline": "Outlook kesintisi *500 milyon dolara* mal olabilir",
+   "image": "assets/photos/shared/pexels_2882552.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Habertürk",
+   "sub": "Microsoft'un kasımdaki Outlook kesintisi yaklaşık 500 milyon dolarlık gelir kaybına yol açabilir.",
+   "layout": "boxes"
+  },
+  {
+   "tag": "PİYASA",
+   "headline": "Ford *704 bin aracı* geri çağırıyor",
+   "image": "assets/photos/shared/pexels_3846205.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Bloomberg HT",
+   "points": [
+    "Escape ve Bronco Sport modelleri etkileniyor",
+    "Neden: yolcu kabinine karbonmonoksit sızma riski"
+   ]
+  },
+  {
+   "tag": "PİYASA",
+   "headline": "Togg T10X *4 aydır* zirvede",
+   "image": "assets/photos/shared/pexels_681335.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "TRT Haber",
+   "points": [
+    "Kasımda 4 bin 265 adetle en çok tercih edilen otomobil oldu",
+    "Ocak-kasımda otomobil ve hafif ticari pazar yüzde 16,91 daraldı"
+   ]
+  }
+ ],
+ "closing_title": "Daha fazlası için takipte kal",
+ "closing_sub": "Her gün piyasa haberleri",
+ "caption": "Habertürk'e göre Microsoft'un kasımda yaşanan ve yaklaşık bir gün süren Outlook kesintisi, şirkete 500 milyon dolara yakın gelir kaybına yol açabilir. Microsoft yöneticisi Judson Althoff, kesintinin Microsoft 365 ticari bulut gelirlerindeki yıllık büyümeyi 1-2 puan aşağı çekebileceğini söyledi.\n\nBloomberg HT'ye göre Ford, yolcu kabinine karbonmonoksit sızması riski nedeniyle 704 bin 152 Escape ve Bronco Sport aracını geri çağırıyor.\n\nTRT Haber'e göre Togg T10X, kasım ayında 4 bin 265 adetlik satışla Türkiye'de en çok tercih edilen otomobil oldu ve liderliğini üst üste dördüncü aya taşıdı. Aynı verilere göre ocak-kasım döneminde otomobil ve hafif ticari araç satışları yıllık bazda yüzde 16,91 daralarak 977 bin 818 oldu.\n\nOtomobil pazarındaki daralma sence sürer mi?\n\n#microsoft #ford #togg #otomotiv #ekonomi\n\n⚠️ Yatırım tavsiyesi değildir. Yalnızca bilgilendirme amaçlıdır."
+}
