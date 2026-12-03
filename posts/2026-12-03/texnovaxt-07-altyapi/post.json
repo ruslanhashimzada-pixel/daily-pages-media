@@ -1,0 +1,68 @@
+{
+ "page": {
+  "name": "TexnoVaxt",
+  "handle": "@texnovaxt"
+ },
+ "theme": {
+  "bg": "#0B2342",
+  "fg": "#FFFFFF",
+  "accent": "#F5B400",
+  "muted": "#8FA3BF",
+  "mark": [
+   "texno",
+   "vaxt",
+   1
+  ]
+ },
+ "style": "photo",
+ "swipe": "Sürüşdür →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Davamı profildə ↑"
+ },
+ "finance": false,
+ "stories": [
+  {
+   "tag": "TEXNOLOGİYA",
+   "headline": "Nvidia və SpaceX *kosmosa data mərkəzi* aparır",
+   "image": "assets/photos/spacex_rocket_night.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "NTV",
+   "sub": "Nvidia SpaceX ilə tərəfdaşlıqda kosmosdakı data mərkəzləri üçün kompakt super kompüter “Kyber Galaxy”ni təqdim etdi.",
+   "layout": "boxes"
+  },
+  {
+   "tag": "TEXNOLOGİYA",
+   "headline": "Mercedes-ə *Meta eynəkləri* inteqrasiya olunacaq",
+   "image": "assets/photos/shared/pexels_3846205.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Webtekno",
+   "points": [
+    "Mercedes-Benz Meta-nın süni intellekt eynəklərini birbaşa inteqrasiya edən ilk istehsalçı olacaq"
+   ]
+  },
+  {
+   "tag": "TEXNOLOGİYA",
+   "headline": "UNEC-də *təhsildə süni intellekt* dialoqu",
+   "image": "assets/photos/shared/pexels_3183197.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Trend",
+   "points": [
+    "UNEC dekabrın 2-də “Təhsildə Süni İntellekt” tədbiri təşkil edib",
+    "Rektor universitetin regional hub olmaq iddiasında olduğunu bildirib"
+   ]
+  }
+ ],
+ "closing_title": "Daha çoxu üçün izlə",
+ "closing_sub": "Hər gün texnologiya xəbərləri",
+ "caption": "NTV-yə görə Nvidia SpaceX ilə tərəfdaşlıqda kosmosdakı data mərkəzləri üçün hazırladığı kompakt super kompüter “Kyber Galaxy”ni təqdim edib.\n\nWebtekno-ya görə Mercedes-Benz Meta-nın süni intellekt eynəklərini avtomobillərinə birbaşa inteqrasiya edən ilk istehsalçı olacaq.\n\nTrend-ə görə Azərbaycan Dövlət İqtisad Universiteti (UNEC) dekabrın 2-də “Təhsildə Süni İntellekt: Gələcəyin formalaşdırılması” mövzusunda tədbir təşkil edib. Rektor UNEC-in təhsildə süni intellekt üzrə regional huba çevrilmək iddiasında olduğunu bildirib.\n\nKosmosdakı data mərkəzləri sizcə real görünür?\n\n#nvidia #spacex #mercedes #meta #texnologiya"
+}
