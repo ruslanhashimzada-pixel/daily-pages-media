@@ -1,0 +1,38 @@
+name: publish
+
+# Always-on publisher: each run checks the queue every minute for ~5h40m, then starts the next run.
+# The hourly cron only restarts the chain if it ever breaks (GitHub's cron itself is often late).
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 * * * *"
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: publish
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Publish due items (loop)
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+        run: |
+          git config user.name "daily-pages-bot"
+          git config user.email "daily-pages-bot@users.noreply.github.com"
+          python run_queue.py --loop 340
+      - name: Start the next run
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run publish.yml --ref main
