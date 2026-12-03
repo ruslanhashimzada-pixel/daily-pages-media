@@ -1,0 +1,84 @@
+{
+ "page": {
+  "name": "TexnoVaxt",
+  "handle": "@texnovaxt"
+ },
+ "theme": {
+  "bg": "#0B2342",
+  "fg": "#FFFFFF",
+  "accent": "#F5B400",
+  "muted": "#8FA3BF",
+  "mark": [
+   "texno",
+   "vaxt",
+   1
+  ]
+ },
+ "style": "photo",
+ "swipe": "Sürüşdür →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Davamı profildə ↑"
+ },
+ "finance": false,
+ "stories": [
+  {
+   "tag": "NVIDIA",
+   "headline": "Huang Senatda: *çiplər qaçaqmalçılıqla* daşınır",
+   "image": "assets/photos/nvidia-2026-12-03/capitol_night.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "AFP",
+   "sub": "Nvidia rəhbəri Jensen Huang ABŞ Senatının Bank Komitəsində Nvidia çipləri olan kompüterlərin qaçaqmalçılıqla daşındığını etiraf etdi.",
+   "layout": "boxes"
+  },
+  {
+   "tag": "NVIDIA",
+   "headline": "Nvidia *qanunsuz ixracı* bilərəkdən etmədiyini deyir",
+   "image": "assets/photos/nvidia-2026-12-03/nvidia_die.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "AFP",
+   "points": [
+    "Huang sızmanı təchizat zəncirinin aşağı halqalarında görür",
+    "Sinqapurdakı Megaspeed-in çipləri Çinə ötürdüyünə inanmadığını deyib"
+   ]
+  },
+  {
+   "tag": "NVIDIA",
+   "headline": "Nvidia *yeni nəzarət sistemi* qurur",
+   "image": "assets/photos/nvidia-2026-12-03/nvidia_g80.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "AFP",
+   "points": [
+    "Yeni baş uyğunluq direktoru Huang və idarə heyətinə hesabat verəcək",
+    "Milli təhlükəsizlik komandası yaradılır",
+    "Xaricdəki bulud provayderlərində çiplərin yeri yoxlanılacaq"
+   ]
+  },
+  {
+   "tag": "NVIDIA",
+   "headline": "Növbə *Howard Lutnick*-dədir",
+   "image": "assets/photos/nvidia-2026-12-03/capitol_full.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "AFP",
+   "points": [
+    "Senator Thom Tillis Ticarət nazirinin çağırılmasını istədi",
+    "Lutnick 17 dekabrda açıq dinləməyə gələcəyini deyib"
+   ]
+  }
+ ],
+ "closing_title": "Daha çoxu üçün izlə",
+ "closing_sub": "Hər gün texnologiya xəbərləri",
+ "caption": "AFP-yə görə Nvidia rəhbəri Jensen Huang bu gün ABŞ Senatının Bank Komitəsində Nvidia çipləri olan kompüterlərin qaçaqmalçılıqla daşındığını etiraf edib. Huang şirkətin qanunsuz ixracı bilərəkdən təmin etmədiyini, sızmanın təchizat zəncirinin aşağı halqalarında baş verdiyini deyib. O, Sinqapurdakı müştəri Megaspeed-in çipləri Çinə ötürdüyünə inanmadığını da bildirib.\n\nDinləmədə həm respublikaçı, həm demokrat senatorlar Huangı sərt suallarla sıxışdırıb.\n\nNvidia yeni uyğunluq sistemi elan edib: Huang və idarə heyətinə hesabat verən baş uyğunluq direktoru, milli təhlükəsizlik komandası və xaricdəki bulud provayderlərində çiplərin yerini yoxlayan texnologiya.\n\nSenator Thom Tillis Ticarət naziri Howard Lutnick-in də komitəyə çağırılmasını istəyib. Lutnick 17 dekabrda açıq dinləməyə gələcəyini vəd edib.\n\nSizcə çip ixracına nəzarət mümkündür?\n\n#nvidia #jensenhuang #çip #süniintellekt #texnologiya"
+}
