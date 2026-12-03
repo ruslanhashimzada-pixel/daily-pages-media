@@ -510,7 +510,18 @@
       ],
       "story": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/bullbyte/2026-12-03-06-fonlar-makro/story.jpg",
       "publish_at": "2026-12-03T22:30:00+03:00",
-      "status": "pending"
+      "status": "done",
+      "result": {
+        "post": {
+          "id": "18124014827057816",
+          "link": "https://www.instagram.com/p/Dgf4sKuFVkE/"
+        },
+        "story": {
+          "id": "17932714695184915",
+          "link": "https://www.instagram.com/stories/bullbyte.daily/4044200439696439659"
+        }
+      },
+      "at": "2026-12-03T19:31:28+00:00"
     },
     {
       "id": "byteline-06-guvenlik",
@@ -526,7 +537,18 @@
       ],
       "story": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-03-06-guvenlik/story.jpg",
       "publish_at": "2026-12-03T22:30:00+03:00",
-      "status": "pending"
+      "status": "done",
+      "result": {
+        "post": {
+          "id": "18101209124555106",
+          "link": "https://www.instagram.com/p/Dgf4wgZlTlJ/"
+        },
+        "story": {
+          "id": "18035400653683436",
+          "link": "https://www.instagram.com/stories/byteline.daily/4044200733029301766"
+        }
+      },
+      "at": "2026-12-03T19:32:09+00:00"
     },
     {
       "id": "portfel-06-fonlar-makro",
