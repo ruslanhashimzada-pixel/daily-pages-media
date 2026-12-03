@@ -711,7 +711,18 @@
       ],
       "story": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-03-09-nvidia-senat/story.jpg",
       "publish_at": "2026-12-03T23:20:00+04:00",
-      "status": "pending"
+      "status": "done",
+      "result": {
+        "post": {
+          "id": "18076833020760947",
+          "link": "https://www.instagram.com/p/Dgf3knsGPB5/"
+        },
+        "story": {
+          "id": "18098534051697705",
+          "link": "https://www.instagram.com/stories/texnovaxt/4044195478573199114"
+        }
+      },
+      "at": "2026-12-03T19:21:43+00:00"
     }
   ]
 }
