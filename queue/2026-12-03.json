@@ -542,7 +542,18 @@
       ],
       "story": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/portfel/2026-12-03-06-fonlar-makro/story.jpg",
       "publish_at": "2026-12-03T22:30:00+04:00",
-      "status": "pending"
+      "status": "done",
+      "result": {
+        "post": {
+          "id": "18139223413680508",
+          "link": "https://www.instagram.com/p/DgfxxPLjRF3/"
+        },
+        "story": {
+          "id": "18077841692762451",
+          "link": "https://www.instagram.com/stories/portfel.news/4044169960586858761"
+        }
+      },
+      "at": "2026-12-03T18:31:00+00:00"
     },
     {
       "id": "texnovaxt-06-guvenlik",
@@ -558,7 +569,18 @@
       ],
       "story": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-03-06-guvenlik/story.jpg",
       "publish_at": "2026-12-03T22:30:00+04:00",
-      "status": "pending"
+      "status": "done",
+      "result": {
+        "post": {
+          "id": "18403666420205239",
+          "link": "https://www.instagram.com/p/Dgfx18QFRiB/"
+        },
+        "story": {
+          "id": "17906095887377821",
+          "link": "https://www.instagram.com/stories/texnovaxt/4044170271745505844"
+        }
+      },
+      "at": "2026-12-03T18:31:38+00:00"
     },
     {
       "id": "bullbyte-07-sanayi",
