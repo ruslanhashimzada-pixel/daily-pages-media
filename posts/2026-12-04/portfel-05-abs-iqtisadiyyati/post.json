@@ -1,0 +1,84 @@
+{
+ "page": {
+  "name": "Portfel",
+  "handle": "@portfel.news"
+ },
+ "theme": {
+  "bg": "#0B3A2B",
+  "fg": "#F8F8F0",
+  "accent": "#D6A419",
+  "muted": "#9BB3A8",
+  "mark": [
+   "port",
+   "fel",
+   1
+  ],
+  "note": "Maliyyə məsləhəti deyil"
+ },
+ "style": "photo",
+ "swipe": "Sürüşdür →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Davamı profildə ↑"
+ },
+ "finance": true,
+ "stories": [
+  {
+   "tag": "ABŞ İQTİSADİYYATI",
+   "headline": "ABŞ-da işsizlik müraciətləri *1960-lardan bəri* ən aşağı",
+   "image": "assets/photos/shared/pexels_1105766.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Bloomberg HT",
+   "layout": "magazine",
+   "sub": "İşsizlik müavinəti üçün müraciətlər 1960-lardan bəri ən aşağı səviyyəyə düşüb."
+  },
+  {
+   "tag": "ABŞ İQTİSADİYYATI",
+   "headline": "ISM xidmət indeksi *55,8-ə* yüksəldi",
+   "image": "assets/photos/shared/pexels_210607.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Bloomberg HT",
+   "points": [
+    "Noyabrda gözləntiləri üstələyib",
+    "Yeni sifarişlərlə sektor 9 ayın ən sürətli artımını göstərib"
+   ]
+  },
+  {
+   "tag": "ABŞ İQTİSADİYYATI",
+   "headline": "Fabrik sifarişləri oktyabrda *1% artdı*",
+   "image": "assets/photos/shared/pexels_681335.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Bloomberg HT",
+   "points": [
+    "Sifarişlər 685,4 milyard dollara çatıb",
+    "Göstərici gözləntilərdən yüksək olub"
+   ]
+  },
+  {
+   "tag": "TARİF",
+   "headline": "Tarif geri ödənişi üçün *31 milyard dollarlıq* kollektiv iddia",
+   "image": "assets/photos/shared/pexels_534229.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Bloomberg HT",
+   "points": [
+    "Qanunsuz sayılan 122-ci bölmə tarifləri üçün müraciət edilib",
+    "Hökumətin 31 milyard dollardan çox vergini saxladığı bildirilir"
+   ]
+  }
+ ],
+ "closing_title": "Daha çoxu üçün izlə",
+ "closing_sub": "Hər gün bazar xəbərləri",
+ "caption": "Bloomberg HT-yə görə ABŞ-da işsizlik müavinəti üçün müraciətlər 1960-lardan bəri ən aşağı səviyyəyə enib.\n\nABŞ-da ISM xidmət indeksi noyabrda gözləntiləri üstələyərək 55,8-ə yüksəlib. Bloomberg HT-yə görə yeni sifarişlərin canlanması sektora son 9 ayın ən sürətli artımını qazandırıb.\n\nFabrik sifarişləri oktyabrda aylıq 1% artaraq 685,4 milyard dollara çatıb və gözləntilərdən yüksək olub.\n\nQanunsuz sayılan “122-ci bölmə” tarifləri üçün bütün idxalçılara geri ödəniş tələbi ilə Tramp administrasiyasına qarşı kollektiv iddia verilib. Müraciətə görə hökumət 31 milyard dollardan çox vergini saxlayır.\n\nABŞ iqtisadiyyatının möhkəmliyi nə qədər davam edər?\n\n#abş #iqtisadiyyat #işsizlik #ism #tarif\n\n⚠️ Maliyyə məsləhəti deyil. Yalnız məlumat xarakterlidir."
+}

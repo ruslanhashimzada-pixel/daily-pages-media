@@ -1,0 +1,66 @@
+{
+ "page": {
+  "name": "Byteline",
+  "handle": "@byteline.daily"
+ },
+ "theme": {
+  "bg": "#111111",
+  "fg": "#FFFFFF",
+  "accent": "#FF5A1F",
+  "muted": "#8C8C8C"
+ },
+ "style": "photo",
+ "swipe": "Kaydır →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Devamı profilde ↑"
+ },
+ "finance": false,
+ "stories": [
+  {
+   "tag": "UZAY",
+   "headline": "Amazon ve Blue Origin'den *120 uçuşluk* rekor fırlatma anlaşması",
+   "image": "assets/photos/shared/pexels_373543.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Ars Technica",
+   "layout": "number",
+   "sub": "Anlaşma 5 binden fazla yeni nesil geniş bant uydusunu New Glenn roketleriyle yörüngeye çıkaracak.",
+   "number": "120 uçuş",
+   "number_label": "New Glenn ile planlanan fırlatma sayısı"
+  },
+  {
+   "tag": "BİLİM",
+   "headline": "Gaia teleskobu *2,8 milyar* gök cismini haritaladı",
+   "image": "assets/photos/shared/pexels_8386440.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Engadget",
+   "points": [
+    "ESA 400 TB'tan fazla yeni veri yayımladı",
+    "23 yeni uyuyan kara delik bulundu"
+   ]
+  },
+  {
+   "tag": "DONANIM",
+   "headline": "AMD Ryzen 8000'e *yedi yeni* işlemci ekledi",
+   "image": "assets/photos/shared/pexels_2582937.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Ars Technica",
+   "points": [
+    "Yeni modeller “95” kodu taşıyor",
+    "Saat hızları eşdeğer modellerden 100 MHz düşük"
+   ]
+  }
+ ],
+ "closing_title": "Daha fazlası için takipte kal",
+ "closing_sub": "Her gün teknoloji haberleri",
+ "caption": "Amazon ve Blue Origin, 5 binden fazla yeni nesil geniş bant uydusunu 120 New Glenn uçuşuyla fırlatmak için anlaşma duyurdu. Ars Technica'ya göre fırlatmalar 2029'da başlayacak: 50 uçuş mevcut New Glenn 7x2, 70 uçuş henüz uçmamış New Glenn 9x4 ile yapılacak.\n\nAvrupa Uzay Ajansı, Gaia misyonunun dördüncü ve en kapsamlı veri setini yayımladı. Engadget'e göre 400 TB'tan fazla yeni veri 2,8 milyar gök cismine ait 1,5 trilyon gözlemi kapsıyor ve 23 yeni uyuyan kara delik içeriyor.\n\nAMD, duyuru yapmadan Ryzen 8000 serisine yedi yeni işlemci ekledi. Ars Technica'ya göre modeller eşdeğerlerinden 100 MHz daha düşük saat hızıyla çalışıyor.\n\nSence uzay interneti yarışını kim kazanacak?\n\n#amazon #blueorigin #gaia #amd #teknoloji"
+}

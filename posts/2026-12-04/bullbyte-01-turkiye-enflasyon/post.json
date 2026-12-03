@@ -1,0 +1,72 @@
+{
+ "page": {
+  "name": "BullByte",
+  "handle": "@bullbyte.daily"
+ },
+ "theme": {
+  "bg": "#0F1B2D",
+  "fg": "#F5F5F0",
+  "accent": "#2DB563",
+  "muted": "#8C96A3",
+  "mark": [
+   "bull",
+   "byte",
+   0
+  ],
+  "note": "Yatırım tavsiyesi değildir"
+ },
+ "style": "photo",
+ "swipe": "Kaydır →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Devamı profilde ↑"
+ },
+ "finance": true,
+ "stories": [
+  {
+   "tag": "EKONOMİ",
+   "headline": "Kasım enflasyonu *yüzde 30,08* oldu",
+   "image": "assets/photos/shared/pexels_4386321.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "TRT Haber",
+   "layout": "number",
+   "sub": "TÜFE kasımda aylık yüzde 1,11 arttı.",
+   "number": "%30,08",
+   "number_label": "Kasım ayı yıllık TÜFE"
+  },
+  {
+   "tag": "DIŞ TİCARET",
+   "headline": "Kasım ihracatı *24,6 milyar dolara* ulaştı",
+   "image": "assets/photos/shared/pexels_681335.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "TRT Haber",
+   "points": [
+    "Ticaret Bakanı Bolat açıkladı",
+    "Geçen yılın aynı dönemine göre yüzde 9,1 artış"
+   ]
+  },
+  {
+   "tag": "EKONOMİ",
+   "headline": "Şimşek: Kira enflasyonu *30 aydır geriliyor*",
+   "image": "assets/photos/shared/pexels_1105766.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "TRT Haber",
+   "points": [
+    "Yıllık kira enflasyonu kasımda yüzde 38,6 oldu",
+    "Şimşek bu grupta düşüş eğiliminin belirginleştiğini söyledi"
+   ]
+  }
+ ],
+ "closing_title": "Daha fazlası için takipte kal",
+ "closing_sub": "Her gün piyasa haberleri",
+ "caption": "TÜİK verilerine göre TÜFE kasımda aylık yüzde 1,11, yıllık yüzde 30,08 oldu. Haberi TRT Haber aktardı.\n\nTicaret Bakanı Bolat, kasımda mal ihracatının geçen yılın aynı dönemine göre yüzde 9,1 artarak 24,6 milyar dolara yükseldiğini açıkladı.\n\nHazine ve Maliye Bakanı Mehmet Şimşek, enflasyon verisinin ardından yıllık kira enflasyonunun son 30 aydır kesintisiz gerilediğini ve kasımda yüzde 38,6 olduğunu söyledi. TRT Haber aktardı.\n\nSence enflasyonda düşüş hızı yeterli mi?\n\n#enflasyon #tüfe #ihracat #ekonomi #türkiye\n\n⚠️ Yatırım tavsiyesi değildir. Yalnızca bilgilendirme amaçlıdır."
+}

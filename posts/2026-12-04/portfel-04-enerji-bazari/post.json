@@ -1,0 +1,70 @@
+{
+ "page": {
+  "name": "Portfel",
+  "handle": "@portfel.news"
+ },
+ "theme": {
+  "bg": "#0B3A2B",
+  "fg": "#F8F8F0",
+  "accent": "#D6A419",
+  "muted": "#9BB3A8",
+  "mark": [
+   "port",
+   "fel",
+   1
+  ],
+  "note": "Maliyyə məsləhəti deyil"
+ },
+ "style": "photo",
+ "swipe": "Sürüşdür →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Davamı profildə ↑"
+ },
+ "finance": true,
+ "stories": [
+  {
+   "tag": "ENERJİ",
+   "headline": "Avropada qaz qiyməti *4,5% ucuzlaşdı*",
+   "image": "assets/photos/shared/pexels_247763.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "OilPrice",
+   "layout": "duotone",
+   "sub": "TTF fyuçersi megavatsaata görə təxminən 90 dollara düşüb."
+  },
+  {
+   "tag": "ENERJİ",
+   "headline": "Britaniya Şimal dənizində yeni *lisenziyaları qadağan edir*",
+   "image": "assets/photos/shared/pexels_414837.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "OilPrice",
+   "points": [
+    "Enerji Müstəqilliyi qanun layihəsi Parlamentə təqdim olunub",
+    "Mövcud hasilatçılara kiçik güzəşt də nəzərdə tutulur"
+   ]
+  },
+  {
+   "tag": "ŞİRKƏT",
+   "headline": "BP Deepwater Horizon üçün *6,1 milyard dollar* ayırdı",
+   "image": "assets/photos/shared/pexels_6801648.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "OilPrice",
+   "points": [
+    "Vəsaitin 5,1 milyardı ABŞ xəzinə kağızlarına yatırılacaq",
+    "Fond 2010-cu il Meksika körfəzi qəzasından qalan öhdəlikləri ödəyəcək"
+   ]
+  }
+ ],
+ "closing_title": "Daha çoxu üçün izlə",
+ "closing_sub": "Hər gün bazar xəbərləri",
+ "caption": "OilPrice-a görə Avropanın istinad qazı qiyməti TTF cümə axşamı səhər Amsterdamda 4,5% düşərək megavatsaata görə təxminən 90 dollara (83 avro) enib. Bu, çərşənbə günkü 4%-lik artımı silib.\n\nOilPrice-a görə Britaniyanın Şimal dənizində yeni neft və qaz lisenziyalarını həmişəlik qadağan etməyi nəzərdə tutan qanun layihəsi Parlamentə təqdim olunub. Hökumət mövcud hasilatçılara kiçik güzəşt də təklif edir.\n\nBP 2010-cu il Meksika körfəzi qəzasından qalan öhdəliklərini ödəmək üçün 6,1 milyard dollarlıq fond yaradıb. OilPrice-a görə vəsaitin təxminən 5,1 milyardı ABŞ xəzinə kağızlarına yatırılacaq.\n\nSizcə qış boyu qaz qiymətləri hara gedər?\n\n#qaz #neft #enerji #bp #şimaldənizi\n\n⚠️ Maliyyə məsləhəti deyil. Yalnız məlumat xarakterlidir."
+}

@@ -1,0 +1,71 @@
+{
+ "page": {
+  "name": "TexnoVaxt",
+  "handle": "@texnovaxt"
+ },
+ "theme": {
+  "bg": "#0B2342",
+  "fg": "#FFFFFF",
+  "accent": "#F5B400",
+  "muted": "#8FA3BF",
+  "mark": [
+   "texno",
+   "vaxt",
+   1
+  ]
+ },
+ "style": "photo",
+ "swipe": "Sürüşdür →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Davamı profildə ↑"
+ },
+ "finance": false,
+ "stories": [
+  {
+   "tag": "KOSMOS",
+   "headline": "Amazon və Blue Origin-dən *120 uçuşluq* rekord razılaşma",
+   "image": "assets/photos/shared/pexels_373543.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Ars Technica",
+   "layout": "number",
+   "sub": "Razılaşma 5 mindən çox yeni nəsil genişzolaqlı peyki New Glenn raketləri ilə orbitə çıxaracaq.",
+   "number": "120 uçuş",
+   "number_label": "New Glenn ilə planlaşdırılan buraxılış sayı"
+  },
+  {
+   "tag": "ELM",
+   "headline": "Gaia teleskopu *2,8 milyard* kosmik cismi xəritələşdirdi",
+   "image": "assets/photos/shared/pexels_8386440.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Engadget",
+   "points": [
+    "ESA 400 TB-dan çox yeni məlumat yayımlayıb",
+    "23 yeni “yatmış” qara dəlik tapılıb"
+   ]
+  },
+  {
+   "tag": "HARDWARE",
+   "headline": "AMD Ryzen 8000-ə *yeddi yeni* prosessor əlavə etdi",
+   "image": "assets/photos/shared/pexels_2582937.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Ars Technica",
+   "points": [
+    "Yeni modellər “95” koduna malikdir",
+    "Takt tezliyi ekvivalent modellərdən 100 MHz aşağıdır"
+   ]
+  }
+ ],
+ "closing_title": "Daha çoxu üçün izlə",
+ "closing_sub": "Hər gün texnologiya xəbərləri",
+ "caption": "Amazon və Blue Origin 5 mindən çox yeni nəsil genişzolaqlı peyki 120 New Glenn uçuşu ilə orbitə çıxarmaq üçün razılaşma elan edib. Ars Technica-ya görə buraxılışlar 2029-da başlayacaq: 50 uçuş mövcud New Glenn 7x2, 70 uçuş isə hələ uçmamış New Glenn 9x4 ilə olacaq.\n\nAvropa Kosmik Agentliyi Gaia missiyasının dördüncü və ən əhatəli məlumat dəstini yayımlayıb. Engadget-ə görə 400 TB-dan çox yeni məlumat 2,8 milyard kosmik cismə aid 1,5 trilyon müşahidəni əhatə edir və 23 yeni “yatmış” qara dəlik daxildir.\n\nAMD elan etmədən Ryzen 8000 seriyasına yeddi yeni prosessor əlavə edib. Ars Technica-ya görə modellər ekvivalentlərindən 100 MHz aşağı takt tezliyi ilə işləyir.\n\nSizcə kosmik internet yarışını kim qazanacaq?\n\n#amazon #blueorigin #gaia #amd #texnologiya"
+}

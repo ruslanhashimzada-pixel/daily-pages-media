@@ -1,0 +1,65 @@
+{
+ "page": {
+  "name": "Byteline",
+  "handle": "@byteline.daily"
+ },
+ "theme": {
+  "bg": "#111111",
+  "fg": "#FFFFFF",
+  "accent": "#FF5A1F",
+  "muted": "#8C8C8C"
+ },
+ "style": "photo",
+ "swipe": "Kaydır →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Devamı profilde ↑"
+ },
+ "finance": false,
+ "stories": [
+  {
+   "tag": "SİBER GÜVENLİK",
+   "headline": "Foxconn'a *siber saldırı* iddiası",
+   "image": "assets/photos/shared/pexels_5380642.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "ShiftDelete",
+   "layout": "boxes",
+   "sub": "WhiteArmor adlı grup 55 GB veri çaldığını öne sürüyor; Foxconn bazı sunucuların ele geçirildiğini doğruladı."
+  },
+  {
+   "tag": "WINDOWS",
+   "headline": "Microsoft doğruladı: Windows 11 güncellemeleri *açılış sorunu* yaratıyor",
+   "image": "assets/photos/shared/pexels_1229861.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Webtekno",
+   "points": [
+    "Sorun eski PxHlpa64.sys sürücüsü olan bilgisayarlarda",
+    "Ekim 2026'dan beri çıkan güncellemeler etkiliyor"
+   ]
+  },
+  {
+   "tag": "SİBER GÜVENLİK",
+   "headline": "İngiltere'de hastane ve okullara *fidye ödeme yasağı* geliyor",
+   "image": "assets/photos/shared/pexels_207580.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "BBC",
+   "points": [
+    "Kamu fonuyla çalışan kurumlar hedefte",
+    "Altyapı şirketlerine de uygulanabilir",
+    "Ödeyenlere para cezası verilebilir"
+   ]
+  }
+ ],
+ "closing_title": "Daha fazlası için takipte kal",
+ "closing_sub": "Her gün teknoloji haberleri",
+ "caption": "WhiteArmor adlı grup, Foxconn'dan 55 GB veri çaldığını ve 15 milyon dolar fidye istediğini iddia ediyor. ShiftDelete'ye göre Foxconn bazı sunucularına sızıldığını doğruladı.\n\nMicrosoft, Ekim 2026'dan beri çıkan Windows 11 güncellemelerinin eski PxHlpa64.sys sürücüsü bulunan bilgisayarlarda açılış sorunlarına yol açtığını doğruladı. Webtekno'nun aktardığına göre sürücü genellikle Roxio Creator, Corel WinDVD ve Adobe Premiere Elements'in eski sürümlerinden geliyor.\n\nBBC'ye göre İngiltere'de hastaneler, okullar ve enerji santralleri gibi kurumların fidye yazılımı saldırganlarına ödeme yapması yasaklanacak. Uymayanlara para cezası gelebilir.\n\nFidye ödemeyi yasaklamak saldırıları azaltır mı?\n\n#siberguvenlik #foxconn #windows11 #fidyeyazilimi #teknoloji"
+}

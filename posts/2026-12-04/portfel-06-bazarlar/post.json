@@ -1,0 +1,71 @@
+{
+ "page": {
+  "name": "Portfel",
+  "handle": "@portfel.news"
+ },
+ "theme": {
+  "bg": "#0B3A2B",
+  "fg": "#F8F8F0",
+  "accent": "#D6A419",
+  "muted": "#9BB3A8",
+  "mark": [
+   "port",
+   "fel",
+   1
+  ],
+  "note": "Maliyyə məsləhəti deyil"
+ },
+ "style": "photo",
+ "swipe": "Sürüşdür →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Davamı profildə ↑"
+ },
+ "finance": true,
+ "stories": [
+  {
+   "tag": "KRİPTO",
+   "headline": "Bitcoin *iki ildən çox müddətin* ən aşağı səviyyəsində",
+   "image": "assets/photos/shared/pexels_7788009.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Bloomberg HT",
+   "layout": "boxes",
+   "sub": "Süni intellektin yeni nəsil kriptoqrafiyaya təsiri ilə bağlı açıqlamalar narahatlığı artırıb."
+  },
+  {
+   "tag": "NEFT",
+   "headline": "Dangote Misirdə *üçüncü iri neft emalı zavodunu* planlaşdırır",
+   "image": "assets/photos/shared/pexels_247763.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "OilPrice",
+   "points": [
+    "Planlaşdırılan zavodun gücü gündə 700 min barel",
+    "İlkin danışıqlar Misir rəsmiləri ilə gedir",
+    "Afrikanın ən böyük ilkin səhm təklifindən günlər sonra"
+   ]
+  },
+  {
+   "tag": "MƏDƏN",
+   "headline": "İndoneziya *200 milyard dollarlıq* nadir torpaq yatağı tapdığını bildirdi",
+   "image": "assets/photos/shared/pexels_2582937.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "OilPrice",
+   "points": [
+    "Prezident Prabovo elan edib",
+    "Yerləşmə, ölçü və tərkib barədə təfərrüat verilməyib"
+   ]
+  }
+ ],
+ "closing_title": "Daha çoxu üçün izlə",
+ "closing_sub": "Hər gün bazar xəbərləri",
+ "caption": "Bloomberg HT-yə görə Bitcoin, süni intellektin yeni nəsil kriptoqrafiyaya təsiri ilə bağlı açıqlamaların rəqəmsal aktivlərin gələcək təhlükəsizliyinə dair narahatlığı artırması fonunda cümə axşamı iki ildən çox müddətin ən aşağı səviyyəsinə enib.\n\nOilPrice-a görə Nigeriyanın Dangote Group-u Misirdə gündə 700 min barellik neft emalı və neft-kimya kompleksi tikmək planını ilkin olaraq müzakirə edir. Bu, Afrikanın ən böyük ilkin səhm təklifini başa vurmasından günlər sonradır.\n\nOilPrice-a görə İndoneziya prezidenti Prabovo 200 milyard dollardan çox dəyərində yeni nadir torpaq yataqları aşkar edildiyini bildirib, lakin yer, ölçü və tərkib barədə məlumat verməyib.\n\nSizcə kripto bazarında düşüş davam edər?\n\n#bitcoin #kripto #neft #dangote #bazar\n\n⚠️ Maliyyə məsləhəti deyil. Yalnız məlumat xarakterlidir."
+}

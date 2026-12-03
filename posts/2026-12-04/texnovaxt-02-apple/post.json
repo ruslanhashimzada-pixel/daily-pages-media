@@ -1,0 +1,69 @@
+{
+ "page": {
+  "name": "TexnoVaxt",
+  "handle": "@texnovaxt"
+ },
+ "theme": {
+  "bg": "#0B2342",
+  "fg": "#FFFFFF",
+  "accent": "#F5B400",
+  "muted": "#8FA3BF",
+  "mark": [
+   "texno",
+   "vaxt",
+   1
+  ]
+ },
+ "style": "photo",
+ "swipe": "Sürüşdür →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Davamı profildə ↑"
+ },
+ "finance": false,
+ "stories": [
+  {
+   "tag": "APPLE",
+   "headline": "2026 App Store Mükafatlarının *qalibləri* bəlli oldu",
+   "image": "assets/photos/shared/pexels_1092644.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "9to5Mac",
+   "layout": "magazine",
+   "sub": "Apple qaliblər arasında (Not Boring) Camera, Things 3, PowerWash Simulator və Hearing Buddy-ni seçib."
+  },
+  {
+   "tag": "APPLE",
+   "headline": "iOS 27.2 Photos-a *görünməz filiqran* əlavə edir",
+   "image": "assets/photos/shared/pexels_356056.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "9to5Mac",
+   "points": [
+    "Bəzi redaktə alətlərindən istifadə olunanda əlavə olunur",
+    "iOS 27.2-nin Photos üçün gətirdiyi iki dəyişiklikdən biridir"
+   ]
+  },
+  {
+   "tag": "APPLE",
+   "headline": "M7 çipi *gözləniləndən tez* gələ bilər",
+   "image": "assets/photos/shared/pexels_1432675.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "9to5Mac",
+   "points": [
+    "Məlumatlara görə təqdimat sürətləndirilmiş qrafiklə olacaq",
+    "Apple bu payız ilk M6 məhsullarını təqdim etmişdi"
+   ]
+  }
+ ],
+ "closing_title": "Daha çoxu üçün izlə",
+ "closing_sub": "Hər gün texnologiya xəbərləri",
+ "caption": "Apple 2026 App Store Mükafatlarının qaliblərini açıqlayıb. 9to5Mac-ə görə siyahıda (Not Boring) Camera, Things 3, PowerWash Simulator və Hearing Buddy kimi tətbiqlər var.\n\niOS 27.2 ilə Photos tətbiqi bəzi redaktə alətlərindən istifadə olunanda görünməz filiqran əlavə edir. Təfərrüatları 9to5Mac izah edib.\n\n9to5Mac-in yazdığı məlumatlara görə Apple-ın yeni nəsil M7 çipi sürətləndirilmiş qrafiklə gələcək. İlk M6 məhsulları bu payız təqdim edilmişdi.\n\nSizin üçün bu ilin ən yaxşı tətbiqi hansı idi?\n\n#apple #appstore #ios #m7 #texnologiya"
+}

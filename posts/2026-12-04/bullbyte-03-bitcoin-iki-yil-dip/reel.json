@@ -1,0 +1,50 @@
+{
+ "page": {
+  "name": "BullByte",
+  "handle": "@bullbyte.daily"
+ },
+ "theme": {
+  "bg": "#0F1B2D",
+  "fg": "#F5F5F0",
+  "accent": "#2DB563",
+  "muted": "#8C96A3",
+  "mark": [
+   "bull",
+   "byte",
+   0
+  ],
+  "note": "Yatırım tavsiyesi değildir"
+ },
+ "finance": true,
+ "clips": [
+  {
+   "path": "assets/video/mixkit_14114.mp4",
+   "seconds": 4.5
+  },
+  {
+   "path": "assets/video/mixkit_45661.mp4",
+   "seconds": 4.5
+  },
+  {
+   "path": "assets/video/mixkit_18249.mp4",
+   "seconds": 4.5
+  }
+ ],
+ "label": "Bitcoin *iki yılı aşkın sürenin* en düşüğünde",
+ "subs": [
+  [
+   0.8,
+   "Güvenlik endişeleri satışı tetikledi"
+  ],
+  [
+   4.0,
+   "Gündemde yapay zekânın kriptografiye etkisi"
+  ],
+  [
+   8.2,
+   "Musk da şifreleme tehdidi için uyardı"
+  ]
+ ],
+ "mark": "© Bloomberg HT",
+ "caption": "Bloomberg HT'ye göre Bitcoin, yapay zekânın yeni nesil kriptografi üzerindeki etkilerine yönelik açıklamaların dijital varlıkların geleceğine dair endişeleri körüklemesiyle perşembe günü iki yılı aşkın sürenin en düşük seviyesine geriledi.\n\nWebtekno'nun aktardığına göre Elon Musk da yapay zekâdaki hızlı gelişmelerin kripto para şifrelemesini tehdit edebileceği konusunda uyardı. Bu uyarı, ABD Ulusal Güvenlik Ajansı'nın kuantum sonrası şifrelemeye geçiş çağrısının ardından geldi.\n\nSence bu düşüş geçici mi?\n\n#bitcoin #kripto #şifreleme #yapayzeka #piyasa\n\n⚠️ Yatırım tavsiyesi değildir. Yalnızca bilgilendirme amaçlıdır."
+}

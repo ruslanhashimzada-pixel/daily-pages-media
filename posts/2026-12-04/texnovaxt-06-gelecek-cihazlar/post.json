@@ -1,0 +1,69 @@
+{
+ "page": {
+  "name": "TexnoVaxt",
+  "handle": "@texnovaxt"
+ },
+ "theme": {
+  "bg": "#0B2342",
+  "fg": "#FFFFFF",
+  "accent": "#F5B400",
+  "muted": "#8FA3BF",
+  "mark": [
+   "texno",
+   "vaxt",
+   1
+  ]
+ },
+ "style": "photo",
+ "swipe": "Sürüşdür →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Davamı profildə ↑"
+ },
+ "finance": false,
+ "stories": [
+  {
+   "tag": "ROBOT",
+   "headline": "LG-nin *iki ayaqlı* insanabənzər robotu CLOiD CES-də",
+   "image": "assets/photos/shared/pexels_2599244.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Webtekno",
+   "layout": "band",
+   "sub": "İlk nümayiş yanvarın 5-də, CES 2027 isə 6-9 yanvarda."
+  },
+  {
+   "tag": "SAMSUNG",
+   "headline": "One UI 9.5-də *kinematik* portret videosu iddiası",
+   "image": "assets/photos/shared/pexels_47261.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Webtekno",
+   "points": [
+    "Android Authority test versiyasının kodunda tapıb",
+    "24 FPS qeyd və dörd kino rəng profili görünür"
+   ]
+  },
+  {
+   "tag": "AVTOMOBİL",
+   "headline": "Ford-dan əlsiz sürüş üçün *yeni nəsil BlueCruise*",
+   "image": "assets/photos/shared/pexels_3846205.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "ShiftDelete",
+   "points": [
+    "Magistralda rampadan rampaya əlsiz sürüş",
+    "İlk olaraq 28 350 dollarlıq elektrik pikap Fathom-da olacaq"
+   ]
+  }
+ ],
+ "closing_title": "Daha çoxu üçün izlə",
+ "closing_sub": "Hər gün texnologiya xəbərləri",
+ "caption": "Webtekno-ya görə LG əvvəllər təkərli prototipi ilə təqdim etdiyi insanabənzər robotu CLOiD-i iki ayaqlı dizaynla CES 2027-də nümayiş etdirəcək. İlk nümayiş yanvarın 5-də, CES isə 2027-ci il yanvarın 6-9-da keçiriləcək.\n\nAndroid Authority One UI 9.5 test versiyasının kodlarında Portret Videosu rejiminə əlavə olunacaq “Kinematik görünüş” funksiyası tapıb. Webtekno-ya görə 24 FPS qeyd və dörd kino rəng profili yoldadır. Rəsmi açıqlama yoxdur.\n\nFord yeni nəsil BlueCruise ilə magistralda rampadan rampaya əlsiz sürüş təklif edəcək. ShiftDelete-ə görə sistem ilk olaraq 28 350 dollarlıq elektrik pikap Fathom-da yer alacaq.\n\nEvinizdə insanabənzər robot istərdinizmi?\n\n#lg #robot #samsung #ford #texnologiya"
+}

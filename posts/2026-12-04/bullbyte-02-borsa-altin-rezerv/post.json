@@ -1,0 +1,69 @@
+{
+ "page": {
+  "name": "BullByte",
+  "handle": "@bullbyte.daily"
+ },
+ "theme": {
+  "bg": "#0F1B2D",
+  "fg": "#F5F5F0",
+  "accent": "#2DB563",
+  "muted": "#8C96A3",
+  "mark": [
+   "bull",
+   "byte",
+   0
+  ],
+  "note": "Yatırım tavsiyesi değildir"
+ },
+ "style": "photo",
+ "swipe": "Kaydır →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Devamı profilde ↑"
+ },
+ "finance": true,
+ "stories": [
+  {
+   "tag": "BORSA",
+   "headline": "BIST 100 günü *yüzde 1,98* düşüşle kapattı",
+   "image": "assets/photos/shared/pexels_534216.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Dünya",
+   "sub": "BIST 100 endeksi günü 10.888,20 puandan tamamladı."
+  },
+  {
+   "tag": "ALTIN",
+   "headline": "Standart altının kilogramı *6,195 milyon liraya* çıktı",
+   "image": "assets/photos/shared/pexels_6801648.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "TRT Haber",
+   "points": [
+    "Borsa İstanbul Kıymetli Madenler Piyasası'nda kapanış fiyatı",
+    "Altın günü artışla kapattı"
+   ]
+  },
+  {
+   "tag": "MERKEZ BANKASI",
+   "headline": "TCMB brüt rezervleri *2,5 yılın dibinde*",
+   "image": "assets/photos/shared/pexels_164527.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Bloomberg HT",
+   "points": [
+    "27 Kasım haftasında 136,7 milyar dolara geriledi",
+    "Mayıs 2024'ten bu yana en düşük seviye"
+   ]
+  }
+ ],
+ "closing_title": "Daha fazlası için takipte kal",
+ "closing_sub": "Her gün piyasa haberleri",
+ "caption": "Dünya gazetesine göre Borsa İstanbul'da BIST 100 endeksi günü yüzde 1,98 değer kaybederek 10.888,20 puandan tamamladı.\n\nTRT Haber'e göre Borsa İstanbul Kıymetli Madenler ve Kıymetli Taşlar Piyasası'nda standart altının kilogram fiyatı günün sonunda 6 milyon 195 bin liraya çıktı.\n\nBloomberg HT'nin aktardığına göre TCMB'nin brüt rezervleri 27 Kasım haftasında 136,7 milyar dolara gerileyerek Mayıs 2024'ten bu yana en düşük seviyeye indi.\n\nSence borsadaki düşüş kalıcı olur mu?\n\n#borsa #bist100 #altın #tcmb #rezerv\n\n⚠️ Yatırım tavsiyesi değildir. Yalnızca bilgilendirme amaçlıdır."
+}

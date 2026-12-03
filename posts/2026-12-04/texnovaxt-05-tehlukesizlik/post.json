@@ -1,0 +1,70 @@
+{
+ "page": {
+  "name": "TexnoVaxt",
+  "handle": "@texnovaxt"
+ },
+ "theme": {
+  "bg": "#0B2342",
+  "fg": "#FFFFFF",
+  "accent": "#F5B400",
+  "muted": "#8FA3BF",
+  "mark": [
+   "texno",
+   "vaxt",
+   1
+  ]
+ },
+ "style": "photo",
+ "swipe": "Sürüşdür →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Davamı profildə ↑"
+ },
+ "finance": false,
+ "stories": [
+  {
+   "tag": "KİBERTƏHLÜKƏSİZLİK",
+   "headline": "Foxconn-a *kiber hücum* iddiası",
+   "image": "assets/photos/shared/pexels_5380642.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "ShiftDelete",
+   "layout": "boxes",
+   "sub": "WhiteArmor adlı qrup 55 GB məlumat oğurladığını iddia edir; Foxconn bəzi serverlərə daxil olunduğunu təsdiqləyib."
+  },
+  {
+   "tag": "WINDOWS",
+   "headline": "Microsoft təsdiqlədi: Windows 11 yeniləmələri *açılış problemi* yaradır",
+   "image": "assets/photos/shared/pexels_1229861.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Webtekno",
+   "points": [
+    "Problem köhnə PxHlpa64.sys drayveri olan kompüterlərdə",
+    "2026-cı ilin oktyabrından çıxan yeniləmələr təsir edir"
+   ]
+  },
+  {
+   "tag": "AZƏRBAYCAN",
+   "headline": "Bank of Baku tələbələr üçün *süni intellekt təlimi* keçirdi",
+   "image": "assets/photos/shared/pexels_8386440.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "APA",
+   "points": [
+    "Təlim dekabrın 1-də UNEC-in ISE tələbələri üçün keçirilib",
+    "Promptların hazırlanması və məlumat təhlili mövzuları əhatə olunub",
+    "Kodsuz avtomatlaşdırma da gündəmdə olub"
+   ]
+  }
+ ],
+ "closing_title": "Daha çoxu üçün izlə",
+ "closing_sub": "Hər gün texnologiya xəbərləri",
+ "caption": "WhiteArmor adlı qrup Foxconn-dan 55 GB məlumat oğurladığını və 15 milyon dollar fidyə tələb etdiyini iddia edir. ShiftDelete-ə görə Foxconn bəzi serverlərə daxil olunduğunu təsdiqləyib.\n\nMicrosoft 2026-cı ilin oktyabrından çıxan Windows 11 yeniləmələrinin köhnə PxHlpa64.sys drayveri olan kompüterlərdə açılış problemlərinə yol açdığını təsdiqləyib. Webtekno-nun yazdığına görə drayver adətən Roxio Creator, Corel WinDVD və Adobe Premiere Elements-in köhnə versiyalarından gəlir.\n\nAPA-nın yazdığına görə Bank of Baku dekabrın 1-də “İnsan zəkası X Süni İntellekt” adlı təlim keçirib. Təlimdə UNEC-in Beynəlxalq İqtisadiyyat Məktəbinin tələbələri promptların hazırlanması, mətn tərtibi və məlumat təhlili mövzularını öyrəniblər.\n\nSizcə şirkətlər fidyə tələblərinə niyə hələ də təslim olur?\n\n#kibertəhlükəsizlik #foxconn #windows11 #bankofbaku #texnologiya"
+}

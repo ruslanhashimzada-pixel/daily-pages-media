@@ -1,0 +1,79 @@
+{
+ "page": {
+  "name": "Byteline",
+  "handle": "@byteline.daily"
+ },
+ "theme": {
+  "bg": "#111111",
+  "fg": "#FFFFFF",
+  "accent": "#FF5A1F",
+  "muted": "#8C8C8C"
+ },
+ "style": "photo",
+ "swipe": "Kaydır →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Devamı profilde ↑"
+ },
+ "finance": false,
+ "stories": [
+  {
+   "tag": "APPLE",
+   "headline": "App Store Ödülleri 2026'nın *kazananları* belli oldu",
+   "image": "assets/photos/shared/pexels_1092644.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "9to5Mac",
+   "layout": "magazine",
+   "sub": "Apple kazananlar arasında (Not Boring) Camera, Things 3, PowerWash Simulator ve Hearing Buddy'yi seçti."
+  },
+  {
+   "tag": "APPLE",
+   "headline": "iOS 27.2 Fotoğraflar'a *görünmez filigran* ekliyor",
+   "image": "assets/photos/shared/pexels_356056.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "9to5Mac",
+   "points": [
+    "Bazı düzenleme araçları kullanılınca ekleniyor",
+    "iOS 27.2 ile gelen iki Fotoğraflar değişikliğinden biri"
+   ]
+  },
+  {
+   "tag": "APPLE",
+   "headline": "M7 çipi *beklenenden önce* gelebilir",
+   "image": "assets/photos/shared/pexels_1432675.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "9to5Mac",
+   "points": [
+    "Haberlere göre lansman hızlandırılmış takvimde",
+    "Apple bu sonbaharda ilk M6 ürünlerini çıkardı"
+   ]
+  },
+  {
+   "tag": "APP STORE",
+   "headline": "App Store Türkiye'de ücretli uygulamalara *zam* geldi",
+   "image": "assets/photos/shared/pexels_699122.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "ShiftDelete",
+   "points": [
+    "Kur güncellemesi App Store Türkiye'de devreye girdi",
+    "Uygulama içi satın almalar da zamlandı",
+    "Otomatik yenilenen abonelikler değişmedi"
+   ]
+  }
+ ],
+ "closing_title": "Daha fazlası için takipte kal",
+ "closing_sub": "Her gün teknoloji haberleri",
+ "caption": "Apple, 2026 App Store Ödülleri'nin kazananlarını açıkladı. 9to5Mac'e göre listede (Not Boring) Camera, Things 3, PowerWash Simulator ve Hearing Buddy gibi uygulamalar var.\n\niOS 27.2 ile Fotoğraflar uygulaması, bazı düzenleme araçları kullanıldığında görünmez bir filigran ekliyor. Detayları 9to5Mac anlattı.\n\n9to5Mac'in aktardığı haberlere göre Apple'ın yeni nesil M7 çipi hızlandırılmış bir takvimle gelecek. İlk M6 ürünleri bu sonbaharda çıkmıştı.\n\nShiftDelete'ye göre Apple'ın kur güncellemesi App Store Türkiye'de devreye girdi: ücretli uygulamalar ve uygulama içi satın almalar zamlandı, otomatik yenilenen abonelikler ise değişmedi.\n\nHangi uygulama senin için bu yılın en iyisiydi?\n\n#apple #appstore #ios #m7 #teknoloji"
+}

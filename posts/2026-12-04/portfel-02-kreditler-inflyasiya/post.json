@@ -1,0 +1,72 @@
+{
+ "page": {
+  "name": "Portfel",
+  "handle": "@portfel.news"
+ },
+ "theme": {
+  "bg": "#0B3A2B",
+  "fg": "#F8F8F0",
+  "accent": "#D6A419",
+  "muted": "#9BB3A8",
+  "mark": [
+   "port",
+   "fel",
+   1
+  ],
+  "note": "Maliyyə məsləhəti deyil"
+ },
+ "style": "photo",
+ "swipe": "Sürüşdür →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Davamı profildə ↑"
+ },
+ "finance": true,
+ "stories": [
+  {
+   "tag": "KREDİT",
+   "headline": "Biznes kreditləri *17,1%* artıb",
+   "image": "assets/photos/shared/pexels_4386321.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Trend",
+   "layout": "number",
+   "sub": "Azərbaycanda biznes kreditlərinin həcmi oktyabrın 31-nə il başından 18,86 milyard manata çatıb.",
+   "number": "+17,1%",
+   "number_label": "Biznes kreditləri, yanvar-oktyabr"
+  },
+  {
+   "tag": "KREDİT",
+   "headline": "Manatla uzunmüddətli kreditlər *25,32 milyard manata* çatıb",
+   "image": "assets/photos/shared/pexels_534229.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Trend",
+   "points": [
+    "Noyabrın 1-nə 9,9% artım qeydə alınıb",
+    "Rəqəm kredit təşkilatlarının verdiyi uzunmüddətli kreditləri əhatə edir"
+   ]
+  },
+  {
+   "tag": "TÜRKİYƏ",
+   "headline": "Türkiyədə noyabr inflyasiyası *illik 30,08%* olub",
+   "image": "assets/photos/shared/pexels_164527.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "TRT Haber",
+   "points": [
+    "Aylıq inflyasiya 1,11% təşkil edib",
+    "Maliyyə naziri Şimşək kirayə inflyasiyasının 30 aydır azaldığını bildirib"
+   ]
+  }
+ ],
+ "closing_title": "Daha çoxu üçün izlə",
+ "closing_sub": "Hər gün bazar xəbərləri",
+ "caption": "Trend-in yazdığına görə Azərbaycanda biznes kreditlərinin həcmi 2026-cı ilin əvvəlindən oktyabrın 31-nə qədər 17,1% artaraq 18,86 milyard manata çatıb.\n\nTrend-ə görə milli valyutada uzunmüddətli kreditlərin həcmi noyabrın 1-nə 9,9% artaraq 25,32 milyard manat olub.\n\nTRT Haber-ə görə Türkiyədə istehlak qiymətləri noyabrda aylıq 1,11%, illik 30,08% artıb. Maliyyə naziri Mehmet Şimşək kirayə inflyasiyasının 30 aydır azaldığını və noyabrda 38,6% olduğunu bildirib.\n\nSizcə kredit artımı iqtisadiyyata necə təsir edəcək?\n\n#kredit #manat #iqtisadiyyat #inflyasiya #azərbaycan\n\n⚠️ Maliyyə məsləhəti deyil. Yalnız məlumat xarakterlidir."
+}

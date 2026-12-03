@@ -1,0 +1,69 @@
+{
+ "page": {
+  "name": "TexnoVaxt",
+  "handle": "@texnovaxt"
+ },
+ "theme": {
+  "bg": "#0B2342",
+  "fg": "#FFFFFF",
+  "accent": "#F5B400",
+  "muted": "#8FA3BF",
+  "mark": [
+   "texno",
+   "vaxt",
+   1
+  ]
+ },
+ "style": "photo",
+ "swipe": "Sürüşdür →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Davamı profildə ↑"
+ },
+ "finance": false,
+ "stories": [
+  {
+   "tag": "TEXNOLOGİYA",
+   "headline": "Meta telefona bənzər *cihaz* ehtimalını istisna etmir",
+   "image": "assets/photos/shared/pexels_1092644.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Engadget",
+   "sub": "Meta-nın CTO-su Endryu Bosvort Bloomberg-in podkastında ekranlı daha böyük cihaz barədə “düşünərdim” dedi."
+  },
+  {
+   "tag": "SÜNİ İNTELLEKT",
+   "headline": "Google-dan *Pillowfort*: süni intellektlə oyun yaratma aləti",
+   "image": "assets/photos/shared/pexels_442576.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "The Verge",
+   "points": [
+    "Alət Gemini 4 model ailəsi ilə işləyir",
+    "2D və 3D oyun yaradıb yayımlamağa imkan verir",
+    "Ustwo kimi studiyalar artıq istifadə edir"
+   ]
+  },
+  {
+   "tag": "PROQRAM",
+   "headline": "Googlebook-a ilk böyük *dekabr yeniləməsi* gəldi",
+   "image": "assets/photos/shared/pexels_2148222.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Ars Technica",
+   "points": [
+    "Klaviatura düymələrinin yenidən təyini gəlir",
+    "Fayl idarəetməsi və virtual masaüstləri yaxşılaşdırılıb"
+   ]
+  }
+ ],
+ "closing_title": "Daha çoxu üçün izlə",
+ "closing_sub": "Hər gün texnologiya xəbərləri",
+ "caption": "Meta-nın CTO-su Endryu Bosvort Bloomberg-in podkastında ekranlı, telefona bənzər cihaz hazırlayıb-hazırlamayacaqları soruşulanda “düşünərdim” cavabını verib. Engadget-ə görə şirkət Muse süni intellekt agentini eynəklər və digər cihazlardan ibarət şəbəkənin mərkəzi kimi görür.\n\nGoogle Labs Gemini 4 model ailəsi ilə işləyən eksperimental oyun yaratma aləti Pillowfort-u təqdim edib. The Verge-ə görə 2D və 3D oyunlar yaradıb yayımlamaq mümkündür, Ustwo kimi studiyalar artıq alətdən istifadə etməyə başlayıb.\n\nOktyabrda çıxan Googlebook-lar ilk böyük yeniləməsini aldı. Ars Technica-ya görə klaviatura düymələrinin yenidən təyini, fayl idarəetməsi, media və oyun dəstəyi, virtual masaüstləri təkmilləşdirilib.\n\nSizcə Meta yenidən telefona qayıdacaq?\n\n#meta #google #süniintellekt #googlebook #texnologiya"
+}

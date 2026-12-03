@@ -1,0 +1,71 @@
+{
+ "page": {
+  "name": "BullByte",
+  "handle": "@bullbyte.daily"
+ },
+ "theme": {
+  "bg": "#0F1B2D",
+  "fg": "#F5F5F0",
+  "accent": "#2DB563",
+  "muted": "#8C96A3",
+  "mark": [
+   "bull",
+   "byte",
+   0
+  ],
+  "note": "Yatırım tavsiyesi değildir"
+ },
+ "style": "photo",
+ "swipe": "Kaydır →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Devamı profilde ↑"
+ },
+ "finance": true,
+ "stories": [
+  {
+   "tag": "TAHVİL",
+   "headline": "Yabancıdan *Mart'tan beri* en yüksek tahvil çıkışı",
+   "image": "assets/photos/shared/pexels_6770610.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Bloomberg HT",
+   "layout": "duotone",
+   "sub": "Yabancı yatırımcı 27 Kasım haftasında Mart ayından beri görülen en yüksek tahvil satışını yaptı."
+  },
+  {
+   "tag": "ŞİRKET",
+   "headline": "Togg'un en büyük hissedarı *Türkiye Varlık Fonu* oldu",
+   "image": "assets/photos/shared/pexels_3846205.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Bloomberg HT",
+   "points": [
+    "AG Anadolu'nun yüzde 12 payı devredildi",
+    "Vestel Elektronik'in yüzde 23 payı devredildi",
+    "Devir süreci tamamlandı"
+   ]
+  },
+  {
+   "tag": "SPK",
+   "headline": "SPK üç şirketin *124 milyar liralık* borçlanmasına onay verdi",
+   "image": "assets/photos/shared/pexels_4386321.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Bloomberg HT",
+   "points": [
+    "İş Bankası, Enerjisa ve QNB Faktoring başvuruları onaylandı",
+    "Toplam tutar 124 milyar 170 milyon lira"
+   ]
+  }
+ ],
+ "closing_title": "Daha fazlası için takipte kal",
+ "closing_sub": "Her gün piyasa haberleri",
+ "caption": "Bloomberg HT'ye göre yabancı yatırımcı 27 Kasım haftasında Mart ayından beri görülen en yüksek tahvil satışını yaptı.\n\nAG Anadolu Grubu Holding'in Togg'daki yüzde 12'lik ve Vestel Elektronik'in yüzde 23'lük paylarının Türkiye Varlık Fonu'na devri tamamlandı. Bloomberg HT'ye göre TVF yeni yapıda Togg'un en büyük hissedarı oldu.\n\nSPK, Türkiye İş Bankası, Enerjisa Enerji ve QNB Faktoring'in toplam 124 milyar 170 milyon liralık borçlanma aracı ihraç başvurularını onayladı. Bloomberg HT aktardı.\n\nYabancı çıkışı sence devam eder mi?\n\n#tahvil #togg #spk #borsa #ekonomi\n\n⚠️ Yatırım tavsiyesi değildir. Yalnızca bilgilendirme amaçlıdır."
+}

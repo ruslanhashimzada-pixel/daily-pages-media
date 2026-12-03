@@ -1,0 +1,44 @@
+{
+ "page": {
+  "name": "Byteline",
+  "handle": "@byteline.daily"
+ },
+ "theme": {
+  "bg": "#111111",
+  "fg": "#FFFFFF",
+  "accent": "#FF5A1F",
+  "muted": "#8C8C8C"
+ },
+ "finance": false,
+ "clips": [
+  {
+   "path": "assets/video/mixkit_242.mp4",
+   "seconds": 4.5
+  },
+  {
+   "path": "assets/video/mixkit_29991.mp4",
+   "seconds": 4.5
+  },
+  {
+   "path": "assets/video/mixkit_23282.mp4",
+   "seconds": 4.5
+  }
+ ],
+ "label": "Xbox konsolu artık *oyun geliştirme kiti*",
+ "subs": [
+  [
+   0.8,
+   "Özel geliştirici kitine gerek kalmıyor"
+  ],
+  [
+   4.0,
+   "Ön konsept onayı adımı kaldırıldı"
+  ],
+  [
+   8.2,
+   "Başvuruda 14 iş gününe kadar tasarruf"
+  ]
+ ],
+ "mark": "© Webtekno",
+ "caption": "Webtekno'ya göre Xbox CEO'su Asha Sharma, standart Xbox konsollarının artık özel bir geliştirici kitine ihtiyaç duyulmadan oyun geliştirme ve test aracı olarak kullanılabileceğini duyurdu. Yenilik ID@Xbox programına kayıtlı geliştiricilere hemen açıldı.\n\nXbox ayrıca oyun başvurularındaki ön konsept onayı adımını kaldırıyor; şirkete göre bu, ilk başvuru sürecinden 14 iş gününe kadar tasarruf sağlayacak. Playtest ile 10.000 kişiye kadar özel test sürümü gönderilebilecek.\n\nSence bu küçük stüdyolara yardımcı olur mu?\n\n#xbox #oyun #oyungelistirme #microsoft #teknoloji"
+}

@@ -1,0 +1,78 @@
+{
+ "page": {
+  "name": "Byteline",
+  "handle": "@byteline.daily"
+ },
+ "theme": {
+  "bg": "#111111",
+  "fg": "#FFFFFF",
+  "accent": "#FF5A1F",
+  "muted": "#8C8C8C"
+ },
+ "style": "photo",
+ "swipe": "Kaydır →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Devamı profilde ↑"
+ },
+ "finance": false,
+ "stories": [
+  {
+   "tag": "ROBOT",
+   "headline": "LG'nin *iki bacaklı* insansı robotu CLOiD CES'te",
+   "image": "assets/photos/shared/pexels_2599244.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Webtekno",
+   "layout": "band",
+   "sub": "İlk gösterim 5 Ocak'ta, CES 2027 ise 6-9 Ocak'ta."
+  },
+  {
+   "tag": "SAMSUNG",
+   "headline": "One UI 9.5'te *sinematik* portre videosu iddiası",
+   "image": "assets/photos/shared/pexels_47261.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Webtekno",
+   "points": [
+    "Android Authority test sürümünün kodunda buldu",
+    "24 FPS kayıt ve dört sinema renk profili görünüyor"
+   ]
+  },
+  {
+   "tag": "OTOMOBİL",
+   "headline": "Ford'dan eller serbest *yeni nesil BlueCruise*",
+   "image": "assets/photos/shared/pexels_3846205.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "ShiftDelete",
+   "points": [
+    "Otoyolda rampadan rampaya eller serbest sürüş",
+    "İlk olarak 28.350 dolarlık elektrikli Fathom pikapta"
+   ]
+  },
+  {
+   "tag": "TESLA",
+   "headline": "Musk: FSD bu ay *Avrupa ve Çin'de* onay alabilir",
+   "image": "assets/photos/shared/pexels_681335.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "ShiftDelete",
+   "points": [
+    "Elon Musk'ın açıklamasına göre Supervised sürüm",
+    "Avrupa onayı Türkiye için de yolu açabilir"
+   ]
+  }
+ ],
+ "closing_title": "Daha fazlası için takipte kal",
+ "closing_sub": "Her gün teknoloji haberleri",
+ "caption": "Webtekno'ya göre LG, daha önce tekerlekli prototipiyle tanıttığı insansı robotu CLOiD'i iki bacaklı tasarımıyla CES 2027'de sergileyecek. İlk gösterim 5 Ocak'ta, CES ise 6-9 Ocak 2027'de.\n\nAndroid Authority, One UI 9.5 test sürümünün kodlarında Portre Videosu moduna eklenecek bir “Sinematik Görünüm” özelliği buldu. Webtekno'ya göre 24 FPS kayıt ve dört sinema renk profili yolda. Resmî bir açıklama yok.\n\nFord, yeni nesil BlueCruise ile otoyolda rampadan rampaya eller serbest sürüş sunacak. ShiftDelete'ye göre sistem ilk olarak 28.350 dolarlık elektrikli pikap Fathom'da yer alacak.\n\nElon Musk, Tesla'nın FSD (Supervised) sistemi için bu ay Avrupa ve Çin'den onay gelebileceğini söyledi. ShiftDelete'ye göre Avrupa'dan gelecek onay Türkiye'deki sahipleri için de yolu açabilir.\n\nEvinde insansı robot ister miydin?\n\n#lg #robot #samsung #ford #tesla #teknoloji"
+}

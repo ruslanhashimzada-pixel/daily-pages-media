@@ -1,0 +1,64 @@
+{
+ "page": {
+  "name": "Byteline",
+  "handle": "@byteline.daily"
+ },
+ "theme": {
+  "bg": "#111111",
+  "fg": "#FFFFFF",
+  "accent": "#FF5A1F",
+  "muted": "#8C8C8C"
+ },
+ "style": "photo",
+ "swipe": "Kaydır →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Devamı profilde ↑"
+ },
+ "finance": false,
+ "stories": [
+  {
+   "tag": "TEKNOLOJİ",
+   "headline": "Meta telefon benzeri bir *cihaza* kapıyı kapatmıyor",
+   "image": "assets/photos/shared/pexels_1092644.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Engadget",
+   "sub": "Meta CTO'su Andrew Bosworth, Bloomberg podcast'inde ekranlı daha büyük bir cihaz için “düşünürüm” dedi."
+  },
+  {
+   "tag": "YAPAY ZEKÂ",
+   "headline": "Google'dan *Pillowfort*: yapay zekâyla oyun yapma aracı",
+   "image": "assets/photos/shared/pexels_442576.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "The Verge",
+   "points": [
+    "Araç Gemini 4 model ailesiyle çalışıyor",
+    "2D ve 3D oyun kurup yayınlamaya izin veriyor",
+    "Ustwo gibi stüdyolar şimdiden kullanıyor"
+   ]
+  },
+  {
+   "tag": "YAZILIM",
+   "headline": "Googlebook'a *ilk büyük* Aralık güncellemesi",
+   "image": "assets/photos/shared/pexels_2148222.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Ars Technica",
+   "points": [
+    "Klavye yeniden eşleme geliyor",
+    "Dosya yönetimi ve sanal masaüstleri iyileşti"
+   ]
+  }
+ ],
+ "closing_title": "Daha fazlası için takipte kal",
+ "closing_sub": "Her gün teknoloji haberleri",
+ "caption": "Meta CTO'su Andrew Bosworth, Bloomberg'in podcast'inde ekranlı, telefon benzeri bir cihaz yapıp yapmayacakları sorulunca “düşünürüm” dedi. Engadget'e göre şirket, Muse yapay zekâ ajanını gözlükler ve diğer cihazlardan oluşan bir ağın merkezi olarak görüyor.\n\nGoogle Labs, Gemini 4 model ailesiyle çalışan deneysel oyun yapım aracı Pillowfort'u duyurdu. The Verge'e göre 2D ve 3D oyunlar kurulup yayınlanabiliyor ve Ustwo gibi stüdyolar aracı kullanmaya başladı.\n\nEkim'de çıkan Googlebook'lar ilk büyük güncellemesini aldı. Ars Technica'ya göre klavye yeniden eşleme, dosya yönetimi, medya ve oyun desteği ile sanal masaüstleri iyileştirildi.\n\nSence Meta bir telefona geri döner mi?\n\n#meta #google #yapayzeka #googlebook #teknoloji"
+}

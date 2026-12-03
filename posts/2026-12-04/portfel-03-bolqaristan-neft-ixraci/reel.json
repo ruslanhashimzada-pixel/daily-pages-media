@@ -1,0 +1,50 @@
+{
+ "page": {
+  "name": "Portfel",
+  "handle": "@portfel.news"
+ },
+ "theme": {
+  "bg": "#0B3A2B",
+  "fg": "#F8F8F0",
+  "accent": "#D6A419",
+  "muted": "#9BB3A8",
+  "mark": [
+   "port",
+   "fel",
+   1
+  ],
+  "note": "Maliyyə məsləhəti deyil"
+ },
+ "finance": true,
+ "clips": [
+  {
+   "path": "assets/video/mixkit_13935.mp4",
+   "seconds": 4.5
+  },
+  {
+   "path": "assets/video/mixkit_20857.mp4",
+   "seconds": 4.5
+  },
+  {
+   "path": "assets/video/mixkit_12748.mp4",
+   "seconds": 4.5
+  }
+ ],
+ "label": "Bolqarıstana neft ixracı *5,6 dəfə* artıb",
+ "subs": [
+  [
+   0.8,
+   "Yanvar-oktyabrda 440,8 min ton ixrac"
+  ],
+  [
+   4.0,
+   "Dəyəri 330,7 milyon dollar"
+  ],
+  [
+   8.2,
+   "2025-in eyni dövründə 79,3 min ton idi"
+  ]
+ ],
+ "mark": "© Trend",
+ "caption": "Trend-in Dövlət Gömrük Komitəsinin məlumatına əsasən yazdığına görə 2026-cı ilin yanvar-oktyabr aylarında Azərbaycandan Bolqarıstana 330,7 milyon dollar dəyərində 440,8 min ton xam neft və neft məhsulları ixrac edilib. Fiziki həcm ötən ilin eyni dövrü ilə müqayisədə 5,6 dəfə, dəyər isə 6,9 dəfə artıb.\n\n2025-ci ilin yanvar-oktyabr aylarında bu göstərici 48,2 milyon dollar dəyərində 79,3 min ton olmuşdu.\n\nSizcə Azərbaycan nefti Avropa bazarında payını artıracaq?\n\n#neft #ixrac #bolqarıstan #azərbaycan #enerji\n\n⚠️ Maliyyə məsləhəti deyil. Yalnız məlumat xarakterlidir."
+}

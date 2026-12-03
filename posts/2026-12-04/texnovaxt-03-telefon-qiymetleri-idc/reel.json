@@ -1,0 +1,49 @@
+{
+ "page": {
+  "name": "TexnoVaxt",
+  "handle": "@texnovaxt"
+ },
+ "theme": {
+  "bg": "#0B2342",
+  "fg": "#FFFFFF",
+  "accent": "#F5B400",
+  "muted": "#8FA3BF",
+  "mark": [
+   "texno",
+   "vaxt",
+   1
+  ]
+ },
+ "finance": false,
+ "clips": [
+  {
+   "path": "assets/video/pexels_7140931_device_closeup.mp4",
+   "seconds": 4.5
+  },
+  {
+   "path": "assets/video/mixkit_31497.mp4",
+   "seconds": 4.5
+  },
+  {
+   "path": "assets/video/mixkit_23282.mp4",
+   "seconds": 4.5
+  }
+ ],
+ "label": "Telefon qiymətləri *bahalaşa bilər*",
+ "subs": [
+  [
+   0.8,
+   "IDC: 2026-da göndərişlər 14% azalır"
+  ],
+  [
+   4.0,
+   "Orta qiymət 2027-də 682 dollara çatacaq"
+  ],
+  [
+   8.2,
+   "Rahatlama 2028-in ikinci yarısından əvvəl gözlənmir"
+  ]
+ ],
+ "mark": "© Webtekno",
+ "caption": "Webtekno-nun IDC hesabatına istinadən yazdığına görə qlobal yaddaş böhranı smartfon bazarını sıxır. 2026-da smartfon göndərişlərinin 14% azalaraq 1,09 milyard ədədə düşməsi, 2027-də isə 12,6% daha azalaraq 953 milyona enməsi gözlənilir.\n\nQlobal orta satış qiymətinin 2025-də 455 dollardan 2026-nın sonunda 586 dollara, 2027-də isə 682 dollara qalxacağı proqnozlaşdırılır. Mütəxəssislər təchizat zəncirində 2028-in ikinci yarısından əvvəl ciddi rahatlama gözləmir.\n\nYeni telefonu tez almaq istərdiniz, yoxsa gözləmək?\n\n#telefon #smartfon #idc #yaddaş #texnologiya"
+}

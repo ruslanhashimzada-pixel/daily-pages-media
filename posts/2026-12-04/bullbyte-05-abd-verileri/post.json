@@ -1,0 +1,84 @@
+{
+ "page": {
+  "name": "BullByte",
+  "handle": "@bullbyte.daily"
+ },
+ "theme": {
+  "bg": "#0F1B2D",
+  "fg": "#F5F5F0",
+  "accent": "#2DB563",
+  "muted": "#8C96A3",
+  "mark": [
+   "bull",
+   "byte",
+   0
+  ],
+  "note": "Yatırım tavsiyesi değildir"
+ },
+ "style": "photo",
+ "swipe": "Kaydır →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Devamı profilde ↑"
+ },
+ "finance": true,
+ "stories": [
+  {
+   "tag": "ABD EKONOMİSİ",
+   "headline": "ABD'de işsizlik başvuruları *1960'lardan beri* en düşük",
+   "image": "assets/photos/shared/pexels_1105766.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Bloomberg HT",
+   "layout": "magazine",
+   "sub": "İşsizlik maaşı başvuruları 1960'lardan bu yana en düşük seviyeye geriledi."
+  },
+  {
+   "tag": "ABD EKONOMİSİ",
+   "headline": "ISM hizmet endeksi *55,8'e* yükseldi",
+   "image": "assets/photos/shared/pexels_210607.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Bloomberg HT",
+   "points": [
+    "Kasımda beklentilerin üzerinde geldi",
+    "Yeni siparişlerle sektör 9 ayın en hızlı büyümesini kaydetti"
+   ]
+  },
+  {
+   "tag": "ABD EKONOMİSİ",
+   "headline": "Fabrika siparişleri ekimde *yüzde 1* arttı",
+   "image": "assets/photos/shared/pexels_681335.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Bloomberg HT",
+   "points": [
+    "Siparişler 685,4 milyar dolara ulaştı",
+    "Veri beklentilerin üzerinde geldi"
+   ]
+  },
+  {
+   "tag": "TARİFE",
+   "headline": "Tarife iadesi için *31 milyar dolarlık* toplu dava",
+   "image": "assets/photos/shared/pexels_534229.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Bloomberg HT",
+   "points": [
+    "Hukuka aykırı bulunan 122. Bölüm tarifeleri için başvuru",
+    "Hükümetin 31 milyar doları aşan vergiyi elinde tuttuğu belirtiliyor"
+   ]
+  }
+ ],
+ "closing_title": "Daha fazlası için takipte kal",
+ "closing_sub": "Her gün piyasa haberleri",
+ "caption": "Bloomberg HT'ye göre ABD'de işsizlik maaşı başvuruları 1960'lardan bu yana en düşük seviyeye geriledi.\n\nABD'de ISM hizmet endeksi kasımda beklentileri aşarak 55,8'e yükseldi. Bloomberg HT'ye göre yeni siparişlerdeki canlanmayla sektör son 9 ayın en hızlı büyümesini kaydetti.\n\nFabrika siparişleri ekimde aylık yüzde 1 artarak 685,4 milyar dolara ulaştı ve beklentilerin üzerinde geldi.\n\nHukuka aykırı bulunan “122. Bölüm” tarifelerinin tüm ithalatçılara iadesi için Trump yönetimine karşı toplu dava başvurusu yapıldı. Başvuruya göre hükümet 31 milyar doları aşan vergiyi elinde tutuyor.\n\nABD ekonomisinin yavaşlaması sence zor mu?\n\n#abd #ekonomi #işsizlik #ism #tarife\n\n⚠️ Yatırım tavsiyesi değildir. Yalnızca bilgilendirme amaçlıdır."
+}
