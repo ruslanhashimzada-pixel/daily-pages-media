@@ -683,7 +683,18 @@
       ],
       "story": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-03-09-nvidia-senat/story.jpg",
       "publish_at": "2026-12-03T22:05:00+03:00",
-      "status": "pending"
+      "status": "done",
+      "result": {
+        "post": {
+          "id": "18204313330386837",
+          "link": "https://www.instagram.com/p/Dgf1ve1lX3K/"
+        },
+        "story": {
+          "id": "18136865536775640",
+          "link": "https://www.instagram.com/stories/byteline.daily/4044187462243048266"
+        }
+      },
+      "at": "2026-12-03T19:05:48+00:00"
     },
     {
       "id": "texnovaxt-09-nvidia-senat",
