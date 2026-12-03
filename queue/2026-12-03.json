@@ -1,650 +1,684 @@
 {
-  "items": [
-    {
-      "id": "bullbyte-01-abd-hisse",
-      "page": "@bullbyte.daily",
-      "kind": "carousel",
-      "post": "posts/2026-12-03/bullbyte-01-abd-hisse/post.json",
-      "caption": "posts/2026-12-03/bullbyte-01-abd-hisse/caption.txt",
-      "media": [
-        "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/bullbyte/2026-12-03-01-abd-hisse/slide_01.jpg",
-        "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/bullbyte/2026-12-03-01-abd-hisse/slide_02.jpg",
-        "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/bullbyte/2026-12-03-01-abd-hisse/slide_03.jpg",
-        "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/bullbyte/2026-12-03-01-abd-hisse/slide_04.jpg"
-      ],
-      "story": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/bullbyte/2026-12-03-01-abd-hisse/story.jpg",
-      "publish_at": "2026-12-03T09:00:00+03:00",
-      "status": "skipped",
-      "note": "more than 6 hours late"
+ "items": [
+  {
+   "id": "bullbyte-01-abd-hisse",
+   "page": "@bullbyte.daily",
+   "kind": "carousel",
+   "post": "posts/2026-12-03/bullbyte-01-abd-hisse/post.json",
+   "caption": "posts/2026-12-03/bullbyte-01-abd-hisse/caption.txt",
+   "media": [
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/bullbyte/2026-12-03-01-abd-hisse/slide_01.jpg",
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/bullbyte/2026-12-03-01-abd-hisse/slide_02.jpg",
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/bullbyte/2026-12-03-01-abd-hisse/slide_03.jpg",
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/bullbyte/2026-12-03-01-abd-hisse/slide_04.jpg"
+   ],
+   "story": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/bullbyte/2026-12-03-01-abd-hisse/story.jpg",
+   "publish_at": "2026-12-03T09:00:00+03:00",
+   "status": "skipped",
+   "note": "more than 6 hours late"
+  },
+  {
+   "id": "byteline-01-ai-modeller",
+   "page": "@byteline.daily",
+   "kind": "carousel",
+   "post": "posts/2026-12-03/byteline-01-ai-modeller/post.json",
+   "caption": "posts/2026-12-03/byteline-01-ai-modeller/caption.txt",
+   "media": [
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-03-01-ai-modeller/slide_01.jpg",
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-03-01-ai-modeller/slide_02.jpg",
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-03-01-ai-modeller/slide_03.jpg",
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-03-01-ai-modeller/slide_04.jpg"
+   ],
+   "story": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-03-01-ai-modeller/story.jpg",
+   "publish_at": "2026-12-03T09:00:00+03:00",
+   "status": "skipped",
+   "note": "more than 6 hours late"
+  },
+  {
+   "id": "portfel-01-azerbaycan",
+   "page": "@portfel.news",
+   "kind": "carousel",
+   "post": "posts/2026-12-03/portfel-01-azerbaycan/post.json",
+   "caption": "posts/2026-12-03/portfel-01-azerbaycan/caption.txt",
+   "media": [
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/portfel/2026-12-03-01-azerbaycan/slide_01.jpg",
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/portfel/2026-12-03-01-azerbaycan/slide_02.jpg",
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/portfel/2026-12-03-01-azerbaycan/slide_03.jpg",
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/portfel/2026-12-03-01-azerbaycan/slide_04.jpg"
+   ],
+   "story": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/portfel/2026-12-03-01-azerbaycan/story.jpg",
+   "publish_at": "2026-12-03T09:00:00+04:00",
+   "status": "skipped",
+   "note": "more than 6 hours late"
+  },
+  {
+   "id": "texnovaxt-01-ai-modeller",
+   "page": "@texnovaxt",
+   "kind": "carousel",
+   "post": "posts/2026-12-03/texnovaxt-01-ai-modeller/post.json",
+   "caption": "posts/2026-12-03/texnovaxt-01-ai-modeller/caption.txt",
+   "media": [
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-03-01-ai-modeller/slide_01.jpg",
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-03-01-ai-modeller/slide_02.jpg",
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-03-01-ai-modeller/slide_03.jpg",
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-03-01-ai-modeller/slide_04.jpg"
+   ],
+   "story": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-03-01-ai-modeller/story.jpg",
+   "publish_at": "2026-12-03T09:00:00+04:00",
+   "status": "skipped",
+   "note": "more than 6 hours late"
+  },
+  {
+   "id": "bullbyte-02-petrol",
+   "page": "@bullbyte.daily",
+   "kind": "carousel",
+   "post": "posts/2026-12-03/bullbyte-02-petrol/post.json",
+   "caption": "posts/2026-12-03/bullbyte-02-petrol/caption.txt",
+   "media": [
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/bullbyte/2026-12-03-02-petrol/slide_01.jpg",
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/bullbyte/2026-12-03-02-petrol/slide_02.jpg",
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/bullbyte/2026-12-03-02-petrol/slide_03.jpg",
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/bullbyte/2026-12-03-02-petrol/slide_04.jpg"
+   ],
+   "story": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/bullbyte/2026-12-03-02-petrol/story.jpg",
+   "publish_at": "2026-12-03T09:25:00+03:00",
+   "status": "skipped",
+   "note": "more than 6 hours late"
+  },
+  {
+   "id": "byteline-02-platformlar",
+   "page": "@byteline.daily",
+   "kind": "carousel",
+   "post": "posts/2026-12-03/byteline-02-platformlar/post.json",
+   "caption": "posts/2026-12-03/byteline-02-platformlar/caption.txt",
+   "media": [
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-03-02-platformlar/slide_01.jpg",
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-03-02-platformlar/slide_02.jpg",
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-03-02-platformlar/slide_03.jpg",
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-03-02-platformlar/slide_04.jpg"
+   ],
+   "story": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-03-02-platformlar/story.jpg",
+   "publish_at": "2026-12-03T09:25:00+03:00",
+   "status": "skipped",
+   "note": "more than 6 hours late"
+  },
+  {
+   "id": "portfel-02-neft",
+   "page": "@portfel.news",
+   "kind": "carousel",
+   "post": "posts/2026-12-03/portfel-02-neft/post.json",
+   "caption": "posts/2026-12-03/portfel-02-neft/caption.txt",
+   "media": [
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/portfel/2026-12-03-02-neft/slide_01.jpg",
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/portfel/2026-12-03-02-neft/slide_02.jpg",
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/portfel/2026-12-03-02-neft/slide_03.jpg",
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/portfel/2026-12-03-02-neft/slide_04.jpg"
+   ],
+   "story": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/portfel/2026-12-03-02-neft/story.jpg",
+   "publish_at": "2026-12-03T09:25:00+04:00",
+   "status": "skipped",
+   "note": "more than 6 hours late"
+  },
+  {
+   "id": "texnovaxt-02-platformlar",
+   "page": "@texnovaxt",
+   "kind": "carousel",
+   "post": "posts/2026-12-03/texnovaxt-02-platformlar/post.json",
+   "caption": "posts/2026-12-03/texnovaxt-02-platformlar/caption.txt",
+   "media": [
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-03-02-platformlar/slide_01.jpg",
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-03-02-platformlar/slide_02.jpg",
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-03-02-platformlar/slide_03.jpg",
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-03-02-platformlar/slide_04.jpg"
+   ],
+   "story": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-03-02-platformlar/story.jpg",
+   "publish_at": "2026-12-03T09:25:00+04:00",
+   "status": "skipped",
+   "note": "more than 6 hours late"
+  },
+  {
+   "id": "bullbyte-08-google-veri-merkezi",
+   "page": "@bullbyte.daily",
+   "kind": "reel",
+   "post": "posts/2026-12-03/bullbyte-08-google-veri-merkezi/reel.json",
+   "caption": "posts/2026-12-03/bullbyte-08-google-veri-merkezi/caption.txt",
+   "media": [
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/bullbyte/2026-12-03-08-google-veri-merkezi/reel.mp4"
+   ],
+   "cover": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/bullbyte/2026-12-03-08-google-veri-merkezi/cover.jpg",
+   "publish_at": "2026-12-03T13:30:00+03:00",
+   "status": "skipped",
+   "note": "more than 6 hours late"
+  },
+  {
+   "id": "byteline-08-lucid-1002km",
+   "page": "@byteline.daily",
+   "kind": "reel",
+   "post": "posts/2026-12-03/byteline-08-lucid-1002km/reel.json",
+   "caption": "posts/2026-12-03/byteline-08-lucid-1002km/caption.txt",
+   "media": [
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-03-08-lucid-1002km/reel.mp4"
+   ],
+   "cover": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-03-08-lucid-1002km/cover.jpg",
+   "publish_at": "2026-12-03T13:30:00+03:00",
+   "status": "skipped",
+   "note": "more than 6 hours late"
+  },
+  {
+   "id": "portfel-08-romaniya-neft",
+   "page": "@portfel.news",
+   "kind": "reel",
+   "post": "posts/2026-12-03/portfel-08-romaniya-neft/reel.json",
+   "caption": "posts/2026-12-03/portfel-08-romaniya-neft/caption.txt",
+   "media": [
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/portfel/2026-12-03-08-romaniya-neft/reel.mp4"
+   ],
+   "cover": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/portfel/2026-12-03-08-romaniya-neft/cover.jpg",
+   "publish_at": "2026-12-03T13:30:00+04:00",
+   "status": "skipped",
+   "note": "more than 6 hours late"
+  },
+  {
+   "id": "texnovaxt-08-inmerge-baki",
+   "page": "@texnovaxt",
+   "kind": "reel",
+   "post": "posts/2026-12-03/texnovaxt-08-inmerge-baki/reel.json",
+   "caption": "posts/2026-12-03/texnovaxt-08-inmerge-baki/caption.txt",
+   "media": [
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-03-08-inmerge-baki/reel.mp4"
+   ],
+   "cover": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-03-08-inmerge-baki/cover.jpg",
+   "publish_at": "2026-12-03T13:30:00+04:00",
+   "status": "skipped",
+   "note": "more than 6 hours late"
+  },
+  {
+   "id": "bullbyte-03-gaz-lng",
+   "page": "@bullbyte.daily",
+   "kind": "carousel",
+   "post": "posts/2026-12-03/bullbyte-03-gaz-lng/post.json",
+   "caption": "posts/2026-12-03/bullbyte-03-gaz-lng/caption.txt",
+   "media": [
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/bullbyte/2026-12-03-03-gaz-lng/slide_01.jpg",
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/bullbyte/2026-12-03-03-gaz-lng/slide_02.jpg",
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/bullbyte/2026-12-03-03-gaz-lng/slide_03.jpg",
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/bullbyte/2026-12-03-03-gaz-lng/slide_04.jpg"
+   ],
+   "story": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/bullbyte/2026-12-03-03-gaz-lng/story.jpg",
+   "publish_at": "2026-12-03T13:55:00+03:00",
+   "status": "done",
+   "result": {
+    "post": {
+     "id": "18196479277404531",
+     "link": "https://www.instagram.com/p/DgflDvSDW7C/"
     },
-    {
-      "id": "byteline-01-ai-modeller",
-      "page": "@byteline.daily",
-      "kind": "carousel",
-      "post": "posts/2026-12-03/byteline-01-ai-modeller/post.json",
-      "caption": "posts/2026-12-03/byteline-01-ai-modeller/caption.txt",
-      "media": [
-        "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-03-01-ai-modeller/slide_01.jpg",
-        "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-03-01-ai-modeller/slide_02.jpg",
-        "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-03-01-ai-modeller/slide_03.jpg",
-        "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-03-01-ai-modeller/slide_04.jpg"
-      ],
-      "story": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-03-01-ai-modeller/story.jpg",
-      "publish_at": "2026-12-03T09:00:00+03:00",
-      "status": "skipped",
-      "note": "more than 6 hours late"
-    },
-    {
-      "id": "portfel-01-azerbaycan",
-      "page": "@portfel.news",
-      "kind": "carousel",
-      "post": "posts/2026-12-03/portfel-01-azerbaycan/post.json",
-      "caption": "posts/2026-12-03/portfel-01-azerbaycan/caption.txt",
-      "media": [
-        "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/portfel/2026-12-03-01-azerbaycan/slide_01.jpg",
-        "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/portfel/2026-12-03-01-azerbaycan/slide_02.jpg",
-        "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/portfel/2026-12-03-01-azerbaycan/slide_03.jpg",
-        "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/portfel/2026-12-03-01-azerbaycan/slide_04.jpg"
-      ],
-      "story": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/portfel/2026-12-03-01-azerbaycan/story.jpg",
-      "publish_at": "2026-12-03T09:00:00+04:00",
-      "status": "skipped",
-      "note": "more than 6 hours late"
-    },
-    {
-      "id": "texnovaxt-01-ai-modeller",
-      "page": "@texnovaxt",
-      "kind": "carousel",
-      "post": "posts/2026-12-03/texnovaxt-01-ai-modeller/post.json",
-      "caption": "posts/2026-12-03/texnovaxt-01-ai-modeller/caption.txt",
-      "media": [
-        "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-03-01-ai-modeller/slide_01.jpg",
-        "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-03-01-ai-modeller/slide_02.jpg",
-        "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-03-01-ai-modeller/slide_03.jpg",
-        "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-03-01-ai-modeller/slide_04.jpg"
-      ],
-      "story": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-03-01-ai-modeller/story.jpg",
-      "publish_at": "2026-12-03T09:00:00+04:00",
-      "status": "skipped",
-      "note": "more than 6 hours late"
-    },
-    {
-      "id": "bullbyte-02-petrol",
-      "page": "@bullbyte.daily",
-      "kind": "carousel",
-      "post": "posts/2026-12-03/bullbyte-02-petrol/post.json",
-      "caption": "posts/2026-12-03/bullbyte-02-petrol/caption.txt",
-      "media": [
-        "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/bullbyte/2026-12-03-02-petrol/slide_01.jpg",
-        "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/bullbyte/2026-12-03-02-petrol/slide_02.jpg",
-        "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/bullbyte/2026-12-03-02-petrol/slide_03.jpg",
-        "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/bullbyte/2026-12-03-02-petrol/slide_04.jpg"
-      ],
-      "story": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/bullbyte/2026-12-03-02-petrol/story.jpg",
-      "publish_at": "2026-12-03T09:25:00+03:00",
-      "status": "skipped",
-      "note": "more than 6 hours late"
-    },
-    {
-      "id": "byteline-02-platformlar",
-      "page": "@byteline.daily",
-      "kind": "carousel",
-      "post": "posts/2026-12-03/byteline-02-platformlar/post.json",
-      "caption": "posts/2026-12-03/byteline-02-platformlar/caption.txt",
-      "media": [
-        "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-03-02-platformlar/slide_01.jpg",
-        "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-03-02-platformlar/slide_02.jpg",
-        "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-03-02-platformlar/slide_03.jpg",
-        "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-03-02-platformlar/slide_04.jpg"
-      ],
-      "story": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-03-02-platformlar/story.jpg",
-      "publish_at": "2026-12-03T09:25:00+03:00",
-      "status": "skipped",
-      "note": "more than 6 hours late"
-    },
-    {
-      "id": "portfel-02-neft",
-      "page": "@portfel.news",
-      "kind": "carousel",
-      "post": "posts/2026-12-03/portfel-02-neft/post.json",
-      "caption": "posts/2026-12-03/portfel-02-neft/caption.txt",
-      "media": [
-        "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/portfel/2026-12-03-02-neft/slide_01.jpg",
-        "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/portfel/2026-12-03-02-neft/slide_02.jpg",
-        "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/portfel/2026-12-03-02-neft/slide_03.jpg",
-        "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/portfel/2026-12-03-02-neft/slide_04.jpg"
-      ],
-      "story": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/portfel/2026-12-03-02-neft/story.jpg",
-      "publish_at": "2026-12-03T09:25:00+04:00",
-      "status": "skipped",
-      "note": "more than 6 hours late"
-    },
-    {
-      "id": "texnovaxt-02-platformlar",
-      "page": "@texnovaxt",
-      "kind": "carousel",
-      "post": "posts/2026-12-03/texnovaxt-02-platformlar/post.json",
-      "caption": "posts/2026-12-03/texnovaxt-02-platformlar/caption.txt",
-      "media": [
-        "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-03-02-platformlar/slide_01.jpg",
-        "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-03-02-platformlar/slide_02.jpg",
-        "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-03-02-platformlar/slide_03.jpg",
-        "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-03-02-platformlar/slide_04.jpg"
-      ],
-      "story": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-03-02-platformlar/story.jpg",
-      "publish_at": "2026-12-03T09:25:00+04:00",
-      "status": "skipped",
-      "note": "more than 6 hours late"
-    },
-    {
-      "id": "bullbyte-08-google-veri-merkezi",
-      "page": "@bullbyte.daily",
-      "kind": "reel",
-      "post": "posts/2026-12-03/bullbyte-08-google-veri-merkezi/reel.json",
-      "caption": "posts/2026-12-03/bullbyte-08-google-veri-merkezi/caption.txt",
-      "media": [
-        "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/bullbyte/2026-12-03-08-google-veri-merkezi/reel.mp4"
-      ],
-      "cover": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/bullbyte/2026-12-03-08-google-veri-merkezi/cover.jpg",
-      "publish_at": "2026-12-03T13:30:00+03:00",
-      "status": "skipped",
-      "note": "more than 6 hours late"
-    },
-    {
-      "id": "byteline-08-lucid-1002km",
-      "page": "@byteline.daily",
-      "kind": "reel",
-      "post": "posts/2026-12-03/byteline-08-lucid-1002km/reel.json",
-      "caption": "posts/2026-12-03/byteline-08-lucid-1002km/caption.txt",
-      "media": [
-        "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-03-08-lucid-1002km/reel.mp4"
-      ],
-      "cover": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-03-08-lucid-1002km/cover.jpg",
-      "publish_at": "2026-12-03T13:30:00+03:00",
-      "status": "skipped",
-      "note": "more than 6 hours late"
-    },
-    {
-      "id": "portfel-08-romaniya-neft",
-      "page": "@portfel.news",
-      "kind": "reel",
-      "post": "posts/2026-12-03/portfel-08-romaniya-neft/reel.json",
-      "caption": "posts/2026-12-03/portfel-08-romaniya-neft/caption.txt",
-      "media": [
-        "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/portfel/2026-12-03-08-romaniya-neft/reel.mp4"
-      ],
-      "cover": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/portfel/2026-12-03-08-romaniya-neft/cover.jpg",
-      "publish_at": "2026-12-03T13:30:00+04:00",
-      "status": "skipped",
-      "note": "more than 6 hours late"
-    },
-    {
-      "id": "texnovaxt-08-inmerge-baki",
-      "page": "@texnovaxt",
-      "kind": "reel",
-      "post": "posts/2026-12-03/texnovaxt-08-inmerge-baki/reel.json",
-      "caption": "posts/2026-12-03/texnovaxt-08-inmerge-baki/caption.txt",
-      "media": [
-        "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-03-08-inmerge-baki/reel.mp4"
-      ],
-      "cover": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-03-08-inmerge-baki/cover.jpg",
-      "publish_at": "2026-12-03T13:30:00+04:00",
-      "status": "skipped",
-      "note": "more than 6 hours late"
-    },
-    {
-      "id": "bullbyte-03-gaz-lng",
-      "page": "@bullbyte.daily",
-      "kind": "carousel",
-      "post": "posts/2026-12-03/bullbyte-03-gaz-lng/post.json",
-      "caption": "posts/2026-12-03/bullbyte-03-gaz-lng/caption.txt",
-      "media": [
-        "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/bullbyte/2026-12-03-03-gaz-lng/slide_01.jpg",
-        "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/bullbyte/2026-12-03-03-gaz-lng/slide_02.jpg",
-        "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/bullbyte/2026-12-03-03-gaz-lng/slide_03.jpg",
-        "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/bullbyte/2026-12-03-03-gaz-lng/slide_04.jpg"
-      ],
-      "story": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/bullbyte/2026-12-03-03-gaz-lng/story.jpg",
-      "publish_at": "2026-12-03T13:55:00+03:00",
-      "status": "done",
-      "result": {
-        "post": {
-          "id": "18196479277404531",
-          "link": "https://www.instagram.com/p/DgflDvSDW7C/"
-        },
-        "story": {
-          "id": "17888832981543141",
-          "link": "https://www.instagram.com/stories/bullbyte.daily/4044114083934239919"
-        }
-      },
-      "at": "2026-12-03T16:39:59+00:00"
-    },
-    {
-      "id": "byteline-03-apple",
-      "page": "@byteline.daily",
-      "kind": "carousel",
-      "post": "posts/2026-12-03/byteline-03-apple/post.json",
-      "caption": "posts/2026-12-03/byteline-03-apple/caption.txt",
-      "media": [
-        "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-03-03-apple/slide_01.jpg",
-        "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-03-03-apple/slide_02.jpg",
-        "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-03-03-apple/slide_03.jpg",
-        "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-03-03-apple/slide_04.jpg"
-      ],
-      "story": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-03-03-apple/story.jpg",
-      "publish_at": "2026-12-03T13:55:00+03:00",
-      "status": "done",
-      "result": {
-        "post": {
-          "id": "18426382060159914",
-          "link": "https://www.instagram.com/p/DgflIj9jYzW/"
-        },
-        "story": {
-          "id": "18110690405251056",
-          "link": "https://www.instagram.com/stories/byteline.daily/4044114407583486268"
-        }
-      },
-      "at": "2026-12-03T16:40:39+00:00"
-    },
-    {
-      "id": "portfel-03-enerji-avropa",
-      "page": "@portfel.news",
-      "kind": "carousel",
-      "post": "posts/2026-12-03/portfel-03-enerji-avropa/post.json",
-      "caption": "posts/2026-12-03/portfel-03-enerji-avropa/caption.txt",
-      "media": [
-        "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/portfel/2026-12-03-03-enerji-avropa/slide_01.jpg",
-        "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/portfel/2026-12-03-03-enerji-avropa/slide_02.jpg",
-        "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/portfel/2026-12-03-03-enerji-avropa/slide_03.jpg",
-        "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/portfel/2026-12-03-03-enerji-avropa/slide_04.jpg"
-      ],
-      "story": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/portfel/2026-12-03-03-enerji-avropa/story.jpg",
-      "publish_at": "2026-12-03T13:55:00+04:00",
-      "status": "skipped",
-      "note": "more than 6 hours late"
-    },
-    {
-      "id": "texnovaxt-03-apple",
-      "page": "@texnovaxt",
-      "kind": "carousel",
-      "post": "posts/2026-12-03/texnovaxt-03-apple/post.json",
-      "caption": "posts/2026-12-03/texnovaxt-03-apple/caption.txt",
-      "media": [
-        "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-03-03-apple/slide_01.jpg",
-        "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-03-03-apple/slide_02.jpg",
-        "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-03-03-apple/slide_03.jpg",
-        "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-03-03-apple/slide_04.jpg"
-      ],
-      "story": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-03-03-apple/story.jpg",
-      "publish_at": "2026-12-03T13:55:00+04:00",
-      "status": "skipped",
-      "note": "more than 6 hours late"
-    },
-    {
-      "id": "bullbyte-04-turkiye-gundem",
-      "page": "@bullbyte.daily",
-      "kind": "carousel",
-      "post": "posts/2026-12-03/bullbyte-04-turkiye-gundem/post.json",
-      "caption": "posts/2026-12-03/bullbyte-04-turkiye-gundem/caption.txt",
-      "media": [
-        "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/bullbyte/2026-12-03-04-turkiye-gundem/slide_01.jpg",
-        "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/bullbyte/2026-12-03-04-turkiye-gundem/slide_02.jpg",
-        "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/bullbyte/2026-12-03-04-turkiye-gundem/slide_03.jpg",
-        "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/bullbyte/2026-12-03-04-turkiye-gundem/slide_04.jpg"
-      ],
-      "story": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/bullbyte/2026-12-03-04-turkiye-gundem/story.jpg",
-      "publish_at": "2026-12-03T18:00:00+03:00",
-      "status": "done",
-      "result": {
-        "post": {
-          "id": "18223323370342608",
-          "link": "https://www.instagram.com/p/DgflN1TDqpS/"
-        },
-        "story": {
-          "id": "18147803878614613",
-          "link": "https://www.instagram.com/stories/bullbyte.daily/4044114785138443566"
-        }
-      },
-      "at": "2026-12-03T16:41:31+00:00"
-    },
-    {
-      "id": "byteline-04-telefon",
-      "page": "@byteline.daily",
-      "kind": "carousel",
-      "post": "posts/2026-12-03/byteline-04-telefon/post.json",
-      "caption": "posts/2026-12-03/byteline-04-telefon/caption.txt",
-      "media": [
-        "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-03-04-telefon/slide_01.jpg",
-        "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-03-04-telefon/slide_02.jpg",
-        "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-03-04-telefon/slide_03.jpg",
-        "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-03-04-telefon/slide_04.jpg"
-      ],
-      "story": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-03-04-telefon/story.jpg",
-      "publish_at": "2026-12-03T18:00:00+03:00",
-      "status": "done",
-      "result": {
-        "post": {
-          "id": "18097823696185612",
-          "link": "https://www.instagram.com/p/DgflUZzDfMW/"
-        },
-        "story": {
-          "id": "18650043136037785",
-          "link": "https://www.instagram.com/stories/byteline.daily/4044115182741190737"
-        }
-      },
-      "at": "2026-12-03T16:42:09+00:00"
-    },
-    {
-      "id": "portfel-04-abs-sehmler",
-      "page": "@portfel.news",
-      "kind": "carousel",
-      "post": "posts/2026-12-03/portfel-04-abs-sehmler/post.json",
-      "caption": "posts/2026-12-03/portfel-04-abs-sehmler/caption.txt",
-      "media": [
-        "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/portfel/2026-12-03-04-abs-sehmler/slide_01.jpg",
-        "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/portfel/2026-12-03-04-abs-sehmler/slide_02.jpg",
-        "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/portfel/2026-12-03-04-abs-sehmler/slide_03.jpg",
-        "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/portfel/2026-12-03-04-abs-sehmler/slide_04.jpg"
-      ],
-      "story": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/portfel/2026-12-03-04-abs-sehmler/story.jpg",
-      "publish_at": "2026-12-03T18:00:00+04:00",
-      "status": "done",
-      "result": {
-        "post": {
-          "id": "17922772677524393",
-          "link": "https://www.instagram.com/p/DgflYpTDZnw/"
-        },
-        "story": {
-          "id": "18135244693823138",
-          "link": "https://www.instagram.com/stories/portfel.news/4044115476166293653"
-        }
-      },
-      "at": "2026-12-03T16:42:39+00:00"
-    },
-    {
-      "id": "texnovaxt-04-telefon",
-      "page": "@texnovaxt",
-      "kind": "carousel",
-      "post": "posts/2026-12-03/texnovaxt-04-telefon/post.json",
-      "caption": "posts/2026-12-03/texnovaxt-04-telefon/caption.txt",
-      "media": [
-        "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-03-04-telefon/slide_01.jpg",
-        "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-03-04-telefon/slide_02.jpg",
-        "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-03-04-telefon/slide_03.jpg",
-        "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-03-04-telefon/slide_04.jpg"
-      ],
-      "story": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-03-04-telefon/story.jpg",
-      "publish_at": "2026-12-03T18:00:00+04:00",
-      "status": "done",
-      "result": {
-        "post": {
-          "id": "17934471312423590",
-          "link": "https://www.instagram.com/p/DgflccQleoD/"
-        },
-        "story": {
-          "id": "18120569411112031",
-          "link": "https://www.instagram.com/stories/texnovaxt/4044115852252866497"
-        }
-      },
-      "at": "2026-12-03T16:43:29+00:00"
-    },
-    {
-      "id": "bullbyte-05-sirketler",
-      "page": "@bullbyte.daily",
-      "kind": "carousel",
-      "post": "posts/2026-12-03/bullbyte-05-sirketler/post.json",
-      "caption": "posts/2026-12-03/bullbyte-05-sirketler/caption.txt",
-      "media": [
-        "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/bullbyte/2026-12-03-05-sirketler/slide_01.jpg",
-        "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/bullbyte/2026-12-03-05-sirketler/slide_02.jpg",
-        "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/bullbyte/2026-12-03-05-sirketler/slide_03.jpg",
-        "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/bullbyte/2026-12-03-05-sirketler/slide_04.jpg"
-      ],
-      "story": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/bullbyte/2026-12-03-05-sirketler/story.jpg",
-      "publish_at": "2026-12-03T18:25:00+03:00",
-      "status": "done",
-      "result": {
-        "post": {
-          "id": "18124464473059637",
-          "link": "https://www.instagram.com/p/DgfliayDq_8/"
-        },
-        "story": {
-          "id": "18651970150018177",
-          "link": "https://www.instagram.com/stories/bullbyte.daily/4044116224212137623"
-        }
-      },
-      "at": "2026-12-03T16:44:15+00:00"
-    },
-    {
-      "id": "byteline-05-oyun",
-      "page": "@byteline.daily",
-      "kind": "carousel",
-      "post": "posts/2026-12-03/byteline-05-oyun/post.json",
-      "caption": "posts/2026-12-03/byteline-05-oyun/caption.txt",
-      "media": [
-        "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-03-05-oyun/slide_01.jpg",
-        "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-03-05-oyun/slide_02.jpg",
-        "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-03-05-oyun/slide_03.jpg",
-        "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-03-05-oyun/slide_04.jpg"
-      ],
-      "story": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-03-05-oyun/story.jpg",
-      "publish_at": "2026-12-03T18:25:00+03:00",
-      "status": "done",
-      "result": {
-        "post": {
-          "id": "18141331864631431",
-          "link": "https://www.instagram.com/p/DgfloJRDirQ/"
-        },
-        "story": {
-          "id": "17987370503898260",
-          "link": "https://www.instagram.com/stories/byteline.daily/4044116662214904664"
-        }
-      },
-      "at": "2026-12-03T16:45:03+00:00"
-    },
-    {
-      "id": "portfel-05-sirketler",
-      "page": "@portfel.news",
-      "kind": "carousel",
-      "post": "posts/2026-12-03/portfel-05-sirketler/post.json",
-      "caption": "posts/2026-12-03/portfel-05-sirketler/caption.txt",
-      "media": [
-        "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/portfel/2026-12-03-05-sirketler/slide_01.jpg",
-        "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/portfel/2026-12-03-05-sirketler/slide_02.jpg",
-        "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/portfel/2026-12-03-05-sirketler/slide_03.jpg",
-        "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/portfel/2026-12-03-05-sirketler/slide_04.jpg"
-      ],
-      "story": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/portfel/2026-12-03-05-sirketler/story.jpg",
-      "publish_at": "2026-12-03T18:25:00+04:00",
-      "status": "done",
-      "result": {
-        "post": {
-          "id": "17942981007404355",
-          "link": "https://www.instagram.com/p/DgfluLajkHP/"
-        },
-        "story": {
-          "id": "18110158550256762",
-          "link": "https://www.instagram.com/stories/portfel.news/4044116975076402985"
-        }
-      },
-      "at": "2026-12-03T16:45:45+00:00"
-    },
-    {
-      "id": "texnovaxt-05-oyun",
-      "page": "@texnovaxt",
-      "kind": "carousel",
-      "post": "posts/2026-12-03/texnovaxt-05-oyun/post.json",
-      "caption": "posts/2026-12-03/texnovaxt-05-oyun/caption.txt",
-      "media": [
-        "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-03-05-oyun/slide_01.jpg",
-        "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-03-05-oyun/slide_02.jpg",
-        "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-03-05-oyun/slide_03.jpg",
-        "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-03-05-oyun/slide_04.jpg"
-      ],
-      "story": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-03-05-oyun/story.jpg",
-      "publish_at": "2026-12-03T18:25:00+04:00",
-      "status": "done",
-      "result": {
-        "post": {
-          "id": "18097733054175964",
-          "link": "https://www.instagram.com/p/Dgflz9ODe3m/"
-        },
-        "story": {
-          "id": "18021366815989609",
-          "link": "https://www.instagram.com/stories/texnovaxt/4044117396947820034"
-        }
-      },
-      "at": "2026-12-03T16:46:35+00:00"
-    },
-    {
-      "id": "bullbyte-06-fonlar-makro",
-      "page": "@bullbyte.daily",
-      "kind": "carousel",
-      "post": "posts/2026-12-03/bullbyte-06-fonlar-makro/post.json",
-      "caption": "posts/2026-12-03/bullbyte-06-fonlar-makro/caption.txt",
-      "media": [
-        "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/bullbyte/2026-12-03-06-fonlar-makro/slide_01.jpg",
-        "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/bullbyte/2026-12-03-06-fonlar-makro/slide_02.jpg",
-        "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/bullbyte/2026-12-03-06-fonlar-makro/slide_03.jpg",
-        "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/bullbyte/2026-12-03-06-fonlar-makro/slide_04.jpg"
-      ],
-      "story": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/bullbyte/2026-12-03-06-fonlar-makro/story.jpg",
-      "publish_at": "2026-12-03T22:30:00+03:00",
-      "status": "pending"
-    },
-    {
-      "id": "byteline-06-guvenlik",
-      "page": "@byteline.daily",
-      "kind": "carousel",
-      "post": "posts/2026-12-03/byteline-06-guvenlik/post.json",
-      "caption": "posts/2026-12-03/byteline-06-guvenlik/caption.txt",
-      "media": [
-        "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-03-06-guvenlik/slide_01.jpg",
-        "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-03-06-guvenlik/slide_02.jpg",
-        "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-03-06-guvenlik/slide_03.jpg",
-        "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-03-06-guvenlik/slide_04.jpg"
-      ],
-      "story": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-03-06-guvenlik/story.jpg",
-      "publish_at": "2026-12-03T22:30:00+03:00",
-      "status": "pending"
-    },
-    {
-      "id": "portfel-06-fonlar-makro",
-      "page": "@portfel.news",
-      "kind": "carousel",
-      "post": "posts/2026-12-03/portfel-06-fonlar-makro/post.json",
-      "caption": "posts/2026-12-03/portfel-06-fonlar-makro/caption.txt",
-      "media": [
-        "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/portfel/2026-12-03-06-fonlar-makro/slide_01.jpg",
-        "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/portfel/2026-12-03-06-fonlar-makro/slide_02.jpg",
-        "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/portfel/2026-12-03-06-fonlar-makro/slide_03.jpg",
-        "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/portfel/2026-12-03-06-fonlar-makro/slide_04.jpg"
-      ],
-      "story": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/portfel/2026-12-03-06-fonlar-makro/story.jpg",
-      "publish_at": "2026-12-03T22:30:00+04:00",
-      "status": "done",
-      "result": {
-        "post": {
-          "id": "18139223413680508",
-          "link": "https://www.instagram.com/p/DgfxxPLjRF3/"
-        },
-        "story": {
-          "id": "18077841692762451",
-          "link": "https://www.instagram.com/stories/portfel.news/4044169960586858761"
-        }
-      },
-      "at": "2026-12-03T18:31:00+00:00"
-    },
-    {
-      "id": "texnovaxt-06-guvenlik",
-      "page": "@texnovaxt",
-      "kind": "carousel",
-      "post": "posts/2026-12-03/texnovaxt-06-guvenlik/post.json",
-      "caption": "posts/2026-12-03/texnovaxt-06-guvenlik/caption.txt",
-      "media": [
-        "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-03-06-guvenlik/slide_01.jpg",
-        "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-03-06-guvenlik/slide_02.jpg",
-        "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-03-06-guvenlik/slide_03.jpg",
-        "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-03-06-guvenlik/slide_04.jpg"
-      ],
-      "story": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-03-06-guvenlik/story.jpg",
-      "publish_at": "2026-12-03T22:30:00+04:00",
-      "status": "done",
-      "result": {
-        "post": {
-          "id": "18403666420205239",
-          "link": "https://www.instagram.com/p/Dgfx18QFRiB/"
-        },
-        "story": {
-          "id": "17906095887377821",
-          "link": "https://www.instagram.com/stories/texnovaxt/4044170271745505844"
-        }
-      },
-      "at": "2026-12-03T18:31:38+00:00"
-    },
-    {
-      "id": "bullbyte-07-sanayi",
-      "page": "@bullbyte.daily",
-      "kind": "carousel",
-      "post": "posts/2026-12-03/bullbyte-07-sanayi/post.json",
-      "caption": "posts/2026-12-03/bullbyte-07-sanayi/caption.txt",
-      "media": [
-        "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/bullbyte/2026-12-03-07-sanayi/slide_01.jpg",
-        "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/bullbyte/2026-12-03-07-sanayi/slide_02.jpg",
-        "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/bullbyte/2026-12-03-07-sanayi/slide_03.jpg",
-        "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/bullbyte/2026-12-03-07-sanayi/slide_04.jpg"
-      ],
-      "story": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/bullbyte/2026-12-03-07-sanayi/story.jpg",
-      "publish_at": "2026-12-03T22:55:00+03:00",
-      "status": "pending"
-    },
-    {
-      "id": "byteline-07-altyapi",
-      "page": "@byteline.daily",
-      "kind": "carousel",
-      "post": "posts/2026-12-03/byteline-07-altyapi/post.json",
-      "caption": "posts/2026-12-03/byteline-07-altyapi/caption.txt",
-      "media": [
-        "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-03-07-altyapi/slide_01.jpg",
-        "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-03-07-altyapi/slide_02.jpg",
-        "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-03-07-altyapi/slide_03.jpg",
-        "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-03-07-altyapi/slide_04.jpg"
-      ],
-      "story": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-03-07-altyapi/story.jpg",
-      "publish_at": "2026-12-03T22:55:00+03:00",
-      "status": "pending"
-    },
-    {
-      "id": "portfel-07-region",
-      "page": "@portfel.news",
-      "kind": "carousel",
-      "post": "posts/2026-12-03/portfel-07-region/post.json",
-      "caption": "posts/2026-12-03/portfel-07-region/caption.txt",
-      "media": [
-        "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/portfel/2026-12-03-07-region/slide_01.jpg",
-        "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/portfel/2026-12-03-07-region/slide_02.jpg",
-        "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/portfel/2026-12-03-07-region/slide_03.jpg",
-        "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/portfel/2026-12-03-07-region/slide_04.jpg"
-      ],
-      "story": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/portfel/2026-12-03-07-region/story.jpg",
-      "publish_at": "2026-12-03T22:55:00+04:00",
-      "status": "pending"
-    },
-    {
-      "id": "texnovaxt-07-altyapi",
-      "page": "@texnovaxt",
-      "kind": "carousel",
-      "post": "posts/2026-12-03/texnovaxt-07-altyapi/post.json",
-      "caption": "posts/2026-12-03/texnovaxt-07-altyapi/caption.txt",
-      "media": [
-        "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-03-07-altyapi/slide_01.jpg",
-        "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-03-07-altyapi/slide_02.jpg",
-        "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-03-07-altyapi/slide_03.jpg",
-        "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-03-07-altyapi/slide_04.jpg"
-      ],
-      "story": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-03-07-altyapi/story.jpg",
-      "publish_at": "2026-12-03T22:55:00+04:00",
-      "status": "pending"
+    "story": {
+     "id": "17888832981543141",
+     "link": "https://www.instagram.com/stories/bullbyte.daily/4044114083934239919"
     }
-  ]
+   },
+   "at": "2026-12-03T16:39:59+00:00"
+  },
+  {
+   "id": "byteline-03-apple",
+   "page": "@byteline.daily",
+   "kind": "carousel",
+   "post": "posts/2026-12-03/byteline-03-apple/post.json",
+   "caption": "posts/2026-12-03/byteline-03-apple/caption.txt",
+   "media": [
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-03-03-apple/slide_01.jpg",
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-03-03-apple/slide_02.jpg",
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-03-03-apple/slide_03.jpg",
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-03-03-apple/slide_04.jpg"
+   ],
+   "story": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-03-03-apple/story.jpg",
+   "publish_at": "2026-12-03T13:55:00+03:00",
+   "status": "done",
+   "result": {
+    "post": {
+     "id": "18426382060159914",
+     "link": "https://www.instagram.com/p/DgflIj9jYzW/"
+    },
+    "story": {
+     "id": "18110690405251056",
+     "link": "https://www.instagram.com/stories/byteline.daily/4044114407583486268"
+    }
+   },
+   "at": "2026-12-03T16:40:39+00:00"
+  },
+  {
+   "id": "portfel-03-enerji-avropa",
+   "page": "@portfel.news",
+   "kind": "carousel",
+   "post": "posts/2026-12-03/portfel-03-enerji-avropa/post.json",
+   "caption": "posts/2026-12-03/portfel-03-enerji-avropa/caption.txt",
+   "media": [
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/portfel/2026-12-03-03-enerji-avropa/slide_01.jpg",
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/portfel/2026-12-03-03-enerji-avropa/slide_02.jpg",
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/portfel/2026-12-03-03-enerji-avropa/slide_03.jpg",
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/portfel/2026-12-03-03-enerji-avropa/slide_04.jpg"
+   ],
+   "story": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/portfel/2026-12-03-03-enerji-avropa/story.jpg",
+   "publish_at": "2026-12-03T13:55:00+04:00",
+   "status": "skipped",
+   "note": "more than 6 hours late"
+  },
+  {
+   "id": "texnovaxt-03-apple",
+   "page": "@texnovaxt",
+   "kind": "carousel",
+   "post": "posts/2026-12-03/texnovaxt-03-apple/post.json",
+   "caption": "posts/2026-12-03/texnovaxt-03-apple/caption.txt",
+   "media": [
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-03-03-apple/slide_01.jpg",
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-03-03-apple/slide_02.jpg",
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-03-03-apple/slide_03.jpg",
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-03-03-apple/slide_04.jpg"
+   ],
+   "story": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-03-03-apple/story.jpg",
+   "publish_at": "2026-12-03T13:55:00+04:00",
+   "status": "skipped",
+   "note": "more than 6 hours late"
+  },
+  {
+   "id": "bullbyte-04-turkiye-gundem",
+   "page": "@bullbyte.daily",
+   "kind": "carousel",
+   "post": "posts/2026-12-03/bullbyte-04-turkiye-gundem/post.json",
+   "caption": "posts/2026-12-03/bullbyte-04-turkiye-gundem/caption.txt",
+   "media": [
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/bullbyte/2026-12-03-04-turkiye-gundem/slide_01.jpg",
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/bullbyte/2026-12-03-04-turkiye-gundem/slide_02.jpg",
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/bullbyte/2026-12-03-04-turkiye-gundem/slide_03.jpg",
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/bullbyte/2026-12-03-04-turkiye-gundem/slide_04.jpg"
+   ],
+   "story": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/bullbyte/2026-12-03-04-turkiye-gundem/story.jpg",
+   "publish_at": "2026-12-03T18:00:00+03:00",
+   "status": "done",
+   "result": {
+    "post": {
+     "id": "18223323370342608",
+     "link": "https://www.instagram.com/p/DgflN1TDqpS/"
+    },
+    "story": {
+     "id": "18147803878614613",
+     "link": "https://www.instagram.com/stories/bullbyte.daily/4044114785138443566"
+    }
+   },
+   "at": "2026-12-03T16:41:31+00:00"
+  },
+  {
+   "id": "byteline-04-telefon",
+   "page": "@byteline.daily",
+   "kind": "carousel",
+   "post": "posts/2026-12-03/byteline-04-telefon/post.json",
+   "caption": "posts/2026-12-03/byteline-04-telefon/caption.txt",
+   "media": [
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-03-04-telefon/slide_01.jpg",
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-03-04-telefon/slide_02.jpg",
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-03-04-telefon/slide_03.jpg",
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-03-04-telefon/slide_04.jpg"
+   ],
+   "story": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-03-04-telefon/story.jpg",
+   "publish_at": "2026-12-03T18:00:00+03:00",
+   "status": "done",
+   "result": {
+    "post": {
+     "id": "18097823696185612",
+     "link": "https://www.instagram.com/p/DgflUZzDfMW/"
+    },
+    "story": {
+     "id": "18650043136037785",
+     "link": "https://www.instagram.com/stories/byteline.daily/4044115182741190737"
+    }
+   },
+   "at": "2026-12-03T16:42:09+00:00"
+  },
+  {
+   "id": "portfel-04-abs-sehmler",
+   "page": "@portfel.news",
+   "kind": "carousel",
+   "post": "posts/2026-12-03/portfel-04-abs-sehmler/post.json",
+   "caption": "posts/2026-12-03/portfel-04-abs-sehmler/caption.txt",
+   "media": [
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/portfel/2026-12-03-04-abs-sehmler/slide_01.jpg",
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/portfel/2026-12-03-04-abs-sehmler/slide_02.jpg",
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/portfel/2026-12-03-04-abs-sehmler/slide_03.jpg",
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/portfel/2026-12-03-04-abs-sehmler/slide_04.jpg"
+   ],
+   "story": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/portfel/2026-12-03-04-abs-sehmler/story.jpg",
+   "publish_at": "2026-12-03T18:00:00+04:00",
+   "status": "done",
+   "result": {
+    "post": {
+     "id": "17922772677524393",
+     "link": "https://www.instagram.com/p/DgflYpTDZnw/"
+    },
+    "story": {
+     "id": "18135244693823138",
+     "link": "https://www.instagram.com/stories/portfel.news/4044115476166293653"
+    }
+   },
+   "at": "2026-12-03T16:42:39+00:00"
+  },
+  {
+   "id": "texnovaxt-04-telefon",
+   "page": "@texnovaxt",
+   "kind": "carousel",
+   "post": "posts/2026-12-03/texnovaxt-04-telefon/post.json",
+   "caption": "posts/2026-12-03/texnovaxt-04-telefon/caption.txt",
+   "media": [
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-03-04-telefon/slide_01.jpg",
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-03-04-telefon/slide_02.jpg",
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-03-04-telefon/slide_03.jpg",
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-03-04-telefon/slide_04.jpg"
+   ],
+   "story": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-03-04-telefon/story.jpg",
+   "publish_at": "2026-12-03T18:00:00+04:00",
+   "status": "done",
+   "result": {
+    "post": {
+     "id": "17934471312423590",
+     "link": "https://www.instagram.com/p/DgflccQleoD/"
+    },
+    "story": {
+     "id": "18120569411112031",
+     "link": "https://www.instagram.com/stories/texnovaxt/4044115852252866497"
+    }
+   },
+   "at": "2026-12-03T16:43:29+00:00"
+  },
+  {
+   "id": "bullbyte-05-sirketler",
+   "page": "@bullbyte.daily",
+   "kind": "carousel",
+   "post": "posts/2026-12-03/bullbyte-05-sirketler/post.json",
+   "caption": "posts/2026-12-03/bullbyte-05-sirketler/caption.txt",
+   "media": [
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/bullbyte/2026-12-03-05-sirketler/slide_01.jpg",
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/bullbyte/2026-12-03-05-sirketler/slide_02.jpg",
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/bullbyte/2026-12-03-05-sirketler/slide_03.jpg",
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/bullbyte/2026-12-03-05-sirketler/slide_04.jpg"
+   ],
+   "story": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/bullbyte/2026-12-03-05-sirketler/story.jpg",
+   "publish_at": "2026-12-03T18:25:00+03:00",
+   "status": "done",
+   "result": {
+    "post": {
+     "id": "18124464473059637",
+     "link": "https://www.instagram.com/p/DgfliayDq_8/"
+    },
+    "story": {
+     "id": "18651970150018177",
+     "link": "https://www.instagram.com/stories/bullbyte.daily/4044116224212137623"
+    }
+   },
+   "at": "2026-12-03T16:44:15+00:00"
+  },
+  {
+   "id": "byteline-05-oyun",
+   "page": "@byteline.daily",
+   "kind": "carousel",
+   "post": "posts/2026-12-03/byteline-05-oyun/post.json",
+   "caption": "posts/2026-12-03/byteline-05-oyun/caption.txt",
+   "media": [
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-03-05-oyun/slide_01.jpg",
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-03-05-oyun/slide_02.jpg",
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-03-05-oyun/slide_03.jpg",
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-03-05-oyun/slide_04.jpg"
+   ],
+   "story": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-03-05-oyun/story.jpg",
+   "publish_at": "2026-12-03T18:25:00+03:00",
+   "status": "done",
+   "result": {
+    "post": {
+     "id": "18141331864631431",
+     "link": "https://www.instagram.com/p/DgfloJRDirQ/"
+    },
+    "story": {
+     "id": "17987370503898260",
+     "link": "https://www.instagram.com/stories/byteline.daily/4044116662214904664"
+    }
+   },
+   "at": "2026-12-03T16:45:03+00:00"
+  },
+  {
+   "id": "portfel-05-sirketler",
+   "page": "@portfel.news",
+   "kind": "carousel",
+   "post": "posts/2026-12-03/portfel-05-sirketler/post.json",
+   "caption": "posts/2026-12-03/portfel-05-sirketler/caption.txt",
+   "media": [
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/portfel/2026-12-03-05-sirketler/slide_01.jpg",
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/portfel/2026-12-03-05-sirketler/slide_02.jpg",
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/portfel/2026-12-03-05-sirketler/slide_03.jpg",
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/portfel/2026-12-03-05-sirketler/slide_04.jpg"
+   ],
+   "story": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/portfel/2026-12-03-05-sirketler/story.jpg",
+   "publish_at": "2026-12-03T18:25:00+04:00",
+   "status": "done",
+   "result": {
+    "post": {
+     "id": "17942981007404355",
+     "link": "https://www.instagram.com/p/DgfluLajkHP/"
+    },
+    "story": {
+     "id": "18110158550256762",
+     "link": "https://www.instagram.com/stories/portfel.news/4044116975076402985"
+    }
+   },
+   "at": "2026-12-03T16:45:45+00:00"
+  },
+  {
+   "id": "texnovaxt-05-oyun",
+   "page": "@texnovaxt",
+   "kind": "carousel",
+   "post": "posts/2026-12-03/texnovaxt-05-oyun/post.json",
+   "caption": "posts/2026-12-03/texnovaxt-05-oyun/caption.txt",
+   "media": [
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-03-05-oyun/slide_01.jpg",
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-03-05-oyun/slide_02.jpg",
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-03-05-oyun/slide_03.jpg",
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-03-05-oyun/slide_04.jpg"
+   ],
+   "story": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-03-05-oyun/story.jpg",
+   "publish_at": "2026-12-03T18:25:00+04:00",
+   "status": "done",
+   "result": {
+    "post": {
+     "id": "18097733054175964",
+     "link": "https://www.instagram.com/p/Dgflz9ODe3m/"
+    },
+    "story": {
+     "id": "18021366815989609",
+     "link": "https://www.instagram.com/stories/texnovaxt/4044117396947820034"
+    }
+   },
+   "at": "2026-12-03T16:46:35+00:00"
+  },
+  {
+   "id": "bullbyte-06-fonlar-makro",
+   "page": "@bullbyte.daily",
+   "kind": "carousel",
+   "post": "posts/2026-12-03/bullbyte-06-fonlar-makro/post.json",
+   "caption": "posts/2026-12-03/bullbyte-06-fonlar-makro/caption.txt",
+   "media": [
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/bullbyte/2026-12-03-06-fonlar-makro/slide_01.jpg",
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/bullbyte/2026-12-03-06-fonlar-makro/slide_02.jpg",
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/bullbyte/2026-12-03-06-fonlar-makro/slide_03.jpg",
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/bullbyte/2026-12-03-06-fonlar-makro/slide_04.jpg"
+   ],
+   "story": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/bullbyte/2026-12-03-06-fonlar-makro/story.jpg",
+   "publish_at": "2026-12-03T22:30:00+03:00",
+   "status": "pending"
+  },
+  {
+   "id": "byteline-06-guvenlik",
+   "page": "@byteline.daily",
+   "kind": "carousel",
+   "post": "posts/2026-12-03/byteline-06-guvenlik/post.json",
+   "caption": "posts/2026-12-03/byteline-06-guvenlik/caption.txt",
+   "media": [
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-03-06-guvenlik/slide_01.jpg",
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-03-06-guvenlik/slide_02.jpg",
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-03-06-guvenlik/slide_03.jpg",
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-03-06-guvenlik/slide_04.jpg"
+   ],
+   "story": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-03-06-guvenlik/story.jpg",
+   "publish_at": "2026-12-03T22:30:00+03:00",
+   "status": "pending"
+  },
+  {
+   "id": "portfel-06-fonlar-makro",
+   "page": "@portfel.news",
+   "kind": "carousel",
+   "post": "posts/2026-12-03/portfel-06-fonlar-makro/post.json",
+   "caption": "posts/2026-12-03/portfel-06-fonlar-makro/caption.txt",
+   "media": [
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/portfel/2026-12-03-06-fonlar-makro/slide_01.jpg",
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/portfel/2026-12-03-06-fonlar-makro/slide_02.jpg",
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/portfel/2026-12-03-06-fonlar-makro/slide_03.jpg",
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/portfel/2026-12-03-06-fonlar-makro/slide_04.jpg"
+   ],
+   "story": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/portfel/2026-12-03-06-fonlar-makro/story.jpg",
+   "publish_at": "2026-12-03T22:30:00+04:00",
+   "status": "done",
+   "result": {
+    "post": {
+     "id": "18139223413680508",
+     "link": "https://www.instagram.com/p/DgfxxPLjRF3/"
+    },
+    "story": {
+     "id": "18077841692762451",
+     "link": "https://www.instagram.com/stories/portfel.news/4044169960586858761"
+    }
+   },
+   "at": "2026-12-03T18:31:00+00:00"
+  },
+  {
+   "id": "texnovaxt-06-guvenlik",
+   "page": "@texnovaxt",
+   "kind": "carousel",
+   "post": "posts/2026-12-03/texnovaxt-06-guvenlik/post.json",
+   "caption": "posts/2026-12-03/texnovaxt-06-guvenlik/caption.txt",
+   "media": [
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-03-06-guvenlik/slide_01.jpg",
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-03-06-guvenlik/slide_02.jpg",
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-03-06-guvenlik/slide_03.jpg",
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-03-06-guvenlik/slide_04.jpg"
+   ],
+   "story": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-03-06-guvenlik/story.jpg",
+   "publish_at": "2026-12-03T22:30:00+04:00",
+   "status": "done",
+   "result": {
+    "post": {
+     "id": "18403666420205239",
+     "link": "https://www.instagram.com/p/Dgfx18QFRiB/"
+    },
+    "story": {
+     "id": "17906095887377821",
+     "link": "https://www.instagram.com/stories/texnovaxt/4044170271745505844"
+    }
+   },
+   "at": "2026-12-03T18:31:38+00:00"
+  },
+  {
+   "id": "bullbyte-07-sanayi",
+   "page": "@bullbyte.daily",
+   "kind": "carousel",
+   "post": "posts/2026-12-03/bullbyte-07-sanayi/post.json",
+   "caption": "posts/2026-12-03/bullbyte-07-sanayi/caption.txt",
+   "media": [
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/bullbyte/2026-12-03-07-sanayi/slide_01.jpg",
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/bullbyte/2026-12-03-07-sanayi/slide_02.jpg",
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/bullbyte/2026-12-03-07-sanayi/slide_03.jpg",
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/bullbyte/2026-12-03-07-sanayi/slide_04.jpg"
+   ],
+   "story": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/bullbyte/2026-12-03-07-sanayi/story.jpg",
+   "publish_at": "2026-12-03T22:55:00+03:00",
+   "status": "pending"
+  },
+  {
+   "id": "byteline-07-altyapi",
+   "page": "@byteline.daily",
+   "kind": "carousel",
+   "post": "posts/2026-12-03/byteline-07-altyapi/post.json",
+   "caption": "posts/2026-12-03/byteline-07-altyapi/caption.txt",
+   "media": [
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-03-07-altyapi/slide_01.jpg",
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-03-07-altyapi/slide_02.jpg",
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-03-07-altyapi/slide_03.jpg",
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-03-07-altyapi/slide_04.jpg"
+   ],
+   "story": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-03-07-altyapi/story.jpg",
+   "publish_at": "2026-12-03T22:55:00+03:00",
+   "status": "pending"
+  },
+  {
+   "id": "portfel-07-region",
+   "page": "@portfel.news",
+   "kind": "carousel",
+   "post": "posts/2026-12-03/portfel-07-region/post.json",
+   "caption": "posts/2026-12-03/portfel-07-region/caption.txt",
+   "media": [
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/portfel/2026-12-03-07-region/slide_01.jpg",
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/portfel/2026-12-03-07-region/slide_02.jpg",
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/portfel/2026-12-03-07-region/slide_03.jpg",
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/portfel/2026-12-03-07-region/slide_04.jpg"
+   ],
+   "story": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/portfel/2026-12-03-07-region/story.jpg",
+   "publish_at": "2026-12-03T22:55:00+04:00",
+   "status": "pending"
+  },
+  {
+   "id": "texnovaxt-07-altyapi",
+   "page": "@texnovaxt",
+   "kind": "carousel",
+   "post": "posts/2026-12-03/texnovaxt-07-altyapi/post.json",
+   "caption": "posts/2026-12-03/texnovaxt-07-altyapi/caption.txt",
+   "media": [
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-03-07-altyapi/slide_01.jpg",
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-03-07-altyapi/slide_02.jpg",
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-03-07-altyapi/slide_03.jpg",
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-03-07-altyapi/slide_04.jpg"
+   ],
+   "story": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-03-07-altyapi/story.jpg",
+   "publish_at": "2026-12-03T22:55:00+04:00",
+   "status": "pending"
+  },
+  {
+   "id": "byteline-09-nvidia-senat",
+   "page": "@byteline.daily",
+   "kind": "carousel",
+   "post": "posts/2026-12-03/byteline-09-nvidia-senat/post.json",
+   "caption": "posts/2026-12-03/byteline-09-nvidia-senat/caption.txt",
+   "media": [
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-03-09-nvidia-senat/slide_01.jpg",
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-03-09-nvidia-senat/slide_02.jpg",
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-03-09-nvidia-senat/slide_03.jpg",
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-03-09-nvidia-senat/slide_04.jpg",
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-03-09-nvidia-senat/slide_05.jpg"
+   ],
+   "story": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-03-09-nvidia-senat/story.jpg",
+   "publish_at": "2026-12-03T22:05:00+03:00",
+   "status": "pending"
+  },
+  {
+   "id": "texnovaxt-09-nvidia-senat",
+   "page": "@texnovaxt",
+   "kind": "carousel",
+   "post": "posts/2026-12-03/texnovaxt-09-nvidia-senat/post.json",
+   "caption": "posts/2026-12-03/texnovaxt-09-nvidia-senat/caption.txt",
+   "media": [
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-03-09-nvidia-senat/slide_01.jpg",
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-03-09-nvidia-senat/slide_02.jpg",
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-03-09-nvidia-senat/slide_03.jpg",
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-03-09-nvidia-senat/slide_04.jpg",
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-03-09-nvidia-senat/slide_05.jpg"
+   ],
+   "story": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-03-09-nvidia-senat/story.jpg",
+   "publish_at": "2026-12-03T23:20:00+04:00",
+   "status": "pending"
+  }
+ ]
 }
