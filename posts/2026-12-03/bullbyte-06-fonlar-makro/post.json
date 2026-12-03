@@ -1,0 +1,72 @@
+{
+ "page": {
+  "name": "BullByte",
+  "handle": "@bullbyte.daily"
+ },
+ "theme": {
+  "bg": "#0F1B2D",
+  "fg": "#F5F5F0",
+  "accent": "#2DB563",
+  "muted": "#8C96A3",
+  "mark": [
+   "bull",
+   "byte",
+   0
+  ],
+  "note": "Yatırım tavsiyesi değildir"
+ },
+ "style": "photo",
+ "swipe": "Kaydır →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Devamı profilde ↑"
+ },
+ "finance": true,
+ "stories": [
+  {
+   "tag": "PİYASA",
+   "headline": "ABD para piyasası fonları *8,5 trilyon doları* aştı",
+   "image": "assets/photos/shared/pexels_6801648.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Bloomberg HT",
+   "sub": "ABD'de para piyasası fonlarının varlıkları 8,5 trilyon doları aştı.",
+   "number": "$8,5 trilyon",
+   "number_label": "ABD para piyasası fonlarındaki varlık",
+   "layout": "number"
+  },
+  {
+   "tag": "PİYASA",
+   "headline": "Euro Bölgesi'nde işsizlik *%6,6'ya* çıktı",
+   "image": "assets/photos/shared/pexels_3183197.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "TRT Haber",
+   "points": [
+    "Ekimde işsizlik oranı bir önceki aya göre 0,1 puan arttı",
+    "Oran mevsim etkisinden arındırılmış"
+   ]
+  },
+  {
+   "tag": "PİYASA",
+   "headline": "Şimşek MSCI heyetiyle *Londra'da* görüştü",
+   "image": "assets/photos/shared/pexels_1105766.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Habertürk",
+   "points": [
+    "Sermaye piyasası cezalarını artıracak kanun değişikliği için yol haritası paylaşıldı",
+    "SPK düzenlemesine ilişkin adımlar da anlatıldı"
+   ]
+  }
+ ],
+ "closing_title": "Daha fazlası için takipte kal",
+ "closing_sub": "Her gün piyasa haberleri",
+ "caption": "Bloomberg HT'ye göre ABD'de para piyasası fonlarının yönettiği varlıklar, 1 Aralık'ta sona eren haftada yaklaşık 94 milyar dolar artarak 8,5 trilyon doları aştı.\n\nTRT Haber'e göre Euro Bölgesi'nde mevsim etkisinden arındırılmış işsizlik oranı ekimde bir önceki aya göre 0,1 puan artarak yüzde 6,6'ya çıktı.\n\nBakan Mehmet Şimşek Londra'da MSCI teknik heyetiyle görüştü. Habertürk'e göre sermaye piyasası cezalarını artıracak kanun değişikliği ve SPK düzenlemesine ilişkin yol haritası paylaşıldı.\n\nABD'deki para piyasası fonlarındaki artış sana ne düşündürüyor?\n\n#parapiyasası #euro #msci #spk #piyasa\n\n⚠️ Yatırım tavsiyesi değildir. Yalnızca bilgilendirme amaçlıdır."
+}
