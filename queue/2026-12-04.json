@@ -64,7 +64,18 @@
       ],
       "story": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-04-01-platformlar/story.jpg",
       "publish_at": "2026-12-04T09:00:00+04:00",
-      "status": "pending"
+      "status": "done",
+      "result": {
+        "post": {
+          "id": "18193486105415199",
+          "link": "https://www.instagram.com/p/Dgg6E5GjZqJ/"
+        },
+        "story": {
+          "id": "18639131350052054",
+          "link": "https://www.instagram.com/stories/texnovaxt/4044488000523809200"
+        }
+      },
+      "at": "2026-12-04T05:02:54+00:00"
     },
     {
       "id": "bullbyte-02-borsa-altin-rezerv",
