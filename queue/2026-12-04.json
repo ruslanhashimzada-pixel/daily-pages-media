@@ -393,7 +393,18 @@
       ],
       "story": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/bullbyte/2026-12-04-05-abd-verileri/story.jpg",
       "publish_at": "2026-12-04T18:25:00+03:00",
-      "status": "pending"
+      "status": "done",
+      "result": {
+        "post": {
+          "id": "18124730323997003",
+          "link": "https://www.instagram.com/p/DgiBYs3Df-9/"
+        },
+        "story": {
+          "id": "18097986056691873",
+          "link": "https://www.instagram.com/stories/bullbyte.daily/4044801644444844351"
+        }
+      },
+      "at": "2026-12-04T15:25:59+00:00"
     },
     {
       "id": "byteline-05-guvenlik",
@@ -409,7 +420,18 @@
       ],
       "story": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-04-05-guvenlik/story.jpg",
       "publish_at": "2026-12-04T18:25:00+03:00",
-      "status": "pending"
+      "status": "done",
+      "result": {
+        "post": {
+          "id": "18135925756882128",
+          "link": "https://www.instagram.com/p/DgiBeU9iUpS/"
+        },
+        "story": {
+          "id": "17946462945401086",
+          "link": "https://www.instagram.com/stories/byteline.daily/4044802094476629596"
+        }
+      },
+      "at": "2026-12-04T15:27:00+00:00"
     },
     {
       "id": "portfel-05-abs-iqtisadiyyati",
