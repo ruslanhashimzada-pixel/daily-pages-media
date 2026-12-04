@@ -210,7 +210,14 @@
       ],
       "cover": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/bullbyte/2026-12-04-03-bitcoin-iki-yil-dip/cover.jpg",
       "publish_at": "2026-12-04T13:30:00+03:00",
-      "status": "pending"
+      "status": "done",
+      "result": {
+        "reel": {
+          "id": "18446378374179887",
+          "link": "https://www.instagram.com/reel/DghfrAIQOSO/"
+        }
+      },
+      "at": "2026-12-04T10:31:31+00:00"
     },
     {
       "id": "byteline-03-xbox-gelistirici-kiti",
@@ -223,7 +230,14 @@
       ],
       "cover": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-04-03-xbox-gelistirici-kiti/cover.jpg",
       "publish_at": "2026-12-04T13:30:00+03:00",
-      "status": "pending"
+      "status": "done",
+      "result": {
+        "reel": {
+          "id": "18120768482013927",
+          "link": "https://www.instagram.com/reel/Dghfzbhx2dq/"
+        }
+      },
+      "at": "2026-12-04T10:32:41+00:00"
     },
     {
       "id": "portfel-03-bolqaristan-neft-ixraci",
