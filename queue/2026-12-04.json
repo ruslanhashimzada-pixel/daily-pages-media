@@ -142,7 +142,18 @@
       ],
       "story": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-04-02-apple/story.jpg",
       "publish_at": "2026-12-04T09:25:00+04:00",
-      "status": "pending"
+      "status": "done",
+      "result": {
+        "post": {
+          "id": "17929528320200421",
+          "link": "https://www.instagram.com/p/Dgg83EMDaKX/"
+        },
+        "story": {
+          "id": "18122135740794594",
+          "link": "https://www.instagram.com/stories/texnovaxt/4044500205914913679"
+        }
+      },
+      "at": "2026-12-04T05:27:06+00:00"
     },
     {
       "id": "bullbyte-03-bitcoin-iki-yil-dip",
