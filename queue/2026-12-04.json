@@ -493,7 +493,18 @@
       ],
       "story": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/bullbyte/2026-12-04-06-enerji-gaz/story.jpg",
       "publish_at": "2026-12-04T22:30:00+03:00",
-      "status": "pending"
+      "status": "done",
+      "result": {
+        "post": {
+          "id": "18334635511263308",
+          "link": "https://www.instagram.com/p/DgidZkOmGKK/"
+        },
+        "story": {
+          "id": "17991775647078757",
+          "link": "https://www.instagram.com/stories/bullbyte.daily/4044924838728966326"
+        }
+      },
+      "at": "2026-12-04T19:30:45+00:00"
     },
     {
       "id": "byteline-06-gelecek-cihazlar",
@@ -510,7 +521,18 @@
       ],
       "story": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-04-06-gelecek-cihazlar/story.jpg",
       "publish_at": "2026-12-04T22:30:00+03:00",
-      "status": "pending"
+      "status": "done",
+      "result": {
+        "post": {
+          "id": "18099881081138749",
+          "link": "https://www.instagram.com/p/DgidfOemu6s/"
+        },
+        "story": {
+          "id": "17965128813254887",
+          "link": "https://www.instagram.com/stories/byteline.daily/4044925227868257684"
+        }
+      },
+      "at": "2026-12-04T19:31:37+00:00"
     },
     {
       "id": "portfel-06-bazarlar",
