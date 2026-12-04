@@ -544,7 +544,18 @@
       ],
       "story": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-04-06-gelecek-cihazlar/story.jpg",
       "publish_at": "2026-12-04T22:30:00+04:00",
-      "status": "pending"
+      "status": "done",
+      "result": {
+        "post": {
+          "id": "17926796052223721",
+          "link": "https://www.instagram.com/p/DgiWwFpGAS3/"
+        },
+        "story": {
+          "id": "18645863977031765",
+          "link": "https://www.instagram.com/stories/texnovaxt/4044895596049900808"
+        }
+      },
+      "at": "2026-12-04T18:32:42+00:00"
     }
   ]
 }
