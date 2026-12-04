@@ -422,7 +422,18 @@
       ],
       "story": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-04-05-tehlukesizlik/story.jpg",
       "publish_at": "2026-12-04T18:25:00+04:00",
-      "status": "pending"
+      "status": "done",
+      "result": {
+        "post": {
+          "id": "18087236294361763",
+          "link": "https://www.instagram.com/p/Dgh6r7-EQ6C/"
+        },
+        "story": {
+          "id": "18646796458038929",
+          "link": "https://www.instagram.com/stories/texnovaxt/4044772173747340570"
+        }
+      },
+      "at": "2026-12-04T14:27:31+00:00"
     },
     {
       "id": "bullbyte-06-enerji-gaz",
