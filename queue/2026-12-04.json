@@ -14,7 +14,18 @@
       ],
       "story": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/bullbyte/2026-12-04-01-turkiye-enflasyon/story.jpg",
       "publish_at": "2026-12-04T09:00:00+03:00",
-      "status": "pending"
+      "status": "done",
+      "result": {
+        "post": {
+          "id": "18138349747815537",
+          "link": "https://www.instagram.com/p/DghAuXfoCit/"
+        },
+        "story": {
+          "id": "18447062575197463",
+          "link": "https://www.instagram.com/stories/bullbyte.daily/4044517261843647749"
+        }
+      },
+      "at": "2026-12-04T06:00:56+00:00"
     },
     {
       "id": "byteline-01-platformlar",
@@ -30,7 +41,18 @@
       ],
       "story": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-04-01-platformlar/story.jpg",
       "publish_at": "2026-12-04T09:00:00+03:00",
-      "status": "pending"
+      "status": "done",
+      "result": {
+        "post": {
+          "id": "18135691519823504",
+          "link": "https://www.instagram.com/p/DghAzZTIGrB/"
+        },
+        "story": {
+          "id": "18136812811791951",
+          "link": "https://www.instagram.com/stories/byteline.daily/4044517547080241593"
+        }
+      },
+      "at": "2026-12-04T06:01:31+00:00"
     },
     {
       "id": "portfel-01-xezer-enerji",
