@@ -1,0 +1,68 @@
+{
+ "page": {
+  "name": "TexnoVaxt",
+  "handle": "@texnovaxt"
+ },
+ "theme": {
+  "bg": "#0B2342",
+  "fg": "#FFFFFF",
+  "accent": "#F5B400",
+  "muted": "#8FA3BF",
+  "mark": [
+   "texno",
+   "vaxt",
+   1
+  ]
+ },
+ "style": "photo",
+ "swipe": "Sürüşdür →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Davamı profildə ↑"
+ },
+ "finance": false,
+ "stories": [
+  {
+   "tag": "SÜNİ İNTELLEKT",
+   "headline": "Bill Gates Konqresdən süni intellekt üçün *ilk 100 gündə 7 addım* istədi",
+   "image": "assets/photos/shared/pexels_8386440.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Webtekno",
+   "sub": "Gates açıq məktubunda süni intellekti düşünə bilən ilk texnologiya adlandırır."
+  },
+  {
+   "tag": "GOOGLE",
+   "headline": "Google AI Mode artıq *Gemini 4 Neon* istifadə edir",
+   "image": "assets/photos/shared/pexels_373543.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "ShiftDelete",
+   "points": [
+    "Model axtarışdakı AI Mode-a əlavə olunub",
+    "Google AI Pro və Ultra abunəçilərinə qlobal açılır"
+   ]
+  },
+  {
+   "tag": "WHATSAPP",
+   "headline": "WhatsApp qrup çatları Avropada *digər tətbiqlərə* açıldı",
+   "image": "assets/photos/shared/pexels_1092644.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Engadget",
+   "points": [
+    "Üçüncü tərəf çat funksiyasına qrup dəstəyi əlavə olunub",
+    "Qrupları təqdim edən ilk tətbiq əvvəlki adı BirdyChat olan Balsio"
+   ]
+  }
+ ],
+ "closing_title": "Daha çoxu üçün izlə",
+ "closing_sub": "Hər gün texnologiya xəbərləri",
+ "caption": "Bill Gates ABŞ Konqresinə yazdığı açıq məktubda süni intellektin düşünə bilən ilk texnologiya olduğunu deyir və Konqresdən ilk 100 gündə yeddi addım atmasını istəyir. Webtekno-ya görə təkliflər arasında robot vergisi və insanlara ayrılmış iş modelləri də var.\n\nGoogle Gemini 4 Neon modelini axtarışdakı AI Mode-a əlavə edib. ShiftDelete-in yazdığına görə model Google AI Pro və Ultra abunəçilərinə dünya üzrə açılır.\n\nMeta Avropada WhatsApp-ın üçüncü tərəf çat funksiyasına qrup dəstəyi gətirib. Engadget-ə görə qrup çatlarını ilk təqdim edən tətbiq əvvəlki adı BirdyChat olan Balsio-dur.\n\nSizcə süni intellekt üçün Konqresin atacağı addımlar kifayət edər?\n\n#süniintellekt #texnologiya #gemini #whatsapp #xəbər #google"
+}

@@ -1,0 +1,70 @@
+{
+ "page": {
+  "name": "BullByte",
+  "handle": "@bullbyte.daily"
+ },
+ "theme": {
+  "bg": "#0F1B2D",
+  "fg": "#F5F5F0",
+  "accent": "#2DB563",
+  "muted": "#8C96A3",
+  "mark": [
+   "bull",
+   "byte",
+   0
+  ],
+  "note": "Yatırım tavsiyesi değildir"
+ },
+ "style": "photo",
+ "swipe": "Kaydır →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Devamı profilde ↑"
+ },
+ "finance": true,
+ "stories": [
+  {
+   "tag": "TCMB",
+   "headline": "TCMB: Enflasyonun ana eğilimi *Kasım'da geriledi*",
+   "image": "assets/photos/shared/pexels_210607.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Bloomberg HT",
+   "layout": "band",
+   "sub": "Gıda dışı gruplardaki olumlu seyir etkili oldu."
+  },
+  {
+   "tag": "FAİZ",
+   "headline": "Morgan Stanley TCMB'den *faiz indirimi beklentisini* öteledi",
+   "image": "assets/photos/shared/pexels_6120214.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Bloomberg HT",
+   "points": [
+    "Aralık ve Ocak indirimi beklentisi geri çekildi",
+    "İndirimlerin Mart'tan itibaren yeniden başlaması öngörülüyor"
+   ]
+  },
+  {
+   "tag": "BANKALAR",
+   "headline": "Fitch: Türk bankaları *yüksek refinansman riskiyle* karşı karşıya",
+   "image": "assets/photos/shared/pexels_164527.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Bloomberg HT",
+   "points": [
+    "Teminatsız dış borç ihraçları 2026'da düştü",
+    "Jeopolitik gerilim ve küresel faiz artışı ihraç koşullarını zayıflattı"
+   ]
+  }
+ ],
+ "closing_title": "Daha fazlası için takipte kal",
+ "closing_sub": "Her gün piyasa haberleri",
+ "caption": "TCMB, Kasım'da gıda dışı gruplardaki olumlu seyrin desteğiyle enflasyonun ana eğiliminin hem aylık hem de üç aylık ortalamalar bazında gerilediğini bildirdi. Haberi Bloomberg HT duyurdu.\n\nBloomberg HT'nin aktardığına göre Morgan Stanley, TCMB'nin Aralık ve Ocak'ta faiz indirimine gideceği beklentisini geri çekti ve indirimlerin Mart'tan itibaren yeniden başlamasını öngörüyor. Bu, Morgan Stanley'nin görüşü; kesin bir karar değil.\n\nFitch'e göre Türk bankalarının teminatsız dış borç ihraçları 2026'da geriledi. Jeopolitik gerilimler ve küresel faiz artışı ihraç koşullarını zayıflattığı için bankalar yüksek refinansman riskiyle karşı karşıya.\n\nSizce TCMB faiz indirimine ne zaman başlar?\n\n#tcmb #enflasyon #faiz #bankacılık #borsaistanbul #ekonomi\n\n⚠️ Yatırım tavsiyesi değildir. Yalnızca bilgilendirme amaçlıdır."
+}

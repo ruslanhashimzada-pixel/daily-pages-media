@@ -1,0 +1,44 @@
+{
+ "page": {
+  "name": "Byteline",
+  "handle": "@byteline.daily"
+ },
+ "theme": {
+  "bg": "#111111",
+  "fg": "#FFFFFF",
+  "accent": "#FF5A1F",
+  "muted": "#8C8C8C"
+ },
+ "finance": false,
+ "clips": [
+  {
+   "path": "assets/video/mixkit_242.mp4",
+   "seconds": 4.5
+  },
+  {
+   "path": "assets/video/mixkit_29991.mp4",
+   "seconds": 4.5
+  },
+  {
+   "path": "assets/video/pexels_7140931_device_closeup.mp4",
+   "seconds": 4.5
+  }
+ ],
+ "label": "Meta *telefon benzeri* bir Muse cihazına açık kapı bıraktı",
+ "subs": [
+  [
+   0.8,
+   "Meta CTO'su Andrew Bosworth konuştu"
+  ],
+  [
+   4.0,
+   "Muse yapay zekâ asistanı merkezde"
+  ],
+  [
+   8.2,
+   "Telefon benzeri yeni donanım planı gündemde"
+  ]
+ ],
+ "mark": "© Webtekno",
+ "caption": "Webtekno'ya göre Meta CTO'su Andrew Bosworth, yapay zekâ asistanı Muse'u merkeze alan, akıllı telefon benzeri yeni bir donanım planına yeşil ışık yaktı. Donanımhaber da Meta'nın kendi telefonunu geliştirmeye hazırlandığını yazdı. Engadget ise şirketin Muse için telefon benzeri bir cihazı reddetmediğini aktardı. Henüz resmi bir ürün duyurusu yok.\n\nSizce Meta'nın telefonu piyasada şansı olur mu?\n\n#meta #muse #yapayzeka #telefon #teknoloji #haber"
+}

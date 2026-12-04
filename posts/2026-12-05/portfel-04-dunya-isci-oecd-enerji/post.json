@@ -1,0 +1,81 @@
+{
+ "page": {
+  "name": "Portfel",
+  "handle": "@portfel.news"
+ },
+ "theme": {
+  "bg": "#0B3A2B",
+  "fg": "#F8F8F0",
+  "accent": "#D6A419",
+  "muted": "#9BB3A8",
+  "mark": [
+   "port",
+   "fel",
+   1
+  ],
+  "note": "Maliyyə məsləhəti deyil"
+ },
+ "style": "photo",
+ "swipe": "Sürüşdür →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Davamı profildə ↑"
+ },
+ "finance": true,
+ "stories": [
+  {
+   "tag": "ABŞ İQTİSADİYYATI",
+   "headline": "ABŞ-da noyabrda *6 min iş yeri* itirildi",
+   "image": "assets/photos/shared/pexels_6770610.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "BBC",
+   "layout": "boxes",
+   "sub": "İqtisadçılar 90 min iş yeri artımı gözləyirdi."
+  },
+  {
+   "tag": "OECD",
+   "headline": "OECD qlobal artım proqnozunu *3,2%-ə* qaldırdı",
+   "image": "assets/photos/shared/pexels_681335.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Bloomberg HT",
+   "points": [
+    "Türkiyə üçün proqnoz 2,7%-də saxlanılıb"
+   ]
+  },
+  {
+   "tag": "NEFT",
+   "headline": "Macquarie 2027-də gündə *3 milyon barrel* neft artıqlığı görür",
+   "image": "assets/photos/shared/pexels_1105766.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "OilPrice",
+   "points": [
+    "Brent üçün 2027 orta qiymət proqnozu 82-dən 78 dollara endirilib"
+   ]
+  },
+  {
+   "tag": "ENERJİ",
+   "headline": "Almaniyada bərpa olunan enerjinin payı *65,4%-lə* rekord vurdu",
+   "image": "assets/photos/shared/pexels_414837.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "OilPrice",
+   "points": [
+    "Üçüncü rübdə pay keçən ilki 64,4%-dən artıb"
+   ]
+  }
+ ],
+ "closing_title": "Daha çoxu üçün izlə",
+ "closing_sub": "Hər gün bazar xəbərləri",
+ "caption": "ABŞ iqtisadiyyatı noyabrda 6 min iş yeri itirib. BBC-yə görə iqtisadçılar 90 min iş yeri artımı gözləyirdi. Cointelegraph yazır ki, bazar iştirakçıları Fed-in gələn həftə faizi artıracağını hələ də gözləyir.\n\nBloomberg HT-yə görə OECD bu il üçün qlobal artım proqnozunu 3,2%-ə qaldırıb, Türkiyə üçün isə proqnozu 2,7%-də saxlayıb.\n\nOilPrice-ın yazdığına görə Macquarie 2027-də qlobal neft təklifinin tələbi gündə təxminən 3 milyon barrel üstələyə biləcəyini deyir. Bank Brent üçün 2027 orta qiymət proqnozunu 82 dollardan 78 dollara endirib. Bu, Macquarie-nin proqnozudur.\n\nBloomberg HT və OilPrice-a görə Almaniyada bərpa olunan enerjinin elektrik istehsalındakı payı üçüncü rübdə 65,4%-ə çatıb və keçən ilin 64,4%-ni üstələyib.\n\nSizcə neft qiymətləri 2027-də təzyiq altında qalacaq?\n\n#iqtisadiyyat #abş #oecd #neft #enerji #bazarlar\n\n⚠️ Maliyyə məsləhəti deyil. Yalnız məlumat xarakterlidir."
+}

@@ -1,0 +1,70 @@
+{
+ "page": {
+  "name": "Portfel",
+  "handle": "@portfel.news"
+ },
+ "theme": {
+  "bg": "#0B3A2B",
+  "fg": "#F8F8F0",
+  "accent": "#D6A419",
+  "muted": "#9BB3A8",
+  "mark": [
+   "port",
+   "fel",
+   1
+  ],
+  "note": "Maliyyə məsləhəti deyil"
+ },
+ "style": "photo",
+ "swipe": "Sürüşdür →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Davamı profildə ↑"
+ },
+ "finance": true,
+ "stories": [
+  {
+   "tag": "BÜDCƏ",
+   "headline": "Qeyri-neft-qaz sektorunun büdcə gəlirlərində payı *20 ilin zirvəsinə* çatacaq",
+   "image": "assets/photos/shared/pexels_6693661.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Trend",
+   "layout": "magazine",
+   "sub": "Maliyyə Nazirliyinin kollegiya iclasında bildirilib."
+  },
+  {
+   "tag": "OPEC",
+   "headline": "OPEC baş katibi: təşkilatın *dağılmasını istəyənlər* iki dəfə düşünsün",
+   "image": "assets/photos/shared/pexels_247763.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Trend",
+   "points": [
+    "OPEC və OPEC+ olmadan dünya iqtisadiyyatı yüz milyardlarla dollar itki yaşayardı",
+    "Üzvlərin \"zəifləmiş\" təşkilatı tərk etməsi barədə xəbərlər reallığı əks etdirmir"
+   ]
+  },
+  {
+   "tag": "ENERJİ",
+   "headline": "Günəş enerjisi *2034-də kömürü* keçəcək",
+   "image": "assets/photos/shared/pexels_2800832.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Donanımhaber",
+   "points": [
+    "Wood Mackenzie-yə görə təbii qazı 2035-də keçəcək",
+    "Enerji keçidi üçün 2060-a qədər 189 trilyon dollar investisiya lazımdır"
+   ]
+  }
+ ],
+ "closing_title": "Daha çoxu üçün izlə",
+ "closing_sub": "Hər gün bazar xəbərləri",
+ "caption": "Trend-in yazdığına görə Maliyyə Nazirliyinin dekabrın 4-də keçirilən kollegiya iclasında qeyri-neft-qaz sektorunun dövlət büdcəsi gəlirlərində xüsusi çəkisinin son iyirmi ilin ən yüksək səviyyəsinə çatdırılmasının proqnozlaşdırıldığı bildirilib.\n\nOPEC-in baş katibi Heysəm əl-Qeys deyib ki, OPEC və OPEC+ olmasaydı, dünya ekstremal volatillik, təchizat zəncirlərində fasilələr və yüz milyardlarla dollarlıq itkilərlə üzləşərdi. Trend və Bloomberg HT yazır ki, o, təşkilatın dağılmasını istəyənləri iki dəfə düşünməyə çağırıb.\n\nDonanımhaber-in Wood Mackenzie-yə istinadən yazdığına görə günəş enerjisi 2034-də kömürü, 2035-də isə təbii qazı keçəcək. Qlobal enerji keçidi üçün 2060-a qədər 189 trilyon dollar investisiya tələb olunur.\n\nSizcə qeyri-neft sektorunun payı büdcədə daha da artacaq?\n\n#büdcə #opec #enerji #azərbaycan #günəşenerjisi #iqtisadiyyat\n\n⚠️ Maliyyə məsləhəti deyil. Yalnız məlumat xarakterlidir."
+}

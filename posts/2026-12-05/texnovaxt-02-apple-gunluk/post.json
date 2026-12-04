@@ -1,0 +1,68 @@
+{
+ "page": {
+  "name": "TexnoVaxt",
+  "handle": "@texnovaxt"
+ },
+ "theme": {
+  "bg": "#0B2342",
+  "fg": "#FFFFFF",
+  "accent": "#F5B400",
+  "muted": "#8FA3BF",
+  "mark": [
+   "texno",
+   "vaxt",
+   1
+  ]
+ },
+ "style": "photo",
+ "swipe": "Sürüşdür →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Davamı profildə ↑"
+ },
+ "finance": false,
+ "stories": [
+  {
+   "tag": "APPLE",
+   "headline": "iPhone 18-də *istehsal gecikməsi* iddiası",
+   "image": "assets/photos/shared/pexels_699122.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Webtekno",
+   "layout": "magazine",
+   "sub": "Sızıntıya görə standart modelin kütləvi istehsalı 2027-ci ilin yanvarına keçib."
+  },
+  {
+   "tag": "ÇİP",
+   "headline": "TSMC Arizonada *beşinci çip zavodunun* təməlini qoydu",
+   "image": "assets/photos/shared/pexels_1432675.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "The Verge",
+   "points": [
+    "Mərasimdə Tim Kuk da iştirak edib",
+    "Kuk Apple-ın ABŞ-da istehsal olunan çiplərdən istifadəsini vurğulayıb"
+   ]
+  },
+  {
+   "tag": "APPLE",
+   "headline": "Mac üçün AppleCare+ qiymətləri *dəyişdi*",
+   "image": "assets/photos/shared/pexels_2148222.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "9to5Mac",
+   "points": [
+    "Bəzi planlar bahalaşıb, bəziləri ucuzlaşıb"
+   ]
+  }
+ ],
+ "closing_title": "Daha çoxu üçün izlə",
+ "closing_sub": "Hər gün texnologiya xəbərləri",
+ "caption": "Bir sızıntıya görə standart iPhone 18-in kütləvi istehsalı 2027-ci ilin yanvarına keçib. Webtekno və ShiftDelete yazır ki, gecikmədə bahalaşan yaddaş xərclərinin və CEO Con Ternusun qərarlarının rolu olduğu iddia edilir. Telefonun 2027-ci ilin yazında təqdim olunması gözlənilir. Bu, təsdiqlənmiş məlumat deyil.\n\nTSMC Arizonada beşinci çip zavodunun təməlini qoyub. The Verge-in xəbərinə görə 3 nm texnologiyalı obyektin təməlqoyma mərasimində Apple-ın CEO-su Tim Kuk da iştirak edib. 9to5Mac Kukun Apple-ın ABŞ-da istehsal olunan çiplərdən istifadəsini vurğuladığını yazıb.\n\n9to5Mac-ın məlumatına görə Mac üçün AppleCare+ planlarının bir hissəsi bahalaşıb, bir hissəsi isə ucuzlaşıb.\n\nSizcə Apple-ın çip istehsalını ABŞ-a yönəltməsi telefon qiymətlərinə təsir edəcək?\n\n#apple #iphone18 #tsmc #texnologiya #çip #xəbər"
+}

@@ -1,0 +1,49 @@
+{
+ "page": {
+  "name": "TexnoVaxt",
+  "handle": "@texnovaxt"
+ },
+ "theme": {
+  "bg": "#0B2342",
+  "fg": "#FFFFFF",
+  "accent": "#F5B400",
+  "muted": "#8FA3BF",
+  "mark": [
+   "texno",
+   "vaxt",
+   1
+  ]
+ },
+ "finance": false,
+ "clips": [
+  {
+   "path": "assets/video/mixkit_242.mp4",
+   "seconds": 4.5
+  },
+  {
+   "path": "assets/video/mixkit_29991.mp4",
+   "seconds": 4.5
+  },
+  {
+   "path": "assets/video/pexels_7140931_device_closeup.mp4",
+   "seconds": 4.5
+  }
+ ],
+ "label": "Meta *telefona bənzər* Muse cihazına yaşıl işıq yandırdı",
+ "subs": [
+  [
+   0.8,
+   "Meta CTO-su Andrew Bosworth danışdı"
+  ],
+  [
+   4.0,
+   "Muse süni intellekt köməkçisi mərkəzdədir"
+  ],
+  [
+   8.2,
+   "Telefona bənzər yeni cihaz planı gündəmdədir"
+  ]
+ ],
+ "mark": "© Webtekno",
+ "caption": "Webtekno-ya görə Meta-nın CTO-su Andrew Bosworth süni intellekt köməkçisi Muse-u mərkəzə alan, smartfona bənzər yeni cihaz planına yaşıl işıq yandırıb. Donanımhaber Meta-nın öz smartfonunu hazırlamağa başladığını yazıb. Engadget isə şirkətin Muse üçün telefona bənzər cihazı istisna etmədiyini bildirib. Hələlik rəsmi məhsul açıqlaması yoxdur.\n\nSizcə Meta-nın telefonu bazarda uğur qazanar?\n\n#meta #muse #süniintellekt #telefon #texnologiya #xəbər"
+}

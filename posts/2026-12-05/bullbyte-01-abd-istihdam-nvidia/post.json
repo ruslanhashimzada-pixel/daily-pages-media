@@ -1,0 +1,69 @@
+{
+ "page": {
+  "name": "BullByte",
+  "handle": "@bullbyte.daily"
+ },
+ "theme": {
+  "bg": "#0F1B2D",
+  "fg": "#F5F5F0",
+  "accent": "#2DB563",
+  "muted": "#8C96A3",
+  "mark": [
+   "bull",
+   "byte",
+   0
+  ],
+  "note": "Yatırım tavsiyesi değildir"
+ },
+ "style": "photo",
+ "swipe": "Kaydır →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Devamı profilde ↑"
+ },
+ "finance": true,
+ "stories": [
+  {
+   "tag": "ABD EKONOMİSİ",
+   "headline": "ABD'de Kasım'da *6 bin kişilik istihdam kaybı* yaşandı",
+   "image": "assets/photos/shared/pexels_6770610.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "BBC",
+   "sub": "Ekonomistler 90 bin kişilik artış bekliyordu."
+  },
+  {
+   "tag": "NVIDIA",
+   "headline": "Nvidia *çeyreklik raporunu* geciktirdi, hisse düştü",
+   "image": "assets/photos/shared/pexels_325229.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "MarketWatch",
+   "points": [
+    "Şirket, protokollerdeki \"maddi zayıflıklar\" nedeniyle 10-Q'yu erteledi",
+    "Yöneticilerin \"uygun tonu belirlemediği\" belirtildi"
+   ]
+  },
+  {
+   "tag": "ALTIN",
+   "headline": "Altın mevduatında *Mart'tan bu yana* en güçlü artış",
+   "image": "assets/photos/shared/pexels_534229.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Bloomberg HT",
+   "points": [
+    "TCMB verisine göre Kasım'daki haftalık artış 447 milyon dolar",
+    "Parite etkisinden arındırılmış en yüksek haftalık giriş"
+   ]
+  }
+ ],
+ "closing_title": "Daha fazlası için takipte kal",
+ "closing_sub": "Her gün piyasa haberleri",
+ "caption": "ABD ekonomisi Kasım'da 6 bin kişilik istihdam kaybetti. BBC'ye göre ekonomistler 90 bin kişilik artış bekliyordu. Cointelegraph, veriye rağmen piyasaların Fed'in gelecek hafta faiz artıracağı beklentisini koruduğunu yazdı.\n\nNvidia, 10-Q raporunu protokollerindeki \"maddi zayıflıklar\" nedeniyle erteledi. MarketWatch'a göre şirket üst yöneticilerin \"uygun tonu belirlemediğini\" kabul etti; hisse düşüşünü sürdürdü.\n\nTCMB verilerine göre Kasım'da altın mevduatlarında parite etkisinden arındırılmış haftalık artış 447 milyon dolar oldu. Bloomberg HT'ye göre bu, Mart'tan bu yana en yüksek haftalık giriş.\n\nSizce zayıf istihdam verisi Fed'in kararını değiştirir mi?\n\n#ekonomi #abd #nvidia #altın #borsa #piyasalar\n\n⚠️ Yatırım tavsiyesi değildir. Yalnızca bilgilendirme amaçlıdır."
+}

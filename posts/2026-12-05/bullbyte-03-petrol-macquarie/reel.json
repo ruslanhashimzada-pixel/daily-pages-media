@@ -1,0 +1,50 @@
+{
+ "page": {
+  "name": "BullByte",
+  "handle": "@bullbyte.daily"
+ },
+ "theme": {
+  "bg": "#0F1B2D",
+  "fg": "#F5F5F0",
+  "accent": "#2DB563",
+  "muted": "#8C96A3",
+  "mark": [
+   "bull",
+   "byte",
+   0
+  ],
+  "note": "Yatırım tavsiyesi değildir"
+ },
+ "finance": true,
+ "clips": [
+  {
+   "path": "assets/video/mixkit_13935.mp4",
+   "seconds": 4.5
+  },
+  {
+   "path": "assets/video/mixkit_20858.mp4",
+   "seconds": 4.5
+  },
+  {
+   "path": "assets/video/mixkit_14114.mp4",
+   "seconds": 4.5
+  }
+ ],
+ "label": "Macquarie 2027'de *günlük 3 milyon varil* arz fazlası görüyor",
+ "subs": [
+  [
+   0.8,
+   "Macquarie: 2027'de küresel petrol arzı talebi aşabilir"
+  ],
+  [
+   4.0,
+   "Fazla günlük yaklaşık 3 milyon varil"
+  ],
+  [
+   8.2,
+   "Brent ortalaması 82 dolardan 78 dolara indirildi"
+  ]
+ ],
+ "mark": "© OilPrice",
+ "caption": "OilPrice'ın aktardığına göre Macquarie, 2027'de küresel petrol arzının talebi günlük yaklaşık 3 milyon varil aşabileceğini söylüyor. Banka Brent petrol için 2027 ortalama fiyat tahminini varil başına 82 dolardan 78 dolara indirdi. Bloomberg HT de petrolün arz fazlası endişeleriyle düşüşünü sürdürdüğünü yazdı. Bu, Macquarie'nin tahmini; kesin bir veri değil.\n\nSizce petrol fiyatları 2027'de baskı altında kalır mı?\n\n#petrol #brent #macquarie #enerji #ekonomi #piyasalar\n\n⚠️ Yatırım tavsiyesi değildir. Yalnızca bilgilendirme amaçlıdır."
+}

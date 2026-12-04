@@ -1,0 +1,50 @@
+{
+ "page": {
+  "name": "Portfel",
+  "handle": "@portfel.news"
+ },
+ "theme": {
+  "bg": "#0B3A2B",
+  "fg": "#F8F8F0",
+  "accent": "#D6A419",
+  "muted": "#9BB3A8",
+  "mark": [
+   "port",
+   "fel",
+   1
+  ],
+  "note": "Maliyyə məsləhəti deyil"
+ },
+ "finance": true,
+ "clips": [
+  {
+   "path": "assets/video/mixkit_18249.mp4",
+   "seconds": 4.5
+  },
+  {
+   "path": "assets/video/mixkit_45661.mp4",
+   "seconds": 4.5
+  },
+  {
+   "path": "assets/video/mixkit_12748.mp4",
+   "seconds": 4.5
+  }
+ ],
+ "label": "Azərbaycanın valyuta aktivləri *95 milyard dollara* çatacaq",
+ "subs": [
+  [
+   0.8,
+   "Fitch: suveren xarici aktivlər 2026-da 95 milyard dollar"
+  ],
+  [
+   4.0,
+   "ÜDM-in 119%-i qədərdir"
+  ],
+  [
+   8.2,
+   "Aktivlərin 81%-i Dövlət Neft Fondundadır"
+  ]
+ ],
+ "mark": "© APA",
+ "caption": "APA-nın Fitch Ratings hesabatına istinadən yazdığına görə Azərbaycanın suveren xarici valyuta aktivlərinin 2026-cı ildə 95 milyard dollara və ya proqnozlaşdırılan ÜDM-in 119%-nə çatacağı gözlənilir. Neft qiymətlərinin yüksəlməsi fonunda artacaq aktivlərin 81%-i Dövlət Neft Fonduna, qalan hissəsi Mərkəzi Bankın beynəlxalq ehtiyatlarına aiddir. Xalis suveren xarici aktivlərin ÜDM-ə nisbəti isə 76%-ə çatacaq. Bu, Fitch-in proqnozudur.\n\nSizcə bu aktivlər manatın sabitliyinə necə təsir edəcək?\n\n#fitch #azərbaycan #neft #manat #iqtisadiyyat #dövlətneftfondu\n\n⚠️ Maliyyə məsləhəti deyil. Yalnız məlumat xarakterlidir."
+}

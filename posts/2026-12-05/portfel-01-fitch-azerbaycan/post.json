@@ -1,0 +1,83 @@
+{
+ "page": {
+  "name": "Portfel",
+  "handle": "@portfel.news"
+ },
+ "theme": {
+  "bg": "#0B3A2B",
+  "fg": "#F8F8F0",
+  "accent": "#D6A419",
+  "muted": "#9BB3A8",
+  "mark": [
+   "port",
+   "fel",
+   1
+  ],
+  "note": "Maliyyə məsləhəti deyil"
+ },
+ "style": "photo",
+ "swipe": "Sürüşdür →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Davamı profildə ↑"
+ },
+ "finance": true,
+ "stories": [
+  {
+   "tag": "REYTİNQ",
+   "headline": "Fitch Azərbaycanın kredit reytinqini *BBB-* səviyyəsində təsdiqlədi",
+   "image": "assets/photos/shared/pexels_534229.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "APA",
+   "sub": "Proqnoz \"Sabit\" saxlanılıb."
+  },
+  {
+   "tag": "BANKLAR",
+   "headline": "Fitch Azərbaycanın *bank sistemi* göstəricisini yüksəltdi",
+   "image": "assets/photos/shared/pexels_534216.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "APA",
+   "points": [
+    "Bank sistemi göstəricisi \"b\"dən \"bb\"yə qaldırılıb",
+    "AMB likvidlik idarəçiliyini təkmilləşdirib"
+   ]
+  },
+  {
+   "tag": "İQTİSADİ ARTIM",
+   "headline": "Fitch: Azərbaycan iqtisadiyyatı 2026-da *1,6%* artacaq",
+   "image": "assets/photos/shared/pexels_6801648.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "APA",
+   "points": [
+    "2027-2028-ci illərdə orta hesabla 2,3% proqnozlaşdırılır",
+    "Neft hasilatının sabitliyi və qeyri-neft artımı əsas amil"
+   ]
+  },
+  {
+   "tag": "İNFLYASİYA",
+   "headline": "Fitch: orta illik inflyasiya 2026-da *5,7%* olacaq",
+   "image": "assets/photos/shared/pexels_4386321.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "APA",
+   "points": [
+    "2027-də də bu səviyyəyə yaxın qalacağı gözlənilir",
+    "Manatın möhkəmlənməsi qiymət artımını qismən kompensasiya edəcək"
+   ]
+  }
+ ],
+ "closing_title": "Daha çoxu üçün izlə",
+ "closing_sub": "Hər gün bazar xəbərləri",
+ "caption": "Fitch Ratings Azərbaycanın uzunmüddətli xarici və milli valyutada defolt reytinqlərini BBB- səviyyəsində təsdiqləyib, proqnozu Sabit saxlayıb. Bunu Trend və APA agentliyin açıqlamasına istinadən yazıb.\n\nAPA-nın aktardığına görə Fitch bank sistemi göstəricisini b-dən bb-yə yüksəldib. Agentlik qeyd edir ki, Mərkəzi Bank likvidlik idarəçiliyini təkmilləşdirib.\n\nFitch-in hesabatına görə Azərbaycan iqtisadiyyatı 2026-cı ildə 1,6%, 2027-2028-ci illərdə isə orta hesabla 2,3% artacaq.\n\nAgentlik orta illik inflyasiyanın 2026-da 5,7% olacağını, 2027-də bu səviyyəyə yaxın qalacağını proqnozlaşdırır. APA-ya görə manatın möhkəmlənməsi qiymət artımını qismən kompensasiya edəcək.\n\nSizcə bu proqnozlar iqtisadi böyüməyə təsir edəcək?\n\n#fitch #azərbaycan #reytinq #iqtisadiyyat #inflyasiya #manat\n\n⚠️ Maliyyə məsləhəti deyil. Yalnız məlumat xarakterlidir."
+}

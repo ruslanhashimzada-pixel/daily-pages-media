@@ -1,0 +1,84 @@
+{
+ "page": {
+  "name": "TexnoVaxt",
+  "handle": "@texnovaxt"
+ },
+ "theme": {
+  "bg": "#0B2342",
+  "fg": "#FFFFFF",
+  "accent": "#F5B400",
+  "muted": "#8FA3BF",
+  "mark": [
+   "texno",
+   "vaxt",
+   1
+  ]
+ },
+ "style": "photo",
+ "swipe": "Sürüşdür →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Davamı profildə ↑"
+ },
+ "finance": true,
+ "stories": [
+  {
+   "tag": "SAMSUNG",
+   "headline": "Galaxy S27-nin Avropa qiymətləri *sızdırıldı*",
+   "image": "assets/photos/shared/pexels_47261.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Donanımhaber",
+   "layout": "boxes",
+   "sub": "Sızıntıya görə seriya 1149 avrodan başlaya bilər, Ultra isə 1650 avroya çıxa bilər."
+  },
+  {
+   "tag": "TOGG",
+   "headline": "Togg-un *səhmdar strukturu* dəyişdi",
+   "image": "assets/photos/shared/pexels_3846205.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "TRT Haber",
+   "points": [
+    "Anadolu Qrupunun və Vestelin payları Türkiyə Sərvət Fonduna verilib",
+    "Turkcell də Togg-dakı payını artırıb"
+   ]
+  },
+  {
+   "tag": "TWITCH",
+   "headline": "Twitch-in yeni CEO-su *Stephen Gillett* oldu",
+   "image": "assets/photos/shared/pexels_7915357.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Webtekno",
+   "points": [
+    "Dan Clancy-nin ayrılma qərarından sonra açıqlandı",
+    "Yeni ildə vəzifəni təhvil alacaq"
+   ]
+  },
+  {
+   "tag": "RƏQƏMSAL XİDMƏT",
+   "headline": "Birinci sinifçilər üçün *elektron yerdəyişmə* başlayır",
+   "image": "assets/photos/shared/pexels_1229861.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "APA",
+   "points": [
+    "Proses 8 dekabr saat 15:00-dan başlayır",
+    "Yerdəyişmə sy.edu.az portalı ilə aparılır",
+    "2-11-ci siniflər üçün proses noyabrın 4-dən davam edir"
+   ]
+  }
+ ],
+ "closing_title": "Daha çoxu üçün izlə",
+ "closing_sub": "Hər gün texnologiya xəbərləri",
+ "caption": "Samsung Galaxy S27 seriyasının Avropa qiymətləri ilə bağlı yeni sızıntı var. ShiftDelete-ə görə seriya 1149 avrodan başlaya bilər, Galaxy S27 Ultra isə 1650 avroya çıxa bilər. Donanımhaber modellərin 200 avroya qədər baha ola biləcəyini və fevralda təqdim oluna biləcəyini yazıb. Rəsmi açıqlama yoxdur.\n\nShiftDelete-in xəbərinə görə Anadolu Qrupunun və Vestelin Togg-dakı payları Türkiyə Sərvət Fonduna verilib. Turkcell də payını artırıb.\n\nTwitch-in yeni CEO-su bəlli olub: Webtekno-ya görə Dan Clancy-nin qəfil ayrılma qərarından sonra yeni ildə vəzifəni Stephen Gillett təhvil alacaq.\n\nAPA-nın MÜTDA-ya istinadən yazdığına görə birinci siniflər üçün şagird yerdəyişməsi prosesi 8 dekabr saat 15:00-dan başlayır və sy.edu.az portalı vasitəsilə həyata keçirilir.\n\nSizcə telefon qiymətlərindəki artım hara qədər davam edəcək?\n\n#samsung #galaxys27 #togg #twitch #texnologiya #xəbər\n\nℹ️ Yalnız məlumat üçündür, maliyyə məsləhəti deyil."
+}

@@ -1,0 +1,83 @@
+{
+ "page": {
+  "name": "BullByte",
+  "handle": "@bullbyte.daily"
+ },
+ "theme": {
+  "bg": "#0F1B2D",
+  "fg": "#F5F5F0",
+  "accent": "#2DB563",
+  "muted": "#8C96A3",
+  "mark": [
+   "bull",
+   "byte",
+   0
+  ],
+  "note": "Yatırım tavsiyesi değildir"
+ },
+ "style": "photo",
+ "swipe": "Kaydır →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Devamı profilde ↑"
+ },
+ "finance": true,
+ "stories": [
+  {
+   "tag": "OECD",
+   "headline": "OECD küresel büyüme tahminini *yüzde 3,2'ye* yükseltti",
+   "image": "assets/photos/shared/pexels_681335.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Bloomberg HT",
+   "sub": "Türkiye için büyüme öngörüsü yüzde 2,7'de sabit tutuldu."
+  },
+  {
+   "tag": "SERVET",
+   "headline": "Dolar milyarderlerinin serveti *19,7 trilyon dolarla* rekor kırdı",
+   "image": "assets/photos/shared/pexels_164527.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Bloomberg HT",
+   "points": [
+    "Toplam servet bu yıl yaklaşık yüzde 25 arttı",
+    "BBC'ye göre veriyi UBS paylaştı"
+   ]
+  },
+  {
+   "tag": "BORSA",
+   "headline": "Wall Street'te *gece boyu işlem* dönemi başlıyor",
+   "image": "assets/photos/shared/pexels_534216.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "BBC",
+   "points": [
+    "Nasdaq dahil beş ABD borsasında gece boyu işlem",
+    "Başlangıç bu pazar günü"
+   ]
+  },
+  {
+   "tag": "ŞİRKET",
+   "headline": "Hershey, Built Brands'i *2,8 milyar dolara* satın alıyor",
+   "image": "assets/photos/shared/pexels_3183197.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Bloomberg HT",
+   "points": [
+    "Protein barı üreticisi nakit bedelle alınacak",
+    "Built'in 2026'da yaklaşık 500 milyon dolar net satış yapması bekleniyor"
+   ]
+  }
+ ],
+ "closing_title": "Daha fazlası için takipte kal",
+ "closing_sub": "Her gün piyasa haberleri",
+ "caption": "OECD, küresel ekonomi için bu yılki büyüme tahminini yüzde 3,2'ye yükseltti. Bloomberg HT'ye göre Türkiye için öngörü ise yüzde 2,7'de sabit kaldı.\n\nDolar milyarderlerinin toplam serveti bu yıl yaklaşık yüzde 25 artışla 19,7 trilyon dolara çıkarak rekor kırdı. BBC, verinin İsviçreli banka UBS'ten geldiğini yazdı.\n\nBBC'ye göre Nasdaq'ın da aralarında bulunduğu beş ABD borsası bu pazar günü gece boyu işleme başlıyor.\n\nHershey, protein barı üreticisi Built Brands'i 2,8 milyar dolar nakit bedelle satın almak için anlaştı. Bloomberg HT'ye göre Built'in 2026'da yaklaşık 500 milyon dolar net satışa ulaşması bekleniyor.\n\nSizce 7/24 işlem piyasalardaki oynaklığı artırır mı?\n\n#oecd #ekonomi #wallstreet #nasdaq #milyarder #borsa\n\n⚠️ Yatırım tavsiyesi değildir. Yalnızca bilgilendirme amaçlıdır."
+}
