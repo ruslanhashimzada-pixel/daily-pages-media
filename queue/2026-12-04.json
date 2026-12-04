@@ -113,7 +113,18 @@
       ],
       "story": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/bullbyte/2026-12-04-02-borsa-altin-rezerv/story.jpg",
       "publish_at": "2026-12-04T09:25:00+03:00",
-      "status": "pending"
+      "status": "done",
+      "result": {
+        "post": {
+          "id": "18025376783730983",
+          "link": "https://www.instagram.com/p/DghDoMqIFHl/"
+        },
+        "story": {
+          "id": "18124513411959225",
+          "link": "https://www.instagram.com/stories/bullbyte.daily/4044530002419550714"
+        }
+      },
+      "at": "2026-12-04T06:26:22+00:00"
     },
     {
       "id": "byteline-02-apple",
@@ -130,7 +141,18 @@
       ],
       "story": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-04-02-apple/story.jpg",
       "publish_at": "2026-12-04T09:25:00+03:00",
-      "status": "pending"
+      "status": "done",
+      "result": {
+        "post": {
+          "id": "18134976167306099",
+          "link": "https://www.instagram.com/p/DghDtyNoGRL/"
+        },
+        "story": {
+          "id": "18101499911424775",
+          "link": "https://www.instagram.com/stories/byteline.daily/4044530395400686721"
+        }
+      },
+      "at": "2026-12-04T06:27:08+00:00"
     },
     {
       "id": "portfel-02-kreditler-inflyasiya",
