@@ -293,7 +293,18 @@
       ],
       "story": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/bullbyte/2026-12-04-04-yabanci-sirketler/story.jpg",
       "publish_at": "2026-12-04T18:00:00+03:00",
-      "status": "pending"
+      "status": "done",
+      "result": {
+        "post": {
+          "id": "18102900839099096",
+          "link": "https://www.instagram.com/p/Dgh-kjfjTgR/"
+        },
+        "story": {
+          "id": "18063443558652019",
+          "link": "https://www.instagram.com/stories/bullbyte.daily/4044789245537014541"
+        }
+      },
+      "at": "2026-12-04T15:01:25+00:00"
     },
     {
       "id": "byteline-04-uzay-donanim",
@@ -309,7 +320,18 @@
       ],
       "story": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-04-04-uzay-donanim/story.jpg",
       "publish_at": "2026-12-04T18:00:00+03:00",
-      "status": "pending"
+      "status": "done",
+      "result": {
+        "post": {
+          "id": "18203189065403384",
+          "link": "https://www.instagram.com/p/Dgh-pjNDcBj/"
+        },
+        "story": {
+          "id": "18116971034577968",
+          "link": "https://www.instagram.com/stories/byteline.daily/4044789551780154323"
+        }
+      },
+      "at": "2026-12-04T15:02:02+00:00"
     },
     {
       "id": "portfel-04-enerji-bazari",
