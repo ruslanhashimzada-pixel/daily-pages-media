@@ -343,7 +343,18 @@
       ],
       "story": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-04-04-kosmos-hardware/story.jpg",
       "publish_at": "2026-12-04T18:00:00+04:00",
-      "status": "pending"
+      "status": "done",
+      "result": {
+        "post": {
+          "id": "17884213032543746",
+          "link": "https://www.instagram.com/p/Dgh34GMka2c/"
+        },
+        "story": {
+          "id": "17935557279164113",
+          "link": "https://www.instagram.com/stories/texnovaxt/4044759829339806642"
+        }
+      },
+      "at": "2026-12-04T14:03:00+00:00"
     },
     {
       "id": "bullbyte-05-abd-verileri",
