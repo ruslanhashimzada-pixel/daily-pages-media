@@ -210,7 +210,14 @@
       ],
       "cover": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/bullbyte/2026-12-05-03-petrol-macquarie/cover.jpg",
       "publish_at": "2026-12-05T13:30:00+03:00",
-      "status": "pending"
+      "status": "done",
+      "result": {
+        "reel": {
+          "id": "18142155412641604",
+          "link": "https://www.instagram.com/reel/DgkEeJJTpNS/"
+        }
+      },
+      "at": "2026-12-05T10:31:36+00:00"
     },
     {
       "id": "byteline-03-meta-telefon",
@@ -223,7 +230,14 @@
       ],
       "cover": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-05-03-meta-telefon/cover.jpg",
       "publish_at": "2026-12-05T13:30:00+03:00",
-      "status": "pending"
+      "status": "done",
+      "result": {
+        "reel": {
+          "id": "18378185479215013",
+          "link": "https://www.instagram.com/reel/DgkEi2ZBK76/"
+        }
+      },
+      "at": "2026-12-05T10:32:09+00:00"
     },
     {
       "id": "portfel-03-fitch-valyuta-aktivleri",
