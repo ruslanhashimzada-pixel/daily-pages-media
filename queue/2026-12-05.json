@@ -236,7 +236,14 @@
       ],
       "cover": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/portfel/2026-12-05-03-fitch-valyuta-aktivleri/cover.jpg",
       "publish_at": "2026-12-05T13:30:00+04:00",
-      "status": "pending"
+      "status": "done",
+      "result": {
+        "reel": {
+          "id": "18136330852684314",
+          "link": "https://www.instagram.com/reel/Dgj9lEiMHfo/"
+        }
+      },
+      "at": "2026-12-05T09:31:24+00:00"
     },
     {
       "id": "texnovaxt-03-meta-telefon",
@@ -249,7 +256,14 @@
       ],
       "cover": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-05-03-meta-telefon/cover.jpg",
       "publish_at": "2026-12-05T13:30:00+04:00",
-      "status": "pending"
+      "status": "done",
+      "result": {
+        "reel": {
+          "id": "18109594598634215",
+          "link": "https://www.instagram.com/reel/Dgj9ujmxBYN/"
+        }
+      },
+      "at": "2026-12-05T09:32:39+00:00"
     },
     {
       "id": "bullbyte-04-kuresel-oecd-milyarder",
