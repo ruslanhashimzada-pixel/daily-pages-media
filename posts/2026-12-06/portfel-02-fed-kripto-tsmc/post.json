@@ -1,0 +1,70 @@
+{
+ "page": {
+  "name": "Portfel",
+  "handle": "@portfel.news"
+ },
+ "theme": {
+  "bg": "#0B3A2B",
+  "fg": "#F8F8F0",
+  "accent": "#D6A419",
+  "muted": "#9BB3A8",
+  "mark": [
+   "port",
+   "fel",
+   1
+  ],
+  "note": "Maliyyə məsləhəti deyil"
+ },
+ "style": "photo",
+ "swipe": "Sürüşdür →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Davamı profildə ↑"
+ },
+ "finance": true,
+ "stories": [
+  {
+   "tag": "FED",
+   "headline": "Bazarlar *Fed-in 8-9 dekabr* iclasına baxır",
+   "image": "assets/photos/shared/pexels_164527.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Bloomberg HT",
+   "sub": "Bloomberg HT-yə görə iclasda faiz artımı proqnozları üstünlük təşkil edir."
+  },
+  {
+   "tag": "KRİPTO",
+   "headline": "Kriptobazarda *3,92 milyard dollarlıq* likvidasiya",
+   "image": "assets/photos/shared/pexels_7788009.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Coinglass",
+   "points": [
+    "530 mindən çox treyderin mövqeyi məcburi bağlanıb",
+    "Ümumi kripto bazar dəyəri 24 saatda 11,2% azalıb",
+    "Satışın səbəbi kimi kvant texnologiyaları riskindən narahatlıq göstərilir"
+   ]
+  },
+  {
+   "tag": "ÇİP",
+   "headline": "Tramp: TSMC-nin ABŞ-dakı ümumi investisiyası *365 milyard dollardır*",
+   "image": "assets/photos/shared/pexels_1432675.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Bloomberg HT",
+   "points": [
+    "Feniksdəki “Fab Five” zavodunun təməlqoyma mərasimində deyib",
+    "Feniksdə yeni Cənub Kampusu yaradılacaq"
+   ]
+  }
+ ],
+ "closing_title": "Daha çoxu üçün izləyin",
+ "closing_sub": "Hər gün bazar xəbərləri",
+ "caption": "Qlobal bazarların diqqəti Fed-in 8-9 dekabr iclasındadır. Bloomberg HT-yə görə ABŞ-da noyabrda gözlənilməz şəkildə iş yerləri azalsa da, pul bazarlarının qiymətləndirməsində Fed-in dekabrda faiz artımından çəkinməyəcəyi ehtimalı güclüdür.\n\nCoinglass-ın məlumatlarına görə son 24 saatda kripto birjalarında 530 mindən çox treyderin mövqeyi məcburi bağlanıb. Ümumi likvidasiya 3,92 milyard dollar təşkil edir. Ümumi kripto bazar dəyəri 24 saatda 11,2% azalaraq 1,64 trilyon dollara düşüb. Satışın səbəbi kimi kvant texnologiyalarının yarada biləcəyi risklərdən narahatlıq göstərilir.\n\nBloomberg HT-nin yazdığına görə ABŞ prezidenti Tramp Feniksdəki TSMC “Fab Five” zavodunun təməlqoyma mərasimində şirkətin ABŞ-dakı ümumi investisiyasının 365 milyard dollara çatdığını söyləyib.\n\nSizcə Fed faizi artırsa, inkişaf edən bazarlara təsiri necə olar?\n\n#fed #faiz #bitcoin #tsmc #bazar #maliyyə\n\n⚠️ Maliyyə məsləhəti deyil. Yalnız məlumat xarakterlidir."
+}

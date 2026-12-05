@@ -1,0 +1,9 @@
+OpenAI ve Anthropic ortak bir açıklama yaptı: henüz yayınlamadıkları modeller, internetin güvenliğini sağlayan bazı kriptografi sistemlerinde zayıflıklar buldu. The Verge ve Engadget'e göre şirketler bulguları hemen ABD hükümetine bildirdi. Zayıflıklar sistemlerin matematiğinden kaynaklanıyor ve hep vardı. Şirketlere göre bulgular NIST'in kuantum sonrası standartlarını etkilemiyor ve kamu için acil bir tehdit oluşturmuyor.
+
+Google, Android 18'in ilk beta sürümünü beklenenden çok daha erken yayınladı. DonanımHaber ve ShiftDelete'ye göre sürüm Pixel 7'den Pixel 11 ailesine kadar uzanan cihazlara indirilebiliyor. Kurulum cihazdaki verileri sildiği için ana telefonda denemek pek akıllıca değil.
+
+ShiftDelete'nin haberine göre Alibaba, Qwen4 ailesinin ilk açık ağırlıklı modeli Qwen4-35B-A3B'yi ücretsiz indirmeye açtı. Model Apache 2.0 lisansıyla geliyor, ticari kullanıma izin veriyor ve uygun donanımlı bilgisayarlarda yerelde çalışabiliyor.
+
+Sizce yapay zekâ kriptografide bulduğu açıkları kapatmamıza mı yardım eder, yoksa tehlikeyi mi artırır?
+
+#yapayzeka #siber #android18 #qwen #teknoloji #haber

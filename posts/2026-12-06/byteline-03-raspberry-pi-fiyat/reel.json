@@ -1,0 +1,44 @@
+{
+ "page": {
+  "name": "Byteline",
+  "handle": "@byteline.daily"
+ },
+ "theme": {
+  "bg": "#111111",
+  "fg": "#FFFFFF",
+  "accent": "#FF5A1F",
+  "muted": "#8C8C8C"
+ },
+ "finance": false,
+ "clips": [
+  {
+   "path": "assets/video/mixkit_12748.mp4",
+   "seconds": 4.5
+  },
+  {
+   "path": "assets/video/pexels_7140931_device_closeup.mp4",
+   "seconds": 4.5
+  },
+  {
+   "path": "assets/video/mixkit_14114.mp4",
+   "seconds": 4.5
+  }
+ ],
+ "label": "Raspberry Pi 5 16 GB artık *385 dolar*",
+ "subs": [
+  [
+   0.8,
+   "Piyasaya çıktığında 120 dolardı"
+  ],
+  [
+   4.0,
+   "Bellek fiyatı bir yılda yedi kat arttı"
+  ],
+  [
+   8.2,
+   "Aralık 2025'ten beri dört kez zam geldi"
+  ]
+ ],
+ "mark": "© Engadget",
+ "caption": "Engadget'e göre Raspberry Pi 5'in 16 GB modeli, Ocak 2025'teki 120 dolarlık çıkış fiyatından 385 dolara yükseldi. Kart aynı kaldı, değişen şey üzerindeki belleğin fiyatı. Raspberry Pi'ye göre bellek fiyatları bir yılda yedi kat arttı çünkü üreticiler üretimi yapay zekâ veri merkezlerine kaydırdı. 16 GB model Aralık 2025'ten bu yana dört kez zamlandı, sonuncusu 2 Kasım'da 80 dolarlık artış oldu.\n\nSizce bellek fiyatları ne zaman normale döner?\n\n#raspberrypi #bellek #donanim #teknoloji #yapayzeka #haber"
+}

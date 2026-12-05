@@ -1,0 +1,71 @@
+{
+ "page": {
+  "name": "BullByte",
+  "handle": "@bullbyte.daily"
+ },
+ "theme": {
+  "bg": "#0F1B2D",
+  "fg": "#F5F5F0",
+  "accent": "#2DB563",
+  "muted": "#8C96A3",
+  "mark": [
+   "bull",
+   "byte",
+   0
+  ],
+  "note": "Yatırım tavsiyesi değildir"
+ },
+ "style": "photo",
+ "swipe": "Kaydır →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Devamı profilde ↑"
+ },
+ "finance": true,
+ "stories": [
+  {
+   "tag": "DIŞ TİCARET",
+   "headline": "Dış ticarette usulsüz işleme *18,6 milyar lira* ceza",
+   "image": "assets/photos/shared/pexels_681335.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Bloomberg HT",
+   "layout": "boxes",
+   "sub": "Yeni yönetmelikle denetimde yapay zekâ kullanımının önü açıldı."
+  },
+  {
+   "tag": "SGK",
+   "headline": "SSK ve Bağ-Kur prim borçlarına da *yapılandırma* geldi",
+   "image": "assets/photos/shared/pexels_534229.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Bloomberg HT",
+   "points": [
+    "Yüzde 18 faizle 72 aya kadar taksit imkânı",
+    "Başvuru için son tarih 1 Şubat 2027",
+    "Likidite oranı 0,50'nin üzerindeki borçlulara en fazla 48 ay"
+   ]
+  },
+  {
+   "tag": "HAVACILIK",
+   "headline": "İstanbul Havalimanı ekimde Avrupa'nın *en yoğun havalimanı* oldu",
+   "image": "assets/photos/shared/pexels_1105766.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "TRT Haber",
+   "points": [
+    "7 milyon 520 bin yolcu; Heathrow 7,3, Paris CDG 6,4 milyon",
+    "Avrupa'nın en yoğun 10 havalimanından üçü Türkiye'de"
+   ]
+  }
+ ],
+ "closing_title": "Daha fazlası için takipte kal",
+ "closing_sub": "Her gün piyasa haberleri",
+ "caption": "Ticaret Bakanlığı'nın açıklamasına göre dış ticarette usulsüz işlemlere 18,6 milyar liralık ek tahakkuk ve ceza uygulandı. Resmi Gazete'de yayımlanan yönetmelik değişikliğiyle riskli firmaların tespitinde yapay zekâ ve makine öğrenmesi gibi veri analitiği tekniklerinin kullanılması için mevzuat altyapısı kuruldu. Haberi Bloomberg HT ve TRT Haber aktardı.\n\nVergi borçlarındaki yapılandırma kolaylığı SGK borçları için de geldi. Bloomberg HT'ye göre SSK ve Bağ-Kur prim borçları yüzde 18 faizle 72 aya kadar taksitlendirilebilecek. Başvuru için son tarih 1 Şubat 2027. Likidite oranı 0,50'nin üzerindeki borçlulara en fazla 48 ay verilecek.\n\nUlaştırma Bakanı Abdulkadir Uraloğlu, ACI Europe'un ekim raporuna dayanarak İstanbul Havalimanı'nın 7 milyon 520 bin yolcuyla Avrupa'nın en yoğun havalimanı olduğunu söyledi. Onu 7,3 milyonla Heathrow ve 6,4 milyonla Paris Charles de Gaulle izledi. Avrupa'nın en yoğun 10 havalimanından üçü Türkiye'de.\n\nSizce SGK yapılandırması işletmelere ne kadar nefes aldırır?\n\n#ekonomi #sgk #dışticaret #istanbulhavalimanı #türkiye #haber\n\n⚠️ Yatırım tavsiyesi değildir. Yalnızca bilgilendirme amaçlıdır."
+}

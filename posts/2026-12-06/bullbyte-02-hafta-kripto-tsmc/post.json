@@ -1,0 +1,71 @@
+{
+ "page": {
+  "name": "BullByte",
+  "handle": "@bullbyte.daily"
+ },
+ "theme": {
+  "bg": "#0F1B2D",
+  "fg": "#F5F5F0",
+  "accent": "#2DB563",
+  "muted": "#8C96A3",
+  "mark": [
+   "bull",
+   "byte",
+   0
+  ],
+  "note": "Yatırım tavsiyesi değildir"
+ },
+ "style": "photo",
+ "swipe": "Kaydır →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Devamı profilde ↑"
+ },
+ "finance": true,
+ "stories": [
+  {
+   "tag": "HAFTALIK",
+   "headline": "Haftanın bilançosu: *altın ve dolar* kazandırdı, BIST 100 kaybettirdi",
+   "image": "assets/photos/shared/pexels_6770610.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Borsa Gündem",
+   "layout": "band",
+   "sub": "BIST 100 haftayı yüzde 0,50 düşüşle tamamladı."
+  },
+  {
+   "tag": "KRİPTO",
+   "headline": "Kripto piyasasında *3,92 milyar dolarlık* tasfiye",
+   "image": "assets/photos/shared/pexels_7788009.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Coinglass",
+   "points": [
+    "530 binden fazla işlemcinin pozisyonu zorla kapandı",
+    "Toplam kripto piyasa değeri 24 saatte yüzde 11,2 azaldı",
+    "Satışın arkasında kuantum teknolojisi riski endişesi gösteriliyor"
+   ]
+  },
+  {
+   "tag": "ÇİP",
+   "headline": "Trump: TSMC'nin ABD'deki toplam yatırımı *365 milyar dolar*",
+   "image": "assets/photos/shared/pexels_1432675.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Bloomberg HT",
+   "points": [
+    "Phoenix'teki 'Fab Five' tesisinin temel atma töreninde açıkladı",
+    "Phoenix'te yeni bir Güney Kampüsü kurulacak"
+   ]
+  }
+ ],
+ "closing_title": "Daha fazlası için takipte kal",
+ "closing_sub": "Her gün piyasa haberleri",
+ "caption": "Haftalık tabloya bakalım. Borsa Gündem'e ve Gerçek Haberci'ye göre altın ve dolar haftayı kazançla kapattı, BIST 100 ise yüzde 0,50 düşüşle haftayı tamamladı. Gerçek Haberci avronun da haftayı kayıpla bitirdiğini yazdı.\n\nCoinglass'ın verilerine göre son 24 saatte kripto borsalarında 530 binden fazla işlemcinin pozisyonu zorla kapandı. Toplam tasfiye 3,92 milyar dolar. Toplam kripto piyasa değeri 24 saatte yüzde 11,2 azalarak 1,64 trilyon dolara indi. Satışın arkasında kuantum teknolojilerinin yaratabileceği riskler konusundaki endişe gösteriliyor.\n\nBloomberg HT'nin aktardığına göre ABD Başkanı Trump, Phoenix'teki TSMC \"Fab Five\" tesisinin temel atma töreninde şirketin ABD'deki toplam yatırımının 365 milyar dolara çıktığını söyledi.\n\nSizce kripto piyasasındaki bu sert düşüş kalıcı olur mu?\n\n#borsaistanbul #altın #dolar #bitcoin #tsmc #piyasalar\n\n⚠️ Yatırım tavsiyesi değildir. Yalnızca bilgilendirme amaçlıdır."
+}

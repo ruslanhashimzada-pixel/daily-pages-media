@@ -1,0 +1,49 @@
+{
+ "page": {
+  "name": "TexnoVaxt",
+  "handle": "@texnovaxt"
+ },
+ "theme": {
+  "bg": "#0B2342",
+  "fg": "#FFFFFF",
+  "accent": "#F5B400",
+  "muted": "#8FA3BF",
+  "mark": [
+   "texno",
+   "vaxt",
+   1
+  ]
+ },
+ "finance": false,
+ "clips": [
+  {
+   "path": "assets/video/mixkit_12748.mp4",
+   "seconds": 4.5
+  },
+  {
+   "path": "assets/video/pexels_7140931_device_closeup.mp4",
+   "seconds": 4.5
+  },
+  {
+   "path": "assets/video/mixkit_14114.mp4",
+   "seconds": 4.5
+  }
+ ],
+ "label": "Raspberry Pi 5 16 GB indi *385 dollar*",
+ "subs": [
+  [
+   0.8,
+   "Satışa çıxanda 120 dollar idi"
+  ],
+  [
+   4.0,
+   "Yaddaşın qiyməti bir ildə yeddi dəfə artıb"
+  ],
+  [
+   8.2,
+   "2025-ci ilin dekabrından bəri dörd dəfə bahalaşıb"
+  ]
+ ],
+ "mark": "© Engadget",
+ "caption": "Engadget-ə görə Raspberry Pi 5-in 16 GB modeli 2025-ci ilin yanvarındakı 120 dollarlıq satış qiymətindən 385 dollara qalxıb. Platanın özü dəyişməyib, dəyişən üzərindəki yaddaşın qiymətidir. Raspberry Pi-nin sözlərinə görə yaddaş qiymətləri bir ildə yeddi dəfə artıb, çünki istehsalçılar istehsalı süni intellekt məlumat mərkəzlərinə yönəldib. 16 GB model 2025-ci ilin dekabrından bəri dörd dəfə bahalaşıb, sonuncusu noyabrın 2-də 80 dollarlıq artım olub.\n\nSizcə yaddaş qiymətləri nə vaxt normala qayıdacaq?\n\n#raspberrypi #yaddaş #texnologiya #süniintellekt #avadanlıq #xəbər"
+}

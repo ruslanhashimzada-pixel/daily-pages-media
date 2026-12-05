@@ -1,0 +1,71 @@
+{
+ "page": {
+  "name": "BullByte",
+  "handle": "@bullbyte.daily"
+ },
+ "theme": {
+  "bg": "#0F1B2D",
+  "fg": "#F5F5F0",
+  "accent": "#2DB563",
+  "muted": "#8C96A3",
+  "mark": [
+   "bull",
+   "byte",
+   0
+  ],
+  "note": "Yatırım tavsiyesi değildir"
+ },
+ "style": "photo",
+ "swipe": "Kaydır →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Devamı profilde ↑"
+ },
+ "finance": true,
+ "stories": [
+  {
+   "tag": "FED",
+   "headline": "Piyasalar *Fed'in 8-9 Aralık* toplantısına kilitlendi",
+   "image": "assets/photos/shared/pexels_164527.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Bloomberg HT",
+   "sub": "Bloomberg HT'ye göre toplantıda faiz artırımı tahminleri ağırlıkta."
+  },
+  {
+   "tag": "TCMB",
+   "headline": "TCMB perşembe günü *yılın son faiz kararını* verecek",
+   "image": "assets/photos/shared/pexels_534229.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "TRT Haber",
+   "points": [
+    "Politika faizi şu anda yüzde 36",
+    "Ankete katılan 20 ekonomistten 19'u faizin sabit kalmasını bekliyor",
+    "Karar saat 14.00'te açıklanacak"
+   ]
+  },
+  {
+   "tag": "EKONOMİ",
+   "headline": "Şimşek: Programın üçüncü evresinde *gecikme var*, vazgeçmek yok",
+   "image": "assets/photos/shared/pexels_1105766.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Bloomberg HT",
+   "points": [
+    "Hedef: tek haneli enflasyon, bütçe açığı yüzde 3'ün altında",
+    "Kur Korumalı Mevduat uygulamasından çıkıldı",
+    "2027'nin başında birçok alanda reform Meclis'e sunulacak"
+   ]
+  }
+ ],
+ "closing_title": "Daha fazlası için takipte kal",
+ "closing_sub": "Her gün piyasa haberleri",
+ "caption": "Küresel piyasaların gözü Fed'in 8-9 Aralık toplantısında. Bloomberg HT'ye göre ABD'de kasımda beklenmedik şekilde istihdam kaybı yaşanmasına rağmen para piyasalarının fiyatlamalarında Fed'in aralıkta faiz artırımından şaşmayacağı ihtimali güçlü. Bazı tahminlerde ocak ayı için ek bir adımın olasılığı bir miktar zayıfladı.\n\nTCMB'nin yılın son faiz kararı perşembe günü saat 14.00'te açıklanacak. TRT Haber'in aktardığı anket sonuçlarına göre politika faizi şu an yüzde 36. Katılan 20 ekonomistten 19'u faizin sabit kalmasını, biri ise 100 baz puan indirimi bekliyor.\n\nHazine ve Maliye Bakanı Mehmet Şimşek, Palandöken Ekonomi Forumu'nda ekonomi programının üçüncü evresinde gecikme olduğunu kabul etti ama vazgeçmek olmadığını söyledi. Bu evrede tek haneli enflasyon ve bütçe açığının kalıcı olarak yüzde 3'ün altına inmesi hedefleniyor. Şimşek, 2027'nin başında birçok alanda reformu Meclis'e sunacaklarını da duyurdu.\n\nSizce TCMB perşembe günü sürpriz yapar mı?\n\n#fed #tcmb #faiz #ekonomi #borsaistanbul #piyasalar\n\n⚠️ Yatırım tavsiyesi değildir. Yalnızca bilgilendirme amaçlıdır."
+}

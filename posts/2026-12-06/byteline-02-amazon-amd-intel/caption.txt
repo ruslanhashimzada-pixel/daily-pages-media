@@ -1,0 +1,9 @@
+DonanımHaber ve ShiftDelete'ye göre Amazon, 2027'nin ikinci yarısında çıkması planlanan yapay zekâ çipi Trainium4 için Samsung ve SK Hynix ile HBM4 ve HBM4E bellek konusunda görüşüyor. Annapurna Labs'in kurucu ortağı Nafea Bshara çipin bellek özelliklerini doğruladı ama görüşmelerin kesin bir tedarik anlaşmasına dönüşüp dönüşmediği bilinmiyor.
+
+AMD'nin grafik birimi başkanı Jack Huynh, şirketin nöral render üzerinde çalıştığını doğruladı. Teknolojinin nasıl işleyeceği ve Nvidia'nın DLSS 5'ine benzeyip benzemeyeceği konusunda ayrıntı yok. Huynh, FSR desteğinin eski ve yeni Radeon kartlara yayılmaya devam edeceğini de söyledi.
+
+ShiftDelete'ye göre Intel, Raptor Lake tabanlı 13. ve 14. nesil Core işlemcilerde Hyper-Threading açıkken ortaya çıkan yeni bir hata kaydetti. Hata için donanım düzeltmesi gelmeyecek.
+
+Sizce oyunlarda nöral render, klasik performans artışının yerini alır mı?
+
+#amazon #amd #intel #hbm4 #donanim #teknoloji

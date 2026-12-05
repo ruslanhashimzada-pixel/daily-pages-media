@@ -1,0 +1,69 @@
+{
+ "page": {
+  "name": "TexnoVaxt",
+  "handle": "@texnovaxt"
+ },
+ "theme": {
+  "bg": "#0B2342",
+  "fg": "#FFFFFF",
+  "accent": "#F5B400",
+  "muted": "#8FA3BF",
+  "mark": [
+   "texno",
+   "vaxt",
+   1
+  ]
+ },
+ "style": "photo",
+ "swipe": "Sürüşdür →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Davamı profildə ↑"
+ },
+ "finance": false,
+ "stories": [
+  {
+   "tag": "TƏHLÜKƏSİZLİK",
+   "headline": "OpenAI və Anthropic internet şifrələnməsində *zəiflik* tapdı",
+   "image": "assets/photos/shared/pexels_5380642.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "The Verge",
+   "sub": "İki şirkət hələ buraxılmamış modellərinin kriptoqrafiyada boşluqlar tapdığını birgə bəyanatla açıqladı."
+  },
+  {
+   "tag": "ANDROID",
+   "headline": "Android 18 Beta 1 *gözləniləndən tez* gəldi",
+   "image": "assets/photos/shared/pexels_1092644.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "DonanımHaber",
+   "points": [
+    "Pixel 7-dən Pixel 11 ailəsinə qədər geniş cihaz siyahısı",
+    "Fabrik imicləri yüklənə bilir, quraşdırma cihazdakı məlumatları silir"
+   ]
+  },
+  {
+   "tag": "SÜNİ İNTELLEKT",
+   "headline": "Alibaba-nın Qwen4 modeli *pulsuz* yükləməyə açıldı",
+   "image": "assets/photos/shared/pexels_8386440.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "ShiftDelete",
+   "points": [
+    "Qwen4-35B-A3B ailənin ilk açıq çəkili modelidir",
+    "Kommersiya istifadəsinə icazə verən Apache 2.0 lisenziyası ilə gəlir",
+    "Uyğun avadanlıqda lokal işləyə bilir"
+   ]
+  }
+ ],
+ "closing_title": "Daha çoxu üçün izləyin",
+ "closing_sub": "Hər gün texnologiya xəbərləri",
+ "caption": "OpenAI və Anthropic birgə bəyanat yaydı: hələ buraxılmamış modelləri internetin təhlükəsizliyini təmin edən bəzi kriptoqrafiya sistemlərində zəifliklər tapıb. The Verge və Engadget-ə görə şirkətlər tapıntıları dərhal ABŞ hökumətinə bildirib. Zəifliklər sistemlərin riyaziyyatından qaynaqlanır və həmişə mövcud olub. Şirkətlərin sözlərinə görə, tapıntılar NIST-in kvantdan sonrakı standartlarına təsir etmir və ictimaiyyət üçün təcili təhlükə yaratmır.\n\nGoogle Android 18-in ilk beta versiyasını gözləniləndən xeyli tez təqdim etdi. DonanımHaber və ShiftDelete-ə görə versiya Pixel 7-dən Pixel 11 ailəsinə qədər cihazlara yüklənə bilir. Quraşdırma cihazdakı məlumatları sildiyi üçün əsas telefonda sınamaq o qədər də ağıllı deyil.\n\nShiftDelete-in yazdığına görə Alibaba Qwen4 ailəsinin ilk açıq çəkili modeli olan Qwen4-35B-A3B-ni pulsuz yükləməyə açıb. Model Apache 2.0 lisenziyası ilə gəlir, kommersiya istifadəsinə icazə verir və uyğun avadanlıqlı kompüterlərdə lokal işləyə bilir.\n\nSizcə süni intellekt kriptoqrafiyadakı boşluqları bağlamağa kömək edər, yoxsa riski artırar?\n\n#süniintellekt #kibertəhlükəsizlik #android18 #qwen #texnologiya #xəbər"
+}

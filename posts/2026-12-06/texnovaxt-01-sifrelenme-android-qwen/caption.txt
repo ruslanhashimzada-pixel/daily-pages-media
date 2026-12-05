@@ -1,0 +1,9 @@
+OpenAI və Anthropic birgə bəyanat yaydı: hələ buraxılmamış modelləri internetin təhlükəsizliyini təmin edən bəzi kriptoqrafiya sistemlərində zəifliklər tapıb. The Verge və Engadget-ə görə şirkətlər tapıntıları dərhal ABŞ hökumətinə bildirib. Zəifliklər sistemlərin riyaziyyatından qaynaqlanır və həmişə mövcud olub. Şirkətlərin sözlərinə görə, tapıntılar NIST-in kvantdan sonrakı standartlarına təsir etmir və ictimaiyyət üçün təcili təhlükə yaratmır.
+
+Google Android 18-in ilk beta versiyasını gözləniləndən xeyli tez təqdim etdi. DonanımHaber və ShiftDelete-ə görə versiya Pixel 7-dən Pixel 11 ailəsinə qədər cihazlara yüklənə bilir. Quraşdırma cihazdakı məlumatları sildiyi üçün əsas telefonda sınamaq o qədər də ağıllı deyil.
+
+ShiftDelete-in yazdığına görə Alibaba Qwen4 ailəsinin ilk açıq çəkili modeli olan Qwen4-35B-A3B-ni pulsuz yükləməyə açıb. Model Apache 2.0 lisenziyası ilə gəlir, kommersiya istifadəsinə icazə verir və uyğun avadanlıqlı kompüterlərdə lokal işləyə bilir.
+
+Sizcə süni intellekt kriptoqrafiyadakı boşluqları bağlamağa kömək edər, yoxsa riski artırar?
+
+#süniintellekt #kibertəhlükəsizlik #android18 #qwen #texnologiya #xəbər

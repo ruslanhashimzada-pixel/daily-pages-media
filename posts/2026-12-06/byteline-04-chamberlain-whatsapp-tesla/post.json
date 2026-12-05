@@ -1,0 +1,65 @@
+{
+ "page": {
+  "name": "Byteline",
+  "handle": "@byteline.daily"
+ },
+ "theme": {
+  "bg": "#111111",
+  "fg": "#FFFFFF",
+  "accent": "#FF5A1F",
+  "muted": "#8C8C8C"
+ },
+ "style": "photo",
+ "swipe": "Kaydır →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Devamı profilde ↑"
+ },
+ "finance": false,
+ "stories": [
+  {
+   "tag": "AKILLI EV",
+   "headline": "Chamberlain verilerinize *kalıcı lisans* istiyor",
+   "image": "assets/photos/shared/pexels_356056.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "The Verge",
+   "layout": "boxes",
+   "sub": "LiftMaster, MyQ ve Chamberlain'in şartları yapay zekâ eğitimine kapı aralıyor."
+  },
+  {
+   "tag": "WHATSAPP",
+   "headline": "WhatsApp kullanıcı adı anahtarını *6 karaktere* çıkarıyor",
+   "image": "assets/photos/shared/pexels_699122.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "DonanımHaber",
+   "points": [
+    "Şimdiki dört haneli kodda harf de kullanılabilecek",
+    "Beta testçilere göre harf-rakam karışık ya da yalnızca rakam seçilebilecek",
+    "Karışık seçenekte I, O ve U harfleri kullanılmayacak"
+   ]
+  },
+  {
+   "tag": "TESLA",
+   "headline": "Tesla Model Y Standart'ın fiyatı *3,2 milyon TL'yi* aştı",
+   "image": "assets/photos/shared/pexels_3846205.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "DonanımHaber",
+   "points": [
+    "Fiyat 2.474.000 TL'den 3.229.332 TL'ye çıktı",
+    "Zamda ÖTV diliminin değişmesi etkili oldu"
+   ]
+  }
+ ],
+ "closing_title": "Daha fazlası için takipte kal",
+ "closing_sub": "Her gün teknoloji haberleri",
+ "caption": "The Verge'ün haberine göre ABD'deki garaj kapısı açıcılarının büyük bölümünü üreten Chamberlain Group (LiftMaster, MyQ ve Chamberlain markaları), kullanım şartlarıyla verileriniz üzerinde \"sürekli, geri alınamaz ve alt lisanslanabilir\" bir hak edinmek istiyor. Verilerin yapay zekâ eğitiminde kullanılabileceği de belirtiliyor.\n\nBeta sürümlerini inceleyenlere göre WhatsApp, kullanıcı adını koruyan ek güvenlik anahtarını dört haneden altı karaktere çıkaracak. Anahtar harf ve rakam karışımı ya da yalnızca rakam olabilecek. Karışık seçenekte, karışmasın diye I, O ve U harfleri kullanılmayacak.\n\nDonanımHaber ve ShiftDelete'ye göre Tesla Model Y Standart'ın Türkiye fiyatı 2.474.000 TL'den 3.229.332 TL'ye yükseldi. Zamda en ucuz Model Y'nin ÖTV diliminin değişmesi etkili oldu.\n\nSizce akıllı ev cihazlarının verileriniz üzerindeki bu kadar geniş haklar istemesi normal mi?\n\n#chamberlain #whatsapp #tesla #modely #gizlilik #teknoloji"
+}

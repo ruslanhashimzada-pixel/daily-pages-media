@@ -1,0 +1,70 @@
+{
+ "page": {
+  "name": "TexnoVaxt",
+  "handle": "@texnovaxt"
+ },
+ "theme": {
+  "bg": "#0B2342",
+  "fg": "#FFFFFF",
+  "accent": "#F5B400",
+  "muted": "#8FA3BF",
+  "mark": [
+   "texno",
+   "vaxt",
+   1
+  ]
+ },
+ "style": "photo",
+ "swipe": "Sürüşdür →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Davamı profildə ↑"
+ },
+ "finance": false,
+ "stories": [
+  {
+   "tag": "AZƏRBAYCAN",
+   "headline": "Azərkosmos Afrika üçün *Azconnexus* platformasını yenilədi",
+   "image": "assets/photos/shared/pexels_373543.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "AzerNews",
+   "layout": "magazine",
+   "sub": "Peyk interneti paketlərini onlayn seçib qiymət təklifi almaq mümkün olacaq."
+  },
+  {
+   "tag": "ÇİP",
+   "headline": "Amazon, Trainium4 üçün *Samsung və SK Hynix* ilə HBM4 danışır",
+   "image": "assets/photos/shared/pexels_325229.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "DonanımHaber",
+   "points": [
+    "Çipin 2027-ci ilin ikinci yarısında çıxması planlaşdırılır",
+    "Təchizat razılaşması hələ qəti deyil"
+   ]
+  },
+  {
+   "tag": "OYUN",
+   "headline": "AMD *neyron render* üzərində işlədiyini təsdiqlədi",
+   "image": "assets/photos/shared/pexels_3165335.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "ShiftDelete",
+   "points": [
+    "Açıqlamanı AMD-nin qrafika bölməsinin rəhbəri Jack Huynh verib",
+    "FSR dəstəyi köhnə və yeni Radeon kartlara yayılmağa davam edəcək",
+    "Texnologiyanın necə işləyəcəyi açıqlanmayıb"
+   ]
+  }
+ ],
+ "closing_title": "Daha çoxu üçün izləyin",
+ "closing_sub": "Hər gün texnologiya xəbərləri",
+ "caption": "AzerNews-un yazdığına görə Azərkosmos Afrika bazarı üçün Azconnexus rəqəmsal platformasının yenilənmiş versiyasını istifadəyə verib. Platforma hökumət qurumlarına və korporativ müştərilərə peyk interneti paketlərini onlayn seçməyə, tutumu qiymətləndirməyə və qiymət təklifi almağa imkan verir. Başlanğıcda Azerspace-1 peykindən istifadə olunacaq, dörd paket var: Standard, Advanced, Premium və Ultimate. Platforma dekabrın 4-də işə düşüb.\n\nDonanımHaber və ShiftDelete-ə görə Amazon 2027-ci ilin ikinci yarısında çıxması planlaşdırılan süni intellekt çipi Trainium4 üçün Samsung və SK Hynix ilə HBM4 və HBM4E yaddaşı barədə danışıqlar aparır. Razılaşmanın qəti olub-olmadığı bəlli deyil.\n\nAMD-nin qrafika bölməsinin rəhbəri Jack Huynh şirkətin neyron render üzərində işlədiyini təsdiqlədi. Texnologiyanın necə işləyəcəyi barədə təfərrüat verilməyib. FSR dəstəyi köhnə və yeni Radeon kartlara yayılmağa davam edəcək.\n\nSizcə Azərbaycanın peyk xidmətləri Afrikada rəqabətə davam gətirə bilər?\n\n#azərkosmos #peyk #amd #amazon #texnologiya #xəbər"
+}

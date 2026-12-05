@@ -1,0 +1,70 @@
+{
+ "page": {
+  "name": "TexnoVaxt",
+  "handle": "@texnovaxt"
+ },
+ "theme": {
+  "bg": "#0B2342",
+  "fg": "#FFFFFF",
+  "accent": "#F5B400",
+  "muted": "#8FA3BF",
+  "mark": [
+   "texno",
+   "vaxt",
+   1
+  ]
+ },
+ "style": "photo",
+ "swipe": "Sürüşdür →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Davamı profildə ↑"
+ },
+ "finance": false,
+ "stories": [
+  {
+   "tag": "PROSESSOR",
+   "headline": "Intel 13 və 14-cü nəsil üçün *yeni Hyper-Threading xətası* qeydə aldı",
+   "image": "assets/photos/shared/pexels_1432675.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "ShiftDelete",
+   "layout": "boxes",
+   "sub": "Xəta üçün aparat düzəlişi gəlməyəcək."
+  },
+  {
+   "tag": "AĞILLI EV",
+   "headline": "Chamberlain məlumatlarınıza *daimi lisenziya* istəyir",
+   "image": "assets/photos/shared/pexels_356056.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "The Verge",
+   "points": [
+    "The Verge-ə görə istifadə şərtləri “daimi və geri alınmaz” hüquq verir",
+    "Məlumatlar süni intellektin təlimində istifadə oluna bilər"
+   ]
+  },
+  {
+   "tag": "WHATSAPP",
+   "headline": "WhatsApp istifadəçi adı açarını *6 simvola* çatdırır",
+   "image": "assets/photos/shared/pexels_699122.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "DonanımHaber",
+   "points": [
+    "İndiki dörd rəqəmli kodda hərf də istifadə oluna biləcək",
+    "Beta testçilərə görə hərf-rəqəm qarışığı və ya yalnız rəqəm seçilə biləcək",
+    "Qarışıq seçimdə I, O və U hərfləri işlənməyəcək"
+   ]
+  }
+ ],
+ "closing_title": "Daha çoxu üçün izləyin",
+ "closing_sub": "Hər gün texnologiya xəbərləri",
+ "caption": "ShiftDelete-ə görə Intel Raptor Lake əsaslı 13 və 14-cü nəsil Core prosessorlarında Hyper-Threading açıq olanda ortaya çıxan yeni xəta qeydə alıb. Bu xəta üçün aparat düzəlişi gəlməyəcək.\n\nThe Verge-ün yazdığına görə ABŞ-da qaraj qapısı açarlarının böyük hissəsini istehsal edən Chamberlain Group (LiftMaster, MyQ və Chamberlain markaları) istifadə şərtləri ilə məlumatlarınız üzərində “daimi, geri alınmaz və alt lisenziyalaşdırıla bilən” hüquq qazanmaq istəyir. Məlumatların süni intellektin təlimində istifadə oluna biləcəyi də qeyd olunur.\n\nBeta versiyaları araşdıranlara görə WhatsApp istifadəçi adını qoruyan əlavə təhlükəsizlik açarını dörd rəqəmdən altı simvola çatdıracaq. Açar hərf və rəqəm qarışığı və ya yalnız rəqəm ola biləcək. Qarışıq seçimdə qarışmasın deyə I, O və U hərfləri istifadə olunmayacaq.\n\nSizcə ağıllı ev cihazlarının məlumatlarınız üzərində bu qədər geniş hüquq istəməsi normaldır?\n\n#intel #chamberlain #whatsapp #gizlilik #texnologiya #xəbər"
+}

@@ -1,0 +1,73 @@
+{
+ "page": {
+  "name": "Portfel",
+  "handle": "@portfel.news"
+ },
+ "theme": {
+  "bg": "#0B3A2B",
+  "fg": "#F8F8F0",
+  "accent": "#D6A419",
+  "muted": "#9BB3A8",
+  "mark": [
+   "port",
+   "fel",
+   1
+  ],
+  "note": "Maliyyə məsləhəti deyil"
+ },
+ "style": "photo",
+ "swipe": "Sürüşdür →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Davamı profildə ↑"
+ },
+ "finance": true,
+ "stories": [
+  {
+   "tag": "NEFT",
+   "headline": "Azeri Light *büdcə proqnozundan* xeyli yuxarıdır",
+   "image": "assets/photos/shared/pexels_247763.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "APA",
+   "layout": "number",
+   "sub": "Cari ilin dövlət büdcəsində neftin orta qiyməti 65 dollar götürülüb.",
+   "number": "105,99 $",
+   "number_label": "Azeri Light-ın bir barel qiyməti (CIF, Augusta limanı)"
+  },
+  {
+   "tag": "BİRJA",
+   "headline": "Bakı Fond Birjasının dövriyyəsi *30% azalıb*",
+   "image": "assets/photos/shared/pexels_210607.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "APA",
+   "points": [
+    "Yanvar–noyabrda ümumi dövriyyə 40,7 milyard manat",
+    "Ən böyük pay repo əməliyyatlarındadır: 31,4 milyard manat",
+    "Bağlanmış əqdlərin sayı 56 475 olub"
+   ]
+  },
+  {
+   "tag": "OPEC",
+   "headline": "OPEC: *inkişaf edən iqtisadiyyatlar* neft tələbatının əsas artım qüvvəsidir",
+   "image": "assets/photos/shared/pexels_681335.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "APA",
+   "points": [
+    "Bunu baş katib Heysəm əl-Qeys OPEC–IRU Enerji Dialoqunun ilk görüşündə deyib",
+    "O, avtomobil nəqliyyatını iqtisadi artım üçün mühüm sahə adlandırıb"
+   ]
+  }
+ ],
+ "closing_title": "Daha çoxu üçün izləyin",
+ "closing_sub": "Hər gün bazar xəbərləri",
+ "caption": "APA-ya görə dünya bazarlarında Azərbaycan neftinin (Azeri Light, CIF) bir barelinin qiyməti 0,18 dollar və ya 0,17% ucuzlaşaraq 105,99 dollar olub. Cari ilin dövlət büdcəsində Azeri Light-ın orta qiyməti 65 dollardan hesablanıb.\n\nBakı Fond Birjasına istinadən APA yazır ki, yanvar–noyabr aylarında birjanın ümumi dövriyyəsi 40,7 milyard manat təşkil edib. Bu, ötən ilin eyni dövrü ilə müqayisədə 30,02% azdır. Ən böyük pay repo əməliyyatlarına düşüb: 31,4 milyard manat. Bağlanan əqdlərin sayı 56 475 olub.\n\nOPEC-in baş katibi Heysəm əl-Qeys OPEC ilə Beynəlxalq Avtomobil Nəqliyyatı İttifaqı (IRU) arasında Enerji Dialoqunun ilk yüksək səviyyəli görüşündə inkişaf edən iqtisadiyyatların neft tələbatının əsas artım qüvvəsi olduğunu bildirib.\n\nSizcə neftin qiymətinin büdcə proqnozundan bu qədər yüksək olması iqtisadiyyata necə təsir edir?\n\n#neft #azerilight #bakıfondbirjası #opec #iqtisadiyyat #maliyyə\n\n⚠️ Maliyyə məsləhəti deyil. Yalnız məlumat xarakterlidir."
+}

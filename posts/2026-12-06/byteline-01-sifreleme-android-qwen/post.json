@@ -1,0 +1,64 @@
+{
+ "page": {
+  "name": "Byteline",
+  "handle": "@byteline.daily"
+ },
+ "theme": {
+  "bg": "#111111",
+  "fg": "#FFFFFF",
+  "accent": "#FF5A1F",
+  "muted": "#8C8C8C"
+ },
+ "style": "photo",
+ "swipe": "Kaydır →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Devamı profilde ↑"
+ },
+ "finance": false,
+ "stories": [
+  {
+   "tag": "GÜVENLİK",
+   "headline": "OpenAI ve Anthropic internet şifrelemesinde *zayıflık* buldu",
+   "image": "assets/photos/shared/pexels_5380642.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "The Verge",
+   "sub": "İki şirket, yayınlanmamış modellerinin kriptografide açıklar bulduğunu ortak açıklamayla duyurdu."
+  },
+  {
+   "tag": "ANDROID",
+   "headline": "Android 18 Beta 1 *beklenenden erken* geldi",
+   "image": "assets/photos/shared/pexels_1092644.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "DonanımHaber",
+   "points": [
+    "Pixel 7'den Pixel 11 ailesine uzanan geniş cihaz listesi",
+    "Fabrika imajları indirilebiliyor, kurulum cihazdaki verileri siliyor"
+   ]
+  },
+  {
+   "tag": "YAPAY ZEKÂ",
+   "headline": "Alibaba'nın Qwen4 modeli *ücretsiz* indirmeye açıldı",
+   "image": "assets/photos/shared/pexels_8386440.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "ShiftDelete",
+   "points": [
+    "Qwen4-35B-A3B, ailenin ilk açık ağırlıklı modeli",
+    "Ticari kullanıma izin veren Apache 2.0 lisansıyla geliyor",
+    "Uygun donanımda yerel olarak çalışabiliyor"
+   ]
+  }
+ ],
+ "closing_title": "Daha fazlası için takipte kal",
+ "closing_sub": "Her gün teknoloji haberleri",
+ "caption": "OpenAI ve Anthropic ortak bir açıklama yaptı: henüz yayınlamadıkları modeller, internetin güvenliğini sağlayan bazı kriptografi sistemlerinde zayıflıklar buldu. The Verge ve Engadget'e göre şirketler bulguları hemen ABD hükümetine bildirdi. Zayıflıklar sistemlerin matematiğinden kaynaklanıyor ve hep vardı. Şirketlere göre bulgular NIST'in kuantum sonrası standartlarını etkilemiyor ve kamu için acil bir tehdit oluşturmuyor.\n\nGoogle, Android 18'in ilk beta sürümünü beklenenden çok daha erken yayınladı. DonanımHaber ve ShiftDelete'ye göre sürüm Pixel 7'den Pixel 11 ailesine kadar uzanan cihazlara indirilebiliyor. Kurulum cihazdaki verileri sildiği için ana telefonda denemek pek akıllıca değil.\n\nShiftDelete'nin haberine göre Alibaba, Qwen4 ailesinin ilk açık ağırlıklı modeli Qwen4-35B-A3B'yi ücretsiz indirmeye açtı. Model Apache 2.0 lisansıyla geliyor, ticari kullanıma izin veriyor ve uygun donanımlı bilgisayarlarda yerelde çalışabiliyor.\n\nSizce yapay zekâ kriptografide bulduğu açıkları kapatmamıza mı yardım eder, yoksa tehlikeyi mi artırır?\n\n#yapayzeka #siber #android18 #qwen #teknoloji #haber"
+}

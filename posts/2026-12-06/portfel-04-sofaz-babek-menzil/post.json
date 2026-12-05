@@ -1,0 +1,71 @@
+{
+ "page": {
+  "name": "Portfel",
+  "handle": "@portfel.news"
+ },
+ "theme": {
+  "bg": "#0B3A2B",
+  "fg": "#F8F8F0",
+  "accent": "#D6A419",
+  "muted": "#9BB3A8",
+  "mark": [
+   "port",
+   "fel",
+   1
+  ],
+  "note": "Maliyyə məsləhəti deyil"
+ },
+ "style": "photo",
+ "swipe": "Sürüşdür →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Davamı profildə ↑"
+ },
+ "finance": true,
+ "stories": [
+  {
+   "tag": "SOFAZ",
+   "headline": "SOFAZ İndoneziyanın *Danantara* ilə anlaşma memorandumu imzaladı",
+   "image": "assets/photos/shared/pexels_6120214.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "AzerNews",
+   "layout": "magazine",
+   "sub": "Memorandum birgə investisiya imkanlarının araşdırılmasını nəzərdə tutur."
+  },
+  {
+   "tag": "ENERJİ",
+   "headline": "bp və XRG Britaniyada *Babək yatağı* ilə bağlı üç şirkət qeydiyyatdan keçirib",
+   "image": "assets/photos/shared/pexels_247763.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Trend",
+   "points": [
+    "bp Babek Operating Company Limited və BP Babek Limited oktyabrda qeydə alınıb",
+    "XRG Babek Limited noyabrın 27-də Londonda yaradılıb (holdinq)",
+    "Trend SOCAR, bp və XRG-dən şərh istəyib, cavab verilməyib"
+   ]
+  },
+  {
+   "tag": "ƏMLAK",
+   "headline": "Bakıda köhnə mənzillər noyabrda *1,2%* bahalaşıb",
+   "image": "assets/photos/shared/pexels_1105766.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "AzerNews",
+   "points": [
+    "Ən çox artım Səbail (2,16%) və Yasamalda (2,12%)",
+    "Orta illik artım 10,8% təşkil edir (Qiymətləndiricilər Cəmiyyəti)"
+   ]
+  }
+ ],
+ "closing_title": "Daha çoxu üçün izləyin",
+ "closing_sub": "Hər gün bazar xəbərləri",
+ "caption": "AzerNews-a görə Azərbaycanın Dövlət Neft Fondu (SOFAZ) İndoneziyanın PT Danantara Investment Management ilə anlaşma memorandumu imzalayıb. Memorandum birgə investisiya imkanlarının araşdırılmasını, bazar məlumatı və təcrübə mübadiləsini nəzərdə tutur. SOFAZ-ın bildirdiyinə görə bu addım fondun investisiya portfelini coğrafi cəhətdən şaxələndirmək strategiyasının bir hissəsidir.\n\nTrend-in məlumatına görə bp və XRG Britaniyada Babək yatağı ilə bağlı üç şirkət qeydiyyatdan keçirib: bp Babek Operating Company Limited, BP Babek Limited və XRG Babek Limited. Trend SOCAR, bp və XRG-dən şərh istəyib, cavab verilməyib.\n\nQiymətləndiricilər Cəmiyyətinin məlumatına əsasən Bakıda köhnə mənzillərin qiyməti noyabrda oktyabrla müqayisədə orta hesabla 1,2% artıb. Ən çox artım Səbail (2,16%) və Yasamal (2,12%) rayonlarında qeydə alınıb. Orta illik artım 10,8% təşkil edir.\n\nSizcə Bakıda mənzil qiymətləri daha nə qədər qalxa bilər?\n\n#sofaz #babək #bp #bakı #əmlak #maliyyə\n\n⚠️ Maliyyə məsləhəti deyil. Yalnız məlumat xarakterlidir."
+}

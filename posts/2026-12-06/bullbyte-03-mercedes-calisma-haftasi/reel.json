@@ -1,0 +1,50 @@
+{
+ "page": {
+  "name": "BullByte",
+  "handle": "@bullbyte.daily"
+ },
+ "theme": {
+  "bg": "#0F1B2D",
+  "fg": "#F5F5F0",
+  "accent": "#2DB563",
+  "muted": "#8C96A3",
+  "mark": [
+   "bull",
+   "byte",
+   0
+  ],
+  "note": "Yatırım tavsiyesi değildir"
+ },
+ "finance": true,
+ "clips": [
+  {
+   "path": "assets/video/mixkit_20857.mp4",
+   "seconds": 4.5
+  },
+  {
+   "path": "assets/video/mixkit_21921.mp4",
+   "seconds": 4.5
+  },
+  {
+   "path": "assets/video/mixkit_23282.mp4",
+   "seconds": 4.5
+  }
+ ],
+ "label": "Mercedes-Benz'de hafta *37,5 saat* oluyor",
+ "subs": [
+  [
+   0.8,
+   "Çalışma haftası 35 saatten 37,5 saate çıkıyor"
+  ],
+  [
+   4.0,
+   "Karşılığında Almanya'da fabrika kapatılmayacak"
+  ],
+  [
+   8.2,
+   "7 milyar eurodan fazla yatırım planlanıyor"
+  ]
+ ],
+ "mark": "© Bloomberg HT",
+ "caption": "Bloomberg HT'ye göre Mercedes-Benz, işçi temsilcileri ve IG Metall haftalar süren müzakerelerin ardından temel ilkelerde uzlaştı. Çalışanlar 2031 sonuna kadar ek ücret almadan haftalık çalışma süresini 35 saatten 37,5 saate çıkaracak. Karşılığında şirket Almanya'daki hiçbir üretim tesisini kapatmayacak ve fabrikalara 7 milyar euronun üzerinde yatırım yapacak. Anlaşma ilgili kurulların onayına sunuldu.\n\nSizce Avrupa'da uzun çalışma haftası yaygınlaşır mı?\n\n#mercedesbenz #almanya #otomotiv #ekonomi #igmetall #haber\n\n⚠️ Yatırım tavsiyesi değildir. Yalnızca bilgilendirme amaçlıdır."
+}
