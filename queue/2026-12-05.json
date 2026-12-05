@@ -294,7 +294,18 @@
       ],
       "story": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/bullbyte/2026-12-05-04-kuresel-oecd-milyarder/story.jpg",
       "publish_at": "2026-12-05T18:00:00+03:00",
-      "status": "pending"
+      "status": "done",
+      "result": {
+        "post": {
+          "id": "18020001806952810",
+          "link": "https://www.instagram.com/p/DgkjYHJmjMI/"
+        },
+        "story": {
+          "id": "17959376748323032",
+          "link": "https://www.instagram.com/stories/bullbyte.daily/4045514076273143164"
+        }
+      },
+      "at": "2026-12-05T15:01:32+00:00"
     },
     {
       "id": "byteline-04-cihazlar-togg-twitch",
@@ -310,7 +321,9 @@
       ],
       "story": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-05-04-cihazlar-togg-twitch/story.jpg",
       "publish_at": "2026-12-05T18:00:00+03:00",
-      "status": "pending"
+      "status": "failed",
+      "error": "Graph API error on POST 17841458860056869/media_publish: {\"error\":{\"message\":\"Application request limit reached\",\"code\":4,\"type\":\"OAuthException\",\"error_subcode\":2207051,\"is_transient\":false,\"error_user_msg\":\"We restrict certain activity to protect our community. Tell us if you think we made a mistake.\",\"error_user_title\":\"action is blocked\",\"fbtrace_id\":\"Aq6mGmQ4eIxGk9yeuAJtPX8\"}}",
+      "at": "2026-12-05T15:02:05+00:00"
     },
     {
       "id": "portfel-04-dunya-isci-oecd-enerji",
