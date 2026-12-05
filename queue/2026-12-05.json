@@ -142,7 +142,18 @@
       ],
       "story": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-05-02-apple-gunluk/story.jpg",
       "publish_at": "2026-12-05T09:25:00+04:00",
-      "status": "pending"
+      "status": "done",
+      "result": {
+        "post": {
+          "id": "18120100733326401",
+          "link": "https://www.instagram.com/p/DgjhtSYjRxy/"
+        },
+        "story": {
+          "id": "18115132580255871",
+          "link": "https://www.instagram.com/stories/texnovaxt/4045225253864863933"
+        }
+      },
+      "at": "2026-12-05T05:27:42+00:00"
     },
     {
       "id": "bullbyte-03-petrol-macquarie",
