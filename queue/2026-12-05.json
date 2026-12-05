@@ -114,7 +114,18 @@
       ],
       "story": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/bullbyte/2026-12-05-02-turkiye-tcmb-bankalar/story.jpg",
       "publish_at": "2026-12-05T09:25:00+03:00",
-      "status": "pending"
+      "status": "done",
+      "result": {
+        "post": {
+          "id": "18116338352266756",
+          "link": "https://www.instagram.com/p/DgjoZhfDfhq/"
+        },
+        "story": {
+          "id": "18072790067636550",
+          "link": "https://www.instagram.com/stories/bullbyte.daily/4045254684130015332"
+        }
+      },
+      "at": "2026-12-05T06:26:10+00:00"
     },
     {
       "id": "byteline-02-apple-gunluk",
@@ -130,7 +141,18 @@
       ],
       "story": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-05-02-apple-gunluk/story.jpg",
       "publish_at": "2026-12-05T09:25:00+03:00",
-      "status": "pending"
+      "status": "done",
+      "result": {
+        "post": {
+          "id": "17927139621221741",
+          "link": "https://www.instagram.com/p/Dgjoeu3DZqI/"
+        },
+        "story": {
+          "id": "18096715004197880",
+          "link": "https://www.instagram.com/stories/byteline.daily/4045255048346549308"
+        }
+      },
+      "at": "2026-12-05T06:26:54+00:00"
     },
     {
       "id": "portfel-02-budce-opek-gunes",
