@@ -65,7 +65,18 @@
       ],
       "story": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-05-01-sunni-intellekt-platformalar/story.jpg",
       "publish_at": "2026-12-05T09:00:00+04:00",
-      "status": "pending"
+      "status": "done",
+      "result": {
+        "post": {
+          "id": "18104057177664228",
+          "link": "https://www.instagram.com/p/Dgje6xujYkl/"
+        },
+        "story": {
+          "id": "18140585710653801",
+          "link": "https://www.instagram.com/stories/texnovaxt/4045212993134130057"
+        }
+      },
+      "at": "2026-12-05T05:03:21+00:00"
     },
     {
       "id": "bullbyte-02-turkiye-tcmb-bankalar",
