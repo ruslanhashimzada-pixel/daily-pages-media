@@ -14,7 +14,18 @@
       ],
       "story": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/bullbyte/2026-12-05-01-abd-istihdam-nvidia/story.jpg",
       "publish_at": "2026-12-05T09:00:00+03:00",
-      "status": "pending"
+      "status": "done",
+      "result": {
+        "post": {
+          "id": "18438585580147065",
+          "link": "https://www.instagram.com/p/DgjlmAsjekd/"
+        },
+        "story": {
+          "id": "17970788403217734",
+          "link": "https://www.instagram.com/stories/bullbyte.daily/4045242352658090578"
+        }
+      },
+      "at": "2026-12-05T06:01:35+00:00"
     },
     {
       "id": "byteline-01-yapay-zeka-platformlar",
@@ -30,7 +41,18 @@
       ],
       "story": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-05-01-yapay-zeka-platformlar/story.jpg",
       "publish_at": "2026-12-05T09:00:00+03:00",
-      "status": "pending"
+      "status": "done",
+      "result": {
+        "post": {
+          "id": "18102660764402478",
+          "link": "https://www.instagram.com/p/DgjlrDIDSYn/"
+        },
+        "story": {
+          "id": "17945956155398604",
+          "link": "https://www.instagram.com/stories/byteline.daily/4045242701011812896"
+        }
+      },
+      "at": "2026-12-05T06:02:16+00:00"
     },
     {
       "id": "portfel-01-fitch-azerbaycan",
