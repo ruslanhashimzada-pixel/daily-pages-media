@@ -219,7 +219,9 @@
       ],
       "story": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-06-02-azconnexus-amazon-amd/story.jpg",
       "publish_at": "2026-12-06T09:25:00+04:00",
-      "status": "pending"
+      "status": "failed",
+      "error": "Graph API error on POST 17841479783152328/media_publish: {\"error\":{\"message\":\"Application request limit reached\",\"code\":4,\"type\":\"OAuthException\",\"error_subcode\":2207051,\"is_transient\":false,\"error_user_msg\":\"We restrict certain activity to protect our community. Tell us if you think we made a mistake.\",\"error_user_title\":\"action is blocked\",\"fbtrace_id\":\"AT_mckXPM431G45e8kUizNl\"}}",
+      "at": "2026-12-06T05:27:20+00:00"
     },
     {
       "id": "texnovaxt-03-raspberry-pi-qiymet",
