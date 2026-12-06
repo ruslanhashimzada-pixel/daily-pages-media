@@ -144,7 +144,9 @@
       ],
       "story": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-06-04-chamberlain-whatsapp-tesla/story.jpg",
       "publish_at": "2026-12-06T18:00:00+03:00",
-      "status": "pending"
+      "status": "failed",
+      "error": "Graph API error on POST 17841458860056869/media_publish: {\"error\":{\"message\":\"Application request limit reached\",\"code\":4,\"type\":\"OAuthException\",\"error_subcode\":2207051,\"is_transient\":false,\"error_user_msg\":\"We restrict certain activity to protect our community. Tell us if you think we made a mistake.\",\"error_user_title\":\"action is blocked\",\"fbtrace_id\":\"AevZRpmJesCBB7xeQlNbpod\"}}",
+      "at": "2026-12-06T15:02:40+00:00"
     },
     {
       "id": "portfel-01-azeri-light-bfb-opec",
