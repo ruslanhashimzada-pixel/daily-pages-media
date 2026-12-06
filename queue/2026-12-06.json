@@ -47,7 +47,14 @@
       ],
       "cover": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/bullbyte/2026-12-06-03-mercedes-calisma-haftasi/cover.jpg",
       "publish_at": "2026-12-06T13:30:00+03:00",
-      "status": "pending"
+      "status": "done",
+      "result": {
+        "reel": {
+          "id": "18352676728251716",
+          "link": "https://www.instagram.com/reel/DgmpQdziWL_/"
+        }
+      },
+      "at": "2026-12-06T10:31:31+00:00"
     },
     {
       "id": "bullbyte-04-dis-ticaret-sgk-havalimani",
@@ -112,7 +119,14 @@
       ],
       "cover": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-06-03-raspberry-pi-fiyat/cover.jpg",
       "publish_at": "2026-12-06T13:30:00+03:00",
-      "status": "pending"
+      "status": "done",
+      "result": {
+        "reel": {
+          "id": "18114221681193589",
+          "link": "https://www.instagram.com/reel/DgmpVMYMB3O/"
+        }
+      },
+      "at": "2026-12-06T10:32:08+00:00"
     },
     {
       "id": "byteline-04-chamberlain-whatsapp-tesla",
