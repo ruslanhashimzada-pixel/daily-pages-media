@@ -70,7 +70,9 @@
       ],
       "story": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/bullbyte/2026-12-06-04-dis-ticaret-sgk-havalimani/story.jpg",
       "publish_at": "2026-12-06T18:00:00+03:00",
-      "status": "pending"
+      "status": "failed",
+      "error": "Graph API error on POST 17841480819811420/media_publish: {\"error\":{\"message\":\"Application request limit reached\",\"code\":4,\"type\":\"OAuthException\",\"error_subcode\":2207051,\"is_transient\":false,\"error_user_msg\":\"We restrict certain activity to protect our community. Tell us if you think we made a mistake.\",\"error_user_title\":\"action is blocked\",\"fbtrace_id\":\"AVC_HfHvwKSMbImyNKm_nCO\"}}",
+      "at": "2026-12-06T15:01:06+00:00"
     },
     {
       "id": "byteline-01-sifreleme-android-qwen",
