@@ -1,0 +1,70 @@
+{
+ "page": {
+  "name": "BullByte",
+  "handle": "@bullbyte.daily"
+ },
+ "theme": {
+  "bg": "#0F1B2D",
+  "fg": "#F5F5F0",
+  "accent": "#2DB563",
+  "muted": "#8C96A3",
+  "mark": [
+   "bull",
+   "byte",
+   0
+  ],
+  "note": "Yatırım tavsiyesi değildir"
+ },
+ "style": "photo",
+ "swipe": "Kaydır →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Devamı profilde ↑"
+ },
+ "finance": true,
+ "stories": [
+  {
+   "tag": "EMTİA",
+   "headline": "Kripto satışı ve zayıf istihdam *değerli metalleri* destekledi",
+   "image": "assets/photos/shared/pexels_534229.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Bloomberg HT",
+   "layout": "magazine",
+   "sub": "Paladyum ve platinde peşin teslim metal arzına ilişkin endişeler öne çıktı."
+  },
+  {
+   "tag": "ENERJİ",
+   "headline": "Gazprom: Avrupa depolarından *rekor* gaz çekildi",
+   "image": "assets/photos/shared/pexels_247763.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Bloomberg HT",
+   "points": [
+    "Gazprom'a göre 4 Aralık'ta geçmiş yılların aynı günlerine göre rekor miktarda gaz çekildi",
+    "Rakam Avrupa yeraltı depolarına ait"
+   ]
+  },
+  {
+   "tag": "KRİPTO",
+   "headline": "Binance kuantum tehdidine karşı *10 milyon dolar* ayırdı",
+   "image": "assets/photos/shared/pexels_7788009.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "ShiftDelete",
+   "points": [
+    "Borsa en az 10 milyon dolarlık destek programı başlattı",
+    "Soğuk cüzdanlardaki varlıklar yeni adreslere taşınacak"
+   ]
+  }
+ ],
+ "closing_title": "Daha fazlası için takipte kal",
+ "closing_sub": "Her gün piyasa haberleri",
+ "caption": "Bloomberg HT'ye göre tamamlanan haftada ABD'de istihdamın beklentilerin aksine azalması ve kripto para piyasasındaki satışlar değerli metalleri destekledi. Paladyum ve platinde ise peşin teslim metal arzına ilişkin endişeler öne çıktı.\n\nRus enerji şirketi Gazprom, 4 Aralık'ta Avrupa'daki yeraltı doğalgaz depolarından geçmiş yılların aynı günlerine kıyasla rekor miktarda gaz çekildiğini bildirdi.\n\nShiftDelete'e göre Binance, kuantum bilgisayarlara karşı en az 10 milyon dolarlık bir destek programı başlattı. Borsa ayrıca soğuk cüzdanlarındaki varlıkları yeni adreslere taşıyacak.\n\nSizce değerli metaller haftaya nasıl başlar?\n\n#altın #platin #doğalgaz #binance #piyasalar #emtia\n\n⚠️ Yatırım tavsiyesi değildir. Yalnızca bilgilendirme amaçlıdır."
+}

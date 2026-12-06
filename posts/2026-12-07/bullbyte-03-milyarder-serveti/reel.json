@@ -1,0 +1,50 @@
+{
+ "page": {
+  "name": "BullByte",
+  "handle": "@bullbyte.daily"
+ },
+ "theme": {
+  "bg": "#0F1B2D",
+  "fg": "#F5F5F0",
+  "accent": "#2DB563",
+  "muted": "#8C96A3",
+  "mark": [
+   "bull",
+   "byte",
+   0
+  ],
+  "note": "Yatırım tavsiyesi değildir"
+ },
+ "finance": true,
+ "clips": [
+  {
+   "path": "assets/video/mixkit_18249.mp4",
+   "seconds": 4.5
+  },
+  {
+   "path": "assets/video/mixkit_45661.mp4",
+   "seconds": 4.5
+  },
+  {
+   "path": "assets/video/mixkit_14114.mp4",
+   "seconds": 4.5
+  }
+ ],
+ "label": "Milyarderlerin serveti *19,7 trilyon dolar*",
+ "subs": [
+  [
+   0.8,
+   "Milyarderlerin toplam serveti yüzde 25 arttı"
+  ],
+  [
+   4.2,
+   "19,7 trilyon dolarla tüm zamanların rekoru"
+  ],
+  [
+   8.4,
+   "Belirsizliklerin sürdüğü bir dönemde"
+  ]
+ ],
+ "mark": "© Bloomberg HT",
+ "caption": "Bloomberg HT'ye göre küresel ekonomide belirsizliklerin sürdüğü bir dönemde dünyadaki milyarderlerin toplam serveti bu yıl yaklaşık yüzde 25 artışla 19,7 trilyon dolara ulaşarak tüm zamanların rekorunu kırdı.\n\nSizce bu rekor ekonomik eşitsizlik tartışmasını büyütür mü?\n\n#milyarder #servet #ekonomi #piyasalar #rekor #finans\n\n⚠️ Yatırım tavsiyesi değildir. Yalnızca bilgilendirme amaçlıdır."
+}

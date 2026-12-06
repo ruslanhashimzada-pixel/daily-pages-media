@@ -1,0 +1,71 @@
+{
+ "page": {
+  "name": "BullByte",
+  "handle": "@bullbyte.daily"
+ },
+ "theme": {
+  "bg": "#0F1B2D",
+  "fg": "#F5F5F0",
+  "accent": "#2DB563",
+  "muted": "#8C96A3",
+  "mark": [
+   "bull",
+   "byte",
+   0
+  ],
+  "note": "Yatırım tavsiyesi değildir"
+ },
+ "style": "photo",
+ "swipe": "Kaydır →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Devamı profilde ↑"
+ },
+ "finance": true,
+ "stories": [
+  {
+   "tag": "ENERJİ",
+   "headline": "Avrupa 2022'den bu yana *en zor kış* sınavına giriyor",
+   "image": "assets/photos/shared/pexels_247763.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "oilprice.com",
+   "layout": "boxes",
+   "sub": "IEA'ya göre bölge kasımda 2013'ten bu yana en düşük doğalgaz depolama seviyesiyle girdi."
+  },
+  {
+   "tag": "LNG",
+   "headline": "Asya kömüre dönüyor, Avrupa *pahalı LNG* almak zorunda",
+   "image": "assets/photos/shared/pexels_681335.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "oilprice.com",
+   "points": [
+    "Kpler verilerine göre Asya'nın kasım LNG ithalatı 22,65 milyon ton oldu",
+    "Avrupa elektrik üretimini Asya kadar kömüre kaydıramıyor"
+   ]
+  },
+  {
+   "tag": "DOĞALGAZ",
+   "headline": "Gazprom, Çin'e *ikinci boru hattını* ocakta açmayı bekliyor",
+   "image": "assets/photos/shared/pexels_2800832.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "oilprice.com",
+   "points": [
+    "828 kilometrelik Belogorsk-Habarovsk hattı yüzde 98,5 tamamlandı",
+    "Hat zamanla yılda 12 milyar metreküp gaz taşıyacak",
+    "AB'nin Rus LNG yasağı da ocak 2027'de tam yürürlüğe giriyor"
+   ]
+  }
+ ],
+ "closing_title": "Daha fazlası için takipte kal",
+ "closing_sub": "Her gün piyasa haberleri",
+ "caption": "oilprice.com'un aktardığına göre Avrupa, soğuk bir kış ve yetersiz depolama planları nedeniyle 2022'den bu yana en zor enerji sınavıyla karşı karşıya. Uluslararası Enerji Ajansı'na göre bölge kasımda 2013'ten bu yana en düşük doğalgaz depolama seviyesiyle ısınma sezonuna girdi. Hürmüz Boğazı'ndaki aksamalar gaz fiyatlarını 2022/23 enerji krizinden bu yana en yüksek seviyelere çıkardı.\n\nKpler verilerine göre Asya'nın kasım LNG ithalatı 22,65 milyon ton oldu. Asya pahalı LNG yerine kömüre dönerken Avrupa elektrik üretimini aynı ölçüde kömüre kaydıramıyor, bu yüzden pahalı LNG almaya devam etmek zorunda.\n\nGazprom, Çin'e ikinci boru hattı rotasını ocak 2027'de açmayı bekliyor. 828 kilometrelik Belogorsk-Habarovsk hattı yüzde 98,5 tamamlandı ve zamanla yılda 12 milyar metreküp gaz taşıyacak. AB'nin Rus LNG yasağı da aynı ay tam yürürlüğe giriyor.\n\nSizce Avrupa bu kışı pahalı faturalarla mı atlatır?\n\n#doğalgaz #lng #avrupa #enerji #piyasalar #gazprom\n\n⚠️ Yatırım tavsiyesi değildir. Yalnızca bilgilendirme amaçlıdır."
+}

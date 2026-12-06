@@ -1,0 +1,70 @@
+{
+ "page": {
+  "name": "TexnoVaxt",
+  "handle": "@texnovaxt"
+ },
+ "theme": {
+  "bg": "#0B2342",
+  "fg": "#FFFFFF",
+  "accent": "#F5B400",
+  "muted": "#8FA3BF",
+  "mark": [
+   "texno",
+   "vaxt",
+   1
+  ]
+ },
+ "style": "photo",
+ "swipe": "Sürüşdür →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Davamı profildə ↑"
+ },
+ "finance": false,
+ "stories": [
+  {
+   "tag": "ÇİP",
+   "headline": "Samsung-dan *4 nm* optik mühərrik",
+   "image": "assets/photos/shared/pexels_325229.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "DonanımHaber",
+   "layout": "magazine",
+   "sub": "Süni intellekt data mərkəzlərində məlumat ötürülməsini sürətləndirmək hədəflənir."
+  },
+  {
+   "tag": "AKSESUAR",
+   "headline": "Ugreen-in *ekranlı* AirTag rəqibi satışda",
+   "image": "assets/photos/shared/pexels_1092644.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "DonanımHaber",
+   "points": [
+    "Finder Pro-da quraşdırılmış e-ink ekran var",
+    "AirTag-dən fərqli olaraq USB-C ilə şarj olunur"
+   ]
+  },
+  {
+   "tag": "ENERJİ",
+   "headline": "Şotlandiyada dünyanın ən böyük *üzən külək elektrik stansiyası* təsdiqləndi",
+   "image": "assets/photos/shared/pexels_414837.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "DonanımHaber",
+   "points": [
+    "Ossian layihəsinin gücünün 3,6 GW olması planlaşdırılır",
+    "265 üzən turbindən ibarət olacaq",
+    "İldə 6 milyon ailənin elektrik ehtiyacını ödəyə bilər"
+   ]
+  }
+ ],
+ "closing_title": "Daha çoxu üçün izləyin",
+ "closing_sub": "Hər gün texnologiya xəbərləri",
+ "caption": "DonanımHaber-ə görə Samsung 4 nm əsaslı yeni CPO optik mühərriki ilə süni intellekt data mərkəzlərində məlumat ötürmə sürətini artırmağı, enerji istehlakını azaltmağı və bağlantı darboğazlarını aradan qaldırmağı hədəfləyir.\n\nUgreen yeni izləmə cihazı Finder Pro-nu qlobal satışa çıxarıb. AirTag-dən fərqli olaraq quraşdırılmış e-ink ekranı var və USB-C ilə şarj olunur.\n\nŞotlandiya hökuməti gücünün 3,6 GW olması planlaşdırılan Ossian dəniz külək elektrik stansiyasına icazə verib. 265 üzən turbindən ibarət layihə ildə 6 milyon ailənin elektrik ehtiyacını ödəyə bilər.\n\nSizcə üzən külək stansiyaları gələcəyin enerjisidir?\n\n#samsung #ugreen #airtag #avadanlıq #texnologiya #xəbər"
+}

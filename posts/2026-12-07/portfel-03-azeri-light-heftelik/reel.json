@@ -1,0 +1,50 @@
+{
+ "page": {
+  "name": "Portfel",
+  "handle": "@portfel.news"
+ },
+ "theme": {
+  "bg": "#0B3A2B",
+  "fg": "#F8F8F0",
+  "accent": "#D6A419",
+  "muted": "#9BB3A8",
+  "mark": [
+   "port",
+   "fel",
+   1
+  ],
+  "note": "Maliyyə məsləhəti deyil"
+ },
+ "finance": true,
+ "clips": [
+  {
+   "path": "assets/video/mixkit_13935.mp4",
+   "seconds": 4.5
+  },
+  {
+   "path": "assets/video/mixkit_20858.mp4",
+   "seconds": 4.5
+  },
+  {
+   "path": "assets/video/mixkit_20857.mp4",
+   "seconds": 4.5
+  }
+ ],
+ "label": "Azeri Light bir həftədə *5,9% bahalaşdı*",
+ "subs": [
+  [
+   0.8,
+   "Azeri Light-ın orta qiyməti 104,92 dollar"
+  ],
+  [
+   4.2,
+   "Əvvəlki həftəyə nisbətən 5,83 dollar artıb"
+  ],
+  [
+   8.4,
+   "Dated Brent orta hesabla 101,84 dollar"
+  ]
+ ],
+ "mark": "© Trend",
+ "caption": "Trend və AzerNews-un hesablamalarına görə noyabrın 30-dan dekabrın 4-dək Azeri Light neftinin orta qiyməti əvvəlki həftəyə nisbətən 5,9% artaraq barel üçün 104,92 dollar olub. Dated Brent isə orta hesabla 101,84 dollara qalxıb.\n\nSizcə neft qiymətləri bu səviyyədə qalacaq?\n\n#neft #azerilight #brent #qiymət #iqtisadiyyat #bazarlar\n\n⚠️ Maliyyə məsləhəti deyil. Yalnız məlumat xarakterlidir."
+}

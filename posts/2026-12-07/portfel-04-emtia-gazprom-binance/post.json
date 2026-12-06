@@ -1,0 +1,70 @@
+{
+ "page": {
+  "name": "Portfel",
+  "handle": "@portfel.news"
+ },
+ "theme": {
+  "bg": "#0B3A2B",
+  "fg": "#F8F8F0",
+  "accent": "#D6A419",
+  "muted": "#9BB3A8",
+  "mark": [
+   "port",
+   "fel",
+   1
+  ],
+  "note": "Maliyyə məsləhəti deyil"
+ },
+ "style": "photo",
+ "swipe": "Sürüşdür →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Davamı profildə ↑"
+ },
+ "finance": true,
+ "stories": [
+  {
+   "tag": "ƏMTƏƏ",
+   "headline": "Kripto satışı və zəif məşğulluq *qiymətli metalları* dəstəkləyib",
+   "image": "assets/photos/shared/pexels_534229.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Bloomberg HT",
+   "layout": "magazine",
+   "sub": "Palladium və platində fiziki metal tədarükü ilə bağlı narahatlıq önə çıxıb."
+  },
+  {
+   "tag": "QAZ",
+   "headline": "Gazprom: Avropa anbarlarından *rekord* həcmdə qaz çəkilib",
+   "image": "assets/photos/shared/pexels_247763.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Bloomberg HT",
+   "points": [
+    "Gazprom-a görə dekabrın 4-də keçmiş illərin eyni günlərindən daha çox qaz çəkilib",
+    "Rəqəm Avropanın yeraltı anbarlarına aiddir"
+   ]
+  },
+  {
+   "tag": "KRİPTO",
+   "headline": "Binance kvant təhlükəsinə qarşı *10 milyon dollar* ayırıb",
+   "image": "assets/photos/shared/pexels_7788009.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "ShiftDelete",
+   "points": [
+    "Birja ən azı 10 milyon dollarlıq dəstək proqramı başladıb",
+    "Soyuq cüzdanlardakı aktivlər yeni ünvanlara köçürüləcək"
+   ]
+  }
+ ],
+ "closing_title": "Daha çoxu üçün izləyin",
+ "closing_sub": "Hər gün bazar xəbərləri",
+ "caption": "Bloomberg HT-yə görə başa çatan həftədə ABŞ-da məşğulluğun gözləntilərin əksinə azalması və kriptovalyuta bazarındakı satışlar qiymətli metalları dəstəkləyib. Palladium və platində isə fiziki metal tədarükü ilə bağlı narahatlıq önə çıxıb.\n\nRusiyanın Gazprom şirkəti dekabrın 4-də Avropadakı yeraltı təbii qaz anbarlarından keçmiş illərin eyni günləri ilə müqayisədə rekord həcmdə qaz çəkildiyini bildirib.\n\nShiftDelete-ə görə Binance kvant kompüterlərə qarşı ən azı 10 milyon dollarlıq dəstək proqramı başladıb. Birja həmçinin soyuq cüzdanlardakı aktivləri yeni ünvanlara köçürəcək.\n\nSizcə qiymətli metallar həftəyə necə başlayacaq?\n\n#qızıl #platin #təbiiqaz #binance #bazarlar #əmtəə\n\n⚠️ Maliyyə məsləhəti deyil. Yalnız məlumat xarakterlidir."
+}

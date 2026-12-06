@@ -1,0 +1,70 @@
+{
+ "page": {
+  "name": "TexnoVaxt",
+  "handle": "@texnovaxt"
+ },
+ "theme": {
+  "bg": "#0B2342",
+  "fg": "#FFFFFF",
+  "accent": "#F5B400",
+  "muted": "#8FA3BF",
+  "mark": [
+   "texno",
+   "vaxt",
+   1
+  ]
+ },
+ "style": "photo",
+ "swipe": "Sürüşdür →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Davamı profildə ↑"
+ },
+ "finance": true,
+ "stories": [
+  {
+   "tag": "TƏHLÜKƏSİZLİK",
+   "headline": "G.SKILL saytından *zərərli proqram* yayıldı",
+   "image": "assets/photos/shared/pexels_2582928.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "ShiftDelete",
+   "layout": "magazine",
+   "sub": "RGB proqramının yükləmə linkləri hücumçuların serverinə yönləndirilib."
+  },
+  {
+   "tag": "KRİPTO",
+   "headline": "Binance kvant təhlükəsinə qarşı *10 milyon dollarlıq* dəstək proqramı başlatdı",
+   "image": "assets/photos/shared/pexels_7788009.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "ShiftDelete",
+   "points": [
+    "Proqram ən azı 10 milyon dollar həcmindədir",
+    "Birja soyuq cüzdanlardakı aktivləri yeni ünvanlara köçürəcək"
+   ]
+  },
+  {
+   "tag": "PROQRAM",
+   "headline": "Microsoft 2026-da *6 məhsulun* fişini çəkdi",
+   "image": "assets/photos/shared/pexels_1229861.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "DonanımHaber",
+   "points": [
+    "Siyahıda Windows 11 SE, Office 2021 və Publisher var",
+    "Xbox Series X 2 TB də siyahıdadır",
+    "Bəziləri satışdan çıxıb, bəzilərinin dəstəyi bitib"
+   ]
+  }
+ ],
+ "closing_title": "Daha çoxu üçün izləyin",
+ "closing_sub": "Hər gün texnologiya xəbərləri",
+ "caption": "ShiftDelete və DonanımHaber-ə görə yaddaş istehsalçısı G.SKILL-in saytındakı RGB proqramının yükləmə linkləri hücumçuların serverinə yönləndirilib. Bu linklərdən yüklənən quraşdırma faylı Windows kompüterlərində arxa qapı açan zərərli proqram yükləyir. G.SKILL proqramını bu müddətdə yükləmisinizsə, diqqətli olun.\n\nShiftDelete-ə görə Binance kvant kompüterlərə qarşı ən azı 10 milyon dollarlıq dəstək proqramı başladıb. Birja həmçinin soyuq cüzdanlardakı aktivləri yeni ünvanlara köçürəcək.\n\nMicrosoft-un 2026-da fişini çəkdiyi məhsullar arasında Windows 11 SE, Office 2021, Publisher və Xbox Series X 2 TB var. Bəziləri satışdan çıxıb, bəzilərinin dəstəyi başa çatıb.\n\nSiz bu məhsullardan birini istifadə edirdiniz?\n\n#gskill #binance #microsoft #təhlükəsizlik #texnologiya #xəbər\n\nℹ️ Yalnız məlumat üçündür, maliyyə məsləhəti deyil."
+}

@@ -1,0 +1,70 @@
+{
+ "page": {
+  "name": "BullByte",
+  "handle": "@bullbyte.daily"
+ },
+ "theme": {
+  "bg": "#0F1B2D",
+  "fg": "#F5F5F0",
+  "accent": "#2DB563",
+  "muted": "#8C96A3",
+  "mark": [
+   "bull",
+   "byte",
+   0
+  ],
+  "note": "Yatırım tavsiyesi değildir"
+ },
+ "style": "photo",
+ "swipe": "Kaydır →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Devamı profilde ↑"
+ },
+ "finance": true,
+ "stories": [
+  {
+   "tag": "FONLAR",
+   "headline": "Fon piyasasından kasımda *251,6 milyar lira* çıkış",
+   "image": "assets/photos/shared/pexels_6770610.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Bloomberg HT",
+   "layout": "band",
+   "sub": "Kriz başından bu yana toplam 1,2 trilyon lira."
+  },
+  {
+   "tag": "FİNANSMAN",
+   "headline": "Asya Kalkınma Bankası'ndan Türkiye'ye *3,1 milyar dolar* finansman",
+   "image": "assets/photos/shared/pexels_6693661.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Bloomberg HT",
+   "points": [
+    "Banka Türkiye Direktörü Keiju Mitsuhashi açıkladı",
+    "Finansman kamu ve özel sektörü kapsıyor"
+   ]
+  },
+  {
+   "tag": "ULAŞTIRMA",
+   "headline": "Hava yolunda 11 ayda *234,7 milyon* yolcu",
+   "image": "assets/photos/shared/pexels_1105766.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "TRT Haber",
+   "points": [
+    "Bakan Uraloğlu, direkt transit yolcularla birlikte rakamı açıkladı",
+    "Yılın ilk 11 ayını kapsıyor"
+   ]
+  }
+ ],
+ "closing_title": "Daha fazlası için takipte kal",
+ "closing_sub": "Her gün piyasa haberleri",
+ "caption": "Bloomberg HT'nin aktardığına göre fon piyasasında eylülde başlayan çıkış kasımda azalarak da olsa sürdü. Geçen ay fonlardan toplam 251,6 milyar lira çıkış oldu. Fon krizinin başından 30 Kasım'a kadar toplam çıkış 1,2 trilyon liraya ulaştı.\n\nAsya Kalkınma Bankası Türkiye Direktörü Keiju Mitsuhashi, bugüne kadar kamu ve özel sektöre toplam 3,1 milyar dolar finansman sağladıklarını söyledi.\n\nUlaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu, yılın 11 ayında direkt transit yolcularla birlikte toplam 234,7 milyon yolcuya hizmet verildiğini açıkladı.\n\nSizce fonlardaki çıkış ne zaman yön değiştirir?\n\n#fonlar #asyakalkınmabankası #havayolu #ekonomi #piyasalar #borsa\n\n⚠️ Yatırım tavsiyesi değildir. Yalnızca bilgilendirme amaçlıdır."
+}

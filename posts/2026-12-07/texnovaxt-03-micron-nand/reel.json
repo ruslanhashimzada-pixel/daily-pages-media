@@ -1,0 +1,49 @@
+{
+ "page": {
+  "name": "TexnoVaxt",
+  "handle": "@texnovaxt"
+ },
+ "theme": {
+  "bg": "#0B2342",
+  "fg": "#FFFFFF",
+  "accent": "#F5B400",
+  "muted": "#8FA3BF",
+  "mark": [
+   "texno",
+   "vaxt",
+   1
+  ]
+ },
+ "finance": false,
+ "clips": [
+  {
+   "path": "assets/video/mixkit_23282.mp4",
+   "seconds": 4.5
+  },
+  {
+   "path": "assets/video/pexels_1085656_blue_cables.mp4",
+   "seconds": 4.5
+  },
+  {
+   "path": "assets/video/pexels_7140931_device_closeup.mp4",
+   "seconds": 4.5
+  }
+ ],
+ "label": "Micron *telefon yaddaşı* istehsalını bitirir",
+ "subs": [
+  [
+   0.8,
+   "Micron-un CEO-su mobil NAND istehsalını demək olar ki, bitirib"
+  ],
+  [
+   4.2,
+   "Güc data mərkəzi SSD-lərinə yönəlir"
+  ],
+  [
+   8.4,
+   "Səbəb: daha yüksək mənfəət marjası"
+  ]
+ ],
+ "mark": "© DonanımHaber",
+ "caption": "DonanımHaber-ə görə Micron-un CEO-su Sanjay Mehrotra şirkətin mobil NAND istehsalını demək olar ki, tamamilə dayandırdığını açıqlayıb. Şirkət istehsal gücünü daha yüksək mənfəət marjası verən data mərkəzi SSD-lərinə yönəldir.\n\nSizcə bu qərar telefon yaddaşı qiymətlərinə necə təsir edəcək?\n\n#micron #nand #yaddaş #avadanlıq #texnologiya #xəbər"
+}

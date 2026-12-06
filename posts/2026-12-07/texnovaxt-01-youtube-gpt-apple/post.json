@@ -1,0 +1,70 @@
+{
+ "page": {
+  "name": "TexnoVaxt",
+  "handle": "@texnovaxt"
+ },
+ "theme": {
+  "bg": "#0B2342",
+  "fg": "#FFFFFF",
+  "accent": "#F5B400",
+  "muted": "#8FA3BF",
+  "mark": [
+   "texno",
+   "vaxt",
+   1
+  ]
+ },
+ "style": "photo",
+ "swipe": "Sürüşdür →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Davamı profildə ↑"
+ },
+ "finance": false,
+ "stories": [
+  {
+   "tag": "SÜNİ İNTELLEKT",
+   "headline": "YouTube *süni intellekt musiqisinin* gəlirini kəsir",
+   "image": "assets/photos/shared/pexels_3825517.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "The Verge",
+   "layout": "boxes",
+   "sub": "Tam süni intellektlə yaradılan treklər abunə gəlirindən pay almayacaq."
+  },
+  {
+   "tag": "SÜNİ İNTELLEKT",
+   "headline": "ChatGPT-də xüsusi GPT-lər *11 dekabrda* bağlanır",
+   "image": "assets/photos/shared/pexels_8386440.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "ShiftDelete",
+   "points": [
+    "OpenAI xüsusi GPT-ləri təqaüdə göndərir",
+    "İstifadəçilər əlavələrə yönləndirilir",
+    "Öz GPT-lərinizi bağlanmadan əvvəl köçürməlisiniz"
+   ]
+  },
+  {
+   "tag": "APPLE",
+   "headline": "Apple süni intellekt agentləri üçün *App Store* qura bilər",
+   "image": "assets/photos/shared/pexels_699122.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "The Verge",
+   "points": [
+    "Bloomberg-dən Mark Gurman-a görə şirkət Siri-nin qoşula biləcəyi agentli tətbiqlər düşünür",
+    "Gurman bunu 'köhnə proqram yanaşması' adlandırır"
+   ]
+  }
+ ],
+ "closing_title": "Daha çoxu üçün izləyin",
+ "closing_sub": "Hər gün texnologiya xəbərləri",
+ "caption": "The Verge və DonanımHaber-ə görə YouTube tam süni intellektlə yaradılan musiqiləri abunə gəlirlərindən kənarda saxlayır. Tidal və Deezer də oxşar addımlar atmışdı. YouTube həmçinin sənətçilərin səsini təqlid edən süni intellekt mahnılarını tutmaq üçün oxuyan səsləri də əhatə edən oxşarlıq aşkarlama alətini işə salır.\n\nShiftDelete-in yazdığına görə OpenAI ChatGPT-dəki xüsusi GPT-ləri 11 dekabrda bağlayır və istifadəçiləri əlavələrə yönləndirir. Öz hazırladığınız GPT-ləri itirməmək üçün bağlanmadan əvvəl köçürməlisiniz.\n\nBloomberg-dən Mark Gurman-a görə Apple süni intellekt agentləri üçün bir növ App Store hazırlaya bilər. Ideya Siri-nin qoşula biləcəyi agenti olan tətbiqləri təqdim etməkdir. Gurman bu yanaşmanı 'köhnə proqram yanaşması' adlandırır. Rəsmi açıqlama hələ yoxdur.\n\nSizcə YouTube-un bu qərarı süni intellekt musiqisini bitirər, yoxsa yalnız gəlir modelini dəyişər?\n\n#youtube #chatgpt #apple #süniintellekt #texnologiya #xəbər"
+}

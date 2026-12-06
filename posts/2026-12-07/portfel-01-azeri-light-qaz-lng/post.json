@@ -1,0 +1,72 @@
+{
+ "page": {
+  "name": "Portfel",
+  "handle": "@portfel.news"
+ },
+ "theme": {
+  "bg": "#0B3A2B",
+  "fg": "#F8F8F0",
+  "accent": "#D6A419",
+  "muted": "#9BB3A8",
+  "mark": [
+   "port",
+   "fel",
+   1
+  ],
+  "note": "Maliyyə məsləhəti deyil"
+ },
+ "style": "photo",
+ "swipe": "Sürüşdür →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Davamı profildə ↑"
+ },
+ "finance": true,
+ "stories": [
+  {
+   "tag": "NEFT",
+   "headline": "Azeri Light həftəlik orta qiyməti *104,92 dollar* oldu",
+   "image": "assets/photos/shared/pexels_247763.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Trend",
+   "layout": "number",
+   "sub": "Orta qiymət əvvəlki həftəyə nisbətən 5,9% artıb.",
+   "number": "104,92 $",
+   "number_label": "Azeri Light, bir barel"
+  },
+  {
+   "tag": "QAZ",
+   "headline": "Avropa 2022-dən bəri *ən çətin qış* sınağı qarşısındadır",
+   "image": "assets/photos/shared/pexels_1105766.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "oilprice.com",
+   "points": [
+    "BEA-yə görə region noyabra 2013-dən bəri ən aşağı qaz ehtiyatı ilə girib",
+    "Hörmüz boğazındakı pozuntular qaz qiymətlərini 2022/23 böhranından bəri ən yüksək həddə qaldırıb"
+   ]
+  },
+  {
+   "tag": "LNG",
+   "headline": "Asiya kömürə üz tutur, Avropa *bahalı LNG* almağa məcburdur",
+   "image": "assets/photos/shared/pexels_681335.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "oilprice.com",
+   "points": [
+    "Kpler məlumatına görə Asiyanın noyabr LNG idxalı 22,65 milyon ton olub",
+    "Avropa elektrik istehsalını Asiya qədər kömürə keçirə bilmir"
+   ]
+  }
+ ],
+ "closing_title": "Daha çoxu üçün izləyin",
+ "closing_sub": "Hər gün bazar xəbərləri",
+ "caption": "Trend və AzerNews-un hesablamalarına görə noyabrın 30-dan dekabrın 4-dək Azeri Light markalı neftin orta qiyməti əvvəlki həftəyə nisbətən 5,83 dollar və ya 5,9% artaraq barel üçün 104,92 dollar olub. Həftə ərzində ən yüksək qiymət 105,88, ən aşağı qiymət 101,50 dollar təşkil edib. Dated Brent isə orta hesabla 101,84 dollara qalxıb.\n\noilprice.com-un yazdığına görə Avropa soyuq qış və kifayət qədər olmayan ehtiyat planları səbəbindən 2022-dən bəri ən çətin enerji sınağı qarşısındadır. Beynəlxalq Enerji Agentliyinə görə region noyabrda 2013-dən bəri ən aşağı təbii qaz ehtiyatı ilə isitmə mövsümünə girib.\n\nKpler məlumatlarına görə Asiyanın noyabr LNG idxalı 22,65 milyon ton olub. Asiya bahalı LNG əvəzinə kömürə üz tutur, Avropa isə elektrik istehsalını eyni dərəcədə kömürə keçirə bilmir.\n\nSizcə Avropa bu qışı bahalı qaz hesabına keçirəcək?\n\n#neft #azerilight #brent #qaz #enerji #iqtisadiyyat\n\n⚠️ Maliyyə məsləhəti deyil. Yalnız məlumat xarakterlidir."
+}
