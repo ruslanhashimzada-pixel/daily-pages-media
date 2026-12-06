@@ -177,7 +177,14 @@
       ],
       "cover": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/portfel/2026-12-06-03-mercedes-is-heftesi/cover.jpg",
       "publish_at": "2026-12-06T13:30:00+04:00",
-      "status": "pending"
+      "status": "done",
+      "result": {
+        "reel": {
+          "id": "18579170212078895",
+          "link": "https://www.instagram.com/reel/DgmiWSxuKEC/"
+        }
+      },
+      "at": "2026-12-06T09:31:07+00:00"
     },
     {
       "id": "portfel-04-sofaz-babek-menzil",
@@ -242,7 +249,14 @@
       ],
       "cover": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-06-03-raspberry-pi-qiymet/cover.jpg",
       "publish_at": "2026-12-06T13:30:00+04:00",
-      "status": "pending"
+      "status": "done",
+      "result": {
+        "reel": {
+          "id": "17948453874089552",
+          "link": "https://www.instagram.com/reel/DgmibCXSAwY/"
+        }
+      },
+      "at": "2026-12-06T09:31:46+00:00"
     },
     {
       "id": "texnovaxt-04-intel-chamberlain-whatsapp",
