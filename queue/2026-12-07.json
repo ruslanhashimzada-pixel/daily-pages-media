@@ -218,7 +218,9 @@
       ],
       "story": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/bullbyte/2026-12-07-04-avrupa-kis-lng-gazprom/story.jpg",
       "publish_at": "2026-12-07T18:00:00+03:00",
-      "status": "pending"
+      "status": "failed",
+      "error": "Graph API error on POST 17841480819811420/media_publish: {\"error\":{\"message\":\"Application request limit reached\",\"code\":4,\"type\":\"OAuthException\",\"error_subcode\":2207051,\"is_transient\":false,\"error_user_msg\":\"We restrict certain activity to protect our community. Tell us if you think we made a mistake.\",\"error_user_title\":\"action is blocked\",\"fbtrace_id\":\"ALSRmvoDWTZxcr5l_Qfxmkr\"}}",
+      "at": "2026-12-07T15:02:42+00:00"
     },
     {
       "id": "portfel-01-azeri-light-qaz-lng",
