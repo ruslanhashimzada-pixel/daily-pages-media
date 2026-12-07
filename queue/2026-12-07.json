@@ -142,7 +142,9 @@
       ],
       "story": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-07-04-samsung-ugreen-szenerji/story.jpg",
       "publish_at": "2026-12-07T18:00:00+04:00",
-      "status": "pending"
+      "status": "failed",
+      "error": "Graph API error on POST 17841479783152328/media_publish: {\"error\":{\"message\":\"Application request limit reached\",\"code\":4,\"type\":\"OAuthException\",\"error_subcode\":2207051,\"is_transient\":false,\"error_user_msg\":\"We restrict certain activity to protect our community. Tell us if you think we made a mistake.\",\"error_user_title\":\"action is blocked\",\"fbtrace_id\":\"AjRXM0awiI2cOkczZCUIXkg\"}}",
+      "at": "2026-12-07T14:00:55+00:00"
     },
     {
       "id": "bullbyte-01-fon-cikisi-adb-havayolu",
