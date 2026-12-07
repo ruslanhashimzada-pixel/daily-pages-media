@@ -1,0 +1,85 @@
+{
+ "page": {
+  "name": "TexnoVaxt",
+  "handle": "@texnovaxt"
+ },
+ "theme": {
+  "bg": "#0B2342",
+  "fg": "#FFFFFF",
+  "accent": "#F5B400",
+  "muted": "#8FA3BF",
+  "mark": [
+   "texno",
+   "vaxt",
+   1
+  ]
+ },
+ "style": "photo",
+ "swipe": "Sürüşdür →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Davamı profildə ↑"
+ },
+ "finance": true,
+ "stories": [
+  {
+   "tag": "SPACEX / TESLA",
+   "headline": "Tesla və SpaceX *birləşmə danışıqlarını* dayandırdı",
+   "image": "assets/photos/spacex_launch_arc.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Engadget",
+   "layout": "number",
+   "sub": "İki şirkət qiymətləndirmə üzrə razılığa gələ bilmədi.",
+   "number": "10%",
+   "number_label": "Tesla səhminin bazar ertəsi düşüşü"
+  },
+  {
+   "tag": "SÜNİ İNTELLEKT",
+   "headline": "Nvidia, Microsoft və OpenAI *süni intellekt agentlərini* birləşdirir",
+   "image": "assets/photos/shared/pexels_8386440.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "The Verge",
+   "points": [
+    "Təşəbbüsdə Notion da iştirak edir",
+    "Məqsəd: bacarıq, plaqin və təlimatların fərqli agentlər arasında paylaşılması"
+   ]
+  },
+  {
+   "tag": "SOSİAL MEDİA",
+   "headline": "Reddit yaş proqnozunu *bütün dünyada* tətbiq etməyə başladı",
+   "image": "assets/photos/shared/pexels_1092644.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "The Verge",
+   "points": [
+    "13-17 yaşlı olduğu güman edilən hesablara yeniyetmə məhdudiyyətləri tətbiq olunur",
+    "Yetkinlərə aid kontentə giriş bağlanır, çat və açıq profil məhdudlaşır"
+   ]
+  },
+  {
+   "tag": "TƏHLÜKƏSİZLİK",
+   "headline": "NATO Baş katibi: süni intellekt *şifrələməni* gözləniləndən tez sındıra bilər",
+   "image": "assets/photos/shared/pexels_207580.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Azərtac",
+   "points": [
+    "Rutte alyansın bu təhlükəni çox ciddi qəbul etdiyini bildirdi",
+    "Xəbəri Azərtac və Bloomberg HT yayıb"
+   ]
+  }
+ ],
+ "closing_title": "Daha çoxu üçün izləyin",
+ "closing_sub": "Hər gün texnologiya xəbərləri",
+ "caption": "Tesla-nın SEC-ə təqdim etdiyi bildirişə görə Tesla və SpaceX-in xüsusi komitələri mümkün birləşmənin şərtləri, xüsusilə də qiymətləndirmə üzrə razılığa gələ bilmədi və danışıqlar dayandırıldı. Engadget-in yazdığına görə Tesla səhmi bazar ertəsi təxminən 10% düşərək 368 dollara enib.\n\nThe Verge-in Bloomberg-ə istinadən yazdığına görə OpenAI, Nvidia, Microsoft və Notion 'Interoperable Context' adlı təşəbbüsü dəstəkləyir. Şirkətlər bacarıq, plaqin və təlimatların müxtəlif süni intellekt agentləri arasında paylaşılması üçün mövcud və yeni standartları tətbiq edəcəklərini bildirib.\n\nThe Verge və Engadget-in yazdığına görə Reddit yaş proqnozunu artıq qlobal səviyyədə istifadə edir. Hesabın yaşı və bağlı e-poçt kimi siqnallara əsaslanan sistem 13-17 yaşlı olduğunu güman etdiyi istifadəçilər üçün yetkinlərə aid kontentə girişi bağlayır, açıq profili söndürür və çatı məhdudlaşdırır.\n\nAzərtac və Bloomberg HT-nin verdiyi məlumata görə NATO-nun Baş katibi Mark Rutte süni intellektin alyansın şifrələmə sistemlərini gözləniləndən daha tez sındıra biləcəyini deyib. Rutte NATO-nun bu təhlükəni son dərəcə ciddi qəbul etdiyini vurğulayıb.\n\nSizcə süni intellekt agentləri həqiqətən vahid dildə danışa biləcək?\n\n#texnologiya #süniintellekt #tesla #spacex #reddit\n\nℹ️ Yalnız məlumat üçündür, maliyyə məsləhəti deyil."
+}

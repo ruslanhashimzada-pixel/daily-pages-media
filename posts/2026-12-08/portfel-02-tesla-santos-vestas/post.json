@@ -1,0 +1,69 @@
+{
+ "page": {
+  "name": "Portfel",
+  "handle": "@portfel.news"
+ },
+ "theme": {
+  "bg": "#0B3A2B",
+  "fg": "#F8F8F0",
+  "accent": "#D6A419",
+  "muted": "#9BB3A8",
+  "mark": [
+   "port",
+   "fel",
+   1
+  ],
+  "note": "Maliyyə məsləhəti deyil"
+ },
+ "style": "photo",
+ "swipe": "Sürüşdür →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Davamı profildə ↑"
+ },
+ "finance": true,
+ "stories": [
+  {
+   "tag": "SƏHM",
+   "headline": "Tesla səhmi *10% düşdü*, SpaceX danışıqları bitdi",
+   "image": "assets/photos/spacex_launch_arc.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "MarketWatch",
+   "sub": "Qiymətləndirmə fikir ayrılığı birləşmə planını bitirdi."
+  },
+  {
+   "tag": "ENERJİ",
+   "headline": "XRG və MidOcean *Santos* üçün birgə təklif nəzərdən keçirir",
+   "image": "assets/photos/offshore_platform.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "oilprice.com",
+   "points": [
+    "Bloomberg-in yazdığına görə danışıqlar ilkin mərhələdədir",
+    "Santos səhmi 7,1% artaraq 10,10 Avstraliya dollarına çatdı"
+   ]
+  },
+  {
+   "tag": "ENERJİ",
+   "headline": "Vestas səhmləri *15% düşdü*: dənizdə növbəti qanad qırıldı",
+   "image": "assets/photos/shared/pexels_414837.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "oilprice.com",
+   "points": [
+    "Hollandiyada Hollandse Kust West parkında V236-15.0 MW turbinin qanadı zədələnib",
+    "Bu, il ərzində ikinci belə hadisədir"
+   ]
+  }
+ ],
+ "closing_title": "Daha çoxu üçün izləyin",
+ "closing_sub": "Hər gün bazar xəbərləri",
+ "caption": "Engadget və MarketWatch-un yazdığına görə Tesla ilə SpaceX qiymətləndirmə üzrə razılığa gələ bilmədiyi üçün birləşmə danışıqlarını dayandırdı. Tesla səhmi bazar ertəsi təxminən 10% düşərək 368 dollara enib. Yorkville Ives analitiki CNBC-yə razılaşma üçün Tesla-nın bir səhminin 475 dollardan yuxarı qiymətləndirilməli olduğunu deyib.\n\noilprice.com-un Bloomberg-ə istinadən yazdığına görə Abu-Dabinin XRG şirkəti və Aramco dəstəkli MidOcean Avstraliyanın qaz istehsalçısı Santos üçün birgə təklifi müzakirə edir. Danışıqlar ilkin mərhələdədir, təklif hələ verilməyib. Santos səhmi 7,1% artaraq 10,10 Avstraliya dollarına çatıb.\n\noilprice.com-un yazdığına görə Vestas-ın səhmləri bazar ertəsi Kopenhagendə 15% düşüb. Şirkət Hollandiyadakı Hollandse Kust West dəniz külək parkında V236-15.0 MW turbinin qanadının işləmə zamanı zədələndiyini bildirib. Personal təhlükəsizdir. Bu, il ərzində Vestas turbinlərində ikinci belə hadisədir.\n\nSizcə Santos üçün rəsmi təklif veriləcək?\n\n#tesla #spacex #santos #vestas #enerji #səhm\n\n⚠️ Maliyyə məsləhəti deyil. Yalnız məlumat xarakterlidir."
+}

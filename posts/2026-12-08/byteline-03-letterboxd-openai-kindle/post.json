@@ -1,0 +1,67 @@
+{
+ "page": {
+  "name": "Byteline",
+  "handle": "@byteline.daily"
+ },
+ "theme": {
+  "bg": "#111111",
+  "fg": "#FFFFFF",
+  "accent": "#FF5A1F",
+  "muted": "#8C8C8C"
+ },
+ "style": "photo",
+ "swipe": "Kaydır →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Devamı profilde ↑"
+ },
+ "finance": true,
+ "stories": [
+  {
+   "tag": "ŞİRKET HABERİ",
+   "headline": "New York Times *Letterboxd'ı* 330 milyon dolara alıyor",
+   "image": "assets/photos/shared/pexels_2148222.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Engadget",
+   "points": [
+    "Anlaşmanın 2027'nin ilk çeyreğinde kapanması bekleniyor",
+    "Platform ayrı bir ürün olarak ücretsiz kalacak"
+   ],
+   "layout": "band"
+  },
+  {
+   "tag": "YAPAY ZEKÂ",
+   "headline": "OpenAI'ın gelir artışı *hız kesti*",
+   "image": "assets/photos/shared/pexels_6770610.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "ShiftDelete",
+   "points": [
+    "WSJ'ye göre yıllıklandırılmış gelir kasım sonunda 50 milyar dolarda kaldı",
+    "Bu rakam iç hedefin yaklaşık yüzde 20 gerisinde"
+   ]
+  },
+  {
+   "tag": "KİTAP",
+   "headline": "Kindle'a *yazar notları* geliyor",
+   "image": "assets/photos/shared/pexels_356056.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "The Verge",
+   "points": [
+    "Yazarlar favori alıntılarını ve sahne ilhamlarını paylaşabilecek",
+    "iOS Kindle uygulamasında beta olarak açıldı"
+   ]
+  }
+ ],
+ "closing_title": "Daha fazlası için takipte kal",
+ "closing_sub": "Her gün teknoloji haberleri",
+ "caption": "Engadget ve Bloomberg HT'ye göre New York Times Company, film severlerin sosyal ağı Letterboxd'ı 330 milyon dolara satın alacak. Anlaşmanın 2027'nin ilk çeyreğinde kapanması bekleniyor. Platformun aylık 35 milyon kullanıcısı var, ayrı bir ürün olarak ücretsiz kalacak.\n\nWSJ'ye dayanan habere göre OpenAI'ın yıllıklandırılmış geliri kasım sonunda 50 milyar dolarda kaldı ve iç hedefin yaklaşık yüzde 20 gerisine düştü. Haberi ShiftDelete ve Webtekno aktardı.\n\nThe Verge ve Engadget'a göre Amazon, Kindle kitaplarına yazar notları ekliyor. Yazarlar favori alıntılarını veya bir sahneye ilham veren şeyleri okurlarla paylaşabilecek. Özellik şimdilik iOS Kindle uygulamasında beta olarak açık.\n\nSiz Letterboxd kullanıyor musunuz?\n\n#teknoloji #openai #letterboxd #kindle #yapayzeka\n\nℹ️ Yalnızca bilgilendirme amaçlıdır, yatırım tavsiyesi değildir."
+}

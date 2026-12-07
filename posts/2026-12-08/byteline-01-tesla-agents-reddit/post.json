@@ -1,0 +1,80 @@
+{
+ "page": {
+  "name": "Byteline",
+  "handle": "@byteline.daily"
+ },
+ "theme": {
+  "bg": "#111111",
+  "fg": "#FFFFFF",
+  "accent": "#FF5A1F",
+  "muted": "#8C8C8C"
+ },
+ "style": "photo",
+ "swipe": "Kaydır →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Devamı profilde ↑"
+ },
+ "finance": true,
+ "stories": [
+  {
+   "tag": "SPACEX / TESLA",
+   "headline": "Tesla ve SpaceX *birleşme görüşmelerini* bitirdi",
+   "image": "assets/photos/spacex_launch_arc.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Engadget",
+   "layout": "number",
+   "sub": "İki şirket değerleme konusunda anlaşamadı.",
+   "number": "%10",
+   "number_label": "Tesla hissesinin pazartesi düşüşü"
+  },
+  {
+   "tag": "YAPAY ZEKÂ",
+   "headline": "Nvidia, Microsoft ve OpenAI *yapay zekâ ajanlarını* birbirine bağlıyor",
+   "image": "assets/photos/shared/pexels_8386440.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "The Verge",
+   "points": [
+    "Girişimde Notion da yer alıyor",
+    "Amaç: beceri, eklenti ve talimatların farklı ajanlar arasında paylaşılması"
+   ]
+  },
+  {
+   "tag": "SOSYAL MEDYA",
+   "headline": "Reddit yaş tahminini *tüm dünyada* kullanmaya başladı",
+   "image": "assets/photos/shared/pexels_1092644.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "The Verge",
+   "points": [
+    "13-17 yaş arası olduğu tahmin edilen hesaplara genç kısıtlamaları uygulanıyor",
+    "Olgun içeriğe erişim kapanıyor, sohbet ve herkese açık profil sınırlanıyor"
+   ]
+  },
+  {
+   "tag": "GÜVENLİK",
+   "headline": "NATO Genel Sekreteri: yapay zekâ *şifrelemeyi* beklenenden hızlı kırabilir",
+   "image": "assets/photos/shared/pexels_207580.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Bloomberg HT",
+   "points": [
+    "Rutte, ittifakın bu tehdidi son derece ciddiye aldığını söyledi",
+    "Haber Bloomberg HT ve Azertac tarafından aktarıldı"
+   ]
+  }
+ ],
+ "closing_title": "Daha fazlası için takipte kal",
+ "closing_sub": "Her gün teknoloji haberleri",
+ "caption": "Tesla'nın SEC'e yaptığı bildirime göre Tesla ve SpaceX'in özel komiteleri olası birleşmenin şartları, özellikle de değerleme konusunda anlaşamadı ve görüşmeler sona erdi. Engadget'e göre Tesla hissesi pazartesi günü yaklaşık yüzde 10 düşüp 368 dolara indi.\n\nThe Verge'ün Bloomberg'e dayandırdığı habere göre OpenAI, Nvidia, Microsoft ve Notion, 'Interoperable Context' adlı bir girişimi destekliyor. Şirketler, beceri, eklenti ve talimatların farklı yapay zekâ ajanları arasında paylaşılabilmesi için mevcut ve yeni standartları benimseyeceklerini açıkladı.\n\nThe Verge ve Engadget'a göre Reddit, yaş tahminini artık küresel olarak kullanıyor. Hesabın yaşı ve bağlı e-posta gibi sinyallere dayanan sistem, 13-17 yaş arasında olduğunu düşündüğü kullanıcılar için olgun içeriğe erişimi kapatıyor, herkese açık profili devre dışı bırakıyor ve sohbeti kısıtlıyor.\n\nBloomberg HT ve Azertac'ın aktardığına göre NATO Genel Sekreteri Mark Rutte, yapay zekânın ittifakın şifreleme sistemlerini beklenenden daha hızlı kırabileceğini söyledi. Rutte, NATO'nun bu tehdidi son derece ciddiye aldığını belirtti.\n\nSizce yapay zekâ ajanları gerçekten tek bir dil konuşabilir mi?\n\n#teknoloji #yapayzeka #tesla #spacex #reddit\n\nℹ️ Yalnızca bilgilendirme amaçlıdır, yatırım tavsiyesi değildir."
+}

@@ -1,0 +1,72 @@
+{
+ "page": {
+  "name": "BullByte",
+  "handle": "@bullbyte.daily"
+ },
+ "theme": {
+  "bg": "#0F1B2D",
+  "fg": "#F5F5F0",
+  "accent": "#2DB563",
+  "muted": "#8C96A3",
+  "mark": [
+   "bull",
+   "byte",
+   0
+  ],
+  "note": "Yatırım tavsiyesi değildir"
+ },
+ "style": "photo",
+ "swipe": "Kaydır →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Devamı profilde ↑"
+ },
+ "finance": true,
+ "stories": [
+  {
+   "tag": "TCMB",
+   "headline": "JPMorgan: *Aralık ve Ocak* faiz indirimleri rafa kalktı",
+   "image": "assets/photos/shared/pexels_210607.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Bloomberg HT",
+   "points": [
+    "TCMB bir hafta vadeli repo ihalelerini geçici olarak askıya aldı",
+    "Efektif fonlama maliyeti yüzde 36'dan yüzde 39'a çıktı"
+   ]
+  },
+  {
+   "tag": "AMB",
+   "headline": "Nagel: AMB'nin *faiz artırması* sürpriz olmamalı",
+   "image": "assets/photos/shared/pexels_1105766.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Bloomberg HT",
+   "points": [
+    "AMB Yönetim Kurulu üyesi önümüzdeki haftaki toplantıya işaret etti",
+    "Gerekçe: fiyat baskılarının kalıcı hale gelme riski"
+   ],
+   "layout": "magazine"
+  },
+  {
+   "tag": "AVRO BÖLGESİ",
+   "headline": "Euro Bölgesi'nde yatırımcı güveni *geriledi*",
+   "image": "assets/photos/shared/pexels_6801648.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Bloomberg HT",
+   "points": [
+    "Güven endeksi aralıkta 1,7 puan düşüşle 0,7 puana indi"
+   ]
+  }
+ ],
+ "closing_title": "Daha fazlası için takipte kal",
+ "closing_sub": "Her gün piyasa haberleri",
+ "caption": "Bloomberg HT'ye göre JPMorgan ekonomisti Fatih Akçelik, TCMB'nin bir hafta vadeli repo ihalelerini geçici olarak askıya alıp efektif fonlama maliyetini yüzde 36'dan yüzde 39'a çekmesinin ardından Aralık ve Ocak aylarında beklenen 100'er baz puanlık faiz indirimlerinin rafa kalktığını bildirdi.\n\nBloomberg HT'ye göre AMB Yönetim Kurulu üyesi Joachim Nagel, fiyat baskılarının kalıcı hale gelme riskleri göz önüne alındığında önümüzdeki hafta AMB'nin faiz artışı yapmasının sürpriz olmaması gerektiğini söyledi.\n\nBloomberg HT'ye göre Euro Bölgesi'nde yatırımcı güven endeksi aralık ayında 1,7 puanlık düşüşle 0,7 puana indi.\n\nSizce Merkez Bankaları yeni yıla nasıl girecek?\n\n#tcmb #faiz #amb #euro #piyasalar #ekonomi\n\n⚠️ Yatırım tavsiyesi değildir. Yalnızca bilgilendirme amaçlıdır."
+}

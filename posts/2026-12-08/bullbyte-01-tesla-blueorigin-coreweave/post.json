@@ -1,0 +1,72 @@
+{
+ "page": {
+  "name": "BullByte",
+  "handle": "@bullbyte.daily"
+ },
+ "theme": {
+  "bg": "#0F1B2D",
+  "fg": "#F5F5F0",
+  "accent": "#2DB563",
+  "muted": "#8C96A3",
+  "mark": [
+   "bull",
+   "byte",
+   0
+  ],
+  "note": "Yatırım tavsiyesi değildir"
+ },
+ "style": "photo",
+ "swipe": "Kaydır →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Devamı profilde ↑"
+ },
+ "finance": true,
+ "stories": [
+  {
+   "tag": "HİSSE",
+   "headline": "Tesla hissesi *yüzde 10 düştü*, SpaceX görüşmeleri bitti",
+   "image": "assets/photos/spacex_launch_arc.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "MarketWatch",
+   "layout": "number",
+   "sub": "Değerleme anlaşmazlığı birleşme planını bitirdi.",
+   "number": "%10",
+   "number_label": "Tesla hissesi, 7 Aralık"
+  },
+  {
+   "tag": "ŞİRKET",
+   "headline": "Blue Origin *10 milyar dolar* yatırım aldı",
+   "image": "assets/photos/spacex_rocket_night.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Bloomberg HT",
+   "points": [
+    "Şirketin değerlemesi 140 milyar doları aşıyor",
+    "Yatırımcılar Silikon Vadisi ve Wall Street'in önde gelen isimleri"
+   ]
+  },
+  {
+   "tag": "HİSSE",
+   "headline": "CoreWeave *3 milyar dolarlık* hisse arzını fiyatlandırdı",
+   "image": "assets/photos/shared/pexels_325229.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Bloomberg HT",
+   "points": [
+    "Hisseleri Jane Street satın alacak",
+    "MarketWatch'a göre CoreWeave ve diğer 'neocloud' hisseleri pazartesi düştü"
+   ]
+  }
+ ],
+ "closing_title": "Daha fazlası için takipte kal",
+ "closing_sub": "Her gün piyasa haberleri",
+ "caption": "Engadget ve MarketWatch'a göre Tesla ile SpaceX birleşme görüşmelerini değerleme konusunda anlaşamadıkları için sonlandırdı. Tesla hissesi pazartesi yaklaşık yüzde 10 düşerek 368 dolara indi. Yorkville Ives analisti CNBC'ye, anlaşmanın olması için Tesla'nın hisse başına 475 doların üzerinde değerlenmesi gerektiğini söyledi.\n\nBloomberg HT'nin aktardığına göre Jeff Bezos'un şirketi Blue Origin, 140 milyar doları aşan bir değerleme üzerinden 10 milyar dolardan fazla kaynak topladığını duyurdu. Yatırımcılar arasında Silikon Vadisi ve Wall Street'in önde gelen isimleri var.\n\nBloomberg HT'ye göre CoreWeave, Jane Street'in satın alacağı 3 milyar dolarlık hisse arzını fiyatlandırdı. MarketWatch ise CoreWeave ve diğer 'neocloud' hisselerinin pazartesi günü düştüğünü yazdı.\n\nSizce Tesla ile SpaceX bir gün yeniden masaya oturur mu?\n\n#tesla #spacex #coreweave #blueorigin #borsa #hisse\n\n⚠️ Yatırım tavsiyesi değildir. Yalnızca bilgilendirme amaçlıdır."
+}

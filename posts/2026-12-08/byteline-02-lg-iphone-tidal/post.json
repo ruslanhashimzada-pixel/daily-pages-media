@@ -1,0 +1,66 @@
+{
+ "page": {
+  "name": "Byteline",
+  "handle": "@byteline.daily"
+ },
+ "theme": {
+  "bg": "#111111",
+  "fg": "#FFFFFF",
+  "accent": "#FF5A1F",
+  "muted": "#8C8C8C"
+ },
+ "style": "photo",
+ "swipe": "Kaydır →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Devamı profilde ↑"
+ },
+ "stories": [
+  {
+   "tag": "SİBER GÜVENLİK",
+   "headline": "LG Energy Solution'a siber saldırı: *üretim durdu*",
+   "image": "assets/photos/shared/pexels_2882552.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "DonanımHaber",
+   "points": [
+    "Şirket dünya genelindeki fabrikalarında üretime ara verdi",
+    "Bloomberg HT'ye göre üretim saldırının ardından yeniden başladı"
+   ],
+   "layout": "boxes"
+  },
+  {
+   "tag": "APPLE",
+   "headline": "Taksidi ödenmeyen iPhone'da *uygulamalar kısıtlanabilecek*",
+   "image": "assets/photos/shared/pexels_699122.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "ShiftDelete",
+   "points": [
+    "Managed Financing programı iPhone 15 ve sonraki modelleri kapsıyor",
+    "Şimdilik yalnızca Güney Afrika'da kullanılıyor"
+   ]
+  },
+  {
+   "tag": "MÜZİK",
+   "headline": "Tidal *29 milyon* yapay zekâ şarkısını platformdan siliyor",
+   "image": "assets/photos/shared/pexels_3825517.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Ars Technica",
+   "points": [
+    "9 Aralık'tan itibaren tamamen yapay zekâyla üretildiği düşünülen şarkılar kaldırılacak",
+    "Sürecin tamamlanması birkaç hafta sürecek"
+   ]
+  }
+ ],
+ "closing_title": "Daha fazlası için takipte kal",
+ "closing_sub": "Her gün teknoloji haberleri",
+ "caption": "DonanımHaber ve Webtekno'nun aktardığına göre LG Energy Solution, grubun bulut sistemlerine yetkisiz erişim tespit edilince dünya genelindeki tüm batarya fabrikalarında üretime ara verdi. Bloomberg HT, şirketin saldırının ardından üretime yeniden başladığını yazdı. Grup çapında daha geniş bir veri ihlali olup olmadığı araştırılıyor.\n\nShiftDelete ve DonanımHaber'e göre Apple'ın yeni iPhone finansman seçeneğinde ödeme gecikirse bazı uygulamalara ve özelliklere erişim kısıtlanabiliyor. Sistem iPhone 15 ve sonraki modelleri kapsıyor, şimdilik yalnızca Güney Afrika'da kullanılıyor.\n\nArs Technica'ya göre Tidal, 9 Aralık'tan itibaren tamamen yapay zekâyla üretildiğini düşündüğü şarkıları platformdan kaldırıyor. Tahmini 29 milyon parça silinecek ve süreç birkaç hafta sürecek.\n\nSizce yapay zekâ şarkıları müzik platformlarından silinmeli mi?\n\n#teknoloji #sibergüvenlik #apple #iphone #müzik"
+}

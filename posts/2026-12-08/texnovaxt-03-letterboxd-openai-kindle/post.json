@@ -1,0 +1,72 @@
+{
+ "page": {
+  "name": "TexnoVaxt",
+  "handle": "@texnovaxt"
+ },
+ "theme": {
+  "bg": "#0B2342",
+  "fg": "#FFFFFF",
+  "accent": "#F5B400",
+  "muted": "#8FA3BF",
+  "mark": [
+   "texno",
+   "vaxt",
+   1
+  ]
+ },
+ "style": "photo",
+ "swipe": "Sürüşdür →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Davamı profildə ↑"
+ },
+ "finance": true,
+ "stories": [
+  {
+   "tag": "ŞİRKƏT XƏBƏRİ",
+   "headline": "New York Times *Letterboxd-u* 330 milyon dollara alır",
+   "image": "assets/photos/shared/pexels_2148222.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Engadget",
+   "points": [
+    "Razılaşmanın 2027-ci ilin birinci rübündə bağlanması gözlənilir",
+    "Platforma ayrıca məhsul kimi pulsuz qalacaq"
+   ],
+   "layout": "band"
+  },
+  {
+   "tag": "SÜNİ İNTELLEKT",
+   "headline": "OpenAI-ın gəlir artımı *yavaşladı*",
+   "image": "assets/photos/shared/pexels_6770610.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Webtekno",
+   "points": [
+    "WSJ-yə görə illik gəlir noyabrın sonunda 50 milyard dollarda qalıb",
+    "Bu göstərici daxili hədəfdən təxminən 20% geridədir"
+   ]
+  },
+  {
+   "tag": "KİTAB",
+   "headline": "Kindle-a *müəllif qeydləri* gəlir",
+   "image": "assets/photos/shared/pexels_356056.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "The Verge",
+   "points": [
+    "Müəlliflər sevimli sitatlarını və səhnə ilhamlarını paylaşa biləcək",
+    "iOS Kindle tətbiqində beta olaraq açılıb"
+   ]
+  }
+ ],
+ "closing_title": "Daha çoxu üçün izləyin",
+ "closing_sub": "Hər gün texnologiya xəbərləri",
+ "caption": "Engadget və Bloomberg HT-nin yazdığına görə New York Times Company kinosevərlərin sosial şəbəkəsi Letterboxd-u 330 milyon dollara alacaq. Razılaşmanın 2027-ci ilin birinci rübündə bağlanması gözlənilir. Platformanın aylıq 35 milyon istifadəçisi var, ayrıca məhsul kimi pulsuz qalacaq.\n\nWSJ-yə istinadən verilən xəbərə görə OpenAI-ın illikləşdirilmiş gəliri noyabrın sonunda 50 milyard dollarda qalıb və daxili hədəfdən təxminən 20% geri düşüb. Xəbəri ShiftDelete və Webtekno yayıb.\n\nThe Verge və Engadget-in yazdığına görə Amazon Kindle kitablarına müəllif qeydləri əlavə edir. Müəlliflər sevimli sitatlarını və bir səhnəyə ilham verənləri oxucularla bölüşə biləcək. Funksiya hələlik iOS Kindle tətbiqində beta olaraq açıqdır.\n\nSiz Letterboxd istifadə edirsiniz?\n\n#texnologiya #openai #letterboxd #kindle #süniintellekt\n\nℹ️ Yalnız məlumat üçündür, maliyyə məsləhəti deyil."
+}

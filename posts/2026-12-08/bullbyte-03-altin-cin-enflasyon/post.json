@@ -1,0 +1,73 @@
+{
+ "page": {
+  "name": "BullByte",
+  "handle": "@bullbyte.daily"
+ },
+ "theme": {
+  "bg": "#0F1B2D",
+  "fg": "#F5F5F0",
+  "accent": "#2DB563",
+  "muted": "#8C96A3",
+  "mark": [
+   "bull",
+   "byte",
+   0
+  ],
+  "note": "Yatırım tavsiyesi değildir"
+ },
+ "style": "photo",
+ "swipe": "Kaydır →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Devamı profilde ↑"
+ },
+ "finance": true,
+ "stories": [
+  {
+   "tag": "ALTIN",
+   "headline": "Altın, Fed endişesiyle *geriledi*",
+   "image": "assets/photos/gold_bars.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Bloomberg HT",
+   "points": [
+    "Üç günlük yükselişin ardından fiyatlar düştü",
+    "Hisseler ivme kaybetti, yatırımcılar Fed öncesi faiz artırımı beklentisini tartıyor"
+   ],
+   "layout": "band"
+  },
+  {
+   "tag": "ALTIN",
+   "headline": "Çin'in altın alımı *25. aya* ulaştı",
+   "image": "assets/photos/gold_bars.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Bloomberg HT",
+   "points": [
+    "Çin kasımda rezervlerine altın eklemeye devam etti",
+    "Altın fiyatları bir yılı aşkın sürenin en düşük seviyesine gerilemişti"
+   ]
+  },
+  {
+   "tag": "ABD",
+   "headline": "ABD'de enflasyon beklentisi *yüzde 3,5'e* geriledi",
+   "image": "assets/photos/shared/pexels_4386321.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Bloomberg HT",
+   "points": [
+    "Üç yıllık beklenti yüzde 3,2'ye indi",
+    "Beş yıllık beklenti yüzde 3'te sabit kaldı"
+   ]
+  }
+ ],
+ "closing_title": "Daha fazlası için takipte kal",
+ "closing_sub": "Her gün piyasa haberleri",
+ "caption": "Bloomberg HT'nin aktardığına göre altın fiyatları, hisse senetlerinin ivme kaybetmesi ve yatırımcıların Fed'in yılın son toplantısı öncesinde faiz artırımlarına ilişkin beklentileri değerlendirmesiyle üç günlük yükselişin ardından geriledi.\n\nBloomberg HT'ye göre Çin, altın fiyatlarının bir yılı aşkın sürenin en düşük seviyesine gerilemesinin ardından kasım ayında rezervlerine daha fazla altın ekledi ve alım serisini 25 aya çıkardı.\n\nNew York Fed anketine göre ABD'de tüketicilerin bir yıllık enflasyon beklentisi kasımda yüzde 3,5'e, üç yıllık beklentisi yüzde 3,2'ye geriledi. Beş yıllık beklenti ise yüzde 3'te sabit kaldı. Haberi Bloomberg HT aktardı.\n\nSizce altın Fed kararı sonrası nasıl hareket eder?\n\n#altın #fed #çin #enflasyon #piyasalar #ekonomi\n\n⚠️ Yatırım tavsiyesi değildir. Yalnızca bilgilendirme amaçlıdır."
+}

@@ -1,0 +1,52 @@
+{
+ "page": {
+  "name": "BullByte",
+  "handle": "@bullbyte.daily"
+ },
+ "theme": {
+  "bg": "#0F1B2D",
+  "fg": "#F5F5F0",
+  "accent": "#2DB563",
+  "muted": "#8C96A3",
+  "mark": [
+   "bull",
+   "byte",
+   0
+  ],
+  "note": "Yatırım tavsiyesi değildir"
+ },
+ "finance": true,
+ "clips": [
+  {
+   "path": "assets/video/mixkit_45661.mp4",
+   "seconds": 4.5
+  },
+  {
+   "path": "assets/video/mixkit_18249.mp4",
+   "seconds": 4.5,
+   "start": 1
+  },
+  {
+   "path": "assets/video/mixkit_14114.mp4",
+   "seconds": 4.5,
+   "start": 1
+  }
+ ],
+ "label": "Audi'de 12 bin 500 kişi *daha* işten çıkarılabilir",
+ "subs": [
+  [
+   0.8,
+   "Audi yönetimi kapsamlı bir tasarruf paketi sundu"
+  ],
+  [
+   4.2,
+   "12 bin 500 çalışan daha işten çıkarılabilir"
+  ],
+  [
+   8.4,
+   "Tüm personelin taban maaşında yüzde 20 kesinti öngörülüyor"
+  ]
+ ],
+ "mark": "© TRT Haber",
+ "caption": "TRT Haber ve Bloomberg HT'ye göre Volkswagen Grubu'na bağlı Audi'nin yönetimi, derinleşen mali kriz ve artan maliyetler nedeniyle 12 bin 500 çalışanı daha işten çıkarmayı ve tüm personelin taban maaşında yüzde 20 kesintiye gitmeyi öngören kapsamlı bir tasarruf paketi sundu.\n\nSizce otomotiv sektörü zor bir döneme mi giriyor?\n\n#audi #otomotiv #volkswagen #ekonomi #piyasalar\n\n⚠️ Yatırım tavsiyesi değildir. Yalnızca bilgilendirme amaçlıdır."
+}

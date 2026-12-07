@@ -1,0 +1,50 @@
+{
+ "page": {
+  "name": "TexnoVaxt",
+  "handle": "@texnovaxt"
+ },
+ "theme": {
+  "bg": "#0B2342",
+  "fg": "#FFFFFF",
+  "accent": "#F5B400",
+  "muted": "#8FA3BF",
+  "mark": [
+   "texno",
+   "vaxt",
+   1
+  ]
+ },
+ "clips": [
+  {
+   "path": "assets/video/pexels_7140931_device_closeup.mp4",
+   "seconds": 4.5
+  },
+  {
+   "path": "assets/video/mixkit_23282.mp4",
+   "seconds": 4.5,
+   "start": 1
+  },
+  {
+   "path": "assets/video/pexels_1085656_blue_cables.mp4",
+   "seconds": 4.5,
+   "start": 1
+  }
+ ],
+ "label": "Telefon qiymətləri *2028-ə qədər* bahalaşa bilər",
+ "subs": [
+  [
+   0.8,
+   "IDC: orta telefon qiyməti 2027-də 682 dollar"
+  ],
+  [
+   4.2,
+   "Artım 2028-in ikinci rübünə qədər davam edə bilər"
+  ],
+  [
+   8.4,
+   "Xiaomi: yaddaş xərcləri 400% artıb"
+  ]
+ ],
+ "mark": "© ShiftDelete",
+ "caption": "ShiftDelete-in yazdığına görə yaddaş böhranı telefon qiymətlərinə təzyiqi artırır. IDC orta smartfon qiymətinin 2027-də 682 dollara çatmasını və artımın 2028-in ikinci rübünə qədər davam etməsini gözləyir. Webtekno-ya görə Xiaomi Qrupunun sədri Lu Weibing də 400% artan yaddaş xərclərinə görə qiymətlərin yüksəlməyə davam edəcəyini deyib.\n\nYeni telefon almaq üçün gözləmək lazımdır?\n\n#texnologiya #telefon #xiaomi #idc #yaddaş"
+}

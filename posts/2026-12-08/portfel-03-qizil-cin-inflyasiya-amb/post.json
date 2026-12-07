@@ -1,0 +1,87 @@
+{
+ "page": {
+  "name": "Portfel",
+  "handle": "@portfel.news"
+ },
+ "theme": {
+  "bg": "#0B3A2B",
+  "fg": "#F8F8F0",
+  "accent": "#D6A419",
+  "muted": "#9BB3A8",
+  "mark": [
+   "port",
+   "fel",
+   1
+  ],
+  "note": "Maliyyə məsləhəti deyil"
+ },
+ "style": "photo",
+ "swipe": "Sürüşdür →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Davamı profildə ↑"
+ },
+ "finance": true,
+ "stories": [
+  {
+   "tag": "QIZIL",
+   "headline": "Qızıl Fed narahatlığı ilə *geriləyib*",
+   "image": "assets/photos/gold_bars.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Bloomberg HT",
+   "points": [
+    "Üç günlük artımdan sonra qiymətlər düşüb",
+    "Səhmlər sürət itirib, investorlar Fed iclası öncəsi faiz artımı gözləntilərini qiymətləndirir"
+   ],
+   "layout": "boxes"
+  },
+  {
+   "tag": "QIZIL",
+   "headline": "Çinin qızıl alışı *25-ci aya* çatdı",
+   "image": "assets/photos/gold_bars.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Bloomberg HT",
+   "points": [
+    "Çin noyabrda ehtiyatlarına qızıl əlavə etməyə davam edib",
+    "Qızılın qiyməti bir ildən çox müddətin ən aşağı həddinə enmişdi"
+   ]
+  },
+  {
+   "tag": "ABŞ",
+   "headline": "ABŞ-da inflyasiya gözləntisi *3,5%-ə* düşüb",
+   "image": "assets/photos/shared/pexels_4386321.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Bloomberg HT",
+   "points": [
+    "Üç illik gözlənti 3,2%-ə enib",
+    "Beş illik gözlənti 3%-də dəyişməyib"
+   ]
+  },
+  {
+   "tag": "AMB",
+   "headline": "Nagel: AMB-nin *faiz artımı* təəccüb doğurmamalıdır",
+   "image": "assets/photos/shared/pexels_1105766.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Bloomberg HT",
+   "points": [
+    "AMB İdarə Heyətinin üzvü gələn həftəki iclasa işarə etdi",
+    "Səbəb: qiymət təzyiqlərinin daimi xarakter alma riski"
+   ]
+  }
+ ],
+ "closing_title": "Daha çoxu üçün izləyin",
+ "closing_sub": "Hər gün bazar xəbərləri",
+ "caption": "Bloomberg HT-nin yazdığına görə qızılın qiyməti səhmlərin sürət itirməsi və investorların Fed-in ilin son iclası öncəsi faiz artımı gözləntilərini qiymətləndirməsi fonunda üç günlük artımdan sonra geriləyib.\n\nBloomberg HT-yə görə Çin qızılın qiymətinin bir ildən çox müddətin ən aşağı səviyyəsinə enməsindən sonra noyabrda ehtiyatlarına daha çox qızıl əlavə edib və alış seriyasını 25 aya çatdırıb.\n\nNyu-York Fed sorğusuna görə ABŞ-da istehlakçıların bir illik inflyasiya gözləntisi noyabrda 3,5%-ə, üç illik gözləntisi isə 3,2%-ə düşüb. Beş illik gözlənti 3%-də qalıb. Xəbəri Bloomberg HT yayıb.\n\nBloomberg HT-nin yazdığına görə Avropa Mərkəzi Bankının İdarə Heyətinin üzvü Joachim Nagel qiymət təzyiqlərinin daimi xarakter alma riskini nəzərə alaraq gələn həftə AMB-nin faizi qaldırmasının təəccüb doğurmamalı olduğunu deyib.\n\nSizcə Fed iclasından sonra qızıl necə hərəkət edəcək?\n\n#qızıl #fed #inflyasiya #avro #bazarlar #iqtisadiyyat\n\n⚠️ Maliyyə məsləhəti deyil. Yalnız məlumat xarakterlidir."
+}

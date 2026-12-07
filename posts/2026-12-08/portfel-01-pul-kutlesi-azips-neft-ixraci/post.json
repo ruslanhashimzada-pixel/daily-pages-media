@@ -1,0 +1,74 @@
+{
+ "page": {
+  "name": "Portfel",
+  "handle": "@portfel.news"
+ },
+ "theme": {
+  "bg": "#0B3A2B",
+  "fg": "#F8F8F0",
+  "accent": "#D6A419",
+  "muted": "#9BB3A8",
+  "mark": [
+   "port",
+   "fel",
+   1
+  ],
+  "note": "Maliyyə məsləhəti deyil"
+ },
+ "style": "photo",
+ "swipe": "Sürüşdür →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Davamı profildə ↑"
+ },
+ "finance": true,
+ "stories": [
+  {
+   "tag": "PUL KÜTLƏSİ",
+   "headline": "Azərbaycanda geniş pul kütləsi *56,57 milyard manata* çatdı",
+   "image": "assets/photos/shared/pexels_164527.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Trend",
+   "points": [
+    "M3 aqreqatı oktyabrın sonunda 9,08 milyard manat artıb",
+    "İllik artım 19,1%, manatla pul kütləsi (M2) 23,4% artıb"
+   ],
+   "layout": "number",
+   "sub": "Mərkəzi Bankın statistikasına əsasən Trend-in hesablamaları.",
+   "number": "56,57 mlrd",
+   "number_label": "manat, geniş pul kütləsi (M3), oktyabrın sonu"
+  },
+  {
+   "tag": "ÖDƏNİŞLƏR",
+   "headline": "AZIPS-də əməliyyat həcmi *19,5% artdı*",
+   "image": "assets/photos/shared/pexels_6120214.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Trend",
+   "points": [
+    "Sentyabrda əməliyyat həcmi 48,18 milyard dollar ekvivalentinə çatıb"
+   ]
+  },
+  {
+   "tag": "NEFT",
+   "headline": "Azərbaycanın İsveçrəyə neft ixracı *206,3 milyon dollara* çatdı",
+   "image": "assets/photos/offshore_platform.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Trend",
+   "points": [
+    "Göstərici on aylıq nəticəni əks etdirir"
+   ]
+  }
+ ],
+ "closing_title": "Daha çoxu üçün izləyin",
+ "closing_sub": "Hər gün bazar xəbərləri",
+ "caption": "Trend-in Azərbaycan Mərkəzi Bankının statistikasına əsaslanan hesablamalarına görə oktyabrın sonunda ölkədə geniş pul kütləsi (M3) 9,08 milyard manat artaraq 56,57 milyard manata çatıb. Bu, ötən ilin oktyabrın sonu ilə müqayisədə 19,1% çoxdur. Manatla pul kütləsi (M2) isə illik 23,4% artaraq 45,68 milyard manat olub.\n\nTrend-in yazdığına görə Azərbaycanın AZIPS ödəniş sistemində əməliyyat həcmi sentyabrda 19,5% artaraq 48,18 milyard dollar ekvivalentinə çatıb.\n\nTrend-in məlumatına görə Azərbaycanın İsveçrəyə neft ixracı on ayda 206,3 milyon dollara çatıb.\n\nSizcə manatla pul kütləsinin artımı iqtisadiyyata necə təsir edəcək?\n\n#azərbaycan #manat #mərkəzibank #iqtisadiyyat #neft #bazar\n\n⚠️ Maliyyə məsləhəti deyil. Yalnız məlumat xarakterlidir."
+}

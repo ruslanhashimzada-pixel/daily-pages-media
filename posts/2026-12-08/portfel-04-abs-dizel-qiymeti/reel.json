@@ -1,0 +1,53 @@
+{
+ "page": {
+  "name": "Portfel",
+  "handle": "@portfel.news"
+ },
+ "theme": {
+  "bg": "#0B3A2B",
+  "fg": "#F8F8F0",
+  "accent": "#D6A419",
+  "muted": "#9BB3A8",
+  "mark": [
+   "port",
+   "fel",
+   1
+  ],
+  "note": "Maliyyə məsləhəti deyil"
+ },
+ "finance": true,
+ "clips": [
+  {
+   "path": "assets/video/mixkit_13935.mp4",
+   "seconds": 4.5,
+   "start": 1
+  },
+  {
+   "path": "assets/video/mixkit_20857.mp4",
+   "seconds": 4.5,
+   "start": 1
+  },
+  {
+   "path": "assets/video/mixkit_20858.mp4",
+   "seconds": 4.5,
+   "start": 1
+  }
+ ],
+ "label": "ABŞ-da dizel *avqustdan bəri ilk dəfə* 5,50 dollardan ucuzlaşdı",
+ "subs": [
+  [
+   0.8,
+   "Orta pərakəndə qiymət qalon üçün 5,46 dollar"
+  ],
+  [
+   4.2,
+   "Sentyabrın sonundakı rekord həddən 1 dollardan çox aşağıdır"
+  ],
+  [
+   8.4,
+   "Səbəb: aşağı neft qiymətləri və rekord emal"
+  ]
+ ],
+ "mark": "© oilprice.com",
+ "caption": "oilprice.com-un yazdığına görə ABŞ-da orta pərakəndə dizel qiyməti bazar ertəsi, dekabrın 7-də qalon üçün 5,4609 dollara düşərək avqustdan bəri ilk dəfə 5,50 dollardan aşağı olub. Bu, sentyabrın sonundakı 6,50 dollardan yuxarı rekord həddən 1 dollardan çox azdır. Səbəblər aşağı beynəlxalq neft qiymətləri və ABŞ-da rekord neft emalıdır.\n\nSizcə dizel qiymətləri bu səviyyədə qalacaq?\n\n#dizel #neft #enerji #abş #qiymət #bazarlar\n\n⚠️ Maliyyə məsləhəti deyil. Yalnız məlumat xarakterlidir."
+}

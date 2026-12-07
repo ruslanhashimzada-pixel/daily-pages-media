@@ -1,0 +1,71 @@
+{
+ "page": {
+  "name": "TexnoVaxt",
+  "handle": "@texnovaxt"
+ },
+ "theme": {
+  "bg": "#0B2342",
+  "fg": "#FFFFFF",
+  "accent": "#F5B400",
+  "muted": "#8FA3BF",
+  "mark": [
+   "texno",
+   "vaxt",
+   1
+  ]
+ },
+ "style": "photo",
+ "swipe": "Sürüşdür →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Davamı profildə ↑"
+ },
+ "stories": [
+  {
+   "tag": "KİBER TƏHLÜKƏSİZLİK",
+   "headline": "LG Energy Solution-a kiber hücum: *istehsal dayandı*",
+   "image": "assets/photos/shared/pexels_2882552.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Webtekno",
+   "points": [
+    "Şirkət dünya üzrə zavodlarında istehsalı dayandırdı",
+    "Bloomberg HT-yə görə hücumdan sonra istehsal bərpa olunub"
+   ],
+   "layout": "boxes"
+  },
+  {
+   "tag": "APPLE",
+   "headline": "Taksiti ödənilməyən iPhone-da *tətbiqlər məhdudlaşdırıla bilər*",
+   "image": "assets/photos/shared/pexels_699122.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "ShiftDelete",
+   "points": [
+    "Managed Financing proqramı iPhone 15 və sonrakı modelləri əhatə edir",
+    "Hələlik yalnız Cənubi Afrikada istifadə olunur"
+   ]
+  },
+  {
+   "tag": "MUSİQİ",
+   "headline": "Tidal *29 milyon* süni intellekt mahnısını platformadan silir",
+   "image": "assets/photos/shared/pexels_3825517.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Ars Technica",
+   "points": [
+    "Dekabrın 9-dan tam süni intellektlə yaradıldığı güman edilən mahnılar silinəcək",
+    "Prosesin tamamlanması bir neçə həftə çəkəcək"
+   ]
+  }
+ ],
+ "closing_title": "Daha çoxu üçün izləyin",
+ "closing_sub": "Hər gün texnologiya xəbərləri",
+ "caption": "Webtekno və DonanımHaber-in yazdığına görə LG Energy Solution qrupun bulud sistemlərinə icazəsiz giriş aşkar olunduqdan sonra dünya üzrə bütün batareya zavodlarında istehsalı dayandırıb. Bloomberg HT şirkətin hücumdan sonra istehsalı bərpa etdiyini yazıb. Qrup miqyasında daha geniş məlumat sızması olub-olmadığı araşdırılır.\n\nShiftDelete və DonanımHaber-in yazdığına görə Apple-ın yeni iPhone maliyyələşdirmə seçimində ödəniş gecikdikdə bəzi tətbiq və funksiyalara giriş məhdudlaşdırıla bilir. Sistem iPhone 15 və sonrakı modelləri əhatə edir, hələlik yalnız Cənubi Afrikada işləyir.\n\nArs Technica-nın yazdığına görə Tidal dekabrın 9-dan etibarən tam süni intellektlə yaradıldığını düşündüyü mahnıları platformadan çıxarır. Təxminən 29 milyon trek silinəcək, proses bir neçə həftə çəkəcək.\n\nSizcə süni intellekt mahnıları musiqi platformalarından silinməlidir?\n\n#texnologiya #kibertəhlükəsizlik #apple #iphone #musiqi"
+}
