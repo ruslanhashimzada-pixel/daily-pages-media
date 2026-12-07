@@ -47,7 +47,14 @@
       ],
       "cover": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-07-03-micron-nand/cover.jpg",
       "publish_at": "2026-12-07T13:30:00+03:00",
-      "status": "pending"
+      "status": "done",
+      "result": {
+        "reel": {
+          "id": "18117992939155385",
+          "link": "https://www.instagram.com/reel/DgpN-GiB9_3/"
+        }
+      },
+      "at": "2026-12-07T10:30:49+00:00"
     },
     {
       "id": "byteline-04-samsung-ugreen-taksi",
@@ -184,7 +191,14 @@
       ],
       "cover": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/bullbyte/2026-12-07-03-milyarder-serveti/cover.jpg",
       "publish_at": "2026-12-07T13:30:00+03:00",
-      "status": "pending"
+      "status": "done",
+      "result": {
+        "reel": {
+          "id": "17897778153685069",
+          "link": "https://www.instagram.com/reel/DgpODhXCy-r/"
+        }
+      },
+      "at": "2026-12-07T10:31:33+00:00"
     },
     {
       "id": "bullbyte-04-avrupa-kis-lng-gazprom",
