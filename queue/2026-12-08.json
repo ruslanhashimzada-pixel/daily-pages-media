@@ -64,7 +64,14 @@
       ],
       "cover": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-08-04-telefon-fiyatlari/cover.jpg",
       "publish_at": "2026-12-08T13:30:00+03:00",
-      "status": "pending"
+      "status": "done",
+      "result": {
+        "reel": {
+          "id": "18151552279602755",
+          "link": "https://www.instagram.com/reel/Dgryym8Js1P/"
+        }
+      },
+      "at": "2026-12-08T10:31:02+00:00"
     },
     {
       "id": "texnovaxt-01-tesla-agents-reddit",
@@ -202,7 +209,14 @@
       ],
       "cover": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/bullbyte/2026-12-08-04-audi-isten-cikarma/cover.jpg",
       "publish_at": "2026-12-08T13:30:00+03:00",
-      "status": "pending"
+      "status": "done",
+      "result": {
+        "reel": {
+          "id": "18421145443095180",
+          "link": "https://www.instagram.com/reel/Dgry3cuSalB/"
+        }
+      },
+      "at": "2026-12-08T10:31:41+00:00"
     },
     {
       "id": "portfel-01-pul-kutlesi-azips-neft-ixraci",
