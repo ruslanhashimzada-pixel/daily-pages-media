@@ -1,0 +1,69 @@
+{
+ "page": {
+  "name": "TexnoVaxt",
+  "handle": "@texnovaxt"
+ },
+ "theme": {
+  "bg": "#0B2342",
+  "fg": "#FFFFFF",
+  "accent": "#F5B400",
+  "muted": "#8FA3BF",
+  "mark": [
+   "texno",
+   "vaxt",
+   1
+  ]
+ },
+ "style": "photo",
+ "swipe": "Sürüşdür →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Davamı profildə ↑"
+ },
+ "stories": [
+  {
+   "tag": "MƏHKƏMƏ",
+   "headline": "New York Times Grok səbəbindən *SpaceX-ə* qarşı iddia qaldırdı",
+   "image": "assets/photos/shared/pexels_356056.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Ars Technica",
+   "sub": "Qəzet çat-botun son dəqiqə xəbərlərini real vaxtda köçürdüyünü iddia edir.",
+   "layout": "magazine"
+  },
+  {
+   "tag": "YOUTUBE",
+   "headline": "YouTube-un *deepfake aşkarlama* funksiyası artıq hər hesaba açıqdır",
+   "image": "assets/photos/shared/pexels_1092644.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Engadget",
+   "points": [
+    "Kanalı olmayan, hesaba daxil olmuş istifadəçilər də üzlərinin süni intellekt surətləri barədə xəbərdarlıq ala bilir",
+    "Qeydiyyat və silmə sorğuları iPhone və Android tətbiqindən göndərilə bilir",
+    "Hələlik yalnız üz təsvirlərini işarələyir"
+   ]
+  },
+  {
+   "tag": "OYUN",
+   "headline": "Yeni PS5 oyunları *2028-də də* diskdə çıxa bilər",
+   "image": "assets/photos/shared/pexels_442576.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "The Verge",
+   "points": [
+    "The Verge-ə görə nəşriyyatlar disk sifarişlərini 2027-ci il dekabrın 1-dək verməlidir",
+    "Oyunlar bu sifarişlərlə 2028-də də diskdə çıxa bilər"
+   ]
+  }
+ ],
+ "closing_title": "Daha çoxu üçün izləyin",
+ "closing_sub": "Hər gün texnologiya xəbərləri",
+ "caption": "Ars Technica-nın xəbərinə görə New York Times Grok-un son dəqiqə xəbərlərini real vaxtda \"oğurladığını\" və məqalələri yenidən quraraq istifadəçiləri X-də saxladığını iddia edərək SpaceX-ə qarşı iddia qaldırıb. Qəzet İlon Maskın ənənəvi xəbər mənbələrini öz sosial şəbəkə məhsulları ilə əvəz etməyə çalışdığını söyləyir.\n\nEngadget-in yazdığına görə YouTube üz oxşarlığı aşkarlama alətini artıq hesaba daxil olmuş hər kəsə açıb; kanal sahibi olmaq lazım deyil. Süni intellektlə yaradılmış üz surətləri barədə xəbərdarlıq almaq və silmə sorğusu göndərmək iPhone və Android tətbiqindən mümkündür.\n\nThe Verge-in yazdığına görə nəşriyyatlar yeni PlayStation oyunları üçün disk sifarişlərini 2027-ci il dekabrın 1-dək verməlidir. Yəni yeni PS5 oyunları 2028-də də diskdə çıxa bilər.\n\nSiz hələ də disklə oyun alırsınız, yoxsa rəqəmsal?\n\n#oyun #playstation #youtube #deepfake #texnologiya"
+}

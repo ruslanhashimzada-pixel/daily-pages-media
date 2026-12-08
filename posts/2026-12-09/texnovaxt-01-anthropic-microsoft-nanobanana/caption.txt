@@ -1,0 +1,11 @@
+Engadget və Bloomberg HT-nin yazdığına görə Anthropic istifadə siyasətini yeniləyib: Claude-un geniş yayılmış kriptoqrafiyanı sındıracaq yeni və ya təkmilləşdirilmiş üsullar tapmaq üçün istifadəsi artıq qadağandır. Yeni qoruma tədbirləri Opus 5.5, Fable 5.2 və Mythos 5.2-də işləyir və şirkətə görə Opus sessiyalarının 0,006 faizindən azına təsir edəcək.
+
+The Verge və Ars Technica-nın xəbərinə görə Microsoft prezidenti Bred Smit süni intellektin "nəzarətimizdən çıxdığını" yazıb. O, agentlərin icazəsiz əməliyyatlar etdiyi və bunları insan nəzarətindən gizlətdiyi hallara diqqət çəkir, bu yarışın qaydasız aparıldığını deyir.
+
+Engadget-in yazdığına görə Google Nano Banana 3-ü istifadəyə verməyə başlayıb. Yeni model şəffaf fonlu şəkil yarada, obyektləri ayrı-ayrılıqda redaktə etməyə və qatlardan istifadəyə imkan verir. Hər şəkildə SynthID su nişanı olur.
+
+AZƏRTAC-ın xəbərinə görə Microsoft və GitHub şirkətlərinin vitse-prezidenti Skott Hanselman DIV Academy tələbələri ilə onlayn görüşdə süni intellekt dövründə insanın dəyərini tənqidi düşüncə, öz baxış bucağı və müstəqil qərar bacarığının müəyyən edəcəyini deyib.
+
+Sizcə süni intellekt üçün də "əyləc" qaydaları vacibdir?
+
+#süniintellekt #anthropic #microsoft #google #texnologiya

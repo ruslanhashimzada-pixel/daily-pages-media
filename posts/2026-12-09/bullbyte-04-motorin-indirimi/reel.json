@@ -1,0 +1,53 @@
+{
+ "page": {
+  "name": "BullByte",
+  "handle": "@bullbyte.daily"
+ },
+ "theme": {
+  "bg": "#0F1B2D",
+  "fg": "#F5F5F0",
+  "accent": "#2DB563",
+  "muted": "#8C96A3",
+  "mark": [
+   "bull",
+   "byte",
+   0
+  ],
+  "note": "Yatırım tavsiyesi değildir"
+ },
+ "finance": true,
+ "clips": [
+  {
+   "path": "assets/video/mixkit_20857.mp4",
+   "seconds": 4.5,
+   "start": 1
+  },
+  {
+   "path": "assets/video/mixkit_20858.mp4",
+   "seconds": 4.5,
+   "start": 1
+  },
+  {
+   "path": "assets/video/mixkit_13935.mp4",
+   "seconds": 4.5,
+   "start": 1
+  }
+ ],
+ "label": "Motorine *5,49 TL* indirim geldi",
+ "subs": [
+  [
+   0.8,
+   "8 Aralık'tan itibaren geçerli"
+  ],
+  [
+   4.8,
+   "Motorinin litre fiyatında 5,49 TL indirim"
+  ],
+  [
+   9.0,
+   "Brent petrol geçen ay yaklaşık %20 geriledi"
+  ]
+ ],
+ "mark": "© Bloomberg HT",
+ "caption": "Bloomberg HT'nin haberine göre motorinin litre fiyatına 8 Aralık'tan itibaren geçerli olmak üzere 5,49 TL indirim geldi. Bloomberg HT'nin ayrı haberine göre Şubat vadeli Brent petrol geçen ay yaklaşık yüzde 20 geriledi.\n\nPompadaki fiyat farkını hissettiniz mi?\n\n#motorin #akaryakıt #indirim #petrol #ekonomi\n\n⚠️ Yatırım tavsiyesi değildir. Yalnızca bilgilendirme amaçlıdır."
+}

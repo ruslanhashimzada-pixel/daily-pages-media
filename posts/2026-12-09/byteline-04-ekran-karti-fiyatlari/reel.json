@@ -1,0 +1,46 @@
+{
+ "page": {
+  "name": "Byteline",
+  "handle": "@byteline.daily"
+ },
+ "theme": {
+  "bg": "#111111",
+  "fg": "#FFFFFF",
+  "accent": "#FF5A1F",
+  "muted": "#8C8C8C"
+ },
+ "clips": [
+  {
+   "path": "assets/video/mixkit_31497.mp4",
+   "seconds": 4.5,
+   "start": 1
+  },
+  {
+   "path": "assets/video/pexels_7140931_device_closeup.mp4",
+   "seconds": 4.5,
+   "start": 1
+  },
+  {
+   "path": "assets/video/pexels_1085656_blue_cables.mp4",
+   "seconds": 4.5,
+   "start": 1
+  }
+ ],
+ "label": "Ekran kartı fiyatları *2027'de iki katına* çıkabilir",
+ "subs": [
+  [
+   0.8,
+   "Hardware Unboxed'ın hesabına göre bellek krizi fiyatları itiyor"
+  ],
+  [
+   4.8,
+   "16 GB'lık RTX 5060 Ti bile 1.000 dolara yaklaşabilir"
+  ],
+  [
+   9.0,
+   "Tahmin: çıkış fiyatlarının iki katını aşabilir"
+  ]
+ ],
+ "mark": "© ShiftDelete",
+ "caption": "ShiftDelete'nin aktardığına göre Hardware Unboxed'ın hesabına göre bellek krizi nedeniyle ekran kartı fiyatları 2027'de çıkış fiyatlarının iki katını aşabilir. 16 GB'lık GeForce RTX 5060 Ti'nin bile 1.000 dolara yaklaşabileceği söyleniyor. Bu bir tahmin; kesin fiyatlar üreticilere bağlı.\n\nSizce yeni ekran kartı almak için beklemeli mi?\n\n#ekrankartı #nvidia #rtx #bellekkrizi #teknoloji"
+}

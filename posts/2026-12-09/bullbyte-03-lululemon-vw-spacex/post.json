@@ -1,0 +1,70 @@
+{
+ "page": {
+  "name": "BullByte",
+  "handle": "@bullbyte.daily"
+ },
+ "theme": {
+  "bg": "#0F1B2D",
+  "fg": "#F5F5F0",
+  "accent": "#2DB563",
+  "muted": "#8C96A3",
+  "mark": [
+   "bull",
+   "byte",
+   0
+  ],
+  "note": "Yatırım tavsiyesi değildir"
+ },
+ "style": "photo",
+ "swipe": "Kaydır →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Devamı profilde ↑"
+ },
+ "finance": true,
+ "stories": [
+  {
+   "tag": "PERAKENDE",
+   "headline": "Lululemon yıllık tahminini *düşürdü*",
+   "image": "assets/photos/shared/pexels_6693661.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "MarketWatch",
+   "sub": "Şirket 'Cyber Five' döneminde satışların zayıfladığını söyledi.",
+   "layout": "magazine"
+  },
+  {
+   "tag": "OTOMOTİV",
+   "headline": "Volkswagen *7.500 pozisyonu* kaldırıyor, gelir tahminini düşürdü",
+   "image": "assets/photos/shared/pexels_3846205.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Bloomberg HT",
+   "points": [
+    "Ağırlıklı olarak Almanya'daki üretim dışı birimlerde gönüllü ayrılık ve kısmi emeklilik programları uygulanacak",
+    "2026 satış geliri beklentisi 315 milyar avrodan 310 milyar avroya indirildi"
+   ]
+  },
+  {
+   "tag": "HİSSE",
+   "headline": "SpaceX'in *yüz milyonlarca hissesi* işleme açılıyor",
+   "image": "assets/photos/spacex_rocket_night.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "MarketWatch",
+   "points": [
+    "MarketWatch'a göre yeni bir kilit çözümü salı günü başladı",
+    "Bir analist, hissedeki düşüşün olası satışları sınırlayabileceğini söylüyor"
+   ]
+  }
+ ],
+ "closing_title": "Daha fazlası için takipte kalın",
+ "closing_sub": "Her gün piyasa haberleri",
+ "caption": "MarketWatch'a göre Lululemon yıllık tahminini düşürdü ve \"Cyber Five döneminde satış eğilimlerinin zayıfladığını\" belirtti. Şirket için tatil sezonu zor başladı.\n\nBloomberg HT'nin haberine göre Volkswagen, ağırlıklı olarak Almanya'daki üretim dışı birimlerde 7.500 kişilik istihdam azaltımı için gönüllü ayrılık ve kısmi emeklilik programlarını devreye alıyor. Şirket 2026 satış geliri beklentisini 315 milyar avrodan 310 milyar avroya indirdi.\n\nMarketWatch'ın yazdığına göre SpaceX'in yüz milyonlarca hissesi salı günü işleme açılmaya başlıyor. Bir analist, hissedeki düşüşün olası satışları sınırlayabileceğini söylüyor.\n\nSizce tatil sezonu perakendecilerin yılını kurtarır mı?\n\n#lululemon #volkswagen #spacex #hisse #borsa\n\n⚠️ Yatırım tavsiyesi değildir. Yalnızca bilgilendirme amaçlıdır."
+}

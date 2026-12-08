@@ -1,0 +1,71 @@
+{
+ "page": {
+  "name": "Portfel",
+  "handle": "@portfel.news"
+ },
+ "theme": {
+  "bg": "#0B3A2B",
+  "fg": "#F8F8F0",
+  "accent": "#D6A419",
+  "muted": "#9BB3A8",
+  "mark": [
+   "port",
+   "fel",
+   1
+  ],
+  "note": "Maliyyə məsləhəti deyil"
+ },
+ "style": "photo",
+ "swipe": "Sürüşdür →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Davamı profildə ↑"
+ },
+ "finance": true,
+ "stories": [
+  {
+   "tag": "ECB",
+   "headline": "Lane: dekabrda faiz artımı *ölçülü cavab* olardı",
+   "image": "assets/photos/shared/pexels_534229.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Bloomberg HT",
+   "sub": "ECB-nin gələn həftəki iclasında il ərzində üçüncü artım gözlənilir."
+  },
+  {
+   "tag": "ALMANİYA",
+   "headline": "Alman sənaye istehsalı *2,8% azalıb*: 2,5 ilin ən kəskin düşüşü",
+   "image": "assets/photos/shared/pexels_1105766.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Bloomberg HT",
+   "points": [
+    "Oktyabr göstəricisi Bloomberg sorğusundakı 27 iqtisadçının hamısının proqnozundan pis çıxıb",
+    "Avtomobil sektoru aşağı çəkib: Çin rəqabəti və ABŞ tarifləri təzyiq edir",
+    "Üç aylıq müqayisədə istehsal 0,1% azalıb"
+   ]
+  },
+  {
+   "tag": "TÜRKİYƏ",
+   "headline": "Türkiyə Mərkəzi Bankının son iclası: *faizin sabit qalması* gözlənilir",
+   "image": "assets/photos/shared/pexels_164527.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Daily Sabah",
+   "points": [
+    "Cümə axşamı keçiriləcək iclasda bir həftəlik repo faizinin dəyişməyəcəyi proqnozlaşdırılır",
+    "Bank keçən ay 36%-lik faiz üzrə maliyyələşdirməni dayandırıb, bankları 39%-lik gecəlik borc faizinə yönəldib",
+    "İllik inflyasiya noyabrda yenidən 30%-dən yuxarı olub"
+   ]
+  }
+ ],
+ "closing_title": "Daha çoxu üçün izləyin",
+ "closing_sub": "Hər gün bazar xəbərləri",
+ "caption": "Bloomberg HT-nin xəbərinə görə Avropa Mərkəzi Bankının baş iqtisadçısı Filip Lane \"Le Monde\"-a açıqlamasında dekabrda daha bir faiz artımı olarsa ümumi artımın 0,75 bəndə çatacağını və bunun \"mütənasib və ölçülü\" cavab olacağını deyib. Gələn həftəki iclasda bu il üçüncü artım gözlənilir.\n\nYenə Bloomberg HT-yə görə Almaniyada sənaye istehsalı oktyabrda 2,8 faiz azalaraq son iki il yarımın ən kəskin düşüşünü qeydə alıb. Göstərici sorğuda iştirak edən 27 iqtisadçının hamısının proqnozundan pis çıxıb.\n\nDaily Sabah-ın yazdığına görə Türkiyə Mərkəzi Bankının ilin son iclasında bir həftəlik repo faizini sabit saxlaması gözlənilir. Bank keçən ay 36%-lik faiz üzrə maliyyələşdirməni dayandırıb, bankları 39%-lik gecəlik borc faizinə yönəldib. İllik inflyasiya noyabrda yenidən 30%-dən yuxarı olub.\n\nSizcə Avropa Mərkəzi Bankı faizi artırmaqda davam edəcək?\n\n#ecb #faiz #almaniya #türkiyə #iqtisadiyyat\n\n⚠️ Maliyyə məsləhəti deyil. Yalnız məlumat xarakterlidir."
+}

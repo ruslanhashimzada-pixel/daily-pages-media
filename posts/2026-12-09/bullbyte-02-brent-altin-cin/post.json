@@ -1,0 +1,72 @@
+{
+ "page": {
+  "name": "BullByte",
+  "handle": "@bullbyte.daily"
+ },
+ "theme": {
+  "bg": "#0F1B2D",
+  "fg": "#F5F5F0",
+  "accent": "#2DB563",
+  "muted": "#8C96A3",
+  "mark": [
+   "bull",
+   "byte",
+   0
+  ],
+  "note": "Yatırım tavsiyesi değildir"
+ },
+ "style": "photo",
+ "swipe": "Kaydır →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Devamı profilde ↑"
+ },
+ "finance": true,
+ "stories": [
+  {
+   "tag": "PETROL",
+   "headline": "Brent petrol *90 doların altına* indi",
+   "image": "assets/photos/offshore_platform.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Bloomberg HT",
+   "sub": "Üç seansta yaklaşık %6 geriledi, geçen ay yaklaşık %20 düştü.",
+   "number": "%6",
+   "number_label": "Brent'in son üç seanstaki kaybı (yaklaşık)",
+   "layout": "number"
+  },
+  {
+   "tag": "ALTIN",
+   "headline": "Altın ETF'lerinden kasımda *1,6 milyar dolar* çıktı",
+   "image": "assets/photos/gold_bars.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Bloomberg HT",
+   "points": [
+    "Dünya Altın Konseyi'ne göre dört ay üst üste süren para girişi sona erdi",
+    "Yönetilen varlıklar %7 azalıp 502 milyar dolara indi",
+    "Bu yıl ETF'lere hâlâ 40 milyar dolar giriş var"
+   ]
+  },
+  {
+   "tag": "ÇİN",
+   "headline": "Çin'in ithalatı *%41,8 arttı*: 2021 Mayıs'tan beri en hızlı",
+   "image": "assets/photos/shared/pexels_681335.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Bloomberg HT",
+   "points": [
+    "Artışta toparlanan petrol alımları ile yükselen çip ve metal fiyatları etkili oldu"
+   ]
+  }
+ ],
+ "closing_title": "Daha fazlası için takipte kalın",
+ "closing_sub": "Her gün piyasa haberleri",
+ "caption": "Bloomberg HT'nin haberine göre Brent petrol, önceki üç seansta yaklaşık yüzde 6 değer kaybettikten sonra varil başına 90 doların altında işlem gördü; WTI 81 dolar civarında. Şubat vadeli Brent geçen ay yaklaşık yüzde 20 geriledi. Wall Street bankaları gelecek yıl için arz fazlası öngörüyor.\n\nDünya Altın Konseyi raporuna göre kasımda altın ETF'lerinden 1,6 milyar dolarlık çıkış oldu ve dört aylık giriş serisi bitti. Fonlardaki varlıklar yüzde 7 azalarak 502 milyar dolara indi. Bu yıl toplamda ETF'lere hâlâ 40 milyar dolarlık giriş var.\n\nBloomberg HT'ye göre Çin'in ithalatı yıllık bazda yüzde 41,8 artarak Mayıs 2021'den bu yana en hızlı büyümesini kaydetti. Artışta toparlanan petrol alımları ile yükselen çip ve metal fiyatları etkili oldu.\n\nSizce petroldeki düşüş devam eder mi?\n\n#brent #petrol #altın #çin #piyasalar\n\n⚠️ Yatırım tavsiyesi değildir. Yalnızca bilgilendirme amaçlıdır."
+}

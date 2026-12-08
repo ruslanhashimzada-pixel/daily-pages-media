@@ -1,0 +1,71 @@
+{
+ "page": {
+  "name": "TexnoVaxt",
+  "handle": "@texnovaxt"
+ },
+ "theme": {
+  "bg": "#0B2342",
+  "fg": "#FFFFFF",
+  "accent": "#F5B400",
+  "muted": "#8FA3BF",
+  "mark": [
+   "texno",
+   "vaxt",
+   1
+  ]
+ },
+ "style": "photo",
+ "swipe": "Sürüşdür →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Davamı profildə ↑"
+ },
+ "finance": true,
+ "stories": [
+  {
+   "tag": "ÇİP BÖHRANI",
+   "headline": "Süni intellekt data mərkəzləri *avtomobil qiymətlərini* də bahalaşdırır",
+   "image": "assets/photos/shared/pexels_3846205.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Ars Technica",
+   "sub": "Avtomobil istehsalçıları çip tədarükündə texnologiya nəhəngləri ilə yarışır.",
+   "number": "+300 $",
+   "number_label": "Yeni avtomobilin 2027-ci ildəki orta əlavə dəyəri",
+   "layout": "number"
+  },
+  {
+   "tag": "ÇİP",
+   "headline": "TSMC 2027-də çip qiymətlərini *iki dəfə* qaldıra bilər",
+   "image": "assets/photos/shared/pexels_1432675.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "ShiftDelete",
+   "points": [
+    "İddiaya görə şirkət ilin əvvəlindəki bahalaşmadan sonra il ortasında ikinci artımı müştərilərlə müzakirə edib",
+    "Bu, flaqman telefonların qiymətinə də təsir edə bilər"
+   ]
+  },
+  {
+   "tag": "APPLE",
+   "headline": "iPhone gəliri bir ildə *17% artdı*, göndərişlər azaldı",
+   "image": "assets/photos/shared/pexels_699122.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "ShiftDelete",
+   "points": [
+    "Counterpoint məlumatına görə sentyabr rübündə iPhone gəliri rekorda çatıb",
+    "Artımı yüksək qiymətlər və Pro modellərə keçid təmin edib"
+   ]
+  }
+ ],
+ "closing_title": "Daha çoxu üçün izləyin",
+ "closing_sub": "Hər gün texnologiya xəbərləri",
+ "caption": "Ars Technica-nın yazdığına görə, Mobility Global-ın Wall Street Journal-da dərc olunan məlumatlarına əsasən yeni avtomobilin orta qiyməti 2027-ci ildə 300 dollar artacaq. Səbəb süni intellekt data mərkəzlərinin çip istehsal gücünü çəkməsidir; avtomobil istehsalçıları xüsusilə yaddaş çiplərində texnologiya nəhəngləri ilə rəqabət apara bilmir. Subaru-nun ABŞ zavodunu oktyabr və noyabrda bir neçə günlüyə saxlaması misal çəkilib.\n\nShiftDelete-in xəbərinə görə TSMC-nin 2027-nin əvvəlindəki bahalaşmadan sonra il ortasında ikinci qiymət artımını müştərilərlə müzakirə etdiyi iddia olunur. Təsdiqlənərsə, bu flaqman telefonların qiymətinə də təsir edə bilər.\n\nCounterpoint məlumatına əsaslanan ShiftDelete xəbərinə görə iPhone gəliri bir ildə 17 faiz artaraq sentyabr rübünün rekordunu qırıb. Artımı yüksək qiymətlər və Pro modellərə keçid təmin edib; göndərişlər isə azalıb.\n\nSizcə çip böhranı telefon qiymətlərinə də təsir edəcək?\n\n#çipböhranı #tsmc #iphone #texnologiya #süniintellekt\n\nℹ️ Yalnız məlumat üçündür, maliyyə məsləhəti deyil."
+}

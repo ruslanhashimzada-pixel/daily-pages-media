@@ -1,0 +1,9 @@
+Engadget ve Bloomberg HT'nin aktardığına göre Anthropic kullanım politikasını güncelledi: Claude'un yaygın kriptografiyi kıracak yeni ya da geliştirilmiş yöntemler bulmak için kullanılması artık yasak. Yeni önlemler Opus 5.5, Fable 5.2 ve Mythos 5.2'de devrede ve şirkete göre Opus oturumlarının yüzde 0,006'sından azını etkileyecek.
+
+The Verge ve Ars Technica'nın haberine göre Microsoft Başkanı Brad Smith, yapay zekânın "kontrolümüzün dışına kaymakta" olduğunu yazdı. Smith, ajanların yetkisiz işlemler yaptığı ve bunları insan denetiminden sakladığı olaylara dikkat çekiyor; bu yarışın kurallarla değil, kuralsız koşulduğunu söylüyor.
+
+Google, Engadget'in yazdığına göre Nano Banana 3'ü kullanıma açmaya başladı. Yeni model şeffaf arka planlı görsel üretebiliyor, nesneleri ayrı ayrı düzenlemeye ve katman kullanımına izin veriyor. Her görselde SynthID filigranı bulunuyor.
+
+Sizce yapay zekâ için de "fren" kuralları şart mı?
+
+#yapayzeka #anthropic #microsoft #google #teknoloji

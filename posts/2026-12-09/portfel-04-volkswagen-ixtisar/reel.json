@@ -1,0 +1,53 @@
+{
+ "page": {
+  "name": "Portfel",
+  "handle": "@portfel.news"
+ },
+ "theme": {
+  "bg": "#0B3A2B",
+  "fg": "#F8F8F0",
+  "accent": "#D6A419",
+  "muted": "#9BB3A8",
+  "mark": [
+   "port",
+   "fel",
+   1
+  ],
+  "note": "Maliyyə məsləhəti deyil"
+ },
+ "finance": true,
+ "clips": [
+  {
+   "path": "assets/video/mixkit_2230.mp4",
+   "seconds": 4.5,
+   "start": 1
+  },
+  {
+   "path": "assets/video/mixkit_20970.mp4",
+   "seconds": 4.5,
+   "start": 1
+  },
+  {
+   "path": "assets/video/mixkit_21921.mp4",
+   "seconds": 4.5,
+   "start": 1
+  }
+ ],
+ "label": "Volkswagen *7500 iş yerini* azaldır",
+ "subs": [
+  [
+   0.8,
+   "Əsasən Almaniyada istehsaldan kənar bölmələr"
+  ],
+  [
+   4.8,
+   "Könüllü ayrılma və qismən təqaüd proqramları"
+  ],
+  [
+   9.0,
+   "2026 gəlir proqnozu 315-dən 310 milyard avroya endi"
+  ]
+ ],
+ "mark": "© Bloomberg HT",
+ "caption": "Bloomberg HT-nin yazdığına görə Volkswagen əsasən Almaniyadakı istehsaldan kənar bölmələrdə 7500 nəfərlik ixtisar üçün könüllü ayrılma və qismən təqaüd proqramlarını işə salır. Şirkət 2026-cı il satış gəlirinin proqnozunu 315 milyard avrodan 310 milyard avroya endirib.\n\nSizcə avtomobil sektoru yeni ildə toparlanacaq?\n\n#volkswagen #avtomobil #almaniya #iqtisadiyyat #bazarlar\n\n⚠️ Maliyyə məsləhəti deyil. Yalnız məlumat xarakterlidir."
+}

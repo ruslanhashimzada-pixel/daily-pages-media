@@ -1,0 +1,70 @@
+{
+ "page": {
+  "name": "Portfel",
+  "handle": "@portfel.news"
+ },
+ "theme": {
+  "bg": "#0B3A2B",
+  "fg": "#F8F8F0",
+  "accent": "#D6A419",
+  "muted": "#9BB3A8",
+  "mark": [
+   "port",
+   "fel",
+   1
+  ],
+  "note": "Maliyyə məsləhəti deyil"
+ },
+ "style": "photo",
+ "swipe": "Sürüşdür →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Davamı profildə ↑"
+ },
+ "finance": true,
+ "stories": [
+  {
+   "tag": "NEFT",
+   "headline": "Brent neft *90 dollardan aşağı* düşdü",
+   "image": "assets/photos/offshore_platform.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Bloomberg HT",
+   "sub": "Üç seansda təxminən 6% itirib, keçən ay təxminən 20% ucuzlaşıb.",
+   "layout": "magazine"
+  },
+  {
+   "tag": "QIZIL",
+   "headline": "Qızıl ETF-lərindən noyabrda *1,6 milyard dollar* çıxıb",
+   "image": "assets/photos/gold_bars.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Bloomberg HT",
+   "points": [
+    "Dünya Qızıl Şurasına görə dörd ay ardıcıl davam edən giriş seriyası bitib",
+    "İdarə olunan aktivlər 7% azalaraq 502 milyard dollara enib",
+    "Bu il ETF-lərə hələ də 40 milyard dollar daxil olub"
+   ]
+  },
+  {
+   "tag": "ÇİN",
+   "headline": "Çinin idxalı *41,8% artıb*: 2021-ci ilin mayından ən sürətli artım",
+   "image": "assets/photos/shared/pexels_6801648.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Bloomberg HT",
+   "points": [
+    "Artımda neft alışlarının bərpası və çip, metal qiymətlərinin yüksəlişi rol oynayıb"
+   ]
+  }
+ ],
+ "closing_title": "Daha çoxu üçün izləyin",
+ "closing_sub": "Hər gün bazar xəbərləri",
+ "caption": "Bloomberg HT-nin xəbərinə görə Brent nefti son üç seansda təxminən 6% itirdikdən sonra barel üçün 90 dollardan aşağı satılıb; WTI 81 dollar ətrafındadır. Fevral fyuçersi keçən ay təxminən 20% ucuzlaşıb. Wall Street bankları gələn il üçün təklif artıqlığı gözləyir.\n\nDünya Qızıl Şurasının hesabatına görə noyabrda qızıl ETF-lərindən 1,6 milyard dollar çıxıb və dörd aylıq giriş seriyası başa çatıb. Fondlardakı aktivlər 7% azalaraq 502 milyard dollara enib. Bu il ümumilikdə ETF-lərə hələ də 40 milyard dollar daxil olub.\n\nBloomberg HT-yə görə Çinin idxalı illik əsasda 41,8% artaraq 2021-ci ilin mayından bəri ən sürətli artımı qeydə alıb. Artımda neft alışlarının bərpası və yüksələn çip və metal qiymətləri rol oynayıb.\n\nSizcə neft qiymətindəki enmə davam edəcək?\n\n#brent #neft #qızıl #çin #bazarlar\n\n⚠️ Maliyyə məsləhəti deyil. Yalnız məlumat xarakterlidir."
+}

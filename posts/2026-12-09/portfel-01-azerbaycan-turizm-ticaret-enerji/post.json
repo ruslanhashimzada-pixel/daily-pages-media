@@ -1,0 +1,87 @@
+{
+ "page": {
+  "name": "Portfel",
+  "handle": "@portfel.news"
+ },
+ "theme": {
+  "bg": "#0B3A2B",
+  "fg": "#F8F8F0",
+  "accent": "#D6A419",
+  "muted": "#9BB3A8",
+  "mark": [
+   "port",
+   "fel",
+   1
+  ],
+  "note": "Maliyyə məsləhəti deyil"
+ },
+ "style": "photo",
+ "swipe": "Sürüşdür →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Davamı profildə ↑"
+ },
+ "finance": true,
+ "stories": [
+  {
+   "tag": "TURİZM",
+   "headline": "Rusiyalılar Yeni ildə *Azərbaycanı* daha çox seçir",
+   "image": "assets/photos/shared/pexels_1105766.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "AZƏRTAC",
+   "sub": "Ostrovok analitikləri ötən illə müqayisədə artım qeydə alıb.",
+   "number": "22%",
+   "number_label": "Azərbaycana Yeni il bronlarının illik artımı",
+   "layout": "number"
+  },
+  {
+   "tag": "TİCARƏT",
+   "headline": "Azərbaycan–Moldova ticarət dövriyyəsi *18,3% artıb*",
+   "image": "assets/photos/shared/pexels_3183197.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "AZƏRTAC",
+   "points": [
+    "Kişineuda hökumətlərarası komissiyanın 7-ci iclası keçirilib",
+    "Biznes forumda tikinti, qida, kənd təsərrüfatı, İKT, maliyyə və logistika sahələrindən 30-dan çox şirkət iştirak edib"
+   ]
+  },
+  {
+   "tag": "ENERJİ",
+   "headline": "SOCAR prezidenti *Gran Tierra* rəhbəri ilə görüşüb",
+   "image": "assets/photos/offshore_platform.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "AZƏRTAC",
+   "points": [
+    "Quba–Xəzəryanı qurudakı perspektiv sahə üzrə fevralda imzalanmış pay bölgüsü sazişinin icrası müzakirə olunub",
+    "Geoloji kəşfiyyat proqramı çərçivəsində nəzərdə tutulan tədbirlər də gündəmdə olub"
+   ]
+  },
+  {
+   "tag": "LOGİSTİKA",
+   "headline": "Rusiya Dəmir Yolları Azərbaycan üzərindən yük tarifini *29,9%-dək* endirib",
+   "image": "assets/photos/shared/pexels_681335.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "AZƏRTAC",
+   "points": [
+    "Güzəşt Samur sərhəd məntəqəsindən vaqonlarla Ermənistana tranzit yüklərə şamil olunur",
+    "Gələn ilin noyabrın 30-dək qüvvədə olacaq",
+    "Ən yüksək güzəşt ağac emalı, metal və maşın-avadanlıq məhsullarınadır"
+   ]
+  }
+ ],
+ "closing_title": "Daha çoxu üçün izləyin",
+ "closing_sub": "Hər gün bazar xəbərləri",
+ "caption": "AZƏRTAC-ın Ostrovok analitiklərinə istinadən yazdığına görə Rusiya turistlərinin Yeni il tətili üçün Azərbaycandakı otel və mənzillərə bronları ötən illə müqayisədə 22 faiz artıb. Belarus və Ermənistana bronlar isə hər biri üçün 5 faiz artıb.\n\nAZƏRTAC xəbər verir ki, Kişineuda keçirilən Azərbaycan–Moldova hökumətlərarası komissiyasının 7-ci iclası çərçivəsində ticarət dövriyyəsinin 18,3 faiz artdığı bildirilib. Biznes forumda 30-dan çox şirkət iştirak edib.\n\nSOCAR-dan AZƏRTAC-a bildirilib ki, şirkətin prezidenti Rövşən Nəcəf \"Gran Tierra Energy\" rəhbəri ilə görüşüb. Tərəflər Quba–Xəzəryanı regionunda fevralda imzalanmış pay bölgüsü sazişinin icrasını müzakirə ediblər.\n\nAZƏRTAC-ın RDY-nin mətbuat xidmətinə istinadən yazdığına görə \"Rusiya Dəmir Yolları\" Azərbaycan ərazisindən tranzitlə Ermənistana ixrac olunan yüklərin daşınmasına 29,9 faizədək güzəşt tətbiq edib. Güzəşt gələn ilin noyabrın 30-dək qüvvədədir.\n\nSizcə turizm gəlirləri bu qışda artacaq?\n\n#azərbaycan #turizm #socar #ticarət #iqtisadiyyat #logistika\n\n⚠️ Maliyyə məsləhəti deyil. Yalnız məlumat xarakterlidir."
+}

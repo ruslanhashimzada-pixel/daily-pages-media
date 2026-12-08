@@ -1,0 +1,71 @@
+{
+ "page": {
+  "name": "BullByte",
+  "handle": "@bullbyte.daily"
+ },
+ "theme": {
+  "bg": "#0F1B2D",
+  "fg": "#F5F5F0",
+  "accent": "#2DB563",
+  "muted": "#8C96A3",
+  "mark": [
+   "bull",
+   "byte",
+   0
+  ],
+  "note": "Yatırım tavsiyesi değildir"
+ },
+ "style": "photo",
+ "swipe": "Kaydır →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Devamı profilde ↑"
+ },
+ "finance": true,
+ "stories": [
+  {
+   "tag": "MERKEZ BANKASI",
+   "headline": "TCMB'nin yıl sonu toplantısında *faizin sabit kalması* bekleniyor",
+   "image": "assets/photos/shared/pexels_164527.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Daily Sabah",
+   "sub": "Karar perşembe günü açıklanacak."
+  },
+  {
+   "tag": "AMB",
+   "headline": "Lane: Aralıkta faiz artışı *ölçülü bir tepki* olur",
+   "image": "assets/photos/shared/pexels_534229.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Bloomberg HT",
+   "points": [
+    "AMB Baş Ekonomisti Lane, Le Monde'a konuştu: Aralıkta bir artış daha olursa toplam artış 0,75 puana ulaşır",
+    "Bloomberg HT'ye göre gelecek haftaki toplantıda bu yıl üçüncü artış bekleniyor",
+    "Lane, Avrupa'da enerji fiyatlarının yaklaşık %20 arttığını hatırlattı"
+   ]
+  },
+  {
+   "tag": "ALMANYA",
+   "headline": "Alman sanayi üretimi *%2,8 düştü*: 2,5 yılın en sert gerilemesi",
+   "image": "assets/photos/shared/pexels_1105766.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Bloomberg HT",
+   "points": [
+    "Ekim verisi, Bloomberg anketindeki 27 ekonomistin hepsinin tahmininden kötü geldi",
+    "Otomotiv sektörü üretimi aşağı çekti; Çin rekabeti ve ABD gümrük vergileri baskı yapıyor",
+    "Üç aylık bazda üretim %0,1 geriledi"
+   ]
+  }
+ ],
+ "closing_title": "Daha fazlası için takipte kalın",
+ "closing_sub": "Her gün piyasa haberleri",
+ "caption": "Daily Sabah'a göre Türkiye Cumhuriyet Merkez Bankası'nın yılın son toplantısında bir haftalık repo faizini sabit tutması bekleniyor. Merkez Bankası geçen ay yüzde 36'lık politika faizi üzerinden fonlamayı durdurup bankaları yüzde 39'luk gecelik borç verme faizine yönlendirmişti. Yıllık enflasyon kasımda tekrar yüzde 30'un üzerine çıktı.\n\nBloomberg HT'nin aktardığına göre AMB Baş Ekonomisti Philip Lane, Le Monde'a verdiği demeçte aralıkta bir faiz artışı daha yapılırsa toplam artışın 0,75 puana ulaşacağını ve bunun \"orantılı ve ölçülü\" bir tepki olacağını söyledi. Gelecek haftaki toplantıda bu yıl üçüncü artışın gelmesi bekleniyor.\n\nYine Bloomberg HT'ye göre Alman sanayi üretimi ekimde yüzde 2,8 düşerek son iki buçuk yılın en sert düşüşünü yaşadı. Veri, ankete katılan 27 ekonomistin hepsinin tahmininden daha kötü.\n\nSizce TCMB faizi sabit tutmaya devam eder mi?\n\n#tcmb #faiz #avrupamerkezbankası #almanya #ekonomi\n\n⚠️ Yatırım tavsiyesi değildir. Yalnızca bilgilendirme amaçlıdır."
+}

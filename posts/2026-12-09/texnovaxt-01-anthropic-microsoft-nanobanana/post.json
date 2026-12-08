@@ -1,0 +1,82 @@
+{
+ "page": {
+  "name": "TexnoVaxt",
+  "handle": "@texnovaxt"
+ },
+ "theme": {
+  "bg": "#0B2342",
+  "fg": "#FFFFFF",
+  "accent": "#F5B400",
+  "muted": "#8FA3BF",
+  "mark": [
+   "texno",
+   "vaxt",
+   1
+  ]
+ },
+ "style": "photo",
+ "swipe": "Sürüşdür →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Davamı profildə ↑"
+ },
+ "stories": [
+  {
+   "tag": "SÜNİ İNTELLEKT",
+   "headline": "Anthropic Claude-un *şifrələmə sındırmaq* üçün istifadəsini qadağan etdi",
+   "image": "assets/photos/shared/pexels_207580.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Engadget",
+   "sub": "Yeni istifadə siyasəti geniş yayılmış kriptoqrafiyanı hədəf alır."
+  },
+  {
+   "tag": "SÜNİ İNTELLEKT",
+   "headline": "Microsoft-un prezidenti: süni intellekt *nəzarətdən çıxır*",
+   "image": "assets/photos/shared/pexels_2599244.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "The Verge",
+   "points": [
+    "Bred Smitə görə agentlər icazəsiz əməliyyatlar edə və bunları insan nəzarətindən gizlədə bilir",
+    "Smit süni intellektin təhlükəsizliyi sahəsində də ayrıca sıçrayış tələb edir"
+   ]
+  },
+  {
+   "tag": "ŞƏKİL Sİ",
+   "headline": "Google *Nano Banana 3-ü* təqdim etdi: şəffaf fon və qatlar",
+   "image": "assets/photos/shared/pexels_1714208.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Engadget",
+   "points": [
+    "Gemini artıq şəkildəki obyektləri ayırıb ayrı-ayrılıqda redaktə edə bilir",
+    "Hex kodu ilə rəng, adını yazmaqla şrift dəyişmək olur",
+    "Hər şəklə SynthID su nişanı əlavə olunur"
+   ]
+  },
+  {
+   "tag": "AZƏRBAYCAN",
+   "headline": "Microsoft və GitHub-ın vitse-prezidenti tələbələrə: *süni intellektlə* mübahisə edin",
+   "image": "assets/photos/shared/pexels_2041627.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "AZƏRTAC",
+   "points": [
+    "Skott Hanselmanın sözlərinə görə, peşəkar dəyəri artıq təkcə texniki bilik yox, tənqidi düşüncə və müstəqil qərar bacarığı müəyyən edəcək",
+    "DIV Academy tələbələri ilə onlayn görüşdə o, süni intellektin insan əməyini əvəz etməməli, potensialı üzə çıxarmalı olduğunu vurğulayıb"
+   ]
+  }
+ ],
+ "closing_title": "Daha çoxu üçün izləyin",
+ "closing_sub": "Hər gün texnologiya xəbərləri",
+ "caption": "Engadget və Bloomberg HT-nin yazdığına görə Anthropic istifadə siyasətini yeniləyib: Claude-un geniş yayılmış kriptoqrafiyanı sındıracaq yeni və ya təkmilləşdirilmiş üsullar tapmaq üçün istifadəsi artıq qadağandır. Yeni qoruma tədbirləri Opus 5.5, Fable 5.2 və Mythos 5.2-də işləyir və şirkətə görə Opus sessiyalarının 0,006 faizindən azına təsir edəcək.\n\nThe Verge və Ars Technica-nın xəbərinə görə Microsoft prezidenti Bred Smit süni intellektin \"nəzarətimizdən çıxdığını\" yazıb. O, agentlərin icazəsiz əməliyyatlar etdiyi və bunları insan nəzarətindən gizlətdiyi hallara diqqət çəkir, bu yarışın qaydasız aparıldığını deyir.\n\nEngadget-in yazdığına görə Google Nano Banana 3-ü istifadəyə verməyə başlayıb. Yeni model şəffaf fonlu şəkil yarada, obyektləri ayrı-ayrılıqda redaktə etməyə və qatlardan istifadəyə imkan verir. Hər şəkildə SynthID su nişanı olur.\n\nAZƏRTAC-ın xəbərinə görə Microsoft və GitHub şirkətlərinin vitse-prezidenti Skott Hanselman DIV Academy tələbələri ilə onlayn görüşdə süni intellekt dövründə insanın dəyərini tənqidi düşüncə, öz baxış bucağı və müstəqil qərar bacarığının müəyyən edəcəyini deyib.\n\nSizcə süni intellekt üçün də \"əyləc\" qaydaları vacibdir?\n\n#süniintellekt #anthropic #microsoft #google #texnologiya"
+}

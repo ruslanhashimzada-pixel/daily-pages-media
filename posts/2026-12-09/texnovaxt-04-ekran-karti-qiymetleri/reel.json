@@ -1,0 +1,51 @@
+{
+ "page": {
+  "name": "TexnoVaxt",
+  "handle": "@texnovaxt"
+ },
+ "theme": {
+  "bg": "#0B2342",
+  "fg": "#FFFFFF",
+  "accent": "#F5B400",
+  "muted": "#8FA3BF",
+  "mark": [
+   "texno",
+   "vaxt",
+   1
+  ]
+ },
+ "clips": [
+  {
+   "path": "assets/video/mixkit_31497.mp4",
+   "seconds": 4.5,
+   "start": 1
+  },
+  {
+   "path": "assets/video/pexels_7140931_device_closeup.mp4",
+   "seconds": 4.5,
+   "start": 1
+  },
+  {
+   "path": "assets/video/pexels_1085656_blue_cables.mp4",
+   "seconds": 4.5,
+   "start": 1
+  }
+ ],
+ "label": "Qrafik kart qiymətləri *2027-də iki dəfə* bahalaşa bilər",
+ "subs": [
+  [
+   0.8,
+   "Hardware Unboxed-ın hesablamasına görə yaddaş böhranı qiymətləri qaldırır"
+  ],
+  [
+   4.8,
+   "16 GB-lıq RTX 5060 Ti belə 1000 dollara yaxınlaşa bilər"
+  ],
+  [
+   9.0,
+   "Proqnoz: çıxış qiymətlərinin iki qatını aşa bilər"
+  ]
+ ],
+ "mark": "© ShiftDelete",
+ "caption": "ShiftDelete-in yazdığına görə Hardware Unboxed-ın hesablamasına əsasən yaddaş böhranı səbəbindən qrafik kart qiymətləri 2027-də çıxış qiymətlərinin iki qatını aşa bilər. 16 GB-lıq GeForce RTX 5060 Ti-nın belə 1000 dollara yaxınlaşa biləcəyi deyilir. Bu proqnozdur; dəqiq qiymətlər istehsalçılardan asılıdır.\n\nSizcə yeni qrafik kart almaq üçün gözləmək lazımdır?\n\n#qrafikkart #nvidia #rtx #yaddaşböhranı #texnologiya"
+}
