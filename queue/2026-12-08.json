@@ -130,7 +130,14 @@
       ],
       "cover": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-08-04-telefon-qiymetleri/cover.jpg",
       "publish_at": "2026-12-08T13:30:00+04:00",
-      "status": "pending"
+      "status": "done",
+      "result": {
+        "reel": {
+          "id": "18148992463594697",
+          "link": "https://www.instagram.com/reel/Dgrr-6vBy3c/"
+        }
+      },
+      "at": "2026-12-08T09:31:27+00:00"
     },
     {
       "id": "bullbyte-01-tesla-blueorigin-coreweave",
@@ -261,7 +268,14 @@
       ],
       "cover": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/portfel/2026-12-08-04-abs-dizel-qiymeti/cover.jpg",
       "publish_at": "2026-12-08T13:30:00+04:00",
-      "status": "pending"
+      "status": "done",
+      "result": {
+        "reel": {
+          "id": "18109109648561611",
+          "link": "https://www.instagram.com/reel/DgrsDUviqd6/"
+        }
+      },
+      "at": "2026-12-08T09:32:10+00:00"
     }
   ]
 }
