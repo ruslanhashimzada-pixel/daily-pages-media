@@ -201,7 +201,9 @@
       ],
       "story": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/portfel/2026-12-08-01-pul-kutlesi-azips-neft-ixraci/story.jpg",
       "publish_at": "2026-12-08T09:00:00+04:00",
-      "status": "pending"
+      "status": "failed",
+      "error": "Graph API error on POST 17841470555075797/media_publish: {\"error\":{\"message\":\"Application request limit reached\",\"code\":4,\"type\":\"OAuthException\",\"error_subcode\":2207051,\"is_transient\":false,\"error_user_msg\":\"We restrict certain activity to protect our community. Tell us if you think we made a mistake.\",\"error_user_title\":\"action is blocked\",\"fbtrace_id\":\"A3h-uj0lM2ZQK36j8T5nIfr\"}}",
+      "at": "2026-12-08T05:02:52+00:00"
     },
     {
       "id": "portfel-02-tesla-santos-vestas",
