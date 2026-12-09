@@ -1,0 +1,72 @@
+{
+ "page": {
+  "name": "Portfel",
+  "handle": "@portfel.news"
+ },
+ "theme": {
+  "bg": "#0B3A2B",
+  "fg": "#F8F8F0",
+  "accent": "#D6A419",
+  "muted": "#9BB3A8",
+  "mark": [
+   "port",
+   "fel",
+   1
+  ],
+  "note": "Maliyyə məsləhəti deyil"
+ },
+ "style": "photo",
+ "swipe": "Sürüşdür →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Davamı profildə ↑"
+ },
+ "finance": true,
+ "stories": [
+  {
+   "tag": "MƏRKƏZİ BANK",
+   "headline": "Kanada Mərkəzi Bankı bu il *ikinci dəfə* faizi artırdı",
+   "image": "assets/photos/shared/pexels_6120214.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "AZƏRTAC",
+   "sub": "Uçot dərəcəsi 25 baza bəndi artımla 2,75%-ə çatıb."
+  },
+  {
+   "tag": "NEFT",
+   "headline": "EIA neft qiyməti proqnozlarını *aşağı saldı*",
+   "image": "assets/photos/offshore_platform.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Anadolu Agentliyi",
+   "points": [
+    "Yaxın Şərqdən ixracın bərpası və qlobal ehtiyatların artması gözlənilir",
+    "ABŞ xam neft ehtiyatları həftə ərzində 2,4 milyon barel artıb",
+    "Ehtiyatlar 424,6 milyon barelə çatıb"
+   ]
+  },
+  {
+   "tag": "AVROPA",
+   "headline": "Laqard: rəqəmsal avroda adambaşı limit *3000 avro*",
+   "image": "assets/photos/shared/pexels_534229.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Anadolu Agentliyi",
+   "points": [
+    "Limit bankların əmanət itkisi narahatlığını azaltmaq üçündür",
+    "ECB 2027-nin ikinci yarısında 12 aylıq pilot layihə planlaşdırır",
+    "Aİ qanunvericiliyindəki gecikmələr 2029 hədəfini risk altına qoyur"
+   ]
+  }
+ ],
+ "closing_title": "Daha çoxu üçün izləyin",
+ "closing_sub": "Hər gün bazar xəbərləri",
+ "caption": "AZƏRTAC-ın xəbərinə görə Kanada Mərkəzi Bankı bu il ikinci dəfə faiz artımına gedərək uçot dərəcəsini 25 baza bəndi yüksəldib və 2,75 faizə çatdırıb. Bank qərarın mətnindən əlavə artıma ehtiyac yarana biləcəyi ilə bağlı ifadəni çıxarıb. İqtisadiyyat üçüncü rübdə 2,2 faiz artıb, işsizlik təxminən 6,5 faizdir.\n\nAnadolu Agentliyinin yazdığına görə ABŞ Enerji Məlumat İdarəsi (EIA) Yaxın Şərqdən neft ixracının bərpası və qlobal ehtiyatların artması gözləntisi ilə neft qiyməti proqnozlarını aşağı salıb. Oilprice-ın EIA məlumatına istinadla yazdığına görə ABŞ xam neft ehtiyatları dekabrın 4-də bitən həftədə 2,4 milyon barel artaraq 424,6 milyon barelə çatıb.\n\nAnadolu Agentliyinin xəbərinə görə Avropa Mərkəzi Bankının prezidenti Kristin Laqard rəqəmsal avro hesablarında adambaşı limitin təxminən 3000 avro olacağını bildirib.\n\nSizcə neft qiymətləri 2027-də də ucuzlaşmağa davam edəcəkmi?\n\n#neft #eia #rəqəmsalavro #kanada #faiz #iqtisadiyyat\n\n⚠️ Maliyyə məsləhəti deyil. Yalnız məlumat xarakterlidir.",
+ "layout": "boxes"
+}

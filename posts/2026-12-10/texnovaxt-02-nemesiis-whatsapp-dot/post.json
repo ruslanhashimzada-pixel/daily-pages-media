@@ -1,0 +1,69 @@
+{
+ "page": {
+  "name": "TexnoVaxt",
+  "handle": "@texnovaxt"
+ },
+ "theme": {
+  "bg": "#0B2342",
+  "fg": "#FFFFFF",
+  "accent": "#F5B400",
+  "muted": "#8FA3BF",
+  "mark": [
+   "texno",
+   "vaxt",
+   1
+  ]
+ },
+ "style": "photo",
+ "swipe": "Sürüşdür →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Davamı profildə ↑"
+ },
+ "stories": [
+  {
+   "tag": "KİBER TƏHLÜKƏSİZLİK",
+   "headline": "Windows serverlərində *kritik boşluq*: NemesIIS",
+   "image": "assets/photos/shared/pexels_5380642.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "APA",
+   "sub": "Milli Kibertəhlükəsizlik Agentliyi təcili tədbirlər görməyə çağırır."
+  },
+  {
+   "tag": "REKABET",
+   "headline": "WhatsApp-da rəqib süni intellekt botlarına *yenidən icazə*",
+   "image": "assets/photos/shared/pexels_699122.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "ShiftDelete",
+   "points": [
+    "Türkiyə Rəqabət Qurumunun müvəqqəti qərarına Meta-nın əməl etdiyi təsdiqlənib",
+    "İstifadəçilər Meta AI-dan başqa köməkçilərə də tətbiq daxilindən çata biləcək",
+    "Britaniyada CMA da eyni mövzuda Meta-ya qarşı araşdırma açıb"
+   ]
+  },
+  {
+   "tag": "SÜNİ İNTELLEKT",
+   "headline": "OpenAI-ın *Dot agentlərinə* e-poçt ünvanı gəldi",
+   "image": "assets/photos/shared/pexels_8386440.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "9to5Mac",
+   "points": [
+    "ChatGPT-nin süni intellekt agentləri Dot-lar üçün xüsusi ünvan yaradıla bilir",
+    "İstifadəçilər tapşırıqları birbaşa e-poçtla verə bilir"
+   ]
+  }
+ ],
+ "closing_title": "Daha çoxu üçün izləyin",
+ "closing_sub": "Hər gün texnologiya xəbərləri",
+ "caption": "APA-nın məlumatına görə Milli Kibertəhlükəsizlik Agentliyi (MKA) Microsoft IIS veb-serverlərində aşkarlanan \"NemesIIS\" adlı kritik boşluqla bağlı xəbərdarlıq edib. Boşluq CVSS şkalası üzrə 9,8 balla qiymətləndirilib: hücumçu istifadəçi adı və ya parol olmadan, cəmi bir HTTP sorğusu ilə serverdə kod icra edə bilər. Microsoft .NET Framework üçün yeniləməni dekabrın 8-də yayımlayıb. BBC-yə görə Britaniyanın NCSC qurumu da şirkətləri sistemləri yeniləməyə çağırıb.\n\nShiftDelete-in yazdığına görə Türkiyə Rəqabət Qurulu Meta-nın WhatsApp-da rəqib süni intellekt söhbət botlarına yenidən yer açdığını müəyyən edib. Engadget-ə görə Britaniyada CMA da Meta-nın üçüncü tərəf agentləri bloklamasını araşdırır.\n\n9to5Mac və DonanımHaber-in xəbərinə görə OpenAI ChatGPT-nin Dot agentləri üçün e-poçt ünvanı yaratmaq funksiyasını istifadəyə verib. Tapşırıqları artıq e-poçtla da vermək olur.\n\nSizcə süni intellekt agentlərinə öz e-poçt ünvanı vermək yaxşı fikirdirmi?\n\n#kibertəhlükəsizlik #windows #whatsapp #openai #süniintellekt #texnologiya",
+ "layout": "boxes"
+}

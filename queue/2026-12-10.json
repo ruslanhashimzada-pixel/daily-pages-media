@@ -1,0 +1,252 @@
+{
+ "items": [
+  {
+   "id": "bullbyte-01-fed-altin-kanada",
+   "page": "@bullbyte.daily",
+   "kind": "carousel",
+   "post": "posts/2026-12-10/bullbyte-01-fed-altin-kanada/post.json",
+   "caption": "posts/2026-12-10/bullbyte-01-fed-altin-kanada/caption.txt",
+   "media": [
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/bullbyte/2026-12-10-01-fed-altin-kanada/slide_01.jpg",
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/bullbyte/2026-12-10-01-fed-altin-kanada/slide_02.jpg",
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/bullbyte/2026-12-10-01-fed-altin-kanada/slide_03.jpg",
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/bullbyte/2026-12-10-01-fed-altin-kanada/slide_04.jpg"
+   ],
+   "story": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/bullbyte/2026-12-10-01-fed-altin-kanada/story.jpg",
+   "publish_at": "2026-12-10T09:00:00+03:00",
+   "status": "pending"
+  },
+  {
+   "id": "bullbyte-02-bist-petrol-dijitalavro",
+   "page": "@bullbyte.daily",
+   "kind": "carousel",
+   "post": "posts/2026-12-10/bullbyte-02-bist-petrol-dijitalavro/post.json",
+   "caption": "posts/2026-12-10/bullbyte-02-bist-petrol-dijitalavro/caption.txt",
+   "media": [
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/bullbyte/2026-12-10-02-bist-petrol-dijitalavro/slide_01.jpg",
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/bullbyte/2026-12-10-02-bist-petrol-dijitalavro/slide_02.jpg",
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/bullbyte/2026-12-10-02-bist-petrol-dijitalavro/slide_03.jpg",
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/bullbyte/2026-12-10-02-bist-petrol-dijitalavro/slide_04.jpg"
+   ],
+   "story": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/bullbyte/2026-12-10-02-bist-petrol-dijitalavro/story.jpg",
+   "publish_at": "2026-12-10T09:25:00+03:00",
+   "status": "pending"
+  },
+  {
+   "id": "bullbyte-04-bitcoin-50-bin",
+   "page": "@bullbyte.daily",
+   "kind": "reel",
+   "post": "posts/2026-12-10/bullbyte-04-bitcoin-50-bin/reel.json",
+   "caption": "posts/2026-12-10/bullbyte-04-bitcoin-50-bin/caption.txt",
+   "media": [
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/bullbyte/2026-12-10-04-bitcoin-50-bin/reel.mp4"
+   ],
+   "cover": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/bullbyte/2026-12-10-04-bitcoin-50-bin/cover.jpg",
+   "publish_at": "2026-12-10T13:30:00+03:00",
+   "status": "pending"
+  },
+  {
+   "id": "bullbyte-03-hargreaves-gates-petrobras-tofas",
+   "page": "@bullbyte.daily",
+   "kind": "carousel",
+   "post": "posts/2026-12-10/bullbyte-03-hargreaves-gates-petrobras-tofas/post.json",
+   "caption": "posts/2026-12-10/bullbyte-03-hargreaves-gates-petrobras-tofas/caption.txt",
+   "media": [
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/bullbyte/2026-12-10-03-hargreaves-gates-petrobras-tofas/slide_01.jpg",
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/bullbyte/2026-12-10-03-hargreaves-gates-petrobras-tofas/slide_02.jpg",
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/bullbyte/2026-12-10-03-hargreaves-gates-petrobras-tofas/slide_03.jpg",
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/bullbyte/2026-12-10-03-hargreaves-gates-petrobras-tofas/slide_04.jpg",
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/bullbyte/2026-12-10-03-hargreaves-gates-petrobras-tofas/slide_05.jpg"
+   ],
+   "story": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/bullbyte/2026-12-10-03-hargreaves-gates-petrobras-tofas/story.jpg",
+   "publish_at": "2026-12-10T18:00:00+03:00",
+   "status": "pending"
+  },
+  {
+   "id": "byteline-01-spotify-firefox-meet",
+   "page": "@byteline.daily",
+   "kind": "carousel",
+   "post": "posts/2026-12-10/byteline-01-spotify-firefox-meet/post.json",
+   "caption": "posts/2026-12-10/byteline-01-spotify-firefox-meet/caption.txt",
+   "media": [
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-10-01-spotify-firefox-meet/slide_01.jpg",
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-10-01-spotify-firefox-meet/slide_02.jpg",
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-10-01-spotify-firefox-meet/slide_03.jpg",
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-10-01-spotify-firefox-meet/slide_04.jpg"
+   ],
+   "story": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-10-01-spotify-firefox-meet/story.jpg",
+   "publish_at": "2026-12-10T09:00:00+03:00",
+   "status": "pending"
+  },
+  {
+   "id": "byteline-02-nemesiis-whatsapp-dot",
+   "page": "@byteline.daily",
+   "kind": "carousel",
+   "post": "posts/2026-12-10/byteline-02-nemesiis-whatsapp-dot/post.json",
+   "caption": "posts/2026-12-10/byteline-02-nemesiis-whatsapp-dot/caption.txt",
+   "media": [
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-10-02-nemesiis-whatsapp-dot/slide_01.jpg",
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-10-02-nemesiis-whatsapp-dot/slide_02.jpg",
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-10-02-nemesiis-whatsapp-dot/slide_03.jpg",
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-10-02-nemesiis-whatsapp-dot/slide_04.jpg"
+   ],
+   "story": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-10-02-nemesiis-whatsapp-dot/story.jpg",
+   "publish_at": "2026-12-10T09:25:00+03:00",
+   "status": "pending"
+  },
+  {
+   "id": "byteline-04-bellek-fiyatlari-dususte",
+   "page": "@byteline.daily",
+   "kind": "reel",
+   "post": "posts/2026-12-10/byteline-04-bellek-fiyatlari-dususte/reel.json",
+   "caption": "posts/2026-12-10/byteline-04-bellek-fiyatlari-dususte/caption.txt",
+   "media": [
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-10-04-bellek-fiyatlari-dususte/reel.mp4"
+   ],
+   "cover": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-10-04-bellek-fiyatlari-dususte/cover.jpg",
+   "publish_at": "2026-12-10T13:30:00+03:00",
+   "status": "pending"
+  },
+  {
+   "id": "byteline-03-apple-samsung-gta-kodak",
+   "page": "@byteline.daily",
+   "kind": "carousel",
+   "post": "posts/2026-12-10/byteline-03-apple-samsung-gta-kodak/post.json",
+   "caption": "posts/2026-12-10/byteline-03-apple-samsung-gta-kodak/caption.txt",
+   "media": [
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-10-03-apple-samsung-gta-kodak/slide_01.jpg",
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-10-03-apple-samsung-gta-kodak/slide_02.jpg",
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-10-03-apple-samsung-gta-kodak/slide_03.jpg",
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-10-03-apple-samsung-gta-kodak/slide_04.jpg",
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-10-03-apple-samsung-gta-kodak/slide_05.jpg"
+   ],
+   "story": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-10-03-apple-samsung-gta-kodak/story.jpg",
+   "publish_at": "2026-12-10T18:00:00+03:00",
+   "status": "pending"
+  },
+  {
+   "id": "portfel-01-qirmizi-korpu-fed-qizil",
+   "page": "@portfel.news",
+   "kind": "carousel",
+   "post": "posts/2026-12-10/portfel-01-qirmizi-korpu-fed-qizil/post.json",
+   "caption": "posts/2026-12-10/portfel-01-qirmizi-korpu-fed-qizil/caption.txt",
+   "media": [
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/portfel/2026-12-10-01-qirmizi-korpu-fed-qizil/slide_01.jpg",
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/portfel/2026-12-10-01-qirmizi-korpu-fed-qizil/slide_02.jpg",
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/portfel/2026-12-10-01-qirmizi-korpu-fed-qizil/slide_03.jpg",
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/portfel/2026-12-10-01-qirmizi-korpu-fed-qizil/slide_04.jpg"
+   ],
+   "story": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/portfel/2026-12-10-01-qirmizi-korpu-fed-qizil/story.jpg",
+   "publish_at": "2026-12-10T09:00:00+04:00",
+   "status": "pending"
+  },
+  {
+   "id": "portfel-02-kanada-neft-reqemsal-avro",
+   "page": "@portfel.news",
+   "kind": "carousel",
+   "post": "posts/2026-12-10/portfel-02-kanada-neft-reqemsal-avro/post.json",
+   "caption": "posts/2026-12-10/portfel-02-kanada-neft-reqemsal-avro/caption.txt",
+   "media": [
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/portfel/2026-12-10-02-kanada-neft-reqemsal-avro/slide_01.jpg",
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/portfel/2026-12-10-02-kanada-neft-reqemsal-avro/slide_02.jpg",
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/portfel/2026-12-10-02-kanada-neft-reqemsal-avro/slide_03.jpg",
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/portfel/2026-12-10-02-kanada-neft-reqemsal-avro/slide_04.jpg"
+   ],
+   "story": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/portfel/2026-12-10-02-kanada-neft-reqemsal-avro/story.jpg",
+   "publish_at": "2026-12-10T09:25:00+04:00",
+   "status": "pending"
+  },
+  {
+   "id": "portfel-04-bitcoin-50-min",
+   "page": "@portfel.news",
+   "kind": "reel",
+   "post": "posts/2026-12-10/portfel-04-bitcoin-50-min/reel.json",
+   "caption": "posts/2026-12-10/portfel-04-bitcoin-50-min/caption.txt",
+   "media": [
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/portfel/2026-12-10-04-bitcoin-50-min/reel.mp4"
+   ],
+   "cover": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/portfel/2026-12-10-04-bitcoin-50-min/cover.jpg",
+   "publish_at": "2026-12-10T13:30:00+04:00",
+   "status": "pending"
+  },
+  {
+   "id": "portfel-03-hargreaves-geyts-petrobras-meta",
+   "page": "@portfel.news",
+   "kind": "carousel",
+   "post": "posts/2026-12-10/portfel-03-hargreaves-geyts-petrobras-meta/post.json",
+   "caption": "posts/2026-12-10/portfel-03-hargreaves-geyts-petrobras-meta/caption.txt",
+   "media": [
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/portfel/2026-12-10-03-hargreaves-geyts-petrobras-meta/slide_01.jpg",
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/portfel/2026-12-10-03-hargreaves-geyts-petrobras-meta/slide_02.jpg",
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/portfel/2026-12-10-03-hargreaves-geyts-petrobras-meta/slide_03.jpg",
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/portfel/2026-12-10-03-hargreaves-geyts-petrobras-meta/slide_04.jpg",
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/portfel/2026-12-10-03-hargreaves-geyts-petrobras-meta/slide_05.jpg"
+   ],
+   "story": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/portfel/2026-12-10-03-hargreaves-geyts-petrobras-meta/story.jpg",
+   "publish_at": "2026-12-10T18:00:00+04:00",
+   "status": "pending"
+  },
+  {
+   "id": "texnovaxt-01-spotify-firefox-meet",
+   "page": "@texnovaxt",
+   "kind": "carousel",
+   "post": "posts/2026-12-10/texnovaxt-01-spotify-firefox-meet/post.json",
+   "caption": "posts/2026-12-10/texnovaxt-01-spotify-firefox-meet/caption.txt",
+   "media": [
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-10-01-spotify-firefox-meet/slide_01.jpg",
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-10-01-spotify-firefox-meet/slide_02.jpg",
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-10-01-spotify-firefox-meet/slide_03.jpg",
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-10-01-spotify-firefox-meet/slide_04.jpg"
+   ],
+   "story": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-10-01-spotify-firefox-meet/story.jpg",
+   "publish_at": "2026-12-10T09:00:00+04:00",
+   "status": "pending"
+  },
+  {
+   "id": "texnovaxt-02-nemesiis-whatsapp-dot",
+   "page": "@texnovaxt",
+   "kind": "carousel",
+   "post": "posts/2026-12-10/texnovaxt-02-nemesiis-whatsapp-dot/post.json",
+   "caption": "posts/2026-12-10/texnovaxt-02-nemesiis-whatsapp-dot/caption.txt",
+   "media": [
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-10-02-nemesiis-whatsapp-dot/slide_01.jpg",
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-10-02-nemesiis-whatsapp-dot/slide_02.jpg",
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-10-02-nemesiis-whatsapp-dot/slide_03.jpg",
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-10-02-nemesiis-whatsapp-dot/slide_04.jpg"
+   ],
+   "story": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-10-02-nemesiis-whatsapp-dot/story.jpg",
+   "publish_at": "2026-12-10T09:25:00+04:00",
+   "status": "pending"
+  },
+  {
+   "id": "texnovaxt-04-yaddas-qiymetleri-asagi",
+   "page": "@texnovaxt",
+   "kind": "reel",
+   "post": "posts/2026-12-10/texnovaxt-04-yaddas-qiymetleri-asagi/reel.json",
+   "caption": "posts/2026-12-10/texnovaxt-04-yaddas-qiymetleri-asagi/caption.txt",
+   "media": [
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-10-04-yaddas-qiymetleri-asagi/reel.mp4"
+   ],
+   "cover": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-10-04-yaddas-qiymetleri-asagi/cover.jpg",
+   "publish_at": "2026-12-10T13:30:00+04:00",
+   "status": "pending"
+  },
+  {
+   "id": "texnovaxt-03-apple-samsung-gta-kodak",
+   "page": "@texnovaxt",
+   "kind": "carousel",
+   "post": "posts/2026-12-10/texnovaxt-03-apple-samsung-gta-kodak/post.json",
+   "caption": "posts/2026-12-10/texnovaxt-03-apple-samsung-gta-kodak/caption.txt",
+   "media": [
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-10-03-apple-samsung-gta-kodak/slide_01.jpg",
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-10-03-apple-samsung-gta-kodak/slide_02.jpg",
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-10-03-apple-samsung-gta-kodak/slide_03.jpg",
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-10-03-apple-samsung-gta-kodak/slide_04.jpg",
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-10-03-apple-samsung-gta-kodak/slide_05.jpg"
+   ],
+   "story": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-10-03-apple-samsung-gta-kodak/story.jpg",
+   "publish_at": "2026-12-10T18:00:00+04:00",
+   "status": "pending"
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "page": {
+  "name": "Byteline",
+  "handle": "@byteline.daily"
+ },
+ "theme": {
+  "bg": "#111111",
+  "fg": "#FFFFFF",
+  "accent": "#FF5A1F",
+  "muted": "#8C8C8C"
+ },
+ "style": "photo",
+ "swipe": "Kaydır →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Devamı profilde ↑"
+ },
+ "stories": [
+  {
+   "tag": "UYGULAMA",
+   "headline": "Türkiye'de yılın en çok indirilen ücretsiz uygulaması *Gemini*",
+   "image": "assets/photos/shared/pexels_2148222.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "DonanımHaber",
+   "sub": "Apple, 2026'nın en çok indirilen uygulama ve oyunlarını açıkladı."
+  },
+  {
+   "tag": "TELEFON",
+   "headline": "Samsung'dan *orduya özel* Galaxy S26",
+   "image": "assets/photos/shared/pexels_47261.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "DonanımHaber",
+   "points": [
+    "Galaxy S26 Defence Edition, Avrupa silahlı kuvvetleri için üretildi",
+    "Görevdeki askerler için tasarlanmış özellikler içeriyor"
+   ]
+  },
+  {
+   "tag": "OYUN",
+   "headline": "GTA 6 artık *Samsung TV'lerde* oynanabiliyor",
+   "image": "assets/photos/shared/pexels_442576.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "DonanımHaber",
+   "points": [
+    "Xbox Cloud Gaming desteğiyle belirli modellerde konsolsuz çalışıyor",
+    "Oyunu satın almak ve uyumlu bir kontrolcü kullanmak gerekiyor"
+   ]
+  },
+  {
+   "tag": "DEPOLAMA",
+   "headline": "Kodak *mikrofilm* üretimine geri dönüyor",
+   "image": "assets/photos/shared/pexels_325229.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Ars Technica",
+   "points": [
+    "Fujifilm üretimi 2025'te bırakmıştı",
+    "Mikrofilmin raf ömrü 500 yıla kadar çıkıyor",
+    "Kütüphaneler ve arşivler için analog yedek sunuyor"
+   ]
+  }
+ ],
+ "closing_title": "Daha fazlası için takipte kalın",
+ "closing_sub": "Her gün teknoloji haberleri",
+ "caption": "DonanımHaber'in aktardığına göre Apple, Türkiye'de 2026'nın en çok indirilen uygulama ve oyunlarını açıkladı. Ücretsiz iPhone uygulamaları arasında zirvede Google Gemini var. 9to5Mac'e göre ABD listesinin zirvesinde ise ChatGPT yer alıyor.\n\nSamsung, DonanımHaber'e göre Avrupa silahlı kuvvetleri için üretilmiş askerî odaklı telefonu Galaxy S26 Defence Edition'ı tanıttı. Telefon, görevdeki askerler için tasarlanmış özellikler içeriyor.\n\nDonanımHaber'in yazdığına göre GTA 6, Xbox Cloud Gaming desteğiyle belirli Samsung Smart TV modellerinde konsol olmadan oynanabiliyor. Oyunu satın almak ve uyumlu bir kontrolcü kullanmak gerekiyor.\n\nArs Technica'ya göre Kodak, Fujifilm'in 2025'te üretimi bırakmasının ardından mikrofilm üretimine geri dönüyor. Mikrofilmin raf ömrü 500 yıla kadar çıkıyor.\n\nSizce dijital verinin analog yedeğine ihtiyaç var mı?\n\n#teknoloji #gemini #samsung #gta6 #kodak #apple",
+ "layout": "band"
+}

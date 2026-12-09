@@ -1,0 +1,85 @@
+{
+ "page": {
+  "name": "BullByte",
+  "handle": "@bullbyte.daily"
+ },
+ "theme": {
+  "bg": "#0F1B2D",
+  "fg": "#F5F5F0",
+  "accent": "#2DB563",
+  "muted": "#8C96A3",
+  "mark": [
+   "bull",
+   "byte",
+   0
+  ],
+  "note": "Yatırım tavsiyesi değildir"
+ },
+ "style": "photo",
+ "swipe": "Kaydır →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Devamı profilde ↑"
+ },
+ "finance": true,
+ "stories": [
+  {
+   "tag": "SİBER SALDIRI",
+   "headline": "İngiltere'nin dev yatırım platformuna *siber saldırı*",
+   "image": "assets/photos/shared/pexels_5473298.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "BBC",
+   "sub": "Müşterilerin isim, doğum tarihi ve sigorta numaraları çalındı; fonlar güvende."
+  },
+  {
+   "tag": "BÜYÜK YATIRIMCI",
+   "headline": "Bill Gates'in şirketi *Four Seasons* payını artırdı",
+   "image": "assets/photos/shared/pexels_6770610.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "AZƏRTAC",
+   "points": [
+    "Cascade Investment, Kingdom Holding'in %4,3'lük payını 469,6 milyon dolara aldı",
+    "Anlaşma Four Seasons'ın değerini 10,9 milyar dolar olarak gösteriyor",
+    "Kingdom'ın hisse oranı yaklaşık %20 azaldı"
+   ]
+  },
+  {
+   "tag": "ENERJİ",
+   "headline": "Petrobras'tan *10 yılın en büyük* yatırım planı",
+   "image": "assets/photos/shared/pexels_247763.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Oilprice",
+   "points": [
+    "2027–2031 planı için 122 milyar dolar ayrıldı",
+    "Yaklaşık 87 milyar doları arama ve üretime gidiyor"
+   ]
+  },
+  {
+   "tag": "OTOMOTİV",
+   "headline": "Tofaş ve Stellantis'ten *670 milyon euroluk* SUV yatırımı",
+   "image": "assets/photos/shared/pexels_3846205.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "DonanımHaber",
+   "points": [
+    "Türkiye'de B ve C segmentinde iki yeni SUV üretilecek",
+    "2036'ya kadar toplam 1 milyon araç hedefleniyor"
+   ]
+  }
+ ],
+ "closing_title": "Daha fazlası için takipte kalın",
+ "closing_sub": "Her gün piyasa haberleri",
+ "caption": "BBC'nin haberine göre İngiltere'nin büyük yatırım platformlarından Hargreaves Lansdown'a siber saldırı düzenlendi. Şirket, bazı müşterilerin isim, doğum tarihi ve sigorta numaralarının çalındığını, ancak para ve yatırımların güvende olduğunu açıkladı. Banka hesap bilgisi, kimlik fotokopisi veya şifre çalındığına dair bir kanıt bulunmadığı belirtildi.\n\nAZƏRTAC'ın aktardığına göre Suudi Kingdom Holding, Four Seasons'taki yüzde 4,3'lük payını 469,6 milyon dolara Bill Gates'in yatırım şirketi Cascade Investment'a sattı. Anlaşma, Four Seasons'ın değerini 10,9 milyar dolar olarak gösteriyor.\n\nOilprice'a göre Petrobras 2027-2031 dönemi için 122 milyar dolarlık yatırım planı açıkladı; bunun yaklaşık 87 milyar doları arama ve üretime ayrıldı.\n\nDonanımHaber'e göre Tofaş, Stellantis ile Türkiye'de iki yeni SUV üretmek için anlaşma imzaladı. 670 milyon euroluk yatırımla 2036'ya kadar toplam 1 milyon araç üretilmesi hedefleniyor.\n\nSizce Türkiye otomotivde üretim üssü olmayı sürdürür mü?\n\n#hargreaves #petrobras #tofaş #stellantis #yatırım #piyasalar\n\n⚠️ Yatırım tavsiyesi değildir. Yalnızca bilgilendirme amaçlıdır.",
+ "layout": "band"
+}

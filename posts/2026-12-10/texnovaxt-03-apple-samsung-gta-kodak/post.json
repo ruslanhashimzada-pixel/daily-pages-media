@@ -1,0 +1,83 @@
+{
+ "page": {
+  "name": "TexnoVaxt",
+  "handle": "@texnovaxt"
+ },
+ "theme": {
+  "bg": "#0B2342",
+  "fg": "#FFFFFF",
+  "accent": "#F5B400",
+  "muted": "#8FA3BF",
+  "mark": [
+   "texno",
+   "vaxt",
+   1
+  ]
+ },
+ "style": "photo",
+ "swipe": "Sürüşdür →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Davamı profildə ↑"
+ },
+ "stories": [
+  {
+   "tag": "TƏTBİQ",
+   "headline": "ABŞ-də ilin ən çox yüklənən pulsuz tətbiqi *ChatGPT* oldu",
+   "image": "assets/photos/shared/pexels_2148222.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "9to5Mac",
+   "sub": "Apple 2026-nın ən çox yüklənən tətbiq və oyunlarını açıqladı."
+  },
+  {
+   "tag": "TELEFON",
+   "headline": "Samsung-dan *orduya xüsusi* Galaxy S26",
+   "image": "assets/photos/shared/pexels_47261.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "DonanımHaber",
+   "points": [
+    "Galaxy S26 Defence Edition Avropa silahlı qüvvələri üçün hazırlanıb",
+    "Döyüş tapşırığındakı hərbçilər üçün nəzərdə tutulan funksiyaları var"
+   ]
+  },
+  {
+   "tag": "OYUN",
+   "headline": "GTA 6 artıq *Samsung TV-lərdə* oynanır",
+   "image": "assets/photos/shared/pexels_442576.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "DonanımHaber",
+   "points": [
+    "Xbox Cloud Gaming dəstəyi ilə bəzi modellərdə konsolsuz işləyir",
+    "Oyunu almaq və uyğun kontroller istifadə etmək lazımdır"
+   ]
+  },
+  {
+   "tag": "YADDAŞ",
+   "headline": "Kodak *mikrofilm* istehsalına qayıdır",
+   "image": "assets/photos/shared/pexels_325229.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Ars Technica",
+   "points": [
+    "Fujifilm istehsalı 2025-də dayandırmışdı",
+    "Mikrofilmin saxlanma müddəti 500 ilə çata bilir",
+    "Kitabxana və arxivlər üçün analoq ehtiyat variantı yaradır"
+   ]
+  }
+ ],
+ "closing_title": "Daha çoxu üçün izləyin",
+ "closing_sub": "Hər gün texnologiya xəbərləri",
+ "caption": "9to5Mac-in yazdığına görə Apple ABŞ-də 2026-nın ən çox yüklənən tətbiq və oyunlarını açıqlayıb. Pulsuz iPhone tətbiqləri arasında birinci yerdə ChatGPT var. DonanımHaber-ə görə Türkiyədə siyahının zirvəsində isə Google Gemini dayanır.\n\nDonanımHaber-in xəbərinə görə Samsung Avropa silahlı qüvvələri üçün hazırlanmış hərbi yönümlü telefon Galaxy S26 Defence Edition-ı təqdim edib. Telefonda döyüş tapşırığındakı hərbçilər üçün nəzərdə tutulmuş funksiyalar var.\n\nDonanımHaber-in yazdığına görə GTA 6 Xbox Cloud Gaming dəstəyi ilə bəzi Samsung Smart TV modellərində konsolsuz oynanır. Oyunu almaq və uyğun kontroller istifadə etmək lazımdır.\n\nArs Technica-ya görə Kodak, Fujifilm 2025-də istehsalı dayandırdıqdan sonra mikrofilm istehsalına qayıdır. Mikrofilmin saxlanma müddəti 500 ilə qədərdir.\n\nSizcə rəqəmsal məlumatın analoq ehtiyat nüsxəsinə ehtiyac varmı?\n\n#texnologiya #chatgpt #samsung #gta6 #kodak #apple",
+ "layout": "band"
+}

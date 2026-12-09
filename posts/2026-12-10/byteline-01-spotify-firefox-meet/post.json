@@ -1,0 +1,64 @@
+{
+ "page": {
+  "name": "Byteline",
+  "handle": "@byteline.daily"
+ },
+ "theme": {
+  "bg": "#111111",
+  "fg": "#FFFFFF",
+  "accent": "#FF5A1F",
+  "muted": "#8C8C8C"
+ },
+ "style": "photo",
+ "swipe": "Kaydır →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Devamı profilde ↑"
+ },
+ "stories": [
+  {
+   "tag": "ŞİRKET",
+   "headline": "Spotify *400 kişiyi* işten çıkarıyor",
+   "image": "assets/photos/shared/pexels_3183197.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Engadget",
+   "sub": "Çalışanların yaklaşık %5'i etkileniyor; 2027'de 250 rol daha risk altında."
+  },
+  {
+   "tag": "TARAYICI",
+   "headline": "Firefox'un *ücretsiz VPN'i* iPhone'a geldi",
+   "image": "assets/photos/shared/pexels_1092644.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "9to5Mac",
+   "points": [
+    "Hesap açmak gerekmiyor",
+    "Ayda 5 GB ücretsiz VPN kullanımı sunuluyor",
+    "ShiftDelete'ye göre yalnızca tarayıcı trafiğini koruyor"
+   ]
+  },
+  {
+   "tag": "GOOGLE",
+   "headline": "Meet'te Gemini notları *25 dile* çıkıyor",
+   "image": "assets/photos/shared/pexels_2041627.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "ShiftDelete",
+   "points": [
+    "Toplantı notu, döküm ve altyazı özellikleri 8 dilden 25 dile çıkıyor",
+    "Yeni eklenen diller arasında Türkçe de var"
+   ]
+  }
+ ],
+ "closing_title": "Daha fazlası için takipte kalın",
+ "closing_sub": "Her gün teknoloji haberleri",
+ "caption": "Engadget'in yazdığına göre Spotify yaklaşık 400 çalışanıyla yollarını ayırdı; bu, toplam çalışan sayısının yüzde 5'ine denk geliyor. Şirket ayrıca bazı ülkelerde 2027'de yaklaşık 250 rolü etkileyebilecek değişiklikler önerdi. Hollanda ofisi kapanıyor, Almanya'daki mühendislik kadrosu küçülüyor. Bu, Aralık 2023'ten bu yana Spotify'ın en büyük işten çıkarma turu.\n\nMozilla, 9to5Mac'in aktardığına göre ücretsiz yerleşik VPN'ini iOS'taki Firefox kullanıcılarına açmaya başladı. Hesap gerekmiyor, ayda 5 GB'lık kullanım hakkı var. ShiftDelete'ye göre VPN yalnızca tarayıcı trafiğini koruyor.\n\nShiftDelete'nin haberine göre Google Meet'te Gemini destekli not alma, toplantı dökümü ve altyazı özellikleri 8 dilden 25 dile çıkıyor. Yeni diller arasında Türkçe de var.\n\nSizce toplantı notlarını yapay zekâya bırakmak güvenli mi?\n\n#teknoloji #spotify #firefox #googlemeet #gemini #yapayzeka",
+ "layout": "number"
+}

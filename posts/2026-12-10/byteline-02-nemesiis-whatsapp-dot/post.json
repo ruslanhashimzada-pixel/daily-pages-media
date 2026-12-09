@@ -1,0 +1,64 @@
+{
+ "page": {
+  "name": "Byteline",
+  "handle": "@byteline.daily"
+ },
+ "theme": {
+  "bg": "#111111",
+  "fg": "#FFFFFF",
+  "accent": "#FF5A1F",
+  "muted": "#8C8C8C"
+ },
+ "style": "photo",
+ "swipe": "Kaydır →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Devamı profilde ↑"
+ },
+ "stories": [
+  {
+   "tag": "SİBER GÜVENLİK",
+   "headline": "Windows sunucularında *kritik açık*: NemesIIS",
+   "image": "assets/photos/shared/pexels_5380642.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "BBC",
+   "sub": "Tek bir HTTP isteğiyle uzaktan kod çalıştırılabiliyor; yama yayında."
+  },
+  {
+   "tag": "REKABET",
+   "headline": "WhatsApp'ta rakip yapay zekâ botlarına *yeniden izin*",
+   "image": "assets/photos/shared/pexels_699122.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "ShiftDelete",
+   "points": [
+    "Rekabet Kurumu'nun geçici tedbirine Meta'nın uyduğu doğrulandı",
+    "Kullanıcılar Meta AI dışındaki asistanlara da uygulama içinden ulaşabilecek",
+    "İngiltere'de CMA de aynı konuda Meta hakkında soruşturma açtı"
+   ]
+  },
+  {
+   "tag": "YAPAY ZEKÂ",
+   "headline": "OpenAI'ın *Dot ajanlarına* e-posta adresi geldi",
+   "image": "assets/photos/shared/pexels_8386440.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "9to5Mac",
+   "points": [
+    "ChatGPT'nin yapay zekâ ajanları Dot'lara özel adres oluşturulabiliyor",
+    "Kullanıcılar görevleri doğrudan e-postayla verebiliyor"
+   ]
+  }
+ ],
+ "closing_title": "Daha fazlası için takipte kalın",
+ "closing_sub": "Her gün teknoloji haberleri",
+ "caption": "BBC'nin haberine göre İngiltere'nin siber güvenlik kurumu NCSC, şirketlere Microsoft yazılımındaki bir açık için sistemlerini yamalama çağrısı yaptı. APA'ya göre CVSS puanı 9,8 olan \"NemesIIS\" açığı, kimlik doğrulama gerektirmeden tek bir HTTP isteğiyle sunucuda kod çalıştırmaya izin veriyor. Microsoft .NET Framework için güncellemeyi 8 Aralık'ta yayınladı. DonanımHaber'e göre Siber Güvenlik Başkanlığı ülke çapında tarama başlattı.\n\nShiftDelete'nin aktardığına göre Rekabet Kurulu, Meta'nın WhatsApp'ta rakip yapay zekâ sohbet robotlarına yeniden yer açtığını tespit etti. Engadget'e göre İngiltere'de CMA de Meta'nın üçüncü taraf yapay zekâ ajanlarını engellemesini inceliyor.\n\n9to5Mac ve DonanımHaber'in yazdığına göre OpenAI, ChatGPT'nin Dot ajanları için e-posta adresi oluşturma özelliğini kullanıma açtı. Görevler artık e-postayla da verilebiliyor.\n\nSizce yapay zekâ ajanlarına kendi e-posta adresi vermek iyi fikir mi?\n\n#siberguvenlik #windows #whatsapp #openai #yapayzeka #teknoloji",
+ "layout": "boxes"
+}

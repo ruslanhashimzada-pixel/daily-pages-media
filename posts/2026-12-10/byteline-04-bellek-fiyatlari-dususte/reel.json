@@ -1,0 +1,46 @@
+{
+ "page": {
+  "name": "Byteline",
+  "handle": "@byteline.daily"
+ },
+ "theme": {
+  "bg": "#111111",
+  "fg": "#FFFFFF",
+  "accent": "#FF5A1F",
+  "muted": "#8C8C8C"
+ },
+ "clips": [
+  {
+   "path": "assets/video/mixkit_23282.mp4",
+   "seconds": 4.5,
+   "start": 1
+  },
+  {
+   "path": "assets/video/mixkit_20970.mp4",
+   "seconds": 4.5,
+   "start": 1
+  },
+  {
+   "path": "assets/video/mixkit_29991.mp4",
+   "seconds": 4.5,
+   "start": 1
+  }
+ ],
+ "label": "Bellek fiyatları *zirveyi gördü mü?*",
+ "subs": [
+  [
+   0.8,
+   "TrendForce: 512 Gb TLC NAND spot fiyatı iki haftada yaklaşık %27 düştü"
+  ],
+  [
+   4.8,
+   "DDR5 çiplerde de geri çekilme başladı"
+  ],
+  [
+   9.0,
+   "2027'de arz fazlası SSD fiyatlarını düşürebilir"
+  ]
+ ],
+ "mark": "© DonanımHaber",
+ "caption": "DonanımHaber'in aktardığına göre TrendForce verileri 512 Gb TLC NAND belleklerin spot fiyatının iki haftada yaklaşık yüzde 27 gerilediğini gösteriyor. ShiftDelete'ye göre DDR5 çiplerde de geri çekilme başladı. Uzmanlar 2027'de arz fazlası oluşursa SSD fiyatlarının düşebileceğini söylüyor; bu bir tahmin, kesin değil.\n\nSizce SSD almak için beklemeli mi?\n\n#bellek #ssd #nand #donanım #teknoloji"
+}

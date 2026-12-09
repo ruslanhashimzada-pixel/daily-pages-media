@@ -1,0 +1,51 @@
+{
+ "page": {
+  "name": "TexnoVaxt",
+  "handle": "@texnovaxt"
+ },
+ "theme": {
+  "bg": "#0B2342",
+  "fg": "#FFFFFF",
+  "accent": "#F5B400",
+  "muted": "#8FA3BF",
+  "mark": [
+   "texno",
+   "vaxt",
+   1
+  ]
+ },
+ "clips": [
+  {
+   "path": "assets/video/mixkit_23282.mp4",
+   "seconds": 4.5,
+   "start": 1
+  },
+  {
+   "path": "assets/video/mixkit_20970.mp4",
+   "seconds": 4.5,
+   "start": 1
+  },
+  {
+   "path": "assets/video/mixkit_29991.mp4",
+   "seconds": 4.5,
+   "start": 1
+  }
+ ],
+ "label": "Yaddaş qiymətləri *zirvəni gördü?*",
+ "subs": [
+  [
+   0.8,
+   "TrendForce: 512 Gb TLC NAND spot qiyməti iki həftədə təxminən 27% düşüb"
+  ],
+  [
+   4.8,
+   "DDR5 çiplərdə də geriləmə başlayıb"
+  ],
+  [
+   9.0,
+   "2027-də artıq təklif SSD qiymətlərini aşağı sala bilər"
+  ]
+ ],
+ "mark": "© DonanımHaber",
+ "caption": "DonanımHaber-in yazdığına görə TrendForce məlumatları 512 Gb TLC NAND yaddaşların spot qiymətinin iki həftədə təxminən 27 faiz azaldığını göstərir. ShiftDelete-ə görə DDR5 çiplərdə də geriləmə başlayıb. Ekspertlər 2027-də artıq təklif yaranarsa SSD qiymətlərinin düşə biləcəyini deyir; bu proqnozdur, qəti deyil.\n\nSizcə SSD almaq üçün gözləmək lazımdır?\n\n#yaddaş #ssd #nand #texnologiya #hardware"
+}

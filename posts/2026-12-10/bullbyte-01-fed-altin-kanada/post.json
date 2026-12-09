@@ -1,0 +1,72 @@
+{
+ "page": {
+  "name": "BullByte",
+  "handle": "@bullbyte.daily"
+ },
+ "theme": {
+  "bg": "#0F1B2D",
+  "fg": "#F5F5F0",
+  "accent": "#2DB563",
+  "muted": "#8C96A3",
+  "mark": [
+   "bull",
+   "byte",
+   0
+  ],
+  "note": "Yatırım tavsiyesi değildir"
+ },
+ "style": "photo",
+ "swipe": "Kaydır →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Devamı profilde ↑"
+ },
+ "finance": true,
+ "stories": [
+  {
+   "tag": "FED",
+   "headline": "Fed faizi *25 baz puan* artırdı: yüzde 4–4,25",
+   "image": "assets/photos/shared/pexels_1105766.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Anadolu Ajansı",
+   "sub": "Karar oy birliğiyle alındı; Fed'in 2027 faiz tahmini yüzde 4,6'ya yükseldi."
+  },
+  {
+   "tag": "ALTIN",
+   "headline": "Altın Fed kararı sonrası *sert dalgalandı*",
+   "image": "assets/photos/gold_bars.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "AZƏRTAC",
+   "points": [
+    "Comex şubat vadeli altın karar öncesinde %0,27 artıp 3.807,3 dolara çıktı",
+    "Karar sonrası %1,5'e varan düşüşle 3.740 dolara indi",
+    "Ardından fiyatlar yeniden yükselişe geçti"
+   ]
+  },
+  {
+   "tag": "MERKEZ BANKASI",
+   "headline": "Kanada Merkez Bankası bu yıl *ikinci kez* faiz artırdı",
+   "image": "assets/photos/shared/pexels_6120214.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "AZƏRTAC",
+   "points": [
+    "Politika faizi 25 baz puan artışla %2,75'e çıktı",
+    "Karar metninden ek artış gerekebileceği ifadesi çıkarıldı",
+    "Ekonomi üçüncü çeyrekte %2,2 büyüdü; işsizlik yaklaşık %6,5"
+   ]
+  }
+ ],
+ "closing_title": "Daha fazlası için takipte kalın",
+ "closing_sub": "Her gün piyasa haberleri",
+ "caption": "Anadolu Ajansı'nın aktardığına göre Fed yılın son toplantısında politika faizini beklentiler doğrultusunda 25 baz puan artırarak yüzde 4-4,25 aralığına çıkardı; karar oy birliğiyle alındı. Fed'in 2027 yıl sonu faiz tahmini yüzde 4,1'den yüzde 4,6'ya yükseldi; nokta grafiği çoğu yetkilinin gelecek yıl iki ya da üç artış daha öngördüğünü gösteriyor.\n\nAZƏRTAC'ın haberine göre Comex'te şubat vadeli altın, Fed kararından önce yüzde 0,27 artışla ons başına 3.807,3 dolara çıkmıştı. Karar sonrası yüzde 1,5'e varan düşüşle 3.740 dolara indi, ardından fiyatlar yeniden toparlandı.\n\nAZƏRTAC'a göre Kanada Merkez Bankası da bu yıl ikinci kez faiz artırarak politika faizini yüzde 2,75'e yükseltti ve karar metninden ek artış gerekebileceği ifadesini çıkardı.\n\nSizce Fed 2027'de iki artış daha yapar mı?\n\n#fed #faiz #altın #kanada #piyasalar #ekonomi\n\n⚠️ Yatırım tavsiyesi değildir. Yalnızca bilgilendirme amaçlıdır.",
+ "layout": "number"
+}

@@ -1,0 +1,52 @@
+{
+ "page": {
+  "name": "BullByte",
+  "handle": "@bullbyte.daily"
+ },
+ "theme": {
+  "bg": "#0F1B2D",
+  "fg": "#F5F5F0",
+  "accent": "#2DB563",
+  "muted": "#8C96A3",
+  "mark": [
+   "bull",
+   "byte",
+   0
+  ],
+  "note": "Yatırım tavsiyesi değildir"
+ },
+ "clips": [
+  {
+   "path": "assets/video/mixkit_14114.mp4",
+   "seconds": 4.5,
+   "start": 1
+  },
+  {
+   "path": "assets/video/mixkit_45661.mp4",
+   "seconds": 4.5,
+   "start": 1
+  },
+  {
+   "path": "assets/video/mixkit_18249.mp4",
+   "seconds": 4.5,
+   "start": 1
+  }
+ ],
+ "label": "Bitcoin *50 bin doları* geri aldı",
+ "subs": [
+  [
+   0.8,
+   "Hafta sonu 40.782 dolara kadar geriledi"
+  ],
+  [
+   4.8,
+   "Dipten yaklaşık %23 toparlanıp 50 bin doların üzerine çıktı"
+  ],
+  [
+   9.0,
+   "Zirvenin (≈126 bin dolar) hâlâ yaklaşık %60 altında"
+  ]
+ ],
+ "mark": "© Anadolu Ajansı",
+ "caption": "Anadolu Ajansı'nın aktardığına göre bitcoin, yapay zekâ ve kuantum bilgisayarların şifrelemeyi kırabileceği endişesiyle hafta sonu 40.782 dolara kadar gerilemişti (Ocak 2024'ten bu yana en düşük seviye). Ardından yaklaşık yüzde 23 toparlanarak 50 bin doların üzerine çıktı; Ekim 2025'teki yaklaşık 126 bin dolarlık zirvenin hâlâ yüzde 60 altında. AZƏRTAC'a göre BlackRock, Coinbase ve Fidelity Digital Assets gibi şirketler bitcoin'in kriptografik altyapısını güçlendirme çalışmalarına destek verecek.\n\nSizce toparlanma kalıcı olur mu?\n\n#bitcoin #kripto #piyasalar #ekonomi #finans\n\n⚠️ Yatırım tavsiyesi değildir. Yalnızca bilgilendirme amaçlıdır."
+}

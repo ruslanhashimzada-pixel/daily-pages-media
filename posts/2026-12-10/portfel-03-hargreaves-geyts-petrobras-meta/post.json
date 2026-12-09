@@ -1,0 +1,85 @@
+{
+ "page": {
+  "name": "Portfel",
+  "handle": "@portfel.news"
+ },
+ "theme": {
+  "bg": "#0B3A2B",
+  "fg": "#F8F8F0",
+  "accent": "#D6A419",
+  "muted": "#9BB3A8",
+  "mark": [
+   "port",
+   "fel",
+   1
+  ],
+  "note": "Maliyyə məsləhəti deyil"
+ },
+ "style": "photo",
+ "swipe": "Sürüşdür →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Davamı profildə ↑"
+ },
+ "finance": true,
+ "stories": [
+  {
+   "tag": "KİBER HÜCUM",
+   "headline": "Britaniyanın iri investisiya platformasına *kiber hücum*",
+   "image": "assets/photos/shared/pexels_5473298.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "BBC",
+   "sub": "Müştərilərin adları, doğum tarixləri və sığorta nömrələri oğurlanıb; vəsaitlər təhlükəsizdir."
+  },
+  {
+   "tag": "İRİ İNVESTOR",
+   "headline": "Bill Qeytsin şirkəti *Four Seasons*-dakı payını artırdı",
+   "image": "assets/photos/shared/pexels_6770610.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "AZƏRTAC",
+   "points": [
+    "Cascade Investment Kingdom Holding-in 4,3%-lik payını 469,6 milyon dollara alıb",
+    "Əqd Four Seasons-ın dəyərini 10,9 milyard dollar göstərir",
+    "Kingdom-un payı təxminən 20% azalıb"
+   ]
+  },
+  {
+   "tag": "ENERJİ",
+   "headline": "Petrobras-dan *on ilin ən böyük* investisiya planı",
+   "image": "assets/photos/shared/pexels_247763.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Oilprice",
+   "points": [
+    "2027–2031 planı üçün 122 milyard dollar ayrılıb",
+    "Təxminən 87 milyard dolları kəşfiyyat və hasilata yönəldilir"
+   ]
+  },
+  {
+   "tag": "AZƏRBAYCAN",
+   "headline": "“Meta”-ya aid *üç müəssisə* Azərbaycanda ƏDV qeydiyyatına alınıb",
+   "image": "assets/photos/shared/pexels_4386321.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "AZƏRTAC",
+   "points": [
+    "AZƏRTAC-ın günün əsas xəbərlər icmalında bildirilib",
+    "Müəssisələr Meta şirkətlər qrupuna daxildir"
+   ]
+  }
+ ],
+ "closing_title": "Daha çoxu üçün izləyin",
+ "closing_sub": "Hər gün bazar xəbərləri",
+ "caption": "BBC-nin xəbərinə görə Böyük Britaniyanın iri investisiya platformalarından Hargreaves Lansdown-a kiber hücum olub. Şirkət bəzi müştərilərin adlarının, doğum tarixlərinin və milli sığorta nömrələrinin ələ keçirildiyini, lakin pulların və investisiyaların təhlükəsiz olduğunu bildirib. Bank rekvizitlərinin, şəxsiyyət sənədlərinin və şifrələrin oğurlandığına dair sübut tapılmayıb.\n\nAZƏRTAC-ın yazdığına görə Səudiyyə Kingdom Holding \"Four Seasons\"dakı 4,3 faizlik payını 469,6 milyon dollara Bill Qeytsin investisiya şirkəti Cascade Investment-ə satıb. Əqd Four Seasons-ın ümumi dəyərini 10,9 milyard dollar göstərir.\n\nOilprice-a görə Petrobras 2027–2031-ci illər üçün 122 milyard dollarlıq investisiya planı açıqlayıb; bunun təxminən 87 milyardı kəşfiyyat və hasilata ayrılıb.\n\nAZƏRTAC-ın günün əsas xəbərlər icmalına görə \"Meta\" şirkətlər qrupuna daxil olan üç müəssisə Azərbaycanda ƏDV qeydiyyatına alınıb.\n\nSizcə iri investorların bu cür əqdləri bazarda nəyi göstərir?\n\n#azərbaycan #hargreaves #petrobras #meta #investisiya #bazarlar\n\n⚠️ Maliyyə məsləhəti deyil. Yalnız məlumat xarakterlidir.",
+ "layout": "band"
+}

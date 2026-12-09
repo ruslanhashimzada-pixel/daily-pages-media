@@ -1,0 +1,69 @@
+{
+ "page": {
+  "name": "TexnoVaxt",
+  "handle": "@texnovaxt"
+ },
+ "theme": {
+  "bg": "#0B2342",
+  "fg": "#FFFFFF",
+  "accent": "#F5B400",
+  "muted": "#8FA3BF",
+  "mark": [
+   "texno",
+   "vaxt",
+   1
+  ]
+ },
+ "style": "photo",
+ "swipe": "Sürüşdür →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Davamı profildə ↑"
+ },
+ "stories": [
+  {
+   "tag": "ŞİRKƏT",
+   "headline": "Spotify *400 nəfəri* işdən çıxarır",
+   "image": "assets/photos/shared/pexels_3183197.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Engadget",
+   "sub": "İşçilərin təxminən 5%-i təsirlənir; 2027-də 250 vəzifə də risk altındadır."
+  },
+  {
+   "tag": "BRAUZER",
+   "headline": "Firefox-un *pulsuz VPN-i* iPhone-a gəldi",
+   "image": "assets/photos/shared/pexels_1092644.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "9to5Mac",
+   "points": [
+    "Hesab açmaq lazım deyil",
+    "Ayda 5 GB pulsuz VPN istifadəsi təklif olunur",
+    "ShiftDelete-yə görə yalnız brauzer trafikini qoruyur"
+   ]
+  },
+  {
+   "tag": "GOOGLE",
+   "headline": "Meet-də Gemini qeydləri *25 dilə* çatır",
+   "image": "assets/photos/shared/pexels_2041627.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "ShiftDelete",
+   "points": [
+    "Görüş qeydləri, transkript və altyazı funksiyaları 8 dildən 25 dilə genişlənir",
+    "Yeni dillər arasında türk dili də var"
+   ]
+  }
+ ],
+ "closing_title": "Daha çoxu üçün izləyin",
+ "closing_sub": "Hər gün texnologiya xəbərləri",
+ "caption": "Engadget-in yazdığına görə Spotify təxminən 400 əməkdaşı ilə yolları ayırıb; bu, ümumi işçi sayının 5 faizinə bərabərdir. Şirkət bəzi ölkələrdə 2027-də təxminən 250 vəzifəyə təsir edə biləcək dəyişikliklər də təklif edib. Niderland ofisi bağlanır, Almaniyadakı mühəndis heyəti azaldılır. Bu, 2023-cü ilin dekabrından bəri Spotify-ın ən böyük ixtisar dalğasıdır.\n\n9to5Mac-in xəbərinə görə Mozilla pulsuz daxili VPN-ini iOS-dakı Firefox istifadəçilərinə təqdim etməyə başlayıb. Hesab tələb olunmur, ayda 5 GB istifadə hüququ var. ShiftDelete yazır ki, VPN yalnız brauzer trafikini qoruyur.\n\nShiftDelete-in məlumatına görə Google Meet-də Gemini ilə işləyən qeyd alma, transkript və altyazı funksiyaları 8 dildən 25 dilə çıxır. Yeni dillər arasında türk dili də var.\n\nSizcə görüş qeydlərini süni intellektə tapşırmaq təhlükəsizdirmi?\n\n#texnologiya #spotify #firefox #googlemeet #gemini #süniintellekt",
+ "layout": "number"
+}

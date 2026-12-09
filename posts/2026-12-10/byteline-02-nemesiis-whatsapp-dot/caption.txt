@@ -1,0 +1,9 @@
+BBC'nin haberine göre İngiltere'nin siber güvenlik kurumu NCSC, şirketlere Microsoft yazılımındaki bir açık için sistemlerini yamalama çağrısı yaptı. APA'ya göre CVSS puanı 9,8 olan "NemesIIS" açığı, kimlik doğrulama gerektirmeden tek bir HTTP isteğiyle sunucuda kod çalıştırmaya izin veriyor. Microsoft .NET Framework için güncellemeyi 8 Aralık'ta yayınladı. DonanımHaber'e göre Siber Güvenlik Başkanlığı ülke çapında tarama başlattı.
+
+ShiftDelete'nin aktardığına göre Rekabet Kurulu, Meta'nın WhatsApp'ta rakip yapay zekâ sohbet robotlarına yeniden yer açtığını tespit etti. Engadget'e göre İngiltere'de CMA de Meta'nın üçüncü taraf yapay zekâ ajanlarını engellemesini inceliyor.
+
+9to5Mac ve DonanımHaber'in yazdığına göre OpenAI, ChatGPT'nin Dot ajanları için e-posta adresi oluşturma özelliğini kullanıma açtı. Görevler artık e-postayla da verilebiliyor.
+
+Sizce yapay zekâ ajanlarına kendi e-posta adresi vermek iyi fikir mi?
+
+#siberguvenlik #windows #whatsapp #openai #yapayzeka #teknoloji

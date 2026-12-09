@@ -1,0 +1,9 @@
+APA-nın məlumatına görə Milli Kibertəhlükəsizlik Agentliyi (MKA) Microsoft IIS veb-serverlərində aşkarlanan "NemesIIS" adlı kritik boşluqla bağlı xəbərdarlıq edib. Boşluq CVSS şkalası üzrə 9,8 balla qiymətləndirilib: hücumçu istifadəçi adı və ya parol olmadan, cəmi bir HTTP sorğusu ilə serverdə kod icra edə bilər. Microsoft .NET Framework üçün yeniləməni dekabrın 8-də yayımlayıb. BBC-yə görə Britaniyanın NCSC qurumu da şirkətləri sistemləri yeniləməyə çağırıb.
+
+ShiftDelete-in yazdığına görə Türkiyə Rəqabət Qurulu Meta-nın WhatsApp-da rəqib süni intellekt söhbət botlarına yenidən yer açdığını müəyyən edib. Engadget-ə görə Britaniyada CMA da Meta-nın üçüncü tərəf agentləri bloklamasını araşdırır.
+
+9to5Mac və DonanımHaber-in xəbərinə görə OpenAI ChatGPT-nin Dot agentləri üçün e-poçt ünvanı yaratmaq funksiyasını istifadəyə verib. Tapşırıqları artıq e-poçtla da vermək olur.
+
+Sizcə süni intellekt agentlərinə öz e-poçt ünvanı vermək yaxşı fikirdirmi?
+
+#kibertəhlükəsizlik #windows #whatsapp #openai #süniintellekt #texnologiya

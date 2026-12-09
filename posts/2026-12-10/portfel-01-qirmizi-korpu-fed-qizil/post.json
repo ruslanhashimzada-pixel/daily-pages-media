@@ -1,0 +1,72 @@
+{
+ "page": {
+  "name": "Portfel",
+  "handle": "@portfel.news"
+ },
+ "theme": {
+  "bg": "#0B3A2B",
+  "fg": "#F8F8F0",
+  "accent": "#D6A419",
+  "muted": "#9BB3A8",
+  "mark": [
+   "port",
+   "fel",
+   1
+  ],
+  "note": "Maliyyə məsləhəti deyil"
+ },
+ "style": "photo",
+ "swipe": "Sürüşdür →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Davamı profildə ↑"
+ },
+ "finance": true,
+ "stories": [
+  {
+   "tag": "LOGİSTİKA",
+   "headline": "Qırmızı Körpüdə ixrac maşınlarının sayı *gündə 600-ə* çatdırılıb",
+   "image": "assets/photos/shared/pexels_681335.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "APA",
+   "sub": "Gömrük Komitəsi ilin sonunda ixrac və tranzit yüklərin kəskin artdığını bildirib."
+  },
+  {
+   "tag": "FED",
+   "headline": "Fed faizi *25 baza bəndi* artırdı: 4–4,25%",
+   "image": "assets/photos/shared/pexels_1105766.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "AZƏRTAC",
+   "points": [
+    "Qərar yekdilliklə qəbul edilib",
+    "Fed-in 2027 faiz proqnozu 4,1%-dən 4,6%-ə qaldırılıb",
+    "Nöqtə qrafikinə görə əksər rəsmilər gələn il iki-üç artım daha gözləyir"
+   ]
+  },
+  {
+   "tag": "QIZIL",
+   "headline": "Qızıl Fed qərarından sonra *kəskin tərpəndi*",
+   "image": "assets/photos/gold_bars.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "AZƏRTAC",
+   "points": [
+    "Comex fevral fyuçersi qərardan əvvəl 0,27% artıb 3807,3 dollara çatmışdı",
+    "Qərardan sonra 1,5%-ə qədər azalaraq 3740 dollara düşüb",
+    "Sonra qiymətlər yenidən artmağa başlayıb"
+   ]
+  }
+ ],
+ "closing_title": "Daha çoxu üçün izləyin",
+ "closing_sub": "Hər gün bazar xəbərləri",
+ "caption": "APA-nın xəbərinə görə Dövlət Gömrük Komitəsi Azərbaycan–Gürcüstan sərhədindəki Qırmızı Körpü məntəqəsində yük maşınlarının sıxlığının səbəbini ilin sonunda ixrac və tranzit yüklərin həcminin kəskin artması ilə izah edib. Məntəqə gücləndirilmiş rejimdə işləyir, yalnız ixrac üzrə sərhədi keçən nəqliyyat vasitələrinin sayı gündəlik 300–400-dən 600-ə qədər artırılıb.\n\nAZƏRTAC-ın yazdığına görə Fed uçot dərəcəsini 0,25 faiz bəndi artırıb. Anadolu Agentliyinə görə qərar yekdilliklə qəbul edilib, dərəcə 4–4,25 faiz aralığına çatıb və Fed-in 2027 üçün faiz proqnozu 4,6 faizə qaldırılıb.\n\nAZƏRTAC-a görə Fed qərarından sonra Comex-də fevral çatdırılmalı qızıl fyuçersi əvvəlcə 1,5 faizə qədər azalaraq 3740 dollara düşüb, sonra yenidən yüksəlməyə başlayıb.\n\nSizcə Fed gələn il daha iki artım edəcəkmi?\n\n#azərbaycan #logistika #fed #qızıl #iqtisadiyyat #bazarlar\n\n⚠️ Maliyyə məsləhəti deyil. Yalnız məlumat xarakterlidir.",
+ "layout": "number"
+}
