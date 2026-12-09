@@ -63,7 +63,14 @@
       ],
       "cover": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/bullbyte/2026-12-09-04-motorin-indirimi/cover.jpg",
       "publish_at": "2026-12-09T13:30:00+03:00",
-      "status": "pending"
+      "status": "done",
+      "result": {
+        "reel": {
+          "id": "18211543933374883",
+          "link": "https://www.instagram.com/reel/DguXntHBRG6/"
+        }
+      },
+      "at": "2026-12-09T10:31:23+00:00"
     },
     {
       "id": "byteline-01-anthropic-microsoft-nanobanana",
@@ -128,7 +135,14 @@
       ],
       "cover": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-09-04-ekran-karti-fiyatlari/cover.jpg",
       "publish_at": "2026-12-09T13:30:00+03:00",
-      "status": "pending"
+      "status": "done",
+      "result": {
+        "reel": {
+          "id": "18122706179075035",
+          "link": "https://www.instagram.com/reel/DguXs8-w2zh/"
+        }
+      },
+      "at": "2026-12-09T10:32:08+00:00"
     },
     {
       "id": "portfel-01-azerbaycan-turizm-ticaret-enerji",
