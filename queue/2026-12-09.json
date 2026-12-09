@@ -155,7 +155,9 @@
       ],
       "story": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/portfel/2026-12-09-02-ecb-almaniya-turkiye/story.jpg",
       "publish_at": "2026-12-09T09:25:00+04:00",
-      "status": "pending"
+      "status": "failed",
+      "error": "Graph API error on POST 17841470555075797/media_publish: {\"error\":{\"message\":\"Application request limit reached\",\"code\":4,\"type\":\"OAuthException\",\"error_subcode\":2207051,\"is_transient\":false,\"error_user_msg\":\"We restrict certain activity to protect our community. Tell us if you think we made a mistake.\",\"error_user_title\":\"action is blocked\",\"fbtrace_id\":\"ACq1IkPyXAUsM762F-qrSJT\"}}",
+      "at": "2026-12-09T05:26:04+00:00"
     },
     {
       "id": "portfel-03-brent-qizil-cin",
