@@ -194,7 +194,14 @@
       ],
       "cover": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/portfel/2026-12-09-04-volkswagen-ixtisar/cover.jpg",
       "publish_at": "2026-12-09T13:30:00+04:00",
-      "status": "pending"
+      "status": "done",
+      "result": {
+        "reel": {
+          "id": "17995954050088341",
+          "link": "https://www.instagram.com/reel/DguQwF9pz8i/"
+        }
+      },
+      "at": "2026-12-09T09:31:20+00:00"
     },
     {
       "id": "texnovaxt-01-anthropic-microsoft-nanobanana",
@@ -260,7 +267,14 @@
       ],
       "cover": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-09-04-ekran-karti-qiymetleri/cover.jpg",
       "publish_at": "2026-12-09T13:30:00+04:00",
-      "status": "pending"
+      "status": "done",
+      "result": {
+        "reel": {
+          "id": "18422917495086530",
+          "link": "https://www.instagram.com/reel/DguQ1RIB9aH/"
+        }
+      },
+      "at": "2026-12-09T09:32:01+00:00"
     }
   ]
 }
