@@ -270,7 +270,9 @@
       ],
       "story": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-09-03-nyt-grok-youtube-ps5/story.jpg",
       "publish_at": "2026-12-09T18:00:00+04:00",
-      "status": "pending"
+      "status": "failed",
+      "error": "Graph API error on POST 17841479783152328/media_publish: {\"error\":{\"message\":\"Application request limit reached\",\"code\":4,\"type\":\"OAuthException\",\"error_subcode\":2207051,\"is_transient\":false,\"error_user_msg\":\"We restrict certain activity to protect our community. Tell us if you think we made a mistake.\",\"error_user_title\":\"action is blocked\",\"fbtrace_id\":\"AxeV42iW39TWgaOuANkilcY\"}}",
+      "at": "2026-12-09T14:02:45+00:00"
     },
     {
       "id": "texnovaxt-04-ekran-karti-qiymetleri",
