@@ -1,0 +1,69 @@
+{
+ "page": {
+  "name": "TexnoVaxt",
+  "handle": "@texnovaxt"
+ },
+ "theme": {
+  "bg": "#0B2342",
+  "fg": "#FFFFFF",
+  "accent": "#F5B400",
+  "muted": "#8FA3BF",
+  "mark": [
+   "texno",
+   "vaxt",
+   1
+  ]
+ },
+ "swipe": "Sürüşdür →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Davamı profildə ↑"
+ },
+ "closing_title": "Daha çoxu üçün izləyin",
+ "closing_sub": "Hər gün texnologiya xəbərləri",
+ "style": "photo",
+ "stories": [
+  {
+   "tag": "META",
+   "headline": "Meta-nın *Muse*-u Aİ-də zirvəyə çıxdı",
+   "image": "assets/photos/shared/pexels_8386440.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "9to5Mac",
+   "sub": "Aİ-də açıldıqdan üç gün sonra 27 ölkənin hamısında App Store-un pulsuz tətbiqlər siyahısında birinci yerdədir."
+  },
+  {
+   "tag": "WHATSAPP",
+   "headline": "Meta rəqib süni intellekt botunu *WhatsApp-dan* çıxarır",
+   "image": "assets/photos/shared/pexels_47261.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Engadget",
+   "points": [
+    "Qurucusu Noah Shinn-ə görə məhdudiyyət dekabrın 14-dən başlayır",
+    "Instinct Avropa, Braziliya və Türkiyədə WhatsApp-da qalacaq",
+    "Meta: ümumi təyinatlı assistentlər WhatsApp Business API-dən istifadə edə bilməz"
+   ]
+  },
+  {
+   "tag": "ADOBE",
+   "headline": "Adobe alətləri artıq *Muse-un* içindədir",
+   "image": "assets/photos/shared/pexels_356056.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Engadget",
+   "points": [
+    "Photoshop, Lightroom, Express və Acrobat qoşulur",
+    "Görüntü və PDF işləri söhbətdən icra olunur",
+    "Başlanğıcda yalnız ABŞ-da"
+   ]
+  }
+ ],
+ "caption": "9to5Mac-ın yazdığına görə Meta-nın süni intellekt agenti Muse Avropa İttifaqında istifadəyə açıldıqdan üç gün sonra 27 üzv ölkənin hamısında App Store-un pulsuz tətbiqlər siyahısında birinci yerə çıxıb. Muse Aİ-də 18 yaşdan yuxarı istifadəçilər üçün iOS, Android və veb üzərindən təqdim olunur.\n\nMuse yüksələrkən Meta rəqib agentə qapını bağlayır. Engadget-ə görə Instinct-in qurucusu Noah Shinn dekabrın 14-dən şəxsi assistentlərin WhatsApp-dan istifadəsinin məhdudlaşdırılacağını bildirib. Instinct Avropa, Braziliya və Türkiyədə WhatsApp-da qalacaq. Meta isə ümumi təyinatlı süni intellekt assistentlərinin WhatsApp Business API-dən istifadə edə bilməyəcəyini deyir.\n\nAdobe də Muse üçün birləşdirici təqdim edib: Express, Photoshop, Lightroom və Acrobat artıq Muse-un söhbət pəncərəsindən işlədilə bilir. Hələlik yalnız ABŞ istifadəçiləri üçün açıqdır.\n\nSizcə süni intellekt agentləri hansı tətbiqdə olmalıdır, hansında olmamalıdır?\n\n#meta #muse #whatsapp #adobe #süniintellekt #texnologiya"
+}

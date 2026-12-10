@@ -1,0 +1,70 @@
+{
+ "page": {
+  "name": "Portfel",
+  "handle": "@portfel.news"
+ },
+ "theme": {
+  "bg": "#0B3A2B",
+  "fg": "#F8F8F0",
+  "accent": "#D6A419",
+  "muted": "#9BB3A8",
+  "mark": [
+   "port",
+   "fel",
+   1
+  ],
+  "note": "Maliyyə məsləhəti deyil"
+ },
+ "swipe": "Sürüşdür →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Davamı profildə ↑"
+ },
+ "finance": true,
+ "closing_title": "Daha çoxu üçün izləyin",
+ "closing_sub": "Hər gün bazar xəbərləri",
+ "style": "photo",
+ "stories": [
+  {
+   "tag": "NEFT",
+   "headline": "Venesuelanın iri neft yatağında *xarici tərəfdaşlar* önə çıxır",
+   "image": "assets/photos/offshore_platform.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Oilprice",
+   "sub": "Bloomberg-ə görə Repsol, Reliance və ONGC Videsh Petrocarabobo 1 üçün razılaşmaya yaxındır.",
+   "layout": "boxes"
+  },
+  {
+   "tag": "LNG",
+   "headline": "Rystad: qlobal LNG istehsalı 2027-də *66 milyon ton* artacaq",
+   "image": "assets/photos/shared/pexels_247763.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Oilprice",
+   "points": [
+    "Artımın böyük hissəsi Qətər həcmlərinin bərpasından gözlənilir",
+    "Bərpanın nə qədər sürətli olacağı Rystad-a görə hələ də qeyri-müəyyəndir"
+   ]
+  },
+  {
+   "tag": "İNVESTİSİYA",
+   "headline": "JPMorgan: süni intellektdə *elektrik tərəfi* data mərkəzindən böyük imkan ola bilər",
+   "image": "assets/photos/shared/pexels_2800832.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Oilprice",
+   "points": [
+    "JPMorgan Asset Management-dən Jed Laskowitz-ə görə data mərkəzi investisiyaları düzəlişə açıqdır",
+    "Elektrik təchizatı daha möhkəm sahə kimi görünür"
+   ]
+  }
+ ],
+ "caption": "Oilprice-ın Bloomberg-ə əsaslanan xəbərinə görə Repsol, Reliance Industries və ONGC Videsh Venesuelanın Petrocarabobo 1 neft layihəsinin əməliyyatını devralmaq üçün razılaşmaya yaxınlaşıb. Adı açıqlanmayan mənbələrə görə razılaşma dekabrın sonundan əvvəl elan oluna bilər; şərtlər hələ dəqiqləşməyib. Layihəni hazırda 71% payla dövlət şirkəti PDVSA idarə edir.\n\nRystad Energy-nin 2027-ci il enerji proqnozuna görə qlobal LNG istehsalı gələn il 66 milyon ton artacaq. Artımın arxasında Qətər həcmlərinin bərpası dayanır; lakin bərpanın sürəti Rystad-a görə hələ də qeyri-müəyyəndir.\n\nBloomberg-in verilişində çıxış edən JPMorgan Asset Management rəhbəri Jed Laskowitz süni intellekt data mərkəzlərini elektrik enerjisi ilə təmin etməyin mərkəzlərin özünü tikməkdən daha böyük investisiya imkanı ola biləcəyini deyib.\n\nSizcə enerji sektoru süni intellekt investisiyalarının əsas qalibi ola bilərmi?\n\n#neft #lng #venesuela #jpmorgan #enerji #iqtisadiyyat\n\n⚠️ Maliyyə məsləhəti deyil. Yalnız məlumat xarakterlidir."
+}

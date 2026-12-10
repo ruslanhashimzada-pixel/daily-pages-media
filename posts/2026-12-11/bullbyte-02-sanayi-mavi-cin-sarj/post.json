@@ -1,0 +1,84 @@
+{
+ "page": {
+  "name": "BullByte",
+  "handle": "@bullbyte.daily"
+ },
+ "theme": {
+  "bg": "#0F1B2D",
+  "fg": "#F5F5F0",
+  "accent": "#2DB563",
+  "muted": "#8C96A3",
+  "mark": [
+   "bull",
+   "byte",
+   0
+  ],
+  "note": "Yatırım tavsiyesi değildir"
+ },
+ "swipe": "Kaydır →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Devamı profilde ↑"
+ },
+ "finance": true,
+ "closing_title": "Daha fazlası için takipte kalın",
+ "closing_sub": "Her gün piyasa haberleri",
+ "style": "photo",
+ "stories": [
+  {
+   "tag": "SANAYİ",
+   "headline": "Sanayi üretimi ekimde *yıllık yüzde 2,6* arttı",
+   "image": "assets/photos/shared/pexels_247763.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "TRT Haber",
+   "sub": "Takvim etkisinden arındırılmış üretim, bir önceki aya göre yüzde 0,5 geriledi."
+  },
+  {
+   "tag": "ŞİRKET",
+   "headline": "Mavi 9 ayda *1,49 milyar TL* net kâr elde etti",
+   "image": "assets/photos/shared/pexels_4386321.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Habertürk",
+   "points": [
+    "Konsolide gelir yüzde 2,7 azalarak 42,4 milyar TL oldu",
+    "Brüt kâr marjı 130 baz puan artışla yüzde 52,9",
+    "FAVÖK 7,69 milyar TL, marjı yüzde 18,1"
+   ]
+  },
+  {
+   "tag": "İHRACAT",
+   "headline": "Çin, Türkiye'den *kanatlı eti* ihracatındaki kısıtı kaldırdı",
+   "image": "assets/photos/shared/pexels_681335.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "TRT Haber",
+   "points": [
+    "İhracat 17 Şubat 2023'te durdurulmuştu",
+    "Tarım Bakanlığı: tavuk ayağı başta olmak üzere ürünler doğrudan gönderilebilecek"
+   ]
+  },
+  {
+   "tag": "ŞARJ",
+   "headline": "Koç ve Sabancı'dan *şarj iş birliği*",
+   "image": "assets/photos/shared/pexels_3846205.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Habertürk",
+   "points": [
+    "WAT Mobilite ve Eşarj ortak dolaşım anlaşması imzaladı",
+    "Yaklaşık 3.600 şarj soketine ek komisyonsuz erişim"
+   ]
+  }
+ ],
+ "caption": "TRT Haber'in aktardığına göre TÜİK verilerinde sanayi üretimi ekimde yıllık yüzde 2,6 arttı; aylık bazda ise yüzde 0,5 geriledi. İmalat sanayi yıllık yüzde 2,9 yükselirken madencilik yüzde 2,7 düştü.\n\nHabertürk'e göre Mavi, 1 Şubat-31 Ekim dönemini kapsayan ilk 9 aylık sonuçlarını açıkladı: konsolide gelir yüzde 2,7 azalarak 42,4 milyar TL, net kâr 1,49 milyar TL oldu. Brüt kâr marjı yüzde 52,9'a yükseldi.\n\nTarım ve Orman Bakanlığı'na göre Çin, Türkiye'den kanatlı eti ve ürünleri ihracatındaki kısıtlamayı kaldırdı; ihracat 2023'ten beri durdurulmuştu.\n\nHabertürk'ün haberine göre Koç Holding'in WAT Mobilite'si ile Sabancı Holding'in Eşarj'ı ortak dolaşım anlaşması imzaladı. Kullanıcılar iki ağın yaklaşık 3.600 soketinden ek komisyon ödemeden yararlanabilecek.\n\nSizce sanayi üretimindeki aylık düşüş geçici mi?\n\n#sanayiüretimi #mavi #ihracat #koç #sabancı #ekonomi\n\n⚠️ Yatırım tavsiyesi değildir. Yalnızca bilgilendirme amaçlıdır."
+}

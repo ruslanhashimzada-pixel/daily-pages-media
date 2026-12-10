@@ -1,0 +1,11 @@
+TIME dergisi, Anthropic'in CEO'su Dario Amodei'yi 2026 Yılın Kişisi seçti. Webtekno ve DonanımHaber'in aktardığına göre dergi bu kararı, Amodei'nin yapay zekânın gelişimine katkısı ve teknolojinin olası risklerine dikkat çekmesiyle gerekçelendirdi.
+
+Webtekno'nun haberine göre MediaMarkt Türkiye, KVKK'ya yaptığı bildirimde 15-22 Ekim arasında bir veri ihlali yaşandığını açıkladı. Saldırganlar, ürün yorumu sürecinde hizmet alınan bir alt veri işleyenin bulut ortamına girdi. Şu ana kadarki tespitlere göre 86.394 kişinin verisi ele geçirildi; teknik inceleme sürüyor.
+
+The Verge'e göre Google, Gemini uygulamasına Gemini Transcribe 1 ve Transcribe Live 1 adlı iki ses yazıya dökme modeli ekliyor. Transcribe 1, sekiz saate kadar kayıtları işleyebiliyor.
+
+9to5Mac'e göre Anthropic de Claude Duet'in bekleme listesini kaldırdı ve ajanı 150'den fazla ülkedeki Pro, Max, Ultra ve Team abonelerine açtı.
+
+Bir alışveriş sitesinden gelen veri ihlali bildirimini ne kadar ciddiye alıyorsunuz?
+
+#anthropic #claude #mediamarkt #gemini #verigüvenliği #teknoloji

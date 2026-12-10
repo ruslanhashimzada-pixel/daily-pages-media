@@ -1,0 +1,64 @@
+{
+ "page": {
+  "name": "Byteline",
+  "handle": "@byteline.daily"
+ },
+ "theme": {
+  "bg": "#111111",
+  "fg": "#FFFFFF",
+  "accent": "#FF5A1F",
+  "muted": "#8C8C8C"
+ },
+ "swipe": "Kaydır →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Devamı profilde ↑"
+ },
+ "closing_title": "Daha fazlası için takipte kalın",
+ "closing_sub": "Her gün teknoloji haberleri",
+ "style": "photo",
+ "stories": [
+  {
+   "tag": "APPLE",
+   "headline": "Apple'dan taksiti aksayana *kısıtlı mod*",
+   "image": "assets/photos/shared/pexels_1092644.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Engadget",
+   "sub": "Managed Financing ile ödeme yapılmazsa iPhone'da yalnızca birkaç temel uygulama açık kalıyor; şimdilik sadece Güney Afrika'da.",
+   "layout": "magazine"
+  },
+  {
+   "tag": "HOMEVIEW",
+   "headline": "HomeView 27.3 ile *ChatGPT, Claude ve Gemini* geldi",
+   "image": "assets/photos/shared/pexels_1714208.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "9to5Mac",
+   "points": [
+    "Uyumlu sohbet uygulamaları iPhone'dan HomeView'e otomatik ekleniyor",
+    "iOS 27.3 yüklü bir iPhone gerekiyor",
+    "Güncellemeyle yeni Soundscapes uygulaması da geldi"
+   ]
+  },
+  {
+   "tag": "APPLE",
+   "headline": "Apple'ın Avrupa'daki ilk geliştirici merkezi *Berlin'de açıldı*",
+   "image": "assets/photos/shared/pexels_2148222.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Webtekno",
+   "points": [
+    "8 Aralık'ta Berlin Mitte'de hizmete girdi; ağın beşinci merkezi",
+    "Sıradaki durak İstanbul: merkezin 2027'de açılması planlanıyor"
+   ]
+  }
+ ],
+ "caption": "Engadget'in aktardığına göre Apple'ın destek sayfasında yer alan yeni \"Managed Financing\" özelliği, taksit ödemesini aksatan kullanıcıların iPhone'unu \"Restricted Mode\"a alabilmesine izin veriyor. Bu modda yalnızca Telefon, Mesajlar, Ayarlar, App Store ve birkaç temel uygulama açık kalıyor. Özellik şimdilik sadece Güney Afrika'daki anlaşmalı satıcılarda geçerli; Türkiye için bir bilgi yok.\n\n9to5Mac'e göre HomeView 27.3 güncellemesi ChatGPT, Claude ve Gemini gibi sohbet uygulamalarını da getiriyor. iPhone'unuzda iOS 27.3 yüklüyse uyumlu uygulamalar HomeView'e kendiliğinden ekleniyor.\n\nWebtekno'nun yazdığına göre Apple, Avrupa'daki ilk geliştirici merkezini 8 Aralık'ta Berlin'de açtı. Sıradaki merkez İstanbul'da olacak; açılışı 2027 için planlanıyor.\n\nİstanbul'daki bir Apple geliştirici merkezi sizce yerli yazılımcılara ne kazandırır?\n\n#apple #iphone #homeview #berlin #istanbul #teknoloji"
+}

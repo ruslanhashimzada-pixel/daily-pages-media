@@ -1,0 +1,82 @@
+{
+ "page": {
+  "name": "TexnoVaxt",
+  "handle": "@texnovaxt"
+ },
+ "theme": {
+  "bg": "#0B2342",
+  "fg": "#FFFFFF",
+  "accent": "#F5B400",
+  "muted": "#8FA3BF",
+  "mark": [
+   "texno",
+   "vaxt",
+   1
+  ]
+ },
+ "swipe": "Sürüşdür →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Davamı profildə ↑"
+ },
+ "closing_title": "Daha çoxu üçün izləyin",
+ "closing_sub": "Hər gün texnologiya xəbərləri",
+ "style": "photo",
+ "stories": [
+  {
+   "tag": "AVTOMOBİL",
+   "headline": "Rivian-dan Uber ilə hazırladığı *robotaksi: D2*",
+   "image": "assets/photos/shared/pexels_3846205.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "DonanımHaber",
+   "sub": "R2 əsaslı sürücüsüz taksinin 2028-də xidmətə girməsi planlaşdırılır."
+  },
+  {
+   "tag": "BATAREYA",
+   "headline": "BYD-nin natrium-ion batareyası *yanğın testindən* keçdi",
+   "image": "assets/photos/shared/pexels_681335.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "DonanımHaber",
+   "points": [
+    "Enerji saxlama sistemi 1300 dərəcədən yuxarı temperaturda sınaqdan keçirilib",
+    "DonanımHaber-ə görə nəticələr yanğın təhlükəsizliyi baxımından diqqətçəkəndir"
+   ]
+  },
+  {
+   "tag": "MICROSOFT",
+   "headline": "Windows 11-in *axtarış qutusu* yenidən yazıldı",
+   "image": "assets/photos/shared/pexels_1229861.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Ars Technica",
+   "points": [
+    "Dekabrın 8-dəki KB5135566 yenilənməsi ilə daimi oldu",
+    "WebView2 qabığı və önizləmə paneli aradan qaldırıldı"
+   ]
+  },
+  {
+   "tag": "TELEFON",
+   "headline": "Xiaomi 18 Pro: *6000 mAh* batareya və 200 MP Leica",
+   "image": "assets/photos/shared/pexels_699122.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Webtekno",
+   "points": [
+    "6,4 düymlük 120 Hz ekran, 4000 nit parlaqlıq",
+    "Snapdragon 8 Elite Gen6 prosessoru",
+    "Pro Max versiyası da satışa çıxıb"
+   ]
+  }
+ ],
+ "caption": "DonanımHaber-in yazdığına görə Rivian Uber ilə martda elan etdiyi əməkdaşlığın ilk məhsulu olan D2 robotaksini Kaliforniyadakı Autonomy and AI Day tədbirində təqdim edib. R2 əsaslı avtomobil Tesla Cybercab-dan fərqli olaraq ənənəvi avtomobil görünüşündədir; xidmətə girişi 2028-ə planlaşdırılır.\n\nYenə DonanımHaber-ə görə BYD natrium-ion enerji saxlama sistemini 1300 dərəcədən yuxarı temperaturların görüldüyü iri miqyaslı yanğın testindən keçirib. Nəticələr BYD-nin paylaşdığı test məlumatlarına əsaslanır.\n\nArs Technica-ya görə Microsoft Windows 11-in axtarış qutusunu yenidən yazıb: dekabrın 8-dəki KB5135566 yenilənməsi əvvəl könüllü olan dəyişiklikləri daimi edir.\n\nWebtekno-ya görə Xiaomi 18 Pro 6000 mAh batareya, 6,4 düymlük 120 Hz ekran və Leica ilə hazırlanmış 200 MP kameralarla gəlir.\n\nSizcə robotaksilər ən çox hansı şəhərdə işə yarayar?\n\n#rivian #robotaksi #byd #windows11 #xiaomi #texnologiya"
+}

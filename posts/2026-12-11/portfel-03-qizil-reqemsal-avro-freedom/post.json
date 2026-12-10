@@ -1,0 +1,71 @@
+{
+ "page": {
+  "name": "Portfel",
+  "handle": "@portfel.news"
+ },
+ "theme": {
+  "bg": "#0B3A2B",
+  "fg": "#F8F8F0",
+  "accent": "#D6A419",
+  "muted": "#9BB3A8",
+  "mark": [
+   "port",
+   "fel",
+   1
+  ],
+  "note": "Maliyyə məsləhəti deyil"
+ },
+ "swipe": "Sürüşdür →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Davamı profildə ↑"
+ },
+ "finance": true,
+ "closing_title": "Daha çoxu üçün izləyin",
+ "closing_sub": "Hər gün bazar xəbərləri",
+ "style": "photo",
+ "stories": [
+  {
+   "tag": "QIZIL",
+   "headline": "Qızıl 2026-da *16%* dəyər itirdi",
+   "image": "assets/photos/gold_bars.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Habertürk",
+   "sub": "Dünya Qızıl Şurası: ilin ilk 11 ayında geriləyib",
+   "layout": "band"
+  },
+  {
+   "tag": "AVROPA",
+   "headline": "Aİ-də *rəqəmsal avro* üzrə razılıq əldə olundu",
+   "image": "assets/photos/shared/pexels_534229.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "TRT Haber",
+   "points": [
+    "Rəqəmsal avro nağd pula əlavə ödəniş vasitəsi olacaq",
+    "Əsas xidmətlər pulsuzdur, internet olmadan da istifadə mümkün olacaq",
+    "Rəqəmsal cüzdanda saxlanılacaq məbləğə yuxarı hədd qoyulacaq"
+   ]
+  },
+  {
+   "tag": "REYTİNQ",
+   "headline": "S&P Freedom Holding-in *proqnozunu neqativ* etdi",
+   "image": "assets/photos/shared/pexels_534216.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Trend",
+   "points": [
+    "Qərar SEC-in dekabrın 4-də açdığı iddiadan sonra gəlib",
+    "Uzunmüddətli \"B-\" reytinqi təsdiqlənib"
+   ]
+  }
+ ],
+ "caption": "Habertürk-ün yazdığına görə Dünya Qızıl Şurasının \"Qızıl 2027 Baxışı\" hesabatında qızılın yanvarda unsiyası 5500 dollardan yuxarı qalxaraq zirvəyə çatdığı, sonra ilin ilk 11 ayında 16% dəyər itirdiyi bildirilir. Hesabata görə noyabrın sonunda 3500 dolların altını qısa müddətə yoxlayan qızıl buradan bərpa olunub.\n\nAİ Şurası ilə Avropa Parlamenti rəqəmsal avro və nağd pulun ödəniş vasitəsi kimi qorunmasına dair qanun paketi üzrə razılığa gəlib. TRT Haber-ə görə əsas xidmətlər pulsuz olacaq və cüzdanda saxlanılacaq məbləğə yuxarı hədd qoyulacaq.\n\nTrend-in məlumatına görə S&P Global Ratings SEC-in iddiasından sonra Freedom Holding-in və bəzi törəmə strukturlarının proqnozunu pozitivdən neqativə dəyişib; uzunmüddətli \"B-\" reytinqini isə təsdiqləyib.\n\nSizcə qızılın 2027-ci ildəki performansını ən çox nə müəyyən edəcək?\n\n#qızıl #rəqəmsalavro #sp #freedomholding #bazarlar #iqtisadiyyat\n\n⚠️ Maliyyə məsləhəti deyil. Yalnız məlumat xarakterlidir."
+}

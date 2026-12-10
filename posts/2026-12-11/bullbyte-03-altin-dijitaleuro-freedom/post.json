@@ -1,0 +1,71 @@
+{
+ "page": {
+  "name": "BullByte",
+  "handle": "@bullbyte.daily"
+ },
+ "theme": {
+  "bg": "#0F1B2D",
+  "fg": "#F5F5F0",
+  "accent": "#2DB563",
+  "muted": "#8C96A3",
+  "mark": [
+   "bull",
+   "byte",
+   0
+  ],
+  "note": "Yatırım tavsiyesi değildir"
+ },
+ "swipe": "Kaydır →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Devamı profilde ↑"
+ },
+ "finance": true,
+ "closing_title": "Daha fazlası için takipte kalın",
+ "closing_sub": "Her gün piyasa haberleri",
+ "style": "photo",
+ "stories": [
+  {
+   "tag": "ALTIN",
+   "headline": "Altın 2026'da *yüzde 16* değer kaybetti",
+   "image": "assets/photos/gold_bars.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Habertürk",
+   "sub": "Dünya Altın Konseyi: yılın ilk 11 ayında geriledi",
+   "layout": "band"
+  },
+  {
+   "tag": "AVRUPA",
+   "headline": "AB'de *dijital euro* için uzlaşı sağlandı",
+   "image": "assets/photos/shared/pexels_534229.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "TRT Haber",
+   "points": [
+    "Dijital euro, nakit paraya ek bir ödeme aracı olacak",
+    "Temel hizmetler ücretsiz; internet bağlantısı olmadan da kullanılabilecek",
+    "Cüzdanda tutulacak tutara üst sınır getirilecek"
+   ]
+  },
+  {
+   "tag": "DERECELENDİRME",
+   "headline": "S&P, Freedom Holding'in *görünümünü negatife* çevirdi",
+   "image": "assets/photos/shared/pexels_534216.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Trend",
+   "points": [
+    "Karar, SEC'in 4 Aralık'ta açtığı dava sonrası geldi",
+    "Uzun vadeli 'B-' notu teyit edildi"
+   ]
+  }
+ ],
+ "caption": "Habertürk'ün aktardığına göre Dünya Altın Konseyi'nin \"Altın 2027 Görünümü\" raporunda altının ocakta ons başına 5.500 doları aşarak zirve yaptığı, ardından yılın ilk 11 ayında yüzde 16 değer kaybettiği belirtildi. Rapora göre kasım sonunda 3.500 doların altını kısa süre test eden ons altın buradan toparlandı. TRT Haber'in verisine göre standart altının kilogram fiyatı dün günü yüzde 0,1 düşüşle 6 milyon 230 bin liradan kapattı.\n\nAB Konseyi ile Avrupa Parlamentosu, dijital euro ve nakdin ödeme aracı olarak korunmasına ilişkin yasa paketinde uzlaştı. TRT Haber'e göre temel hizmetler ücretsiz olacak ve cüzdanda tutulacak tutara üst sınır getirilecek.\n\nTrend'in aktardığına göre S&P Global Ratings, SEC'in açtığı davanın ardından Freedom Holding'in ve bazı bağlı kuruluşlarının görünümünü pozitiften negatife çevirdi; uzun vadeli 'B-' notunu teyit etti.\n\nSizce altının 2027 performansını en çok ne belirleyecek?\n\n#altın #dijitaleuro #sp #freedomholding #piyasalar #ekonomi\n\n⚠️ Yatırım tavsiyesi değildir. Yalnızca bilgilendirme amaçlıdır."
+}

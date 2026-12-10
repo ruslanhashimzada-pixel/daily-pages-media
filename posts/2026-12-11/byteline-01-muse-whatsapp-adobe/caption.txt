@@ -1,0 +1,9 @@
+9to5Mac'in yazdığına göre Meta'nın yapay zekâ ajanı Muse, Avrupa Birliği'nde kullanıma açıldıktan üç gün sonra 27 üye ülkenin hepsinde App Store'un ücretsiz uygulamalar listesinde bir numaraya çıktı. Muse, AB'de 18 yaş üstü kullanıcılara iOS, Android ve web üzerinden sunuluyor.
+
+Muse'un yükselişi sürerken Meta rakip bir ajana kapıyı kapatıyor. Engadget'e göre Instinct'in kurucusu Noah Shinn, 14 Aralık'tan itibaren kişisel asistanların WhatsApp'ı kullanımının kısıtlanacağını duyurdu. Instinct'in Avrupa, Brezilya ve Türkiye'de WhatsApp'ta kalacağı belirtiliyor. Meta ise genel amaçlı yapay zekâ asistanlarının WhatsApp Business API'yi kullanamayacağını söylüyor.
+
+Adobe de Muse için bir bağlayıcı yayınladı: Express, Photoshop, Lightroom ve Acrobat artık Muse'un sohbet penceresinden çalıştırılabiliyor. Başlangıçta yalnızca ABD'deki kullanıcılar için açık.
+
+Sizce yapay zekâ ajanları hangi uygulamada yer almalı, hangisinde olmamalı?
+
+#meta #muse #whatsapp #adobe #yapayzeka #teknoloji

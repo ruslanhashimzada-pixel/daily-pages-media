@@ -1,0 +1,74 @@
+{
+ "page": {
+  "name": "Portfel",
+  "handle": "@portfel.news"
+ },
+ "theme": {
+  "bg": "#0B3A2B",
+  "fg": "#F8F8F0",
+  "accent": "#D6A419",
+  "muted": "#9BB3A8",
+  "mark": [
+   "port",
+   "fel",
+   1
+  ],
+  "note": "Maliyyə məsləhəti deyil"
+ },
+ "swipe": "Sürüşdür →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Davamı profildə ↑"
+ },
+ "finance": true,
+ "closing_title": "Daha çoxu üçün izləyin",
+ "closing_sub": "Hər gün bazar xəbərləri",
+ "style": "photo",
+ "stories": [
+  {
+   "tag": "TÜRKİYƏ",
+   "headline": "Türkiyə Mərkəzi Bankı faizi *36%-də* sabit saxladı",
+   "image": "assets/photos/shared/pexels_6801648.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "TRT Haber",
+   "sub": "Gecəlik kreditləşmə faizi 39%, borclanma faizi 34,5% səviyyəsində saxlanılıb.",
+   "layout": "number",
+   "number": "36%",
+   "number_label": "TMB siyasət faizi sabit"
+  },
+  {
+   "tag": "ABŞ",
+   "headline": "ABŞ-da inflyasiya *3,7%-də* sabit qaldı",
+   "image": "assets/photos/shared/pexels_6770610.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "BBC",
+   "points": [
+    "İllik inflyasiya əvvəlki dövrlə eyni səviyyədədir",
+    "Noyabrda benzin qiymətlərinin düşməsi aylıq qiymətləri aşağı çəkib",
+    "Fed bu il faizi ikinci dəfə artırmışdı"
+   ]
+  },
+  {
+   "tag": "REZERV",
+   "headline": "TMB-nin ehtiyatları *140,2 milyard dollara* çatdı",
+   "image": "assets/photos/shared/pexels_164527.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "TRT Haber",
+   "points": [
+    "Dekabrın 4-ü həftəsində ümumi ehtiyatlar 3,6 milyard dollar artdı",
+    "Brüt valyuta ehtiyatları 54,5 milyard dollar oldu",
+    "Qızıl ehtiyatları 85,8 milyard dollara geriləyib"
+   ]
+  }
+ ],
+ "caption": "TRT Haber və Habertürk-ün yazdığına görə Türkiyə Mərkəzi Bankının Pul Siyasəti Komitəsi ilin son iclasında siyasət faizini 36%-də sabit saxlayıb. Gecəlik kreditləşmə faizi 39%, borclanma faizi 34,5% olaraq qalıb. Qərar mətnində son dövr inflyasiya göstəricilərinin əsas trenddə azalmanı təsdiqlədiyi, geosiyasi risklərin isə yuxarı riskləri saxladığı bildirilib.\n\nBBC-nin xəbərinə görə ABŞ-da illik inflyasiya 3,7%-də sabit qalıb; noyabrda benzin qiymətlərinin sərt ucuzlaşması aylıq qiymətləri aşağı çəkib.\n\nTRT Haber-ə görə TMB-nin ümumi ehtiyatları dekabrın 4-ü həftəsində 3 milyard 592 milyon dollar artaraq 140 milyard 249 milyon dollara çatıb. Brüt valyuta ehtiyatları 54,5 milyard dollara yüksəlib, qızıl ehtiyatları isə 85,8 milyard dollara geriləyib.\n\nSizcə 2027-də Mərkəzi Banklar faizi hansı istiqamətdə dəyişəcək?\n\n#faiz #mərkəzibank #türkiyə #inflyasiya #ehtiyat #iqtisadiyyat\n\n⚠️ Maliyyə məsləhəti deyil. Yalnız məlumat xarakterlidir."
+}

@@ -1,0 +1,79 @@
+{
+ "page": {
+  "name": "Byteline",
+  "handle": "@byteline.daily"
+ },
+ "theme": {
+  "bg": "#111111",
+  "fg": "#FFFFFF",
+  "accent": "#FF5A1F",
+  "muted": "#8C8C8C"
+ },
+ "swipe": "Kaydır →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Devamı profilde ↑"
+ },
+ "closing_title": "Daha fazlası için takipte kalın",
+ "closing_sub": "Her gün teknoloji haberleri",
+ "style": "photo",
+ "stories": [
+  {
+   "tag": "YAPAY ZEKÂ",
+   "headline": "TIME'ın 2026 kişisi: *Dario Amodei*",
+   "image": "assets/photos/shared/pexels_2599244.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Webtekno",
+   "sub": "Anthropic'in CEO'su; dergi, yapay zekâdaki ilerlemeye katkısını ve teknolojinin risklerine dikkat çekmesini gerekçe gösterdi.",
+   "layout": "boxes"
+  },
+  {
+   "tag": "VERİ İHLALİ",
+   "headline": "MediaMarkt Türkiye'de *86 binden fazla* kişinin verisi ele geçirildi",
+   "image": "assets/photos/shared/pexels_5380642.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Webtekno",
+   "points": [
+    "KVKK bildirimine göre ihlal 15–22 Ekim'de oldu, 29 Kasım'da tespit edildi",
+    "Saldırı, yorum hizmeti alınan bir alt veri işleyenin bulut ortamına yapıldı",
+    "Ad-soyad, e-posta ve sipariş bilgileri etkilendi"
+   ]
+  },
+  {
+   "tag": "GOOGLE",
+   "headline": "Gemini'ye *iki yeni ses modeli* geldi",
+   "image": "assets/photos/shared/pexels_373543.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "The Verge",
+   "points": [
+    "Gemini Transcribe 1 ve Transcribe Live 1 doğrudan uygulamada",
+    "Transcribe 1 sekiz saate kadar kaydı yazıya dökebiliyor"
+   ]
+  },
+  {
+   "tag": "ANTHROPIC",
+   "headline": "Claude Duet'te *bekleme listesi* kalktı",
+   "image": "assets/photos/shared/pexels_5473298.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "9to5Mac",
+   "points": [
+    "150'den fazla ülkede Pro, Max, Ultra ve Team abonelerine açıldı",
+    "Ajan, onay isteme sıklığını yaklaşık üçte bir azalttı",
+    "Araştırma önizlemesi aşamasından çıktı"
+   ]
+  }
+ ],
+ "caption": "TIME dergisi, Anthropic'in CEO'su Dario Amodei'yi 2026 Yılın Kişisi seçti. Webtekno ve DonanımHaber'in aktardığına göre dergi bu kararı, Amodei'nin yapay zekânın gelişimine katkısı ve teknolojinin olası risklerine dikkat çekmesiyle gerekçelendirdi.\n\nWebtekno'nun haberine göre MediaMarkt Türkiye, KVKK'ya yaptığı bildirimde 15-22 Ekim arasında bir veri ihlali yaşandığını açıkladı. Saldırganlar, ürün yorumu sürecinde hizmet alınan bir alt veri işleyenin bulut ortamına girdi. Şu ana kadarki tespitlere göre 86.394 kişinin verisi ele geçirildi; teknik inceleme sürüyor.\n\nThe Verge'e göre Google, Gemini uygulamasına Gemini Transcribe 1 ve Transcribe Live 1 adlı iki ses yazıya dökme modeli ekliyor. Transcribe 1, sekiz saate kadar kayıtları işleyebiliyor.\n\n9to5Mac'e göre Anthropic de Claude Duet'in bekleme listesini kaldırdı ve ajanı 150'den fazla ülkedeki Pro, Max, Ultra ve Team abonelerine açtı.\n\nBir alışveriş sitesinden gelen veri ihlali bildirimini ne kadar ciddiye alıyorsunuz?\n\n#anthropic #claude #mediamarkt #gemini #verigüvenliği #teknoloji"
+}

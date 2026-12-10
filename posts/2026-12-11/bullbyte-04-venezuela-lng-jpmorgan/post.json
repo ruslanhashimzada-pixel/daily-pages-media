@@ -1,0 +1,70 @@
+{
+ "page": {
+  "name": "BullByte",
+  "handle": "@bullbyte.daily"
+ },
+ "theme": {
+  "bg": "#0F1B2D",
+  "fg": "#F5F5F0",
+  "accent": "#2DB563",
+  "muted": "#8C96A3",
+  "mark": [
+   "bull",
+   "byte",
+   0
+  ],
+  "note": "Yatırım tavsiyesi değildir"
+ },
+ "swipe": "Kaydır →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Devamı profilde ↑"
+ },
+ "finance": true,
+ "closing_title": "Daha fazlası için takipte kalın",
+ "closing_sub": "Her gün piyasa haberleri",
+ "style": "photo",
+ "stories": [
+  {
+   "tag": "PETROL",
+   "headline": "Venezuela'nın dev petrol sahasında *yabancı ortaklar* öne çıkıyor",
+   "image": "assets/photos/offshore_platform.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Oilprice",
+   "sub": "Bloomberg'e göre Repsol, Reliance ve ONGC Videsh Petrocarabobo 1 için anlaşmaya yakın.",
+   "layout": "boxes"
+  },
+  {
+   "tag": "LNG",
+   "headline": "Rystad: küresel LNG üretimi 2027'de *66 milyon ton* artabilir",
+   "image": "assets/photos/shared/pexels_247763.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Oilprice",
+   "points": [
+    "Artışın büyük bölümü Katar hacimlerinin toparlanmasından bekleniyor",
+    "Toparlanmanın ne kadar hızlı olacağı Rystad'a göre hâlâ belirsiz"
+   ]
+  },
+  {
+   "tag": "YATIRIM",
+   "headline": "JPMorgan: AI'da *elektrik tarafı*, veri merkezinden büyük fırsat olabilir",
+   "image": "assets/photos/shared/pexels_2800832.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Oilprice",
+   "points": [
+    "JPMorgan Asset Management'tan Jed Laskowitz'e göre veri merkezi yatırımları düzeltmeye açık",
+    "Elektrik tedariki ise daha sağlam bir alan olarak görülüyor"
+   ]
+  }
+ ],
+ "caption": "Oilprice'ın Bloomberg'e dayandırdığı habere göre Repsol, Reliance Industries ve ONGC Videsh, Venezuela'daki Petrocarabobo 1 petrol projesinin işletmesini devralmak üzere anlaşmaya yaklaştı. Yetkililerin adı verilmeyen kaynaklara dayanan bilgisine göre anlaşma aralık sonundan önce açıklanabilir; şartlar henüz netleşmedi. Projeyi şu an yüzde 71 payla devlet şirketi PDVSA işletiyor.\n\nRystad Energy'nin 2027 enerji görünümüne göre küresel LNG üretimi gelecek yıl 66 milyon ton artabilir. Artışın arkasında Katar hacimlerinin toparlanması var; ancak toparlanmanın hızı Rystad'a göre hâlâ belirsiz.\n\nBloomberg'in programında konuşan JPMorgan Asset Management yöneticisi Jed Laskowitz, yapay zekâ veri merkezlerine elektrik sağlamanın merkezlerin kendisini inşa etmekten daha büyük bir yatırım fırsatı olabileceğini söyledi.\n\nSizce enerji, yapay zekâ yatırımlarının asıl kazananı olabilir mi?\n\n#petrol #lng #venezuela #jpmorgan #enerji #ekonomi\n\n⚠️ Yatırım tavsiyesi değildir. Yalnızca bilgilendirme amaçlıdır."
+}

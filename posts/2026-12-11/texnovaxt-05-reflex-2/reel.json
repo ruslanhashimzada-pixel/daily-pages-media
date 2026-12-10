@@ -1,0 +1,51 @@
+{
+ "page": {
+  "name": "TexnoVaxt",
+  "handle": "@texnovaxt"
+ },
+ "theme": {
+  "bg": "#0B2342",
+  "fg": "#FFFFFF",
+  "accent": "#F5B400",
+  "muted": "#8FA3BF",
+  "mark": [
+   "texno",
+   "vaxt",
+   1
+  ]
+ },
+ "clips": [
+  {
+   "path": "assets/video/mixkit_31497.mp4",
+   "seconds": 4.5,
+   "start": 1
+  },
+  {
+   "path": "assets/video/mixkit_242.mp4",
+   "seconds": 4.5,
+   "start": 1
+  },
+  {
+   "path": "assets/video/mixkit_29991.mp4",
+   "seconds": 4.5,
+   "start": 1
+  }
+ ],
+ "label": "Nvidia Reflex 2 ilə *gecikmə 74%* azalır",
+ "subs": [
+  [
+   0.8,
+   "Reflex 2 ilk elanından təxminən iki il sonra istifadəyə verildi"
+  ],
+  [
+   4.8,
+   "Bütün GeForce RTX video kartları dəstəklənir"
+  ],
+  [
+   9.0,
+   "Nvidia-ya görə oyunlarda gecikmə 74%-ə qədər azalır"
+  ]
+ ],
+ "mark": "© DonanımHaber",
+ "caption": "DonanımHaber və Webtekno-nun yazdığına görə Nvidia 2025-ci ilin yanvarında elan etdiyi Reflex 2 texnologiyasını təxminən iki il sonra istifadəyə verib. Texnologiya bütün GeForce RTX video kartlarını dəstəkləyir və Frame Warp ilə oyunlardakı gecikməni 74%-ə qədər azaldır; bu rəqəm Nvidia-nın iddiasıdır, real nəticə oyuna görə dəyişə bilər.\n\nSizcə rəqabətli oyunlarda 1 millisaniyə fərq yaradırmı?\n\n#nvidia #reflex2 #rtx #oyun #texnologiya"
+}

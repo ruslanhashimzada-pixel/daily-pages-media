@@ -1,0 +1,74 @@
+{
+ "page": {
+  "name": "BullByte",
+  "handle": "@bullbyte.daily"
+ },
+ "theme": {
+  "bg": "#0F1B2D",
+  "fg": "#F5F5F0",
+  "accent": "#2DB563",
+  "muted": "#8C96A3",
+  "mark": [
+   "bull",
+   "byte",
+   0
+  ],
+  "note": "Yatırım tavsiyesi değildir"
+ },
+ "swipe": "Kaydır →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Devamı profilde ↑"
+ },
+ "finance": true,
+ "closing_title": "Daha fazlası için takipte kalın",
+ "closing_sub": "Her gün piyasa haberleri",
+ "style": "photo",
+ "stories": [
+  {
+   "tag": "TCMB",
+   "headline": "TCMB politika faizini *yüzde 36'da* sabit tuttu",
+   "image": "assets/photos/shared/pexels_6801648.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "TRT Haber",
+   "sub": "Gecelik borç verme faizi yüzde 39, borçlanma faizi yüzde 34,5 olarak korundu.",
+   "layout": "number",
+   "number": "%36",
+   "number_label": "TCMB politika faizi sabit"
+  },
+  {
+   "tag": "REZERV",
+   "headline": "TCMB rezervleri *140,2 milyar dolara* çıktı",
+   "image": "assets/photos/shared/pexels_164527.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "TRT Haber",
+   "points": [
+    "4 Aralık haftasında toplam rezervler 3,6 milyar dolar arttı",
+    "Brüt döviz rezervleri 54,5 milyar dolar oldu",
+    "Altın rezervleri 85,8 milyar dolara geriledi"
+   ]
+  },
+  {
+   "tag": "ABD",
+   "headline": "ABD'de enflasyon *yüzde 3,7'de* sabit kaldı",
+   "image": "assets/photos/shared/pexels_6770610.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "BBC",
+   "points": [
+    "Yıllık enflasyon bir önceki dönemle aynı seviyede",
+    "Kasımda benzin fiyatlarındaki düşüş aylık fiyatları aşağı çekti",
+    "Fed bu yıl ikinci kez faiz artırmıştı"
+   ]
+  }
+ ],
+ "caption": "Merkez Bankası yılın son faiz kararını açıkladı: TRT Haber ve Habertürk'ün aktardığına göre Para Politikası Kurulu politika faizini yüzde 36'da sabit tuttu. Gecelik borç verme faizi yüzde 39, borçlanma faizi yüzde 34,5 olarak kaldı. Karar metninde son dönem enflasyon gerçekleşmelerinin ana eğilimdeki gerilemeyi teyit ettiği, jeopolitik risklerin ise yukarı yönlü riskleri canlı tuttuğu belirtildi.\n\nTRT Haber'e göre TCMB'nin toplam rezervleri 4 Aralık haftasında 3 milyar 592 milyon dolar artarak 140 milyar 249 milyon dolara çıktı. Brüt döviz rezervleri 54,5 milyar dolara yükselirken altın rezervleri 85,8 milyar dolara geriledi.\n\nBBC'nin haberine göre ABD'de yıllık enflasyon yüzde 3,7 ile sabit kaldı; kasımda benzin fiyatlarındaki sert düşüş aylık fiyatları aşağı çekti.\n\nSizce 2027'de faiz indirimi hangi çeyrekte başlar?\n\n#tcmb #faiz #rezerv #enflasyon #piyasalar #ekonomi\n\n⚠️ Yatırım tavsiyesi değildir. Yalnızca bilgilendirme amaçlıdır."
+}

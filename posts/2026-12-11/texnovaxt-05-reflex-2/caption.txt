@@ -1,0 +1,5 @@
+DonanımHaber və Webtekno-nun yazdığına görə Nvidia 2025-ci ilin yanvarında elan etdiyi Reflex 2 texnologiyasını təxminən iki il sonra istifadəyə verib. Texnologiya bütün GeForce RTX video kartlarını dəstəkləyir və Frame Warp ilə oyunlardakı gecikməni 74%-ə qədər azaldır; bu rəqəm Nvidia-nın iddiasıdır, real nəticə oyuna görə dəyişə bilər.
+
+Sizcə rəqabətli oyunlarda 1 millisaniyə fərq yaradırmı?
+
+#nvidia #reflex2 #rtx #oyun #texnologiya

@@ -1,0 +1,83 @@
+{
+ "page": {
+  "name": "TexnoVaxt",
+  "handle": "@texnovaxt"
+ },
+ "theme": {
+  "bg": "#0B2342",
+  "fg": "#FFFFFF",
+  "accent": "#F5B400",
+  "muted": "#8FA3BF",
+  "mark": [
+   "texno",
+   "vaxt",
+   1
+  ]
+ },
+ "swipe": "Sürüşdür →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Davamı profildə ↑"
+ },
+ "closing_title": "Daha çoxu üçün izləyin",
+ "closing_sub": "Hər gün texnologiya xəbərləri",
+ "style": "photo",
+ "stories": [
+  {
+   "tag": "AZƏRBAYCAN",
+   "headline": "MIT tədqiqatı: *Azərbaycan* süni intellekt üçün potensiala malikdir",
+   "image": "assets/photos/shared/pexels_8386440.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "AZƏRTAC",
+   "sub": "Etibarlı enerji sistemi və Avropa bazarlarına çıxış üstünlük kimi göstərilir.",
+   "layout": "boxes"
+  },
+  {
+   "tag": "SÜNİ İNTELLEKT",
+   "headline": "TIME-ın 2026-cı il şəxsi: *Dario Amodei*",
+   "image": "assets/photos/shared/pexels_2599244.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "APA",
+   "points": [
+    "Anthropic-in baş direktorudur",
+    "TIME seçimi süni intellektin inkişafına təsiri və texnologiyanın risklərinə diqqət çəkməsi ilə əsaslandırıb"
+   ]
+  },
+  {
+   "tag": "GOOGLE",
+   "headline": "Gemini-yə *iki yeni səs modeli* gəldi",
+   "image": "assets/photos/shared/pexels_373543.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "The Verge",
+   "points": [
+    "Gemini Transcribe 1 və Transcribe Live 1 birbaşa tətbiqdədir",
+    "Transcribe 1 səkkiz saata qədər yazını mətnə çevirə bilir"
+   ]
+  },
+  {
+   "tag": "ANTHROPIC",
+   "headline": "Claude Duet-də *gözləmə siyahısı* ləğv olundu",
+   "image": "assets/photos/shared/pexels_5473298.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "9to5Mac",
+   "points": [
+    "150-dən çox ölkədə Pro, Max, Ultra və Team abunəçilərinə açılıb",
+    "Agent təsdiq istəmə tezliyini təxminən üçdə bir azaldıb",
+    "Tədqiqat önizləməsi mərhələsindən çıxıb"
+   ]
+  }
+ ],
+ "caption": "AZƏRTAC-ın xəbərinə görə ABŞ-ın Massaçusets Texnologiya İnstitutunun (MIT) Kuo və Şarper adına Rifah və Sahibkarlıq Mərkəzinin tədqiqatında Azərbaycanın süni intellektin inkişafı üçün üstünlükləri vurğulanıb: etibarlı enerji sistemi və Avropa bazarlarına çıxış. Tədqiqatda ilk dəfə Azərbaycan, Qazaxıstan, Özbəkistan, Qırğızıstan və Tacikistan vahid metodologiya ilə qiymətləndirilib; 5 ölkədən 650 startap və 103 şirkət arasında sorğu keçirilib.\n\nAPA yazır ki, TIME jurnalı Anthropic-in baş direktoru Dario Amodei-ni 2026-cı ilin şəxsi seçib. Jurnalın əsaslandırmasına görə Amodei həm süni intellektin sürətli inkişafına töhfə verib, həm də texnologiyanın risklərinə diqqət çəkib.\n\nThe Verge-ə görə Google Gemini tətbiqinə Gemini Transcribe 1 və Transcribe Live 1 adlı iki səs modeli əlavə edir. Transcribe 1 səkkiz saata qədər yazını mətnə çevirə bilir.\n\n9to5Mac-ın məlumatına görə Anthropic Claude Duet-in gözləmə siyahısını ləğv edib və agenti 150-dən çox ölkədə Pro, Max, Ultra və Team abunəçilərinə açıb.\n\nSizcə Azərbaycan süni intellekt sahəsində hansı istiqamətdə irəliləməlidir?\n\n#süniintellekt #azərbaycan #mit #anthropic #gemini #texnologiya"
+}

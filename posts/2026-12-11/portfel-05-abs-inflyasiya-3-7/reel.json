@@ -1,0 +1,52 @@
+{
+ "page": {
+  "name": "Portfel",
+  "handle": "@portfel.news"
+ },
+ "theme": {
+  "bg": "#0B3A2B",
+  "fg": "#F8F8F0",
+  "accent": "#D6A419",
+  "muted": "#9BB3A8",
+  "mark": [
+   "port",
+   "fel",
+   1
+  ],
+  "note": "Maliyyə məsləhəti deyil"
+ },
+ "clips": [
+  {
+   "path": "assets/video/mixkit_20857.mp4",
+   "seconds": 4.5,
+   "start": 1
+  },
+  {
+   "path": "assets/video/mixkit_18249.mp4",
+   "seconds": 4.5,
+   "start": 1
+  },
+  {
+   "path": "assets/video/mixkit_45661.mp4",
+   "seconds": 4.5,
+   "start": 1
+  }
+ ],
+ "label": "ABŞ-da inflyasiya *3,7%-də* sabit qaldı",
+ "subs": [
+  [
+   0.8,
+   "ABŞ-da illik inflyasiya noyabrda 3,7% olub"
+  ],
+  [
+   4.8,
+   "Göstərici əvvəlki dövrlə eynidir"
+  ],
+  [
+   9.0,
+   "Noyabrda benzin qiymətlərinin düşməsi aylıq qiymətləri aşağı çəkib"
+  ]
+ ],
+ "mark": "© BBC",
+ "caption": "BBC və Habertürk-ün yazdığına görə ABŞ-da illik inflyasiya 3,7%-də sabit qalıb. Noyabrda benzin qiymətlərinin sərt ucuzlaşması aylıq qiymətləri aşağı çəkib. Fed bu il faizi ikinci dəfə artırmışdı və inflyasiya 2%-lik hədəfin üzərində qalır.\n\nSizcə inflyasiya 2027-də hədəfə yaxınlaşacaqmı?\n\n#inflyasiya #abş #fed #iqtisadiyyat #bazarlar\n\n⚠️ Maliyyə məsləhəti deyil. Yalnız məlumat xarakterlidir."
+}

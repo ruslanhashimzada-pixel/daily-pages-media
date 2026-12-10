@@ -1,0 +1,52 @@
+{
+ "page": {
+  "name": "BullByte",
+  "handle": "@bullbyte.daily"
+ },
+ "theme": {
+  "bg": "#0F1B2D",
+  "fg": "#F5F5F0",
+  "accent": "#2DB563",
+  "muted": "#8C96A3",
+  "mark": [
+   "bull",
+   "byte",
+   0
+  ],
+  "note": "Yatırım tavsiyesi değildir"
+ },
+ "clips": [
+  {
+   "path": "assets/video/mixkit_14114.mp4",
+   "seconds": 4.5,
+   "start": 1
+  },
+  {
+   "path": "assets/video/mixkit_45661.mp4",
+   "seconds": 4.5,
+   "start": 1
+  },
+  {
+   "path": "assets/video/mixkit_18249.mp4",
+   "seconds": 4.5,
+   "start": 1
+  }
+ ],
+ "label": "TCMB faizi *yüzde 36'da* sabit tuttu",
+ "subs": [
+  [
+   0.8,
+   "TCMB politika faizini yüzde 36'da sabit tuttu"
+  ],
+  [
+   4.8,
+   "Gecelik borç verme faizi %39, borçlanma faizi %34,5"
+  ],
+  [
+   9.0,
+   "Karar metni: enflasyonda ana eğilim gerilemeyi teyit ediyor"
+  ]
+ ],
+ "mark": "© TRT Haber",
+ "caption": "TRT Haber ve Habertürk'ün aktardığına göre TCMB Para Politikası Kurulu yılın son toplantısında politika faizini yüzde 36'da sabit tuttu. Gecelik borç verme faizi yüzde 39, borçlanma faizi yüzde 34,5 seviyesinde kaldı. Karar metninde son dönem enflasyon gerçekleşmelerinin ana eğilimdeki gerilemeyi teyit ettiği belirtildi.\n\nSizce Merkez Bankası 2027'de faiz indirimine ne zaman başlar?\n\n#tcmb #faiz #merkezbankası #enflasyon #ekonomi\n\n⚠️ Yatırım tavsiyesi değildir. Yalnızca bilgilendirme amaçlıdır."
+}

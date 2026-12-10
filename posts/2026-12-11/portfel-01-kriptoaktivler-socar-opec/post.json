@@ -1,0 +1,70 @@
+{
+ "page": {
+  "name": "Portfel",
+  "handle": "@portfel.news"
+ },
+ "theme": {
+  "bg": "#0B3A2B",
+  "fg": "#F8F8F0",
+  "accent": "#D6A419",
+  "muted": "#9BB3A8",
+  "mark": [
+   "port",
+   "fel",
+   1
+  ],
+  "note": "Maliyyə məsləhəti deyil"
+ },
+ "swipe": "Sürüşdür →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Davamı profildə ↑"
+ },
+ "finance": true,
+ "closing_title": "Daha çoxu üçün izləyin",
+ "closing_sub": "Hər gün bazar xəbərləri",
+ "style": "photo",
+ "stories": [
+  {
+   "tag": "AZƏRBAYCAN",
+   "headline": "Azərbaycan *kriptoaktivlər bazarı* üçün hüquqi çərçivə hazırlayır",
+   "image": "assets/photos/shared/pexels_7788009.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Trend",
+   "sub": "\"Kapital Bazarı\" və \"Kriptoaktivlər Bazarı\" qanun layihələri investorların hüquqlarının qorunmasını hədəfləyir."
+  },
+  {
+   "tag": "SOCAR",
+   "headline": "SOCAR Esvatini ilə *əməkdaşlıq sazişi* imzaladı",
+   "image": "assets/photos/offshore_platform.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "APA",
+   "points": [
+    "Neft məhsullarının tədarükü, strateji yanacaq ehtiyatlarının yaradılması nəzərdə tutulur",
+    "SOCAR Esvatini üçün Energetika Sektoru üzrə Baş Plan hazırlayıb",
+    "ENPC-nin 15 əməkdaşı SOCAR-da təcrübə keçib"
+   ]
+  },
+  {
+   "tag": "OPEC+",
+   "headline": "Azərbaycan *OPEC+* əməkdaşlığının 10 illiyində",
+   "image": "assets/photos/shared/pexels_247763.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "APA",
+   "points": [
+    "Energetika naziri Pərviz Şahbazov onlayn tədbirdə çıxış edib",
+    "2016-cı ilin dekabrında qəbul olunan Bəyannamə OPEC+ formatının əsasını qoyub"
+   ]
+  }
+ ],
+ "caption": "Trend-in yazdığına görə Azərbaycan kapital bazarının inkişafında yeni mərhələyə hazırlaşır: \"Kapital Bazarı haqqında\" və \"Kriptoaktivlər Bazarı haqqında\" qanun layihələri qiymətli kağızların buraxılışı və yerləşdirilməsi qaydalarını aydınlaşdırmağı, investorların hüquqlarını qorumağı və kriptoaktivlər bazarına hüquqi çərçivə gətirməyi hədəfləyir.\n\nAPA-nın məlumatına görə SOCAR-ın prezidenti Rövşən Nəcəf Esvatini Milli Neft Şirkəti (ENPC) rəhbərləri ilə görüşüb və əməkdaşlıq sazişi imzalanıb. Sənəd neft məhsullarının tədarükü və ticarəti, strateji yanacaq ehtiyatlarının yaradılması və kadr potensialının inkişafını nəzərdə tutur.\n\nEnerji Nazirliyinin APA-Economics-ə verdiyi məlumata görə nazir Pərviz Şahbazov OPEC və qeyri-OPEC ölkələri arasında Əməkdaşlıq Bəyannaməsinin 10 illiyinə həsr olunmuş onlayn tədbirdə çıxış edib; Azərbaycanın OPEC+ əməkdaşlığına sadiq qaldığını bildirib.\n\nSizcə kriptoaktivlərin qanunla tənzimlənməsi investorlar üçün nə dəyişəcək?\n\n#azərbaycan #kapitalbazarı #kripto #socar #opec #iqtisadiyyat\n\n⚠️ Maliyyə məsləhəti deyil. Yalnız məlumat xarakterlidir."
+}

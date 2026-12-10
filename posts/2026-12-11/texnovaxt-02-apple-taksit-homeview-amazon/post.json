@@ -1,0 +1,70 @@
+{
+ "page": {
+  "name": "TexnoVaxt",
+  "handle": "@texnovaxt"
+ },
+ "theme": {
+  "bg": "#0B2342",
+  "fg": "#FFFFFF",
+  "accent": "#F5B400",
+  "muted": "#8FA3BF",
+  "mark": [
+   "texno",
+   "vaxt",
+   1
+  ]
+ },
+ "swipe": "Sürüşdür →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Davamı profildə ↑"
+ },
+ "closing_title": "Daha çoxu üçün izləyin",
+ "closing_sub": "Hər gün texnologiya xəbərləri",
+ "style": "photo",
+ "stories": [
+  {
+   "tag": "APPLE",
+   "headline": "Apple-dan taksiti gecikdirənə *məhdud rejim*",
+   "image": "assets/photos/shared/pexels_1092644.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Engadget",
+   "sub": "Managed Financing ilə ödəniş edilməsə iPhone-da yalnız bir neçə əsas tətbiq açıq qalır; hələlik yalnız Cənubi Afrikada.",
+   "layout": "magazine"
+  },
+  {
+   "tag": "HOMEVIEW",
+   "headline": "HomeView 27.3 ilə *ChatGPT, Claude və Gemini* gəldi",
+   "image": "assets/photos/shared/pexels_1714208.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "9to5Mac",
+   "points": [
+    "Uyğun söhbət tətbiqləri iPhone-dan HomeView-ə avtomatik əlavə olunur",
+    "iOS 27.3 quraşdırılmış iPhone lazımdır",
+    "Yenilənmə ilə yeni Soundscapes tətbiqi də gəlib"
+   ]
+  },
+  {
+   "tag": "AMAZON",
+   "headline": "Amazon 2027-də *mobil süni intellekt* cihazları çıxaracaq",
+   "image": "assets/photos/shared/pexels_2582937.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Ars Technica",
+   "points": [
+    "Panos Panay: \"Müştərilər bunu istəyir\"",
+    "Cihaz növləri açıqlanmayıb, smartfon planı təsdiqlənməyib",
+    "9to5Mac Alexa əsaslı telefon ehtimalından yazır"
+   ]
+  }
+ ],
+ "caption": "Engadget-in yazdığına görə Apple-ın dəstək səhifəsindəki yeni \"Managed Financing\" funksiyası taksit ödənişini gecikdirən istifadəçinin iPhone-unu \"Restricted Mode\"a salmağa imkan verir. Bu rejimdə yalnız Telefon, Mesajlar, Ayarlar, App Store və bir neçə əsas tətbiq açıq qalır. Funksiya hələlik yalnız Cənubi Afrikadakı razılaşdırılmış satıcılarda keçərlidir; Azərbaycan üçün məlumat yoxdur.\n\n9to5Mac-a görə HomeView 27.3 yenilənməsi ChatGPT, Claude və Gemini kimi söhbət tətbiqlərini də gətirir. iPhone-unuzda iOS 27.3 varsa uyğun tətbiqlər HomeView-ə özü əlavə olunur.\n\nArs Technica-nın Bloomberg-ə istinadən yazdığına görə Amazon-un cihazlar üzrə vitse-prezidenti Panos Panay 2027-də mobil süni intellekt cihazlarının gələcəyini deyib. Smartfon planını təsdiq etməyib; 9to5Mac isə Alexa əsaslı telefon ehtimalına işarə edir.\n\nSizcə Amazon-un telefonu bazarda şans tapa bilər?\n\n#apple #iphone #homeview #amazon #alexa #texnologiya"
+}
