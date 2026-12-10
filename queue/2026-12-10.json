@@ -179,7 +179,14 @@
       ],
       "cover": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/portfel/2026-12-10-04-bitcoin-50-min/cover.jpg",
       "publish_at": "2026-12-10T13:30:00+04:00",
-      "status": "pending"
+      "status": "done",
+      "result": {
+        "reel": {
+          "id": "18143614577509414",
+          "link": "https://www.instagram.com/reel/Dgw1f7Ju3oC/"
+        }
+      },
+      "at": "2026-12-10T09:31:05+00:00"
     },
     {
       "id": "portfel-03-hargreaves-geyts-petrobras-meta",
@@ -245,7 +252,14 @@
       ],
       "cover": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-10-04-yaddas-qiymetleri-asagi/cover.jpg",
       "publish_at": "2026-12-10T13:30:00+04:00",
-      "status": "pending"
+      "status": "done",
+      "result": {
+        "reel": {
+          "id": "18197026285404946",
+          "link": "https://www.instagram.com/reel/Dgw1pnmhF8i/"
+        }
+      },
+      "at": "2026-12-10T09:32:14+00:00"
     },
     {
       "id": "texnovaxt-03-apple-samsung-gta-kodak",
