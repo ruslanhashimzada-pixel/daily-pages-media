@@ -47,7 +47,14 @@
       ],
       "cover": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/bullbyte/2026-12-10-04-bitcoin-50-bin/cover.jpg",
       "publish_at": "2026-12-10T13:30:00+03:00",
-      "status": "pending"
+      "status": "done",
+      "result": {
+        "reel": {
+          "id": "18491121301114423",
+          "link": "https://www.instagram.com/reel/Dgw8ZUiqCIb/"
+        }
+      },
+      "at": "2026-12-10T10:31:03+00:00"
     },
     {
       "id": "bullbyte-03-hargreaves-gates-petrobras-tofas",
@@ -113,7 +120,14 @@
       ],
       "cover": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-10-04-bellek-fiyatlari-dususte/cover.jpg",
       "publish_at": "2026-12-10T13:30:00+03:00",
-      "status": "pending"
+      "status": "done",
+      "result": {
+        "reel": {
+          "id": "17923810527459526",
+          "link": "https://www.instagram.com/reel/Dgw8dg1ovPp/"
+        }
+      },
+      "at": "2026-12-10T10:31:43+00:00"
     },
     {
       "id": "byteline-03-apple-samsung-gta-kodak",
