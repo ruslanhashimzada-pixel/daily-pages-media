@@ -217,7 +217,9 @@
       ],
       "story": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/portfel/2026-12-10-03-hargreaves-geyts-petrobras-meta/story.jpg",
       "publish_at": "2026-12-10T18:00:00+04:00",
-      "status": "pending"
+      "status": "failed",
+      "error": "Graph API error on POST 17841470555075797/media_publish: {\"error\":{\"message\":\"Application request limit reached\",\"code\":4,\"type\":\"OAuthException\",\"error_subcode\":2207051,\"is_transient\":false,\"error_user_msg\":\"We restrict certain activity to protect our community. Tell us if you think we made a mistake.\",\"error_user_title\":\"action is blocked\",\"fbtrace_id\":\"AK6KRenw5-3Eqoq2bUAaqRr\"}}",
+      "at": "2026-12-10T14:00:58+00:00"
     },
     {
       "id": "texnovaxt-01-spotify-firefox-meet",
