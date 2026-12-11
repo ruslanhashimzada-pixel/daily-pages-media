@@ -1,0 +1,80 @@
+{
+ "page": {
+  "name": "Byteline",
+  "handle": "@byteline.daily"
+ },
+ "theme": {
+  "bg": "#111111",
+  "fg": "#FFFFFF",
+  "accent": "#FF5A1F",
+  "muted": "#8C8C8C"
+ },
+ "swipe": "Kaydır →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Devamı profilde ↑"
+ },
+ "closing_title": "Daha fazlası için takipte kalın",
+ "closing_sub": "Her gün teknoloji haberleri",
+ "style": "photo",
+ "stories": [
+  {
+   "tag": "TELEFON",
+   "headline": "2027'de telefon sevkiyatı *%12,6* düşebilir",
+   "image": "assets/photos/shared/pexels_1432675.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Webtekno",
+   "sub": "Yapay zekâ veri merkezlerinin bellek talebi, telefon maliyetlerini yukarı itiyor.",
+   "layout": "number",
+   "number": "%12,6",
+   "number_label": "2027 sevkiyat düşüşü tahmini"
+  },
+  {
+   "tag": "APPLE",
+   "headline": "iPhone 20 Pro için *dört model* iddiası",
+   "image": "assets/photos/shared/pexels_699122.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Webtekno",
+   "points": [
+    "Apple'ın iPhone'un 20. yılı için 2027'de dört farklı Pro model hazırladığı öne sürülüyor",
+    "Kavisli OLED ekranlar ve iPhone Duo 2 hakkında sızıntılar var",
+    "İddia henüz resmî olarak doğrulanmadı"
+   ]
+  },
+  {
+   "tag": "APPLE",
+   "headline": "iPhone Duo *1 milyon katlama* testini geçti",
+   "image": "assets/photos/shared/pexels_1092644.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "DonanımHaber",
+   "points": [
+    "CNET'in testinde iç ekran çalışmaya devam etti",
+    "Menteşe mekanizmasında belirgin yıpranma görüldü"
+   ]
+  },
+  {
+   "tag": "SAMSUNG",
+   "headline": "Galaxy Z Fold 9'da *daha büyük pil* iddiası",
+   "image": "assets/photos/shared/pexels_47261.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "DonanımHaber",
+   "points": [
+    "Sızıntılara göre pil kapasitesi 250 mAh'ye kadar artabilir",
+    "Yeni modelin mevcut nesilden daha ince olması bekleniyor"
+   ]
+  }
+ ],
+ "caption": "Webtekno'ya göre IDC, küresel akıllı telefon sevkiyatının 2027'de yüzde 12,6 düşerek 953 milyon adede gerileyebileceğini öngörüyor. ShiftDelete de benzer şekilde sevkiyatın yıllar sonra ilk kez 1 milyarın altına inebileceğini yazıyor. Nedeni, yapay zekâ veri merkezlerinin bellek talebi ve yükselen maliyetler.\n\nWebtekno ve DonanımHaber'in aktardığı iddiaya göre Apple, iPhone'un 20. yılı için 2027'de dört farklı Pro model tanıtabilir. Bu henüz resmî olarak doğrulanmış bir bilgi değil.\n\nDonanımHaber'e göre iPhone Duo, CNET'in 1 milyon katlama testini ekranı çalışır durumda tamamladı, ancak menteşede belirgin yıpranma görüldü.\n\nDonanımHaber'in sızıntı haberine göre Galaxy Z Fold 9'un pil kapasitesi 250 mAh'ye kadar artabilir ve tasarım daha ince olabilir.\n\nKatlanabilir telefon için ne kadar ödemeye razısınız?\n\n#iphone #samsung #akillitelefon #katlanabilir #apple #teknoloji"
+}

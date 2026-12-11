@@ -1,0 +1,13 @@
+The Verge ve 9to5Mac'in aktardığına göre OpenAI yeni amiral gemisi GPT-6.3 Astra'yı tanıttı. Model ses ve videoyu önce metne çevirmeden doğrudan işliyor, videoyu kareleri birlikte ele aldığı için daha az token harcıyor. OpenAI, modelin Terminal-Bench 4.1'de Gemini 4 Neon ve Claude Fable 5.2'yi geride bıraktığını söylüyor; bu OpenAI'ın kendi iddiası.
+
+Webtekno'ya göre Anthropic'in baş bilim insanı Jared Kaplan, önemli bilimsel keşiflerin neredeyse tamamında yapay zekânın rol oynayacağını düşünüyor. Şirket, Claude'un DNA dizilerini inceleyerek daha önce tanımlanmamış bir enzim sisteminin keşfine katkı sağladığını belirtiyor, bulguların ise deneylerle doğrulanması gerekiyor.
+
+DonanımHaber'in haberine göre TÜBİTAK BİLGEM'in geliştirdiği Türkçe odaklı yapay zekâ ailesi Bilge açık modellerle yayımlandı. Hazır bir sohbet uygulamasından çok geliştiricilere ve kurumlara hitap ediyor; 27 milyar parametreli en gelişmiş model ise henüz erişime açılmadı.
+
+Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, Togg'un 2026'da kâra geçeceğini ve 2027'de üretimin 100 bine çıkacağını söyledi (DonanımHaber).
+
+Sizce yerli bir yapay zekâ modeli ChatGPT ile yarışabilir mi?
+
+#yapayzeka #openai #anthropic #tubitak #togg #teknoloji
+
+ℹ️ Yalnızca bilgilendirme amaçlıdır, yatırım tavsiyesi değildir.

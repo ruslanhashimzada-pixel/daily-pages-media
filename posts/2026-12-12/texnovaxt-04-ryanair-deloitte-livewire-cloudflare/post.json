@@ -1,0 +1,83 @@
+{
+ "page": {
+  "name": "TexnoVaxt",
+  "handle": "@texnovaxt"
+ },
+ "theme": {
+  "bg": "#0B2342",
+  "fg": "#FFFFFF",
+  "accent": "#F5B400",
+  "muted": "#8FA3BF",
+  "mark": [
+   "texno",
+   "vaxt",
+   1
+  ]
+ },
+ "swipe": "Sürüşdür →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Davamı profildə ↑"
+ },
+ "finance": true,
+ "closing_title": "Daha çoxu üçün izləyin",
+ "closing_sub": "Hər gün texnologiya xəbərləri",
+ "style": "photo",
+ "stories": [
+  {
+   "tag": "KİBER TƏHLÜKƏSİZLİK",
+   "headline": "Ryanair-də *500 min sərnişinin* məlumatı təsirləndi",
+   "image": "assets/photos/shared/pexels_2882552.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "BBC",
+   "sub": "Üçüncü tərəf ödəniş xidməti APEXX-dəki pozuntu səbəbindən; ödəniş məlumatına çıxış olmadığı bildirilir."
+  },
+  {
+   "tag": "KİBER TƏHLÜKƏSİZLİK",
+   "headline": "Deloitte-da *əmək haqqı qeydlərinə* çıxış olub",
+   "image": "assets/photos/shared/pexels_207580.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Bloomberg HT",
+   "points": [
+    "21 sentyabr hücumunda ABŞ-dakı bəzi işçilərin əmək haqqı qeydlərinə icazəsiz daxil olunub",
+    "Şirkət noyabrda işçilərin şəxsi məlumatlarının da təsirləndiyini müəyyən edib",
+    "Məlumatların açıq yayıldığına dair tapıntı yoxdur"
+   ]
+  },
+  {
+   "tag": "ELEKTRİKLİ MOTOSİKL",
+   "headline": "Harley-Davidson-un *LiveWire*-ı iflas ərizəsi verib",
+   "image": "assets/photos/shared/pexels_3846205.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "The Verge",
+   "points": [
+    "Şirkət Chapter 11 çərçivəsində aktivlərinin böyük hissəsini satmağı planlaşdırır",
+    "Harley-Davidson bəzi aktivlər üçün 25 milyon dollarlıq kredit təklifi və 2,5 milyon dollar nağd təklif edir"
+   ]
+  },
+  {
+   "tag": "İNTERNET",
+   "headline": "Cloudflare *Belçikadan çıxır*",
+   "image": "assets/photos/shared/pexels_325229.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "DonanımHaber",
+   "points": [
+    "Piratçı yayım saytlarını bloklamasa gündə 100 min avro cərimə riski var idi",
+    "Şirkət qərara əməl etmək əvəzinə ölkədən çıxmağı seçib"
+   ]
+  }
+ ],
+ "caption": "BBC-yə görə Ryanair üçüncü tərəf ödəniş xidməti APEXX-dəki məlumat pozuntusunun yarım milyona yaxın sərnişinin şəxsi məlumatlarına təsir etdiyini açıqlayıb. Şirkət ödəniş məlumatına çıxış olmadığını bildirir. Britaniyanın Gumtree elan saytı da həmin gün kiber təhlükəsizlik insidenti elan edib.\n\nBloomberg-in xəbərinə görə Deloitte 21 sentyabrdakı hücumda ABŞ-dakı bəzi işçilərin əmək haqqı qeydlərinə icazəsiz daxil olunduğunu təsdiqləyib; məlumatların açıq yayıldığına dair tapıntı yoxdur.\n\nThe Verge-ə görə Harley-Davidson-un elektrikli motosikl markası LiveWire iflas müdafiəsi üçün Chapter 11 ərizəsi verib və aktivlərinin böyük hissəsini satmağı planlaşdırır.\n\nDonanımHaber-ə görə Cloudflare piratçı yayım saytlarını bloklamadığı təqdirdə gündə 100 min avro cərimə riski ilə üzləşdiyi Belçikadan çıxmağı seçib.\n\nMəlumatlarınızın sızdığını öyrənsəniz ilk nə edərdiniz?\n\n#kibertəhlükəsizlik #ryanair #deloitte #livewire #cloudflare #texnologiya\n\nℹ️ Yalnız məlumat üçündür, maliyyə məsləhəti deyil."
+}

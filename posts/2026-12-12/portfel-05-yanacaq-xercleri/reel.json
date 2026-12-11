@@ -1,0 +1,52 @@
+{
+ "page": {
+  "name": "Portfel",
+  "handle": "@portfel.news"
+ },
+ "theme": {
+  "bg": "#0B3A2B",
+  "fg": "#F8F8F0",
+  "accent": "#D6A419",
+  "muted": "#9BB3A8",
+  "mark": [
+   "port",
+   "fel",
+   1
+  ],
+  "note": "Maliyyə məsləhəti deyil"
+ },
+ "clips": [
+  {
+   "path": "assets/video/mixkit_20857.mp4",
+   "seconds": 4.5,
+   "start": 1
+  },
+  {
+   "path": "assets/video/mixkit_20858.mp4",
+   "seconds": 4.5,
+   "start": 1
+  },
+  {
+   "path": "assets/video/mixkit_13935.mp4",
+   "seconds": 4.5,
+   "start": 1
+  }
+ ],
+ "label": "Yanvar–noyabrda *3,86 milyard manatlıq* yanacaq satılıb",
+ "subs": [
+  [
+   0.8,
+   "Pərakəndə şəbəkədə 3 855,5 milyon manatlıq avtomobil yanacağı satılıb"
+  ],
+  [
+   4.8,
+   "Ötən ilin eyni dövründən 3,7% çoxdur"
+  ],
+  [
+   9.0,
+   "Xərclərin 6%-i benzin və dizelə gedib"
+  ]
+ ],
+ "mark": "© Bizim.Media",
+ "caption": "Bizim.Media Dövlət Statistika Komitəsinə istinadən yazır ki, 2026-cı ilin yanvar–noyabr aylarında Azərbaycanda pərakəndə ticarət şəbəkəsində istehlakçılara 3 milyard 855,5 milyon manatlıq avtomobil yanacağı satılıb. Bu, ötən ilin ilk 11 ayı ilə müqayisədə 3,7% çoxdur. Alıcıların son istehlak məqsədilə aldıqları mallara xərclədiyi vəsaitin 6%-i benzin və dizel yanacağına gedib.\n\nSizcə yanacaq xərcləri növbəti ildə necə dəyişəcək?\n\n#azərbaycan #benzin #yanacaq #iqtisadiyyat #bazarlar\n\n⚠️ Maliyyə məsləhəti deyil. Yalnız məlumat xarakterlidir."
+}

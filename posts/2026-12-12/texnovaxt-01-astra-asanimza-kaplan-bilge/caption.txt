@@ -1,0 +1,11 @@
+The Verge və 9to5Mac-ın yazdığına görə OpenAI yeni flaqman modeli GPT-6.3 Astra-nı təqdim etdi. Model səsi və videonu əvvəlcə mətnə çevirmədən birbaşa emal edir, videonu kadrları birlikdə nəzərdən keçirdiyi üçün daha az token xərcləyir. OpenAI modelin Terminal-Bench 4.1-də Gemini 4 Neon və Claude Fable 5.2-ni qabaqladığını bildirir; bu şirkətin öz iddiasıdır.
+
+APA Dövlət Vergi Xidmətinə istinadən yazır ki, 2026-cı ilin yanvar–noyabr aylarında 275 716 müraciət üzrə 435 532 Asan İmza sertifikatı verilib.
+
+Webtekno-nun məlumatına görə Anthropic-in baş elmi işçisi Jared Kaplan hesab edir ki, mühüm elmi kəşflərin demək olar ki, hamısında süni intellektin rolu olacaq. Şirkət Claude-un DNT ardıcıllıqlarını araşdıraraq əvvəl tanınmamış ferment sisteminin kəşfinə töhfə verdiyini bildirir; tapıntılar təcrübələrlə təsdiqlənməlidir.
+
+Bizim.Media və DonanımHaber-ə görə Türkiyənin TÜBİTAK BİLGEM qurumu türk dilinə yönəlmiş açıq süni intellekt modeli ailəsi Bilge-ni istifadəyə verib. 27 milyard parametrli ən güclü model isə hələ açılmayıb.
+
+Sizcə yerli süni intellekt modelləri böyük şirkətlərin modelləri ilə rəqabət apara bilərmi?
+
+#süniintellekt #openai #anthropic #asanimza #bilge #texnologiya

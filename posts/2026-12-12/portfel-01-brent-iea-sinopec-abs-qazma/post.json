@@ -1,0 +1,87 @@
+{
+ "page": {
+  "name": "Portfel",
+  "handle": "@portfel.news"
+ },
+ "theme": {
+  "bg": "#0B3A2B",
+  "fg": "#F8F8F0",
+  "accent": "#D6A419",
+  "muted": "#9BB3A8",
+  "mark": [
+   "port",
+   "fel",
+   1
+  ],
+  "note": "Maliyyə məsləhəti deyil"
+ },
+ "swipe": "Sürüşdür →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Davamı profildə ↑"
+ },
+ "finance": true,
+ "closing_title": "Daha çoxu üçün izləyin",
+ "closing_sub": "Hər gün bazar xəbərləri",
+ "style": "photo",
+ "stories": [
+  {
+   "tag": "NEFT",
+   "headline": "Brent nefti *avqustdan bəri* ən aşağı səviyyədə",
+   "image": "assets/photos/shared/pexels_247763.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Reuters",
+   "sub": "Bir ara 6%-ə yaxın ucuzlaşaraq 84,87 dollara düşdü; WTI 77,29 dollar oldu.",
+   "layout": "number",
+   "number": "$85",
+   "number_label": "Brent nefti, barel qiyməti"
+  },
+  {
+   "tag": "BEYNƏLXALQ ENERJİ AGENTLİYİ",
+   "headline": "Qlobal neft təklifi noyabrda *gündə 2,3 milyon barel* azalıb",
+   "image": "assets/photos/shared/pexels_6801648.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Bloomberg HT",
+   "points": [
+    "Təklif gündə 103,14 milyon bareldək azalıb",
+    "BEA 2027 üçün artıq təklif gözləntisini iyundan bəri ən aşağı səviyyəyə endirib"
+   ]
+  },
+  {
+   "tag": "ÇİN",
+   "headline": "Sinopec: Çində neft tələbi *2025-də zirvəyə çatıb*",
+   "image": "assets/photos/shared/pexels_3846205.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Oilprice",
+   "points": [
+    "2026-da tələbin rekord 8% azalması gözlənilir",
+    "Benzin istehlakının 9,8% azalacağı proqnozlaşdırılır",
+    "Yüksək qiymətlər elektrikli nəqliyyata keçidi sürətləndirir"
+   ]
+  },
+  {
+   "tag": "ABŞ",
+   "headline": "ABŞ-də qazma qurğularının sayı *608-ə* çatıb",
+   "image": "assets/photos/shared/pexels_1714208.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Oilprice",
+   "points": [
+    "Neft qurğularının sayı 472-dir; keçən illə müqayisədə 58 çoxdur",
+    "Həftəlik xam neft hasilatı yeddinci dəfə ardıcıl rekord vurub: gündə 14,215 milyon barel"
+   ]
+  }
+ ],
+ "caption": "Reuters-ə istinadən Bizim.Media yazır ki, Brent nefti bir ara 6%-ə yaxın ucuzlaşaraq barel üçün 84,87 dollara düşüb; WTI 77,29 dollar olub. Habertürk-ə görə Brent avqustdan bəri ən aşağı səviyyəyə enib, Yaxın Şərqdəki geosiyasi risk mükafatının azalması rol oynayıb.\n\nBloomberg HT-yə görə Beynəlxalq Enerji Agentliyi (BEA) qlobal neft təklifinin noyabrda gündə 2,3 milyon barel azaldığını bildirib. Agentlik 2027 üçün artıq təklif gözləntisini də iyundan bəri ən aşağı səviyyəyə endirib.\n\nOilprice-ın yazdığına görə Sinopec-in tədqiqat qurumu Çində neft tələbinin 2025-də zirvəyə çatdığını və 2026-da rekord 8% azala biləcəyini bildirir.\n\nBaker Hughes məlumatına görə ABŞ-də aktiv qazma qurğularının sayı 608-ə çatıb; həftəlik xam neft hasilatı yeddinci həftə ardıcıl rekord vurub (Oilprice).\n\nSizcə neft qiymətləri 2027-də hansı istiqamətdə gedəcək?\n\n#brent #neft #bea #enerji #bazarlar #iqtisadiyyat\n\n⚠️ Maliyyə məsləhəti deyil. Yalnız məlumat xarakterlidir."
+}

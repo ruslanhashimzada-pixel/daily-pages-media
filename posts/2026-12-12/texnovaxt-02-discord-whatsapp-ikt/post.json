@@ -1,0 +1,84 @@
+{
+ "page": {
+  "name": "TexnoVaxt",
+  "handle": "@texnovaxt"
+ },
+ "theme": {
+  "bg": "#0B2342",
+  "fg": "#FFFFFF",
+  "accent": "#F5B400",
+  "muted": "#8FA3BF",
+  "mark": [
+   "texno",
+   "vaxt",
+   1
+  ]
+ },
+ "swipe": "Sürüşdür →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Davamı profildə ↑"
+ },
+ "closing_title": "Daha çoxu üçün izləyin",
+ "closing_sub": "Hər gün texnologiya xəbərləri",
+ "style": "photo",
+ "stories": [
+  {
+   "tag": "DISCORD",
+   "headline": "Discord-un yeni müştərisi *Phoenix* gəlir",
+   "image": "assets/photos/shared/pexels_7915357.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Ars Technica",
+   "sub": "Rust ilə yenidən yazılıb; daha sürətli açılması, daha az RAM və prosessor işlətməsi hədəflənir.",
+   "layout": "magazine"
+  },
+  {
+   "tag": "AZƏRBAYCAN",
+   "headline": "İKT xidmətləri *4 milyard manatı* ötdü",
+   "image": "assets/photos/shared/pexels_1432675.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Bizim.Media",
+   "points": [
+    "Yanvar–noyabrda informasiya və rabitə müəssisələri 4 037,5 milyon manatlıq xidmət göstərib",
+    "Proqram təminatı xidmətləri real ifadədə 29,2%, internet xidmətləri 20,3% artıb",
+    "Mobil rabitənin payı 30,2% təşkil edir"
+   ]
+  },
+  {
+   "tag": "WHATSAPP",
+   "headline": "WhatsApp-a *səsli stikerlər* gəldi",
+   "image": "assets/photos/shared/pexels_1092644.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "DonanımHaber",
+   "points": [
+    "Foto və videoları öz səsinizlə birləşdirib stikerə çevirmək olur",
+    "Funksiya Android və iOS istifadəçilərinə təqdim olunur"
+   ]
+  },
+  {
+   "tag": "WHATSAPP",
+   "headline": "iPhone-da *orijinal keyfiyyətlə* göndərmə başlayıb",
+   "image": "assets/photos/shared/pexels_47261.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Webtekno",
+   "points": [
+    "Foto və videolar sıxılmadan göndərilə bilir",
+    "Standart və HD seçimlərinə üçüncü seçim əlavə olunur",
+    "Hələlik yalnız WhatsApp Plus abunəçilərində görünür"
+   ]
+  }
+ ],
+ "caption": "Ars Technica və DonanımHaber-ə görə Discord Rust ilə yenidən yazdığı yeni müştərisi Phoenix-i Nitro abunəçiləri üçün erkən giriş kimi açır. Daha sürətli açılması və daha az RAM ilə prosessor işlətməsi hədəflənir; yeni versiya sonradan pulsuz yeniləmə kimi hamıya gələcək, amma tarix açıqlanmayıb.\n\nBizim.Media Dövlət Statistika Komitəsinə istinadən yazır ki, yanvar–noyabrda informasiya və rabitə müəssisələri 4 037,5 milyon manatlıq xidmət göstərib. Proqram təminatı xidmətləri real ifadədə 29,2%, internet xidmətləri 20,3% artıb.\n\nDonanımHaber və Webtekno-nun yazdığına görə WhatsApp foto və videoları öz səsinizlə birləşdirərək səsli stiker yaratmaq imkanını Android və iOS-da təqdim edir.\n\nWABetaInfo-ya əsaslanan xəbərə görə (Webtekno) iPhone-da foto və videoları sıxmadan göndərən Orijinal keyfiyyət seçimi görünməyə başlayıb; hələlik yalnız WhatsApp Plus abunəçilərinə açıqdır.\n\nSiz WhatsApp-da şəkilləri hansı keyfiyyətdə göndərirsiniz?\n\n#discord #whatsapp #iktsektoru #azərbaycan #proqram #texnologiya"
+}

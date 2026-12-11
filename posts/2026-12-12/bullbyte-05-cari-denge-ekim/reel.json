@@ -1,0 +1,52 @@
+{
+ "page": {
+  "name": "BullByte",
+  "handle": "@bullbyte.daily"
+ },
+ "theme": {
+  "bg": "#0F1B2D",
+  "fg": "#F5F5F0",
+  "accent": "#2DB563",
+  "muted": "#8C96A3",
+  "mark": [
+   "bull",
+   "byte",
+   0
+  ],
+  "note": "Yatırım tavsiyesi değildir"
+ },
+ "clips": [
+  {
+   "path": "assets/video/mixkit_18249.mp4",
+   "seconds": 4.5,
+   "start": 1
+  },
+  {
+   "path": "assets/video/mixkit_14114.mp4",
+   "seconds": 4.5,
+   "start": 1
+  },
+  {
+   "path": "assets/video/mixkit_45661.mp4",
+   "seconds": 4.5,
+   "start": 1
+  }
+ ],
+ "label": "Cari denge ekimde *1,04 milyar dolar* fazla verdi",
+ "subs": [
+  [
+   0.8,
+   "TCMB: ekimde cari işlemler hesabı 1,04 milyar dolar fazla verdi"
+  ],
+  [
+   4.8,
+   "Altın ve enerji hariç fazla 8,15 milyar dolar oldu"
+  ],
+  [
+   9.0,
+   "Yıllıklandırılmış cari açık yaklaşık 38,4 milyar dolar"
+  ]
+ ],
+ "mark": "© Bloomberg HT",
+ "caption": "Bloomberg HT'nin aktardığına göre TCMB ekim ayı ödemeler dengesi verisini açıkladı: cari işlemler hesabı 1,04 milyar dolar fazla verdi. Altın ve enerji hariç cari işlemler hesabı 8,15 milyar dolar fazla verdi. Yıllıklandırılmış cari açık ise yaklaşık 38,4 milyar dolar oldu.\n\nSizce cari denge 2027'de nasıl bir seyir izler?\n\n#caridenge #tcmb #ekonomi #dolar #piyasalar\n\n⚠️ Yatırım tavsiyesi değildir. Yalnızca bilgilendirme amaçlıdır."
+}

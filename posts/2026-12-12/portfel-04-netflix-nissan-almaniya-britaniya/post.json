@@ -1,0 +1,86 @@
+{
+ "page": {
+  "name": "Portfel",
+  "handle": "@portfel.news"
+ },
+ "theme": {
+  "bg": "#0B3A2B",
+  "fg": "#F8F8F0",
+  "accent": "#D6A419",
+  "muted": "#9BB3A8",
+  "mark": [
+   "port",
+   "fel",
+   1
+  ],
+  "note": "Maliyyə məsləhəti deyil"
+ },
+ "swipe": "Sürüşdür →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Davamı profildə ↑"
+ },
+ "finance": true,
+ "closing_title": "Daha çoxu üçün izləyin",
+ "closing_sub": "Hər gün bazar xəbərləri",
+ "style": "photo",
+ "stories": [
+  {
+   "tag": "NETFLIX",
+   "headline": "Netflix 2030 və 2034 Dünya Kuboklarının *ABŞ yayım hüququnu* aldı",
+   "image": "assets/photos/shared/pexels_1229861.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Engadget",
+   "sub": "New York Post-a əsaslanan xəbəri Bloomberg təsdiqləyib; Fox Sports-un on illik monopoliyası başa çatır.",
+   "layout": "boxes"
+  },
+  {
+   "tag": "NISSAN",
+   "headline": "Nissan ABŞ-yə *1,4 milyard dollar* sərmayə qoyacaq",
+   "image": "assets/photos/shared/pexels_681335.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Bloomberg HT",
+   "points": [
+    "Tennessi-dəki Smyrna və Decherd, Missisipi-dəki Canton zavodları modernləşdiriləcək",
+    "SUV, pikap və hibrid istehsalı dəstəklənir",
+    "2030-a qədər təxminən 1500 yeni iş yeri gözlənilir"
+   ]
+  },
+  {
+   "tag": "ALMANİYA",
+   "headline": "Almaniyada şirkət iflasları *12 ilin zirvəsində*",
+   "image": "assets/photos/shared/pexels_1105766.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Bloomberg HT",
+   "points": [
+    "Yanvar–sentyabrda 19 min 452 şirkət iflas edib, keçən illə müqayisədə 7,3% artım",
+    "Sentyabrda 2 min 200 ərizə verilib, illik artım 13,4%",
+    "Kreditor tələbləri təxminən 29,8 milyard avro"
+   ]
+  },
+  {
+   "tag": "BRİTANİYA",
+   "headline": "Britaniya iqtisadiyyatı oktyabrda *böyümədi*",
+   "image": "assets/photos/shared/pexels_6120214.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "BBC",
+   "points": [
+    "İstehsal və tikinti artıb, xidmət sektoru azalıb",
+    "Avqust–oktyabr dövründə iqtisadiyyat əvvəlki üç aya nisbətən 0,6% böyüyüb"
+   ]
+  }
+ ],
+ "caption": "Engadget-ə görə Netflix 2030 və 2034 kişi Dünya Kuboklarının ABŞ yayım hüquqlarını əldə edib; xəbəri New York Post açıqlayıb, Bloomberg təsdiqləyib. Məbləğin 3,5–4 milyard dollar arasında olduğu bildirilir.\n\nBloomberg HT-yə görə Nissan ABŞ-dəki Tennessi və Missisipi zavodlarına ümumilikdə 1,4 milyard dollar sərmayə qoyacağını açıqlayıb; 2030-a qədər təxminən 1500 yeni iş yeri gözlənilir.\n\nDestatis məlumatlarına görə Almaniyada yanvar–sentyabr dövründə 19 min 452 şirkət iflas edib; bu, son 12 ilin ən yüksək göstəricisidir (Bloomberg HT).\n\nBBC-nin xəbərinə görə Britaniya iqtisadiyyatı oktyabrda artım göstərməyib, lakin üç aylıq dövrdə 0,6% böyüyüb.\n\nSizcə yayım nəhəngləri idman hüquqlarına bu qədər pul ödəməyə davam edəcəkmi?\n\n#netflix #nissan #almaniya #britaniya #iqtisadiyyat #bazarlar\n\n⚠️ Maliyyə məsləhəti deyil. Yalnız məlumat xarakterlidir."
+}

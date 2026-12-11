@@ -1,0 +1,85 @@
+{
+ "page": {
+  "name": "TexnoVaxt",
+  "handle": "@texnovaxt"
+ },
+ "theme": {
+  "bg": "#0B2342",
+  "fg": "#FFFFFF",
+  "accent": "#F5B400",
+  "muted": "#8FA3BF",
+  "mark": [
+   "texno",
+   "vaxt",
+   1
+  ]
+ },
+ "swipe": "Sürüşdür →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Davamı profildə ↑"
+ },
+ "closing_title": "Daha çoxu üçün izləyin",
+ "closing_sub": "Hər gün texnologiya xəbərləri",
+ "style": "photo",
+ "stories": [
+  {
+   "tag": "TELEFON",
+   "headline": "2027-də telefon satışı *12,6%* azala bilər",
+   "image": "assets/photos/shared/pexels_1432675.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Webtekno",
+   "sub": "Süni intellekt data mərkəzlərinin yaddaş tələbi telefon xərclərini artırır.",
+   "layout": "number",
+   "number": "12,6%",
+   "number_label": "2027 göndəriş azalması proqnozu"
+  },
+  {
+   "tag": "APPLE",
+   "headline": "iPhone 20 Pro üçün *dörd model* iddiası",
+   "image": "assets/photos/shared/pexels_699122.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Webtekno",
+   "points": [
+    "Apple-ın iPhone-un 20 illiyi üçün 2027-də dörd fərqli Pro model hazırladığı iddia olunur",
+    "Əyri OLED ekranlar və iPhone Duo 2 barədə sızıntılar var",
+    "İddia hələ rəsmi təsdiqlənməyib"
+   ]
+  },
+  {
+   "tag": "APPLE",
+   "headline": "iPhone Duo *1 milyon qatlanma* testini keçdi",
+   "image": "assets/photos/shared/pexels_1092644.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "DonanımHaber",
+   "points": [
+    "CNET-in testində daxili ekran işləməyə davam etdi",
+    "Menteşə mexanizmində nəzərəçarpan yeyilmə görüldü"
+   ]
+  },
+  {
+   "tag": "SAMSUNG",
+   "headline": "Galaxy Z Fold 9-da *daha böyük batareya* iddiası",
+   "image": "assets/photos/shared/pexels_47261.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "DonanımHaber",
+   "points": [
+    "Sızıntılara görə batareya tutumu 250 mAh-a qədər artıra bilər",
+    "Yeni modelin cari nəsildən daha nazik olması gözlənilir"
+   ]
+  }
+ ],
+ "caption": "Webtekno-ya görə IDC 2027-də qlobal smartfon göndərişlərinin 12,6% azalaraq 953 milyon ədədə enə biləcəyini proqnozlaşdırır. ShiftDelete də göndərişlərin illər sonra ilk dəfə 1 milyardın altına düşə biləcəyini yazır. Səbəb süni intellekt data mərkəzlərinin yaddaş tələbi və artan xərclərdir.\n\nWebtekno və DonanımHaber-in yazdığı iddiaya görə Apple iPhone-un 20 illiyi üçün 2027-də dörd fərqli Pro model təqdim edə bilər. Bu hələlik rəsmi təsdiqlənmiş məlumat deyil.\n\nDonanımHaber-ə görə iPhone Duo CNET-in 1 milyon qatlanma testini ekranı işlək vəziyyətdə başa vurub, lakin menteşədə nəzərəçarpan yeyilmə görünüb.\n\nDonanımHaber-in sızıntı xəbərinə görə Galaxy Z Fold 9-un batareya tutumu 250 mAh-a qədər artıra bilər, dizayn isə daha nazik olacaq.\n\nQatlanan telefon üçün nə qədər ödəməyə hazırsınız?\n\n#iphone #samsung #smartfon #qatlananTelefon #apple #texnologiya"
+}

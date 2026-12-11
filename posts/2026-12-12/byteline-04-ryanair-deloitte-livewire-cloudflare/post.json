@@ -1,0 +1,78 @@
+{
+ "page": {
+  "name": "Byteline",
+  "handle": "@byteline.daily"
+ },
+ "theme": {
+  "bg": "#111111",
+  "fg": "#FFFFFF",
+  "accent": "#FF5A1F",
+  "muted": "#8C8C8C"
+ },
+ "swipe": "Kaydır →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Devamı profilde ↑"
+ },
+ "finance": true,
+ "closing_title": "Daha fazlası için takipte kalın",
+ "closing_sub": "Her gün teknoloji haberleri",
+ "style": "photo",
+ "stories": [
+  {
+   "tag": "SİBER GÜVENLİK",
+   "headline": "Ryanair'de *500 bin yolcunun* verisi etkilendi",
+   "image": "assets/photos/shared/pexels_2882552.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "BBC",
+   "sub": "Üçüncü taraf ödeme hizmeti APEXX'teki ihlal yüzünden; ödeme bilgisine erişilmediği belirtildi."
+  },
+  {
+   "tag": "SİBER GÜVENLİK",
+   "headline": "Deloitte'ta *bordro kayıtlarına* erişildi",
+   "image": "assets/photos/shared/pexels_207580.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Bloomberg HT",
+   "points": [
+    "21 Eylül'deki saldırıda ABD'deki bazı çalışanların bordro kayıtlarına yetkisiz erişim sağlandı",
+    "Şirket, kasımda çalışanların kişisel bilgilerinin de etkilendiğini belirledi",
+    "Verilerin kamuya açık yayımlandığına dair bulgu yok"
+   ]
+  },
+  {
+   "tag": "ELEKTRİKLİ MOTOR",
+   "headline": "Harley-Davidson'ın *LiveWire*'ı iflas başvurusu yaptı",
+   "image": "assets/photos/shared/pexels_3846205.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "The Verge",
+   "points": [
+    "Şirket Chapter 11 kapsamında varlıklarının büyük bölümünü satmayı planlıyor",
+    "Harley-Davidson, bazı varlıklar için 25 milyon dolarlık kredi teklifi ve 2,5 milyon dolar nakit öneriyor"
+   ]
+  },
+  {
+   "tag": "İNTERNET",
+   "headline": "Cloudflare, *Belçika'dan çekiliyor*",
+   "image": "assets/photos/shared/pexels_325229.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "DonanımHaber",
+   "points": [
+    "Korsan yayın sitelerini engellemezse günlük 100 bin euro ceza riski vardı",
+    "Şirket karara uymak yerine ülkeden çekilmeyi tercih etti"
+   ]
+  }
+ ],
+ "caption": "BBC'ye göre Ryanair, üçüncü taraf ödeme hizmeti APEXX'teki bir veri ihlalinin yarım milyona yakın yolcunun kişisel bilgilerini etkilediğini açıkladı. Şirket ödeme bilgisine erişilmediğini söylüyor. İngiliz ilan sitesi Gumtree de aynı gün bir siber güvenlik olayı bildirdi.\n\nBloomberg'in haberine göre Deloitte, 21 Eylül'deki saldırıda ABD'deki bazı çalışanlarının bordro kayıtlarına yetkisiz erişim sağlandığını doğruladı; verilerin kamuya açık yayımlandığına dair bir bulgu yok.\n\nThe Verge'e göre Harley-Davidson'ın elektrikli motosiklet markası LiveWire iflas koruması için Chapter 11 başvurusu yaptı ve varlıklarının büyük bölümünü satmayı planlıyor.\n\nDonanımHaber'e göre Cloudflare, korsan yayın sitelerini engellememesi halinde günlük 100 bin euro ceza riskiyle karşı karşıya kaldığı Belçika'dan çekilmeyi seçti.\n\nVerilerinizin sızdırıldığını öğrenseniz ilk ne yapardınız?\n\n#sibergüvenlik #ryanair #deloitte #livewire #cloudflare #teknoloji\n\nℹ️ Yalnızca bilgilendirme amaçlıdır, yatırım tavsiyesi değildir."
+}

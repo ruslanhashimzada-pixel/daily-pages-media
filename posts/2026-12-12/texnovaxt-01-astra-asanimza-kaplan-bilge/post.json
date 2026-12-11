@@ -1,0 +1,85 @@
+{
+ "page": {
+  "name": "TexnoVaxt",
+  "handle": "@texnovaxt"
+ },
+ "theme": {
+  "bg": "#0B2342",
+  "fg": "#FFFFFF",
+  "accent": "#F5B400",
+  "muted": "#8FA3BF",
+  "mark": [
+   "texno",
+   "vaxt",
+   1
+  ]
+ },
+ "swipe": "Sürüşdür →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Davamı profildə ↑"
+ },
+ "closing_title": "Daha çoxu üçün izləyin",
+ "closing_sub": "Hər gün texnologiya xəbərləri",
+ "style": "photo",
+ "stories": [
+  {
+   "tag": "SÜNİ İNTELLEKT",
+   "headline": "OpenAI *GPT-6.3 Astra*-nı təqdim etdi",
+   "image": "assets/photos/shared/pexels_8386440.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "The Verge",
+   "sub": "Səsi və videonu birbaşa anlayan model ChatGPT, Codex və API-də istifadəyə açılır.",
+   "layout": "boxes"
+  },
+  {
+   "tag": "AZƏRBAYCAN",
+   "headline": "Bu il *435 mindən çox* Asan İmza sertifikatı verilib",
+   "image": "assets/photos/shared/pexels_1714208.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "APA",
+   "points": [
+    "Yanvar–noyabrda 275 716 müraciət üzrə 435 532 sertifikat verilib",
+    "Xidmət mərkəzlərində 489 038 müraciət qəbul edilib",
+    "Məlumat Dövlət Vergi Xidmətinə istinadən yayılıb"
+   ]
+  },
+  {
+   "tag": "SÜNİ İNTELLEKT",
+   "headline": "Anthropic: Kəşflərin *demək olar hamısında* süni intellekt olacaq",
+   "image": "assets/photos/shared/pexels_2599244.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Webtekno",
+   "points": [
+    "Baş elmi işçi Jared Kaplan biologiya və tibbdə tədqiqatların sürətlənəcəyini deyir",
+    "Claude DNT ardıcıllıqlarını araşdıraraq əvvəl tanınmamış bir ferment sisteminin kəşfinə töhfə verib",
+    "Tapıntılar laboratoriya təcrübələri ilə təsdiqlənməlidir"
+   ]
+  },
+  {
+   "tag": "TÜRKİYƏ",
+   "headline": "TÜBİTAK-ın yerli süni intellekti *Bilge* istifadədədir",
+   "image": "assets/photos/shared/pexels_373543.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Bizim.Media",
+   "points": [
+    "Türk dili modelin əsas iş dili kimi nəzərdə tutulub",
+    "Açıq modellər tərtibatçıların öz sistemlərinə inteqrasiya edə biləcəyi formadadır",
+    "27 milyard parametrli ən güclü model hələ açılmayıb"
+   ]
+  }
+ ],
+ "caption": "The Verge və 9to5Mac-ın yazdığına görə OpenAI yeni flaqman modeli GPT-6.3 Astra-nı təqdim etdi. Model səsi və videonu əvvəlcə mətnə çevirmədən birbaşa emal edir, videonu kadrları birlikdə nəzərdən keçirdiyi üçün daha az token xərcləyir. OpenAI modelin Terminal-Bench 4.1-də Gemini 4 Neon və Claude Fable 5.2-ni qabaqladığını bildirir; bu şirkətin öz iddiasıdır.\n\nAPA Dövlət Vergi Xidmətinə istinadən yazır ki, 2026-cı ilin yanvar–noyabr aylarında 275 716 müraciət üzrə 435 532 Asan İmza sertifikatı verilib.\n\nWebtekno-nun məlumatına görə Anthropic-in baş elmi işçisi Jared Kaplan hesab edir ki, mühüm elmi kəşflərin demək olar ki, hamısında süni intellektin rolu olacaq. Şirkət Claude-un DNT ardıcıllıqlarını araşdıraraq əvvəl tanınmamış ferment sisteminin kəşfinə töhfə verdiyini bildirir; tapıntılar təcrübələrlə təsdiqlənməlidir.\n\nBizim.Media və DonanımHaber-ə görə Türkiyənin TÜBİTAK BİLGEM qurumu türk dilinə yönəlmiş açıq süni intellekt modeli ailəsi Bilge-ni istifadəyə verib. 27 milyard parametrli ən güclü model isə hələ açılmayıb.\n\nSizcə yerli süni intellekt modelləri böyük şirkətlərin modelləri ilə rəqabət apara bilərmi?\n\n#süniintellekt #openai #anthropic #asanimza #bilge #texnologiya"
+}

@@ -1,0 +1,87 @@
+{
+ "page": {
+  "name": "BullByte",
+  "handle": "@bullbyte.daily"
+ },
+ "theme": {
+  "bg": "#0F1B2D",
+  "fg": "#F5F5F0",
+  "accent": "#2DB563",
+  "muted": "#8C96A3",
+  "mark": [
+   "bull",
+   "byte",
+   0
+  ],
+  "note": "Yatırım tavsiyesi değildir"
+ },
+ "swipe": "Kaydır →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Devamı profilde ↑"
+ },
+ "finance": true,
+ "closing_title": "Daha fazlası için takipte kalın",
+ "closing_sub": "Her gün piyasa haberleri",
+ "style": "photo",
+ "stories": [
+  {
+   "tag": "PETROL",
+   "headline": "Brent petrol *ağustostan beri* en düşük seviyede",
+   "image": "assets/photos/shared/pexels_247763.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Habertürk",
+   "sub": "Bir ara yüzde 6'ya yakın düşerek 85 doların altını gördü; WTI 77 dolar civarında.",
+   "layout": "number",
+   "number": "$85",
+   "number_label": "Brent petrol, varil fiyatı"
+  },
+  {
+   "tag": "IEA",
+   "headline": "Küresel petrol arzı kasımda *günde 2,3 milyon varil* azaldı",
+   "image": "assets/photos/shared/pexels_6801648.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Bloomberg HT",
+   "points": [
+    "Arz 103,14 milyon varile geriledi",
+    "UEA, 2027 için arz fazlası beklentisini haziran ayından beri en düşük seviyeye çekti"
+   ]
+  },
+  {
+   "tag": "ÇİN",
+   "headline": "Sinopec: Çin'de petrol talebi *2025'te zirve yaptı*",
+   "image": "assets/photos/shared/pexels_3846205.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Oilprice",
+   "points": [
+    "2026'da talebin rekor yüzde 8 düşmesi bekleniyor",
+    "Benzin tüketiminin yüzde 9,8 azalacağı tahmin ediliyor",
+    "Yüksek fiyatlar elektrikli araca geçişi hızlandırıyor"
+   ]
+  },
+  {
+   "tag": "ABD",
+   "headline": "ABD'de sondaj kulesi sayısı *608'e* çıktı",
+   "image": "assets/photos/shared/pexels_1714208.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Oilprice",
+   "points": [
+    "Petrol kulesi sayısı 472; geçen yıla göre 58 fazla",
+    "Haftalık ham petrol üretimi yedinci kez üst üste rekor kırdı: günde 14,215 milyon varil"
+   ]
+  }
+ ],
+ "caption": "Habertürk'ün aktardığına göre Brent petrol ağustostan bu yana en düşük seviyesine geriledi; Orta Doğu'daki jeopolitik risk priminin azalması fiyatı yaklaşık yüzde 5 aşağı çekti. BBC'ye göre Brent bir ara yüzde 6'ya yakın düşerek 85 doların altına indi.\n\nBloomberg HT'nin haberine göre Uluslararası Enerji Ajansı (UEA), küresel petrol arzının kasımda günde 2,3 milyon varil azaldığını bildirdi. Kurum 2027 arz fazlası tahminini de haziran ayından beri en düşük seviyeye indirdi.\n\nOilprice'ın aktardığına göre Sinopec'in araştırma kuruluşu, Çin'de petrol talebinin 2025'te zirve yaptığını ve 2026'da rekor yüzde 8 düşebileceğini söylüyor.\n\nBaker Hughes verilerine göre ABD'de aktif sondaj kulesi sayısı 608'e yükseldi; haftalık ham petrol üretimi yedinci hafta üst üste rekor kırdı (Oilprice).\n\nSizce petrol fiyatları 2027'de hangi yöne gider?\n\n#brent #petrol #uea #enerji #piyasalar #ekonomi\n\n⚠️ Yatırım tavsiyesi değildir. Yalnızca bilgilendirme amaçlıdır."
+}

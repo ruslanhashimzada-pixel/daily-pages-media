@@ -1,0 +1,11 @@
+Ars Technica ve DonanımHaber'e göre Discord, Rust ile yeniden yazdığı yeni istemcisi Phoenix'i Nitro abonelerine erken erişimle açıyor. Daha hızlı açılması ve daha az RAM ile işlemci tüketmesi hedefleniyor; yeni sürüm ileride ücretsiz güncelleme olarak herkese gelecek, ancak henüz tarih verilmedi. Deneme sırasında eski ve yeni istemci arasında geçiş yapılabiliyor.
+
+DonanımHaber ve Webtekno'nun yazdığına göre WhatsApp, fotoğraf ve videoları kendi sesinizle birleştirerek sesli çıkartma oluşturma özelliğini Android ve iOS'ta kullanıma sunuyor.
+
+WABetaInfo'ya dayanan habere göre (Webtekno) iPhone'da fotoğraf ve videoları sıkıştırmadan gönderen Orijinal Kalite seçeneği görülmeye başladı; şimdilik WhatsApp Plus abonelerine açık.
+
+The Verge'e göre Google'ın SynthID Detector aracı artık C2PA içerik kimliği bilgisini de okuyarak yapay zekâyla üretilmiş veya düzenlenmiş medyayı tespit etmeye yardım ediyor.
+
+Siz WhatsApp'ta fotoğrafları hangi kalitede gönderiyorsunuz?
+
+#discord #whatsapp #google #synthid #uygulama #teknoloji

@@ -1,0 +1,85 @@
+{
+ "page": {
+  "name": "BullByte",
+  "handle": "@bullbyte.daily"
+ },
+ "theme": {
+  "bg": "#0F1B2D",
+  "fg": "#F5F5F0",
+  "accent": "#2DB563",
+  "muted": "#8C96A3",
+  "mark": [
+   "bull",
+   "byte",
+   0
+  ],
+  "note": "Yatırım tavsiyesi değildir"
+ },
+ "swipe": "Kaydır →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Devamı profilde ↑"
+ },
+ "finance": true,
+ "closing_title": "Daha fazlası için takipte kalın",
+ "closing_sub": "Her gün piyasa haberleri",
+ "style": "photo",
+ "stories": [
+  {
+   "tag": "ABD BORSASI",
+   "headline": "ABD borsaları petroldeki düşüşle *toparlandı*",
+   "image": "assets/photos/shared/pexels_6770610.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Financial Times",
+   "sub": "FT: Wall Street endeksleri yükselirken petroldeki gerileme teknoloji öncülüğündeki düşüşü durdurdu.",
+   "layout": "band"
+  },
+  {
+   "tag": "HİSSE",
+   "headline": "S&P 500 geriledi, *19 hisse* haftayı en az yüzde 5 artıyla kapattı",
+   "image": "assets/photos/shared/pexels_210607.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "MarketWatch",
+   "points": [
+    "Yükselenler arasında Meta Platforms, Broadcom ve Coinbase da var",
+    "S&P 500 bu hafta düşüşle ilerledi"
+   ]
+  },
+  {
+   "tag": "FED",
+   "headline": "New York Fed *rezerv yönetimi alımlarına* dönüyor",
+   "image": "assets/photos/shared/pexels_534216.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Habertürk",
+   "points": [
+    "14 Aralık–14 Ocak arasında yaklaşık 10 milyar dolarlık alım planlanıyor",
+    "Buna ek olarak yaklaşık 12,4 milyar dolarlık yeniden yatırım alımı yapılacak",
+    "Son rezerv yönetimi alımı 14 Temmuz–13 Ağustos'ta yapılmıştı"
+   ]
+  },
+  {
+   "tag": "SİBER",
+   "headline": "Principal Financial hissesi *siber olay* sonrası düştü",
+   "image": "assets/photos/shared/pexels_2882552.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "MarketWatch",
+   "points": [
+    "Olay, binlerce çalışanın 401(k) emeklilik planı erişimini kilitledi",
+    "FT'ye göre siber güvenlik hisseleri yapay zekâ endişeleriyle yükseldi"
+   ]
+  }
+ ],
+ "caption": "Financial Times'a göre ABD borsaları, teknoloji öncülüğündeki satış dalgasının ardından toparlandı; petroldeki düşüş endekslerin yükselmesine yardımcı oldu.\n\nMarketWatch'ın hazırladığı listeye göre S&P 500 bu hafta düşerken 19 hisse yüzde 5 veya daha fazla yükseldi; bunlar arasında Meta Platforms, Broadcom ve Coinbase var.\n\nHabertürk'e göre New York Fed, 14 Aralık–14 Ocak döneminde yaklaşık 10 milyar dolarlık rezerv yönetimi alımı yapmayı planlıyor. Analistler bunu yıl sonu likidite baskılarına karşı ihtiyati bir adım olarak yorumluyor.\n\nMarketWatch'a göre Principal Financial'ın hissesi, binlerce çalışanın 401(k) planlarına erişimini kilitleyen siber olayın ardından sert düştü.\n\nSizce yapay zekâ endişeleri borsayı hangi yöne çekecek?\n\n#wallstreet #sp500 #fed #borsa #hisse #piyasalar\n\n⚠️ Yatırım tavsiyesi değildir. Yalnızca bilgilendirme amaçlıdır."
+}

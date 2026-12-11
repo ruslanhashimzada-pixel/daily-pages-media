@@ -1,0 +1,71 @@
+{
+ "page": {
+  "name": "Portfel",
+  "handle": "@portfel.news"
+ },
+ "theme": {
+  "bg": "#0B3A2B",
+  "fg": "#F8F8F0",
+  "accent": "#D6A419",
+  "muted": "#9BB3A8",
+  "mark": [
+   "port",
+   "fel",
+   1
+  ],
+  "note": "Maliyyə məsləhəti deyil"
+ },
+ "swipe": "Sürüşdür →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Davamı profildə ↑"
+ },
+ "finance": true,
+ "closing_title": "Daha çoxu üçün izləyin",
+ "closing_sub": "Hər gün bazar xəbərləri",
+ "style": "photo",
+ "stories": [
+  {
+   "tag": "AZƏRBAYCAN",
+   "headline": "*PAŞA Kapital* 1 milyon manatlıq istiqrazı tam yerləşdirdi",
+   "image": "assets/photos/shared/pexels_534229.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Trend",
+   "sub": "«İdeal Kredit»in korporativ istiqrazlarına 51 investor sifariş verib; emissiyanın 100%-i yerləşib."
+  },
+  {
+   "tag": "AZƏRBAYCAN",
+   "headline": "İKT xidmətləri yanvar–noyabrda *4 milyard manatı* ötüb",
+   "image": "assets/photos/shared/pexels_1432675.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Bizim.Media",
+   "points": [
+    "Müəssisələr 4 037,5 milyon manatlıq xidmət göstərib; real ifadədə 10% artım",
+    "Proqram təminatı xidmətləri real ifadədə 29,2%, internet xidmətləri 20,3% artıb",
+    "Mobil rabitənin payı 30,2% təşkil edir"
+   ]
+  },
+  {
+   "tag": "AZƏRBAYCAN",
+   "headline": "Sənaye zonalarının imkanları *«FDI Research»* platformasında",
+   "image": "assets/photos/shared/pexels_681335.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Trend",
+   "points": [
+    "İqtisadi Zonaların İnkişafı Agentliyi sənaye zonalarının investisiya potensialını təqdim edir",
+    "Platformanı Beynəlxalq Ticarət Şurası yaradıb",
+    "Təqdimat «Azərbaycanda sənaye investisiya imkanları» adlanır"
+   ]
+  }
+ ],
+ "caption": "Trend-ə görə «PAŞA Kapital» BOKT «İdeal Kredit» MMC-nin ümumi həcmi 1 milyon manat olan korporativ istiqrazlarını 10 dekabrda kütləvi yerləşdirmə üsulu ilə tam həcmdə yerləşdirib. Yerləşdirmədə 51 investor iştirak edib.\n\nBizim.Media Dövlət Statistika Komitəsinə istinadən yazır ki, yanvar–noyabrda informasiya və rabitə müəssisələri 4 037,5 milyon manatlıq xidmət göstərib. Proqram təminatı xidmətləri real ifadədə 29,2%, internet xidmətləri 20,3% artıb.\n\nTrend-ə açıqlamasında İqtisadi Zonaların İnkişafı Agentliyinin nümayəndəsi bildirib ki, Azərbaycanın sənaye zonalarının investisiya imkanları beynəlxalq «FDI Research» platformasında təqdim olunur.\n\nSizcə Azərbaycanda korporativ istiqraz bazarı daha da böyüyəcəkmi?\n\n#azərbaycan #istiqraz #pasakapital #iqtisadiyyat #investisiya #bazarlar\n\n⚠️ Maliyyə məsləhəti deyil. Yalnız məlumat xarakterlidir."
+}

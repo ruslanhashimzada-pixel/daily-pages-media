@@ -1,0 +1,86 @@
+{
+ "page": {
+  "name": "BullByte",
+  "handle": "@bullbyte.daily"
+ },
+ "theme": {
+  "bg": "#0F1B2D",
+  "fg": "#F5F5F0",
+  "accent": "#2DB563",
+  "muted": "#8C96A3",
+  "mark": [
+   "bull",
+   "byte",
+   0
+  ],
+  "note": "Yatırım tavsiyesi değildir"
+ },
+ "swipe": "Kaydır →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Devamı profilde ↑"
+ },
+ "finance": true,
+ "closing_title": "Daha fazlası için takipte kalın",
+ "closing_sub": "Her gün piyasa haberleri",
+ "style": "photo",
+ "stories": [
+  {
+   "tag": "ENFLASYON",
+   "headline": "Yıl sonu enflasyon beklentisi *yüzde 29,93'e* geriledi",
+   "image": "assets/photos/shared/pexels_4386321.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Bloomberg HT",
+   "sub": "TCMB anketinde 12 ay sonrası beklenti yüzde 24,11'e yükseldi."
+  },
+  {
+   "tag": "PERAKENDE",
+   "headline": "Perakende satışlar ekimde yıllık *yüzde 5,6* arttı",
+   "image": "assets/photos/shared/pexels_6693661.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Bloomberg HT",
+   "points": [
+    "Eylül'e göre yüzde 0,4 geriledi",
+    "Toplam ticaret satış hacmi yıllık yüzde 4,3 azaldı",
+    "Perakende, yıllık artış gösteren tek ana ticaret kalemi oldu"
+   ]
+  },
+  {
+   "tag": "CİRO",
+   "headline": "Toplam ciro endeksi ekimde *yüzde 29* arttı",
+   "image": "assets/photos/shared/pexels_6801648.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "TÜİK / Bloomberg HT",
+   "points": [
+    "Sanayi cirosu yüzde 33,5, hizmet cirosu yüzde 34,5 arttı",
+    "Ticaret cirosu yüzde 25,7, inşaat cirosu yüzde 26,2 yükseldi",
+    "Aylık bazda artış yüzde 1,1"
+   ]
+  },
+  {
+   "tag": "ALTIN",
+   "headline": "Borsa İstanbul'da altın günü *yüzde 1,1* düşüşle kapattı",
+   "image": "assets/photos/gold_bars.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "TRT Haber",
+   "points": [
+    "Standart altının kilogram fiyatı 6 milyon 160 bin lira oldu",
+    "Bir önceki günkü kapanış 6 milyon 230 bin liraydı",
+    "Günlük işlem hacmi 6,4 milyar lirayı aştı"
+   ]
+  }
+ ],
+ "caption": "Bloomberg HT'nin aktardığına göre TCMB'nin Aralık Piyasa Katılımcıları Anketi'nde 2026 yıl sonu enflasyon beklentisi yüzde 30,04'ten yüzde 29,93'e geriledi. 12 ay sonrası beklenti yüzde 24,11'e, 24 ay sonrası beklenti yüzde 18,58'e yükseldi. Anket 67 katılımcıyla yapıldı.\n\nTÜİK verilerine göre perakende satışlar ekimde yıllık yüzde 5,6 arttı, Eylül'e göre yüzde 0,4 azaldı. Toplam ticaret satış hacmi ise yıllık yüzde 4,3 geriledi.\n\nYine TÜİK verisine göre toplam ciro endeksi ekimde yıllık yüzde 29, aylık yüzde 1,1 arttı; en yüksek artış hizmet ve sanayi cirosunda görüldü.\n\nTRT Haber'e göre Borsa İstanbul'da standart altının kilogram fiyatı günü yüzde 1,1 düşüşle 6 milyon 160 bin liradan kapattı.\n\nSizce enflasyon beklentileri 2027'de nereye gider?\n\n#enflasyon #tüik #altın #borsaistanbul #ekonomi #piyasalar\n\n⚠️ Yatırım tavsiyesi değildir. Yalnızca bilgilendirme amaçlıdır."
+}

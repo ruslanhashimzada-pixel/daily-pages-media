@@ -1,0 +1,46 @@
+{
+ "page": {
+  "name": "Byteline",
+  "handle": "@byteline.daily"
+ },
+ "theme": {
+  "bg": "#111111",
+  "fg": "#FFFFFF",
+  "accent": "#FF5A1F",
+  "muted": "#8C8C8C"
+ },
+ "clips": [
+  {
+   "path": "assets/video/mixkit_31497.mp4",
+   "seconds": 4.5,
+   "start": 1
+  },
+  {
+   "path": "assets/video/mixkit_242.mp4",
+   "seconds": 4.5,
+   "start": 1
+  },
+  {
+   "path": "assets/video/mixkit_45661.mp4",
+   "seconds": 4.5,
+   "start": 1
+  }
+ ],
+ "label": "GTA 6, *Game Awards* tarihinin rekorunu kırdı",
+ "subs": [
+  [
+   0.8,
+   "Rockstar'ın GTA VI'sı The Game Awards'ta yılın oyunu seçildi"
+  ],
+  [
+   4.8,
+   "Toplam sekiz kategoride ödül aldı"
+  ],
+  [
+   9.0,
+   "Game Awards tarihinin en çok ödül alan oyunu oldu"
+  ]
+ ],
+ "mark": "© DonanımHaber",
+ "caption": "DonanımHaber ve Webtekno'nun yazdığına göre Rockstar Games'in GTA VI'sı The Game Awards 2026'da yılın oyunu ödülünü kazandı ve sekiz ödülle Game Awards tarihinin en çok ödül alan oyunu oldu.\n\nSizce GTA 6 bu ödüllere layık mıydı?\n\n#gta6 #gameawards #rockstar #oyun #teknoloji"
+}

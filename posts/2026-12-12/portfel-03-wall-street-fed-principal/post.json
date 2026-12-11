@@ -1,0 +1,85 @@
+{
+ "page": {
+  "name": "Portfel",
+  "handle": "@portfel.news"
+ },
+ "theme": {
+  "bg": "#0B3A2B",
+  "fg": "#F8F8F0",
+  "accent": "#D6A419",
+  "muted": "#9BB3A8",
+  "mark": [
+   "port",
+   "fel",
+   1
+  ],
+  "note": "Maliyyə məsləhəti deyil"
+ },
+ "swipe": "Sürüşdür →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Davamı profildə ↑"
+ },
+ "finance": true,
+ "closing_title": "Daha çoxu üçün izləyin",
+ "closing_sub": "Hər gün bazar xəbərləri",
+ "style": "photo",
+ "stories": [
+  {
+   "tag": "ABŞ BİRJASI",
+   "headline": "ABŞ birjaları neftdəki ucuzlaşmadan sonra *toparlandı*",
+   "image": "assets/photos/shared/pexels_6770610.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Financial Times",
+   "sub": "FT: Wall Street indeksləri artarkən neftdəki geriləmə texnologiya liderliyindəki enişi dayandırdı.",
+   "layout": "band"
+  },
+  {
+   "tag": "SƏHM",
+   "headline": "S&P 500 azalıb, *19 səhm* həftəni ən azı 5% artımla başa vurub",
+   "image": "assets/photos/shared/pexels_210607.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "MarketWatch",
+   "points": [
+    "Yüksələnlər arasında Meta Platforms, Broadcom və Coinbase də var",
+    "S&P 500 bu həftə eniş trendində olub"
+   ]
+  },
+  {
+   "tag": "FED",
+   "headline": "Nyu-York Fed *ehtiyat idarəetmə alışlarına* qayıdır",
+   "image": "assets/photos/shared/pexels_534216.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Habertürk",
+   "points": [
+    "14 dekabr–14 yanvar arasında təxminən 10 milyard dollarlıq alış planlaşdırılır",
+    "Buna əlavə təxminən 12,4 milyard dollarlıq yenidən investisiya alışı olacaq",
+    "Sonuncu ehtiyat idarəetmə alışı 14 iyul–13 avqustda aparılmışdı"
+   ]
+  },
+  {
+   "tag": "KİBER",
+   "headline": "Principal Financial-ın səhmi *kiber insident*dən sonra düşüb",
+   "image": "assets/photos/shared/pexels_2882552.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "MarketWatch",
+   "points": [
+    "İnsident minlərlə işçinin 401(k) pensiya planına girişini bloklayıb",
+    "FT-yə görə kibertəhlükəsizlik səhmləri süni intellekt narahatlığı ilə bahalaşıb"
+   ]
+  }
+ ],
+ "caption": "Financial Times-ın yazdığına görə ABŞ birjaları texnologiya liderliyindəki satış dalğasından sonra toparlandı; neftdəki ucuzlaşma indekslərin artmasına kömək etdi.\n\nMarketWatch-ın siyahısına görə S&P 500 bu həftə azalarkən 19 səhm 5% və ya daha çox bahalaşıb; onların arasında Meta Platforms, Broadcom və Coinbase də var.\n\nHabertürk-ə görə Nyu-York Fed 14 dekabr–14 yanvar dövründə təxminən 10 milyard dollarlıq ehtiyat idarəetmə alışı etməyi planlaşdırır. Analitiklər bunu il sonu likvidlik təzyiqlərinə qarşı ehtiyat addımı kimi qiymətləndirir.\n\nMarketWatch-a görə Principal Financial-ın səhmi minlərlə işçinin 401(k) planlarına girişini bloklayan kiber insidentdən sonra kəskin düşüb.\n\nSizcə süni intellekt narahatlığı bazarları hansı istiqamətə çəkəcək?\n\n#wallstreet #sp500 #fed #birja #səhm #bazarlar\n\n⚠️ Maliyyə məsləhəti deyil. Yalnız məlumat xarakterlidir."
+}
