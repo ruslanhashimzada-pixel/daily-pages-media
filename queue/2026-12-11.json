@@ -244,7 +244,14 @@
       ],
       "cover": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/portfel/2026-12-11-05-abs-inflyasiya-3-7/cover.jpg",
       "publish_at": "2026-12-11T13:30:00+04:00",
-      "status": "pending"
+      "status": "done",
+      "result": {
+        "reel": {
+          "id": "17951995026376039",
+          "link": "https://www.instagram.com/reel/DgzaTgbAa5h/"
+        }
+      },
+      "at": "2026-12-11T09:30:47+00:00"
     },
     {
       "id": "texnovaxt-01-muse-whatsapp-adobe",
@@ -327,7 +334,14 @@
       ],
       "cover": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-11-05-reflex-2/cover.jpg",
       "publish_at": "2026-12-11T13:30:00+04:00",
-      "status": "pending"
+      "status": "done",
+      "result": {
+        "reel": {
+          "id": "17920818465508824",
+          "link": "https://www.instagram.com/reel/DgzaXokBRFC/"
+        }
+      },
+      "at": "2026-12-11T09:31:32+00:00"
     }
   ]
 }
