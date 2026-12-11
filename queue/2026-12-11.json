@@ -114,7 +114,9 @@
       ],
       "story": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-11-02-apple-taksit-homeview-berlin/story.jpg",
       "publish_at": "2026-12-11T09:25:00+03:00",
-      "status": "pending"
+      "status": "failed",
+      "error": "Graph API error on POST 17841458860056869/media_publish: {\"error\":{\"message\":\"Application request limit reached\",\"code\":4,\"type\":\"OAuthException\",\"error_subcode\":2207051,\"is_transient\":false,\"error_user_msg\":\"We restrict certain activity to protect our community. Tell us if you think we made a mistake.\",\"error_user_title\":\"action is blocked\",\"fbtrace_id\":\"AKt77ZhUDsirxKMSF4bPct1\"}}",
+      "at": "2026-12-11T06:27:43+00:00"
     },
     {
       "id": "byteline-03-time-mediamarkt-gemini-duet",
