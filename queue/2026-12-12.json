@@ -188,7 +188,14 @@
       ],
       "cover": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/portfel/2026-12-12-05-yanacaq-xercleri/cover.jpg",
       "publish_at": "2026-12-12T13:30:00+04:00",
-      "status": "pending"
+      "status": "done",
+      "result": {
+        "reel": {
+          "id": "17957184033083370",
+          "link": "https://www.instagram.com/reel/Dg1_IdfCWVe/"
+        }
+      },
+      "at": "2026-12-12T09:31:22+00:00"
     },
     {
       "id": "texnovaxt-05-gta6-game-awards",
@@ -201,7 +208,14 @@
       ],
       "cover": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-12-05-gta6-game-awards/cover.jpg",
       "publish_at": "2026-12-12T13:30:00+04:00",
-      "status": "pending"
+      "status": "done",
+      "result": {
+        "reel": {
+          "id": "17971829352255933",
+          "link": "https://www.instagram.com/reel/Dg1_N51hpmz/"
+        }
+      },
+      "at": "2026-12-12T09:32:00+00:00"
     },
     {
       "id": "bullbyte-03-wall-street-fed-principal",
