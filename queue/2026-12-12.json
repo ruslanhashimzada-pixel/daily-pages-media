@@ -162,7 +162,14 @@
       ],
       "cover": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/bullbyte/2026-12-12-05-cari-denge-ekim/cover.jpg",
       "publish_at": "2026-12-12T13:30:00+03:00",
-      "status": "pending"
+      "status": "done",
+      "result": {
+        "reel": {
+          "id": "17892296055625627",
+          "link": "https://www.instagram.com/reel/Dg2F9PVBM76/"
+        }
+      },
+      "at": "2026-12-12T10:30:49+00:00"
     },
     {
       "id": "byteline-05-gta6-game-awards",
@@ -175,7 +182,14 @@
       ],
       "cover": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-12-05-gta6-game-awards/cover.jpg",
       "publish_at": "2026-12-12T13:30:00+03:00",
-      "status": "pending"
+      "status": "done",
+      "result": {
+        "reel": {
+          "id": "17947134867388357",
+          "link": "https://www.instagram.com/reel/Dg2GBSsOkyH/"
+        }
+      },
+      "at": "2026-12-12T10:31:25+00:00"
     },
     {
       "id": "portfel-05-yanacaq-xercleri",
