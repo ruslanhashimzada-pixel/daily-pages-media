@@ -9,7 +9,7 @@ publish_images() and publish_reel().
 Token: env IG_TOKEN, else the file in env IG_TOKEN_FILE,
 else C:/Users/AcerP/.secrets/daily-pages-meta-token.txt. The token is never printed.
 """
-import json, os, sys, time, glob, urllib.request, urllib.parse, urllib.error
+import json, os, random, sys, time, glob, urllib.request, urllib.parse, urllib.error
 
 GRAPH = "https://graph.facebook.com"
 IG_IDS = {
@@ -21,6 +21,10 @@ IG_IDS = {
 
 class PublishError(Exception):
     pass
+
+# 2026-12-13: Instagram blocked our carousels for a week ("Application request limit reached").
+# Keep well under Instagram's own 100-posts-a-day limit and space out the calls like a person would.
+DAILY_CAP = 6          # posts + Stories + Reels per account in 24 h; above this we refuse
 
 def token():
     t = os.environ.get("IG_TOKEN")
@@ -39,7 +43,7 @@ def call(method, path, params=None):
     except urllib.error.HTTPError as e:
         raise PublishError(f"Graph API error on {method} {path}: {e.read().decode(errors='replace')}")
 
-def wait_ready(container, label, tries=60, pause=5):
+def wait_ready(container, label, tries=40, pause=8):
     for _ in range(tries):
         st = call("GET", container, {"fields": "status_code"}).get("status_code")
         if st == "FINISHED":
@@ -63,18 +67,35 @@ def check_post(post_path):
     mc.check_disclaimer(post)
     return post
 
+def pause(lo=4, hi=9):
+    time.sleep(random.uniform(lo, hi))
+
+def check_quota(ig, need=1):
+    """Ask Instagram how many posts this account made in the last 24 h; refuse above DAILY_CAP."""
+    try:
+        used = call("GET", f"{ig}/content_publishing_limit", {"fields": "quota_usage"})["data"][0].get("quota_usage", 0)
+    except Exception:
+        return  # the check itself must never block a normal post
+    if used + need > DAILY_CAP:
+        raise PublishError(f"REFUSED: {used} posts in the last 24 h, daily cap is {DAILY_CAP} (request limit guard)")
+
 def publish_images(ig, urls, caption, story_url=None):
     if not caption.strip():
         raise PublishError("REFUSED: empty caption")
+    check_quota(ig, 2 if story_url else 1)
     if len(urls) == 1:
         c = call("POST", f"{ig}/media", {"image_url": urls[0], "caption": caption})["id"]
     else:
-        kids = [call("POST", f"{ig}/media", {"image_url": u, "is_carousel_item": "true"})["id"] for u in urls]
+        kids = []
+        for u in urls:
+            kids.append(call("POST", f"{ig}/media", {"image_url": u, "is_carousel_item": "true"})["id"])
+            pause()
         for k in kids:
             wait_ready(k, "slide")
         c = call("POST", f"{ig}/media", {"media_type": "CAROUSEL", "children": ",".join(kids), "caption": caption})["id"]
     out = {"post": publish(ig, c, "Post")}
     if story_url:
+        pause(30, 60)
         s = call("POST", f"{ig}/media", {"image_url": story_url, "media_type": "STORIES"})["id"]
         out["story"] = publish(ig, s, "Story")
     return out
@@ -82,6 +103,7 @@ def publish_images(ig, urls, caption, story_url=None):
 def publish_reel(ig, video_url, caption, cover_url=None):
     if not caption.strip():
         raise PublishError("REFUSED: empty caption")
+    check_quota(ig)
     p = {"media_type": "REELS", "video_url": video_url, "caption": caption, "share_to_feed": "true"}
     if cover_url:
         p["cover_url"] = cover_url
