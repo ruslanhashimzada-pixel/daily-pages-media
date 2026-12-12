@@ -1,0 +1,36 @@
+name: tiktok-check
+
+# Ruslan, 2026-12-13: the PC uploads the TexnoVaxt Reel to TikTok at ~14:30 Baku.
+# If it did not happen (PC off), open an issue at 20:00 Baku with the video + caption links,
+# so the GitHub email reaches Ruslan's phone and he can upload by hand. Lives in the PUBLIC media repo so it can
+# also write tiktok/<day>.json (status "done", by "phone") -> the PC task will not upload the same video later.
+on:
+  schedule:
+    - cron: "0 16 * * *"       # 20:00 Baku
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Check today's TikTok upload
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python tiktok_check.py > note.md
+          if [ -s note.md ]; then
+            DAY=$(TZ=Asia/Baku date +%F)
+            gh issue create --title "TikTok: bu günün videosunu telefondan yüklə ($DAY)" --body-file note.md
+            mkdir -p tiktok
+            printf '{"day":"%s","status":"done","by":"phone","note":"PC did not upload; links sent to Ruslan"}\n' "$DAY" > "tiktok/$DAY.json"
+            git config user.name "tiktok-check"; git config user.email "actions@users.noreply.github.com"
+            git add tiktok && git commit -q -m "tiktok: $DAY handed to phone" && (git push -q || (git pull -q --rebase && git push -q))
+          fi
