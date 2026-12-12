@@ -1,0 +1,74 @@
+{
+ "page": {
+  "name": "BullByte",
+  "handle": "@bullbyte.daily"
+ },
+ "theme": {
+  "bg": "#0F1B2D",
+  "fg": "#F5F5F0",
+  "accent": "#2DB563",
+  "muted": "#8C96A3",
+  "mark": [
+   "bull",
+   "byte",
+   0
+  ],
+  "note": "Yatırım tavsiyesi değildir"
+ },
+ "swipe": "Kaydır →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Devamı profilde ↑"
+ },
+ "finance": true,
+ "closing_title": "Daha fazlası için takipte kalın",
+ "closing_sub": "Her gün piyasa haberleri",
+ "style": "photo",
+ "stories": [
+  {
+   "tag": "ENERJİ",
+   "headline": "Gabar'da günlük petrol üretimi *85 bin varile* ulaştı",
+   "image": "assets/photos/offshore_platform.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Anadolu Ajansı",
+   "sub": "Bakan Bayraktar: Gabar'daki üretim bugüne kadar ekonomiye 6,3 milyar dolar katkı sağladı.",
+   "layout": "number",
+   "number": "85 bin",
+   "number_label": "varil: Gabar'daki günlük petrol üretimi"
+  },
+  {
+   "tag": "YATIRIM",
+   "headline": "Doğrudan yatırım girişi 10 ayda *yüzde 17 azaldı*",
+   "image": "assets/photos/shared/pexels_534229.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Bloomberg HT",
+   "points": [
+    "Ocak-Ekim döneminde Türkiye'ye 9,4 milyar dolarlık uluslararası doğrudan yatırım geldi",
+    "Yatırım sermayesi girişinde Hollanda 1,34 milyar dolarla ilk sırada",
+    "Toptan ve perakende ticaret en büyük payı aldı"
+   ]
+  },
+  {
+   "tag": "ŞİRKET",
+   "headline": "SOCAR, ABD'de *1,65 milyar dolarlık* gaz payı alıyor",
+   "image": "assets/photos/shared/pexels_1036936.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Trend",
+   "points": [
+    "Comstock Resources'ın Haynesville gaz sahalarında pay alımı için son sözleşme imzalandı",
+    "SOCAR üretim varlıklarının yüzde 20'sine, Western Haynesville'in yüzde 15'ine ortak olacak",
+    "İşlemin tamamlanması için çalışmalar sürüyor"
+   ]
+  }
+ ],
+ "caption": "Enerji Bakanı Bayraktar, Gabar'da günlük petrol üretiminin 85 bin varile çıktığını ve bugüne kadarki üretimin ekonomiye 6,3 milyar dolar katkı sağladığını açıkladı. Hedef, üretimi 100 bin varilin üzerine taşımak (Bloomberg HT, TRT Haber, Anadolu Ajansı).\n\nYASED'in bültenine göre Ocak-Ekim döneminde Türkiye'ye 9,4 milyar dolarlık uluslararası doğrudan yatırım girdi; bu rakam geçen yılın aynı dönemine göre yüzde 17 düşük. Yatırım sermayesinde en büyük pay toptan ve perakende ticarette.\n\nTrend'e göre Azerbaycan devlet petrol şirketi SOCAR, ABD'li Comstock Resources'ın Haynesville gaz sahalarında 1,65 milyar dolarlık pay alımı için son sözleşmeyi imzaladı. İşlemin tamamlanması için çalışmalar sürüyor.\n\nSizce Türkiye'ye gelen doğrudan yatırım 2027'de toparlanır mı?\n\n#gabar #petrol #doğrudanyatırım #socar #enerji #yatırımhaberleri\n\n⚠️ Yatırım tavsiyesi değildir. Yalnızca bilgilendirme amaçlıdır."
+}

@@ -1,0 +1,52 @@
+{
+ "page": {
+  "name": "TexnoVaxt",
+  "handle": "@texnovaxt"
+ },
+ "theme": {
+  "bg": "#0B2342",
+  "fg": "#FFFFFF",
+  "accent": "#F5B400",
+  "muted": "#8FA3BF",
+  "mark": [
+   "texno",
+   "vaxt",
+   1
+  ]
+ },
+ "clips": [
+  {
+   "path": "assets/video/mixkit_23282.mp4",
+   "seconds": 4.5,
+   "start": 1
+  },
+  {
+   "path": "assets/video/pexels_7140931_device_closeup.mp4",
+   "seconds": 4.5,
+   "start": 1
+  },
+  {
+   "path": "assets/video/mixkit_29991.mp4",
+   "seconds": 4.5,
+   "start": 1
+  }
+ ],
+ "label": "İngiltərənin *Atom Enerjisi İdarəsinə* kiberhücum",
+ "subs": [
+  [
+   0.8,
+   "UKAEA-ya kiberhücum dekabrın 9-da başlayıb"
+  ],
+  [
+   4.8,
+   "Ehtiyat tədbiri kimi Microsoft xidmətlərinə giriş dayandırılıb"
+  ],
+  [
+   9.0,
+   "İdarə obyektlərin və fəaliyyətin təhlükəsiz olduğunu bildirir"
+  ]
+ ],
+ "mark": "© APA",
+ "date": "2026-12-13",
+ "caption": "APA Financial Times-a istinadən yazır ki, nüvə sintezi tədqiqatları ilə tanınan Böyük Britaniyanın Atom Enerjisi İdarəsi (UKAEA) kiberhücuma məruz qalıb. Hücum dekabrın 9-da başlayıb, ehtiyat tədbiri kimi Microsoft-un bəzi xidmətlərinə giriş dayandırılıb. İdarə obyektlərin və fəaliyyətin təhlükəsiz olduğunu bildirir; hücumun mənbəyi və məlumat itkisi barədə hələlik məlumat verilməyib.\n\nSizcə kritik qurumlar kiberhücumlara qarşı kifayət qədər hazırdırmı?\n\n#kiberhücum #təhlükəsizlik #ukaea #microsoft #texnologiya"
+}

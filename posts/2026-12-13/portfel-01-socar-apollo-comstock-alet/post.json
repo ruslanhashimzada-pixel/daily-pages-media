@@ -1,0 +1,74 @@
+{
+ "page": {
+  "name": "Portfel",
+  "handle": "@portfel.news"
+ },
+ "theme": {
+  "bg": "#0B3A2B",
+  "fg": "#F8F8F0",
+  "accent": "#D6A419",
+  "muted": "#9BB3A8",
+  "mark": [
+   "port",
+   "fel",
+   1
+  ],
+  "note": "Maliyyə məsləhəti deyil"
+ },
+ "swipe": "Sürüşdür →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Davamı profildə ↑"
+ },
+ "finance": true,
+ "closing_title": "Daha çoxu üçün izləyin",
+ "closing_sub": "Hər gün bazar xəbərləri",
+ "style": "photo",
+ "stories": [
+  {
+   "tag": "AZƏRBAYCAN",
+   "headline": "SOCAR və Apollo yeni neftayırma zavoduna *8 milyard dollaradək* kapital cəlb edəcək",
+   "image": "assets/photos/shared/pexels_247763.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Trend",
+   "sub": "İllik gücü 6,5 milyon ton olacaq zavodda SOCAR çoxluq payını və nəzarəti saxlayacaq.",
+   "layout": "number",
+   "number": "8 mlrd $",
+   "number_label": "dollaradək kapital: Sumqayıt neftayırma zavodu üçün"
+  },
+  {
+   "tag": "AZƏRBAYCAN",
+   "headline": "SOCAR Comstock-un qaz aktivlərində *1,65 milyard dollarlıq* pay alır",
+   "image": "assets/photos/shared/pexels_6693661.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "APA",
+   "points": [
+    "Haynesville qaz aktivlərində payın alınması üzrə yekun saziş imzalanıb",
+    "SOCAR Legacy Haynesville-də 20%, Western Haynesville-də 15% pay əldə edəcək",
+    "Tərəflər əməliyyatın tamamlanması üçün işi davam etdirir"
+   ]
+  },
+  {
+   "tag": "AZƏRBAYCAN",
+   "headline": "Apollo ilə Ələt hübu və təyyarə lizinqi üçün *iki memorandum*",
+   "image": "assets/photos/shared/pexels_164527.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Trend",
+   "points": [
+    "Ələt Strateji Materiallar Habı üçün beş ildə 5 milyard dollaradək vəsait cəlb etmək hədəflənir",
+    "Caspian Aircraft Leasing: payların 51%-i Azərbaycana, 49%-i Apollo-ya məxsus olacaq",
+    "Sənədlər çərçivə xarakterlidir, hüquqi öhdəlik yaratmır"
+   ]
+  }
+ ],
+ "caption": "Trend və APA xəbər verir ki, SOCAR ilə ABŞ-ın Apollo şirkəti Sumqayıtda inşa ediləcək yeni neftayırma zavodunun maliyyələşdirilməsi barədə saziş imzalayıb. Apollo-nun idarə etdiyi fondlar vasitəsilə layihəyə 8 milyard dollaradək kapital cəlb olunması çərçivəsi müəyyənləşib. İllik gücü 6,5 milyon ton olacaq zavodda SOCAR çoxluq payını və nəzarəti saxlayacaq; yekun sazişlərin 2027-ci il martın 31-dək imzalanması hədəflənir.\n\nSOCAR ilə Comstock Resources arasında Haynesville qaz aktivlərində 1,65 milyard dollarlıq payın alınmasına dair yekun saziş də imzalanıb. SOCAR Legacy Haynesville-də 20%, Western Haynesville-də 15% pay alacaq.\n\nTrend-ə görə İqtisadiyyat Nazirliyi ilə Apollo arasında Ələt Strateji Materiallar Habı və təyyarə lizinqi üzrə iki memorandum imzalanıb. Ələt hübu üçün beş ildə 5 milyard dollaradək vəsait cəlb etmək hədəf kimi göstərilir, bu isə məcburi öhdəlik deyil.\n\nSizcə bu sazişlər Azərbaycanın enerji gəlirlərini şaxələndirəcəkmi?\n\n#socar #apollo #neftayırma #azərbaycan #investisiya #enerji\n\n⚠️ Maliyyə məsləhəti deyil. Yalnız məlumat xarakterlidir."
+}

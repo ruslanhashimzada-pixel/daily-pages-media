@@ -1,0 +1,47 @@
+{
+ "page": {
+  "name": "Byteline",
+  "handle": "@byteline.daily"
+ },
+ "theme": {
+  "bg": "#111111",
+  "fg": "#FFFFFF",
+  "accent": "#FF5A1F",
+  "muted": "#8C8C8C"
+ },
+ "clips": [
+  {
+   "path": "assets/video/mixkit_242.mp4",
+   "seconds": 4.5,
+   "start": 1
+  },
+  {
+   "path": "assets/video/mixkit_31497.mp4",
+   "seconds": 4.5,
+   "start": 1
+  },
+  {
+   "path": "assets/video/pexels_1085656_blue_cables.mp4",
+   "seconds": 4.5,
+   "start": 1
+  }
+ ],
+ "label": "Bill Gates: *Siber saldırılar* neredeyse her hafta",
+ "subs": [
+  [
+   0.8,
+   "Gates, 2027'de yapay zekâ kullanan saldırganların sık sık vuracağını söyledi"
+  ],
+  [
+   4.8,
+   "Bilgisayar korsanlarının giderek gelişmiş modeller kullandığını belirtti"
+  ],
+  [
+   9.0,
+   "Güçlü modelleri denetleyecek bir kurum olacağını öngördü"
+  ]
+ ],
+ "mark": "© Bloomberg HT",
+ "date": "2026-12-13",
+ "caption": "Bloomberg HT ve ShiftDelete'in aktardığına göre Bill Gates bir televizyon programında, yapay zekâ modellerini kullanan bilgisayar korsanları yüzünden 2027'de neredeyse her hafta bir siber saldırı yaşanacağını söyledi. Gates ayrıca güçlü yapay zekâ modellerini denetleyecek bir düzenleyici kurum olacağını öngörüyor.\n\nSizce yapay zekâ siber güvenliği daha mı güvenli, daha mı riskli yapacak?\n\n#billgates #siberguvenlik #yapayzeka #hacker #teknoloji"
+}

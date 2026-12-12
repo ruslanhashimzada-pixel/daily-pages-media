@@ -1,0 +1,71 @@
+{
+ "page": {
+  "name": "Portfel",
+  "handle": "@portfel.news"
+ },
+ "theme": {
+  "bg": "#0B3A2B",
+  "fg": "#F8F8F0",
+  "accent": "#D6A419",
+  "muted": "#9BB3A8",
+  "mark": [
+   "port",
+   "fel",
+   1
+  ],
+  "note": "Maliyyə məsləhəti deyil"
+ },
+ "swipe": "Sürüşdür →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Davamı profildə ↑"
+ },
+ "finance": true,
+ "closing_title": "Daha çoxu üçün izləyin",
+ "closing_sub": "Hər gün bazar xəbərləri",
+ "style": "photo",
+ "stories": [
+  {
+   "tag": "QLOBAL",
+   "headline": "Bazarların diqqəti *ECB, BoE və BoJ* qərarlarında",
+   "image": "assets/photos/shared/pexels_577585.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Anadolu Agentliyi",
+   "sub": "Qlobal bazarlar həftəni Fed-in faiz artımı gözləntiləri və süni intellekt investisiyası narahatlığı ilə mənfi başa vurdu."
+  },
+  {
+   "tag": "FED",
+   "headline": "Fed rəsmiləri: *inflyasiya* narahatlığı artır",
+   "image": "assets/photos/shared/pexels_534216.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Bloomberg HT",
+   "points": [
+    "Çikaqo Fed-dən Goolsbee: faiz artımlarında gec qalmaq riski var",
+    "Riçmond Fed-dən Barkin: şirkətlər artan xərcləri qiymətlərə əks etdirməkdə qərarlıdır",
+    "Barkin xərc təzyiqinin yanacaqdan çipə, poladdan tibbi sığortaya yayıldığını deyir"
+   ]
+  },
+  {
+   "tag": "ENERJİ",
+   "headline": "Qabarda gündəlik neft hasilatı *85 min barelə* çatıb",
+   "image": "assets/photos/shared/pexels_6801648.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Anadolu Agentliyi",
+   "points": [
+    "Türkiyənin Enerji naziri Bayraktar: hasilat bu günə qədər iqtisadiyyata 6,3 milyard dollar töhfə verib",
+    "Hədəf gündəlik hasilatı 100 min bareldən yuxarı qaldırmaqdır",
+    "Gaziler və Çardaklı sahələrində 135 milyon barellik yeni kəşf bildirilib"
+   ]
+  }
+ ],
+ "caption": "Anadolu Agentliyi və TRT Haber-ə görə qlobal bazarlar həftəni Fed-in faiz artımlarını davam etdirəcəyi gözləntisi və süni intellekt infrastruktur investisiyalarının dayanıqlığı ilə bağlı narahatlıqla mənfi başa vurdu. Gələn həftə diqqət Avropa Mərkəzi Bankının, İngiltərə Mərkəzi Bankının və Yaponiya Mərkəzi Bankının faiz qərarlarındadır.\n\nBloomberg HT-yə görə Çikaqo Fed prezidenti Goolsbee faiz artımlarında gec qalmaq riski olduğunu, Riçmond Fed prezidenti Barkin isə şirkətlərin artan xərcləri qiymətlərə əks etdirməkdə qərarlı olduğunu deyib.\n\nTürkiyənin Enerji naziri Bayraktar Qabarda gündəlik neft hasilatının 85 min barelə çatdığını bildirib. Bloomberg HT, TRT Haber və Anadolu Agentliyi nazirin hasilatı 100 min bareldən yuxarı qaldırmaq istədiyini yazır.\n\nSizcə mərkəzi banklar gələn il də faizləri qaldıracaq?\n\n#fed #ecb #mərkəzibank #inflyasiya #neft #bazarlar\n\n⚠️ Maliyyə məsləhəti deyil. Yalnız məlumat xarakterlidir."
+}

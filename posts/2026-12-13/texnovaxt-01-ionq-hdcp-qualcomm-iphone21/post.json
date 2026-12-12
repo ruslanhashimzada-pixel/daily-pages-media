@@ -1,0 +1,86 @@
+{
+ "page": {
+  "name": "TexnoVaxt",
+  "handle": "@texnovaxt"
+ },
+ "theme": {
+  "bg": "#0B2342",
+  "fg": "#FFFFFF",
+  "accent": "#F5B400",
+  "muted": "#8FA3BF",
+  "mark": [
+   "texno",
+   "vaxt",
+   1
+  ]
+ },
+ "swipe": "Sürüşdür →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Davamı profildə ↑"
+ },
+ "finance": false,
+ "closing_title": "Daha çoxu üçün izləyin",
+ "closing_sub": "Hər gün texnologiya xəbərləri",
+ "style": "photo",
+ "stories": [
+  {
+   "tag": "AZƏRBAYCAN",
+   "headline": "Azərbaycan və IonQ *kvant mərkəzi* üçün memorandum imzaladı",
+   "image": "assets/photos/shared/pexels_373543.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Trend",
+   "sub": "İqtisadiyyat Nazirliyi ilə ABŞ şirkəti milli kvant hesablama mərkəzinin yaradılmasını araşdıracaq.",
+   "layout": "boxes"
+  },
+  {
+   "tag": "TƏHLÜKƏSİZLİK",
+   "headline": "Süni intellekt agenti HDMI qorumasını *sındırdı*",
+   "image": "assets/photos/shared/pexels_546819.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "DonanımHaber",
+   "points": [
+    "303 monitor modelinin proqramında 12 gizli HDCP açarı tapılıb",
+    "Açarlar Samsung, LG və ASUS daxil 30 brendin məhsulunda aşkarlanıb",
+    "Bunlarla Netflix-in 4K görüntüsünü belə tutmaq mümkün olub"
+   ]
+  },
+  {
+   "tag": "DONANIM",
+   "headline": "Qualcomm-un yeni çipində *RAM ayrılır*",
+   "image": "assets/photos/shared/pexels_2582928.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "DonanımHaber",
+   "points": [
+    "Snapdragon 8 Elite Extreme Gen 7-də RAM prosessorun üstündən ana plataya keçir",
+    "İddiaya görə bu, batareya və soyutma üçün yeri daraldır",
+    "Məlumat Notebookcheck-in yayımladığı sızıntıya əsaslanır"
+   ]
+  },
+  {
+   "tag": "APPLE",
+   "headline": "iPhone 21 Pro üçün *məxfilik ekranı* iddiası",
+   "image": "assets/photos/shared/pexels_1092644.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "ShiftDelete",
+   "points": [
+    "Ice Universe-ə görə Apple Samsung-un Privacy Display texnologiyasına bənzər həll üzərində işləyir",
+    "'Privacy Island' adlanan funksiya əvvəlcə Dynamic Island-da işləyə bilər",
+    "Telefonun 2028-də təqdim olunacağı gözlənilir"
+   ]
+  }
+ ],
+ "caption": "Trend-ə görə Azərbaycanın İqtisadiyyat Nazirliyi ilə ABŞ-ın IonQ şirkəti kvant texnologiyaları üzrə anlaşma memorandumu imzalayıb. Sənəd milli kvant hesablama mərkəzinin yaradılmasını və IonQ kompüterinin Azərbaycanda quraşdırılması imkanlarının araşdırılmasını nəzərdə tutur. Memorandum hüquqi cəhətdən məcburi deyil, konkret layihələr ayrıca müqavilələrlə rəsmiləşdiriləcək.\n\nDonanımHaber yazır ki, bir təhlükəsizlik tədqiqatçısının istifadə etdiyi süni intellekt agenti 303 monitor modelinin proqramında 12 gizli HDCP açarı tapıb. Bunlarla Netflix-in 4K görüntüsünü belə tutmaq mümkün olub.\n\nNotebookcheck-in sızıntısına görə Qualcomm-un yeni Snapdragon 8 Elite Extreme Gen 7 çipində RAM prosessordan ayrılıb ana plataya köçür. Bu, batareya üçün yeri daraldıra bilər; hələlik iddiadır.\n\nIce Universe-ə görə Apple iPhone 21 Pro üçün Samsung-un Privacy Display-inə bənzər 'Privacy Island' texnologiyası üzərində işləyə bilər.\n\nSizcə Azərbaycanda kvant mərkəzi real nəticə verəcəkmi?\n\n#texnologiya #kvant #ionq #azərbaycan #qualcomm #iphone"
+}

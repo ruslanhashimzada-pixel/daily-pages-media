@@ -1,0 +1,53 @@
+{
+ "page": {
+  "name": "BullByte",
+  "handle": "@bullbyte.daily"
+ },
+ "theme": {
+  "bg": "#0F1B2D",
+  "fg": "#F5F5F0",
+  "accent": "#2DB563",
+  "muted": "#8C96A3",
+  "mark": [
+   "bull",
+   "byte",
+   0
+  ],
+  "note": "Yatırım tavsiyesi değildir"
+ },
+ "clips": [
+  {
+   "path": "assets/video/mixkit_13935.mp4",
+   "seconds": 4.5,
+   "start": 1
+  },
+  {
+   "path": "assets/video/mixkit_14114.mp4",
+   "seconds": 4.5,
+   "start": 1
+  },
+  {
+   "path": "assets/video/mixkit_2230.mp4",
+   "seconds": 4.5,
+   "start": 1
+  }
+ ],
+ "label": "SOCAR'dan Sumgayıt'a *8 milyar dolara kadar* rafineri finansmanı",
+ "subs": [
+  [
+   0.8,
+   "SOCAR ve Apollo yeni rafineri için finansman anlaşması imzaladı"
+  ],
+  [
+   4.8,
+   "Apollo fonlarıyla 8 milyar dolara kadar sermaye sağlanacak"
+  ],
+  [
+   9.0,
+   "Rafinerinin yıllık kapasitesi 6,5 milyon ton olacak"
+  ]
+ ],
+ "mark": "© Trend",
+ "date": "2026-12-13",
+ "caption": "Trend ve APA'ya göre Azerbaycan'ın devlet petrol şirketi SOCAR ile ABD'li Apollo, Sumgayıt'ta kurulacak yeni rafinerinin finansmanı için anlaşma imzaladı. Apollo'nun yönettiği fonlar aracılığıyla projeye 8 milyar dolara kadar sermaye çekilmesi öngörülüyor. Yıllık 6,5 milyon ton kapasiteli rafinerinin çoğunluk payı ve kontrolü SOCAR'da kalacak.\n\nSizce bölgede yeni rafineri yatırımları artacak mı?\n\n#socar #apollo #rafineri #enerji #azerbaycan\n\n⚠️ Yatırım tavsiyesi değildir. Yalnızca bilgilendirme amaçlıdır."
+}

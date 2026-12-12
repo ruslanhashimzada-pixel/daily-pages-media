@@ -1,0 +1,81 @@
+{
+ "page": {
+  "name": "Byteline",
+  "handle": "@byteline.daily"
+ },
+ "theme": {
+  "bg": "#111111",
+  "fg": "#FFFFFF",
+  "accent": "#FF5A1F",
+  "muted": "#8C8C8C"
+ },
+ "swipe": "Kaydır →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Devamı profilde ↑"
+ },
+ "finance": false,
+ "closing_title": "Daha fazlası için takipte kalın",
+ "closing_sub": "Her gün teknoloji haberleri",
+ "style": "photo",
+ "stories": [
+  {
+   "tag": "OTOMOTİV",
+   "headline": "Volkswagen kendi *çiplerini* geliştirecek",
+   "image": "assets/photos/shared/pexels_2582937.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Bloomberg HT",
+   "sub": "Dresden'de 'Lambda 51°' projesi başlıyor.",
+   "layout": "band"
+  },
+  {
+   "tag": "SPACEX",
+   "headline": "SpaceX veri merkezi için *19,5 metrelik duvar* örecek",
+   "image": "assets/photos/spacex_rocket_night.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "DonanımHaber",
+   "points": [
+    "Duvar, Colossus I ve II yapay zekâ veri merkezlerine elektrik veren santralin çevresine yapılacak",
+    "Gürültü şikâyetlerini azaltması hedefleniyor; WSJ'ye göre Ocak 2027 sonuna kadar bitecek",
+    "ABD-Meksika sınır duvarının en yüksek bölümü yaklaşık 9 metre"
+   ]
+  },
+  {
+   "tag": "SİBER",
+   "headline": "DHL'de iki hesap *ele geçirildi*",
+   "image": "assets/photos/shared/pexels_207580.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "DonanımHaber",
+   "points": [
+    "Saldırganlar sınırlı miktarda kurumsal müşteri ve çalışan verisi indirdi",
+    "Şirket, operasyonların etkilenmediğini söylüyor",
+    "Bireysel müşteri verilerinin etkilendiğine dair bulgu yok"
+   ]
+  },
+  {
+   "tag": "ÇİP",
+   "headline": "ABD, bazı kuantum ve çip teknolojilerine *lisans şartı* getiriyor",
+   "image": "assets/photos/shared/pexels_325229.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Bloomberg HT",
+   "points": [
+    "Ticaret Bakanlığı BIS'in ara nihai kuralı dünya genelinde lisans zorunluluğu getiriyor",
+    "Kapsamda helyum soğutma sistemleri ve kriyojenik tasarım yazılımları var",
+    "BIS kural hakkında kamuoyu görüşü de istiyor"
+   ]
+  }
+ ],
+ "caption": "Bloomberg HT'nin haberine göre Volkswagen, yazılımına özel çipleri geliştirmek için Dresden'deki eski Cam Fabrika'da Lambda 51° projesini başlatıyor. Seri üretimi teknoloji ortakları yapacak; çipli ilk araçların 2030'ların ilk yarısında yola çıkması bekleniyor.\n\nDonanımHaber, Wall Street Journal'a dayanarak SpaceX'in yapay zekâ veri merkezlerine elektrik veren santralin etrafına 19,5 metrelik bir ses yalıtım duvarı örmeyi planladığını yazdı. Duvarın Ocak 2027 sonuna kadar bitmesi hedefleniyor.\n\nDHL Group iki dahili hesabın ele geçirildiğini ve sınırlı miktarda kurumsal müşteri ile çalışan verisinin indirildiğini açıkladı. Şirket operasyonların etkilenmediğini söylüyor; bireysel müşteri verilerinin etkilendiğine dair bir bulgu yok.\n\nABD, bazı kuantum ve çip teknolojilerinin ihracatına dünya genelinde lisans şartı getirmeye hazırlanıyor. Bloomberg HT'ye göre kapsamda helyum soğutma sistemleri ve kriyojenik tasarım yazılımları da var.\n\nSizce otomobil üreticilerinin kendi çipini yapması doğru strateji mi?\n\n#volkswagen #spacex #dhl #siberguvenlik #yarıiletken #teknolojihaberleri"
+}

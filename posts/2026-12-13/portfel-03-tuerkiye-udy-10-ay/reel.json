@@ -1,0 +1,53 @@
+{
+ "page": {
+  "name": "Portfel",
+  "handle": "@portfel.news"
+ },
+ "theme": {
+  "bg": "#0B3A2B",
+  "fg": "#F8F8F0",
+  "accent": "#D6A419",
+  "muted": "#9BB3A8",
+  "mark": [
+   "port",
+   "fel",
+   1
+  ],
+  "note": "Maliyyə məsləhəti deyil"
+ },
+ "clips": [
+  {
+   "path": "assets/video/mixkit_45661.mp4",
+   "seconds": 4.5,
+   "start": 1
+  },
+  {
+   "path": "assets/video/mixkit_12748.mp4",
+   "seconds": 4.5,
+   "start": 1
+  },
+  {
+   "path": "assets/video/mixkit_18249.mp4",
+   "seconds": 4.5,
+   "start": 1
+  }
+ ],
+ "label": "Türkiyəyə birbaşa investisiya 10 ayda *17% azalıb*",
+ "subs": [
+  [
+   0.8,
+   "Yanvar–oktyabrda Türkiyəyə 9,4 milyard dollar birbaşa investisiya daxil olub"
+  ],
+  [
+   4.8,
+   "Bu, ötən ilin eyni dövründən 17% azdır"
+  ],
+  [
+   9.0,
+   "İnvestisiya kapitalında Hollandiya 1,34 milyard dollarla birinci olub"
+  ]
+ ],
+ "mark": "© Bloomberg HT",
+ "date": "2026-12-13",
+ "caption": "Bloomberg HT YASED-in bülletenindən istifadə edərək yazır ki, Türkiyəyə yanvar–oktyabrda daxil olan beynəlxalq birbaşa investisiya ötən ilin eyni dövrü ilə müqayisədə 17% azalaraq 9,4 milyard dollar olub. Investisiya kapitalı daxilolmalarında Hollandiya 1,34 milyard dollarla birinci sıradadır.\n\nSizcə investisiya axını gələn il bərpa olunacaqmı?\n\n#türkiyə #investisiya #iqtisadiyyat #yaspid #bazarlar\n\n⚠️ Maliyyə məsləhəti deyil. Yalnız məlumat xarakterlidir."
+}
