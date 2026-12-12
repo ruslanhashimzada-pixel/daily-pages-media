@@ -246,7 +246,9 @@
       ],
       "story": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/bullbyte/2026-12-12-03-wall-street-fed-principal/story.jpg",
       "publish_at": "2026-12-12T18:00:00+03:00",
-      "status": "pending"
+      "status": "failed",
+      "error": "Graph API error on POST 17841480819811420/media_publish: {\"error\":{\"message\":\"Application request limit reached\",\"code\":4,\"type\":\"OAuthException\",\"error_subcode\":2207051,\"is_transient\":false,\"error_user_msg\":\"We restrict certain activity to protect our community. Tell us if you think we made a mistake.\",\"error_user_title\":\"action is blocked\",\"fbtrace_id\":\"AgYT1-qcXo3397iXAH1lasZ\"}}",
+      "at": "2026-12-12T15:01:31+00:00"
     },
     {
       "id": "byteline-03-telefon-2027-iphone20-duo-fold9",
