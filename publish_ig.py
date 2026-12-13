@@ -53,10 +53,38 @@ def wait_ready(container, label, tries=40, pause=8):
         time.sleep(pause)
     raise PublishError(f"{label}: container {container} not ready in time")
 
-def publish(ig, container, label):
+def published_anyway(ig, container, caption=None, tries=6, wait=20):
+    """2026-12-13: media_publish often answers "request limit" although the post DID go live.
+    Look again: the container turns PUBLISHED, or a fresh post with our caption shows up.
+    Returns the media id, or None if it really did not publish."""
+    head = (caption or "").strip()[:60]
+    for _ in range(tries):
+        time.sleep(wait)
+        try:
+            if call("GET", container, {"fields": "status_code"}).get("status_code") == "PUBLISHED":
+                if not head:
+                    return container  # Story: no caption to match; container id stands in
+            if head:
+                for m in call("GET", f"{ig}/media", {"fields": "id,caption,timestamp", "limit": "5"}).get("data", []):
+                    if (m.get("caption") or "").strip()[:60] == head:
+                        return m["id"]
+        except PublishError:
+            pass
+    return None
+
+def publish(ig, container, label, caption=None):
     wait_ready(container, label)
-    media = call("POST", f"{ig}/media_publish", {"creation_id": container})["id"]
-    link = call("GET", media, {"fields": "permalink"}).get("permalink", "")
+    try:
+        media = call("POST", f"{ig}/media_publish", {"creation_id": container})["id"]
+    except PublishError as e:
+        media = published_anyway(ig, container, caption)
+        if not media:
+            raise
+        print(f"{label}: Instagram returned an error but the post is live ({str(e)[:80]})")
+    try:
+        link = call("GET", media, {"fields": "permalink"}).get("permalink", "")
+    except PublishError:
+        link = ""
     print(f"{label} published: {media} {link}")
     return media, link
 
@@ -93,7 +121,7 @@ def publish_images(ig, urls, caption, story_url=None):
         for k in kids:
             wait_ready(k, "slide")
         c = call("POST", f"{ig}/media", {"media_type": "CAROUSEL", "children": ",".join(kids), "caption": caption})["id"]
-    out = {"post": publish(ig, c, "Post")}
+    out = {"post": publish(ig, c, "Post", caption)}
     if story_url:
         pause(30, 60)
         s = call("POST", f"{ig}/media", {"image_url": story_url, "media_type": "STORIES"})["id"]
@@ -108,7 +136,7 @@ def publish_reel(ig, video_url, caption, cover_url=None):
     if cover_url:
         p["cover_url"] = cover_url
     c = call("POST", f"{ig}/media", p)["id"]
-    return {"reel": publish(ig, c, "Reel")}
+    return {"reel": publish(ig, c, "Reel", caption)}
 
 def main():
     args = [a for a in sys.argv[1:] if not a.startswith("--")]
