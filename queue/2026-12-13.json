@@ -222,7 +222,14 @@
         "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-13-02-vw-spacex-dhl-ihracat/slide_05.jpg"
       ],
       "publish_at": "2026-12-13T18:00:00+03:00",
-      "status": "pending"
+      "status": "done",
+      "result": {
+        "post": {
+          "id": "18175073566480201",
+          "link": "https://www.instagram.com/p/Dg5LaX1jCmO/"
+        }
+      },
+      "at": "2026-12-13T15:16:23+00:00"
     },
     {
       "id": "portfel-02-merkezi-banklar-fed-qabar",
