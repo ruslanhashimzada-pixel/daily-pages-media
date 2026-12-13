@@ -135,7 +135,14 @@
       "cover": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-13-03-gates-siber-saldiri/cover.jpg",
       "music": "D",
       "publish_at": "2026-12-13T13:30:00+03:00",
-      "status": "pending"
+      "status": "done",
+      "result": {
+        "reel": {
+          "id": "18144242074669778",
+          "link": "https://www.instagram.com/reel/Dg4sw8TyeOD/"
+        }
+      },
+      "at": "2026-12-13T10:48:34+00:00"
     },
     {
       "id": "portfel-03-tuerkiye-udy-10-ay",
