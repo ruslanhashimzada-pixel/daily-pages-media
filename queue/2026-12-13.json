@@ -14,9 +14,16 @@
       ],
       "story": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/bullbyte/2026-12-13-01-merkez-bankalari-fed-simsek/story.jpg",
       "publish_at": "2026-12-13T09:00:00+03:00",
-      "status": "failed",
+      "status": "done",
       "error": "Graph API error on POST 17841480819811420/media_publish: {\"error\":{\"message\":\"Application request limit reached\",\"code\":4,\"type\":\"OAuthException\",\"error_subcode\":2207051,\"is_transient\":false,\"error_user_msg\":\"We restrict certain activity to protect our community. Tell us if you think we made a mistake.\",\"error_user_title\":\"action is blocked\",\"fbtrace_id\":\"AaWBEC1roSwaDcWqSUlQeWf\"}}",
-      "at": "2026-12-13T06:05:08+00:00"
+      "at": "2026-12-13T06:05:08+00:00",
+      "result": {
+        "post": {
+          "id": "",
+          "link": "https://www.instagram.com/p/Dg4MY9ijVRW/"
+        }
+      },
+      "note": "API returned request-limit error but the post went live (checked 2026-12-13)"
     },
     {
       "id": "byteline-01-hdcp-qualcomm-s27-iphone21",
@@ -33,9 +40,16 @@
       ],
       "story": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-13-01-hdcp-qualcomm-s27-iphone21/story.jpg",
       "publish_at": "2026-12-13T09:00:00+03:00",
-      "status": "failed",
+      "status": "done",
       "error": "Graph API error on POST 17841458860056869/media_publish: {\"error\":{\"message\":\"Application request limit reached\",\"code\":4,\"type\":\"OAuthException\",\"error_subcode\":2207051,\"is_transient\":false,\"error_user_msg\":\"We restrict certain activity to protect our community. Tell us if you think we made a mistake.\",\"error_user_title\":\"action is blocked\",\"fbtrace_id\":\"A6RfoFJ_HKC1zZ7vrmQvFf4\"}}",
-      "at": "2026-12-13T06:25:27+00:00"
+      "at": "2026-12-13T06:25:27+00:00",
+      "result": {
+        "post": {
+          "id": "",
+          "link": "https://www.instagram.com/p/Dg4Ost8DbZi/"
+        }
+      },
+      "note": "API returned request-limit error but the post went live (checked 2026-12-13)"
     },
     {
       "id": "portfel-01-socar-apollo-comstock-alet",
@@ -51,9 +65,16 @@
       ],
       "story": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/portfel/2026-12-13-01-socar-apollo-comstock-alet/story.jpg",
       "publish_at": "2026-12-13T09:00:00+04:00",
-      "status": "failed",
+      "status": "done",
       "error": "Graph API error on POST 17841470555075797/media_publish: {\"error\":{\"message\":\"Application request limit reached\",\"code\":4,\"type\":\"OAuthException\",\"error_subcode\":2207051,\"is_transient\":false,\"error_user_msg\":\"We restrict certain activity to protect our community. Tell us if you think we made a mistake.\",\"error_user_title\":\"action is blocked\",\"fbtrace_id\":\"AMXGuHQAfVb4rjZpD51zP5d\"}}",
-      "at": "2026-12-13T05:04:53+00:00"
+      "at": "2026-12-13T05:04:53+00:00",
+      "result": {
+        "post": {
+          "id": "",
+          "link": "https://www.instagram.com/p/Dg4FecLjXcS/"
+        }
+      },
+      "note": "API returned request-limit error but the post went live (checked 2026-12-13)"
     },
     {
       "id": "texnovaxt-01-ionq-hdcp-qualcomm-iphone21",
@@ -70,9 +91,16 @@
       ],
       "story": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-13-01-ionq-hdcp-qualcomm-iphone21/story.jpg",
       "publish_at": "2026-12-13T09:00:00+04:00",
-      "status": "failed",
+      "status": "done",
       "error": "Graph API error on POST 17841479783152328/media_publish: {\"error\":{\"message\":\"Application request limit reached\",\"code\":4,\"type\":\"OAuthException\",\"error_subcode\":2207051,\"is_transient\":false,\"error_user_msg\":\"We restrict certain activity to protect our community. Tell us if you think we made a mistake.\",\"error_user_title\":\"action is blocked\",\"fbtrace_id\":\"Abv_6ZBzvMRztuQ6svqNV5-\"}}",
-      "at": "2026-12-13T05:07:00+00:00"
+      "at": "2026-12-13T05:07:00+00:00",
+      "result": {
+        "post": {
+          "id": "",
+          "link": "https://www.instagram.com/p/Dg4FuCYDY-E/"
+        }
+      },
+      "note": "API returned request-limit error but the post went live (checked 2026-12-13)"
     },
     {
       "id": "bullbyte-03-socar-apollo-rafineri",
