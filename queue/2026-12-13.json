@@ -199,7 +199,14 @@
         "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/bullbyte/2026-12-13-02-gabar-udy-socar/slide_04.jpg"
       ],
       "publish_at": "2026-12-13T18:00:00+03:00",
-      "status": "pending"
+      "status": "done",
+      "result": {
+        "post": {
+          "id": "18137807737833810",
+          "link": "https://www.instagram.com/p/Dg5KUOsjGQv/"
+        }
+      },
+      "at": "2026-12-13T15:06:47+00:00"
     },
     {
       "id": "byteline-02-vw-spacex-dhl-ihracat",
