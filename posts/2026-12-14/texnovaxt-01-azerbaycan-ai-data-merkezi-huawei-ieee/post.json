@@ -1,0 +1,70 @@
+{
+ "page": {
+  "name": "TexnoVaxt",
+  "handle": "@texnovaxt"
+ },
+ "theme": {
+  "bg": "#0B2342",
+  "fg": "#FFFFFF",
+  "accent": "#F5B400",
+  "muted": "#8FA3BF",
+  "mark": [
+   "texno",
+   "vaxt",
+   1
+  ]
+ },
+ "swipe": "Sürüşdür →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Davamı profildə ↑"
+ },
+ "finance": false,
+ "closing_title": "Daha çoxu üçün izləyin",
+ "closing_sub": "Hər gün texnologiya xəbərləri",
+ "style": "photo",
+ "stories": [
+  {
+   "tag": "AZƏRBAYCAN",
+   "headline": "ABŞ şirkəti Azərbaycanda *süni intellekt data mərkəzi* nəzərdən keçirir",
+   "image": "assets/photos/shared/pexels_325229.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "APA",
+   "sub": "Ascend Technology rəhbəri: hələ imzalanmış memorandum yoxdur, yerli rəqəmsal şirkətlərlə əlaqə qurulacaq."
+  },
+  {
+   "tag": "TELEFON",
+   "headline": "Huawei: yaddaş böhranı səbəbindən *2027 və 2028* çətin keçəcək",
+   "image": "assets/photos/shared/pexels_356056.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "ShiftDelete",
+   "points": [
+    "Növbəli sədr Eric Xu yaddaş qiymətlərinin kəskin artımını qeyd etdi",
+    "Zəif tələb də ağıllı cihaz bazarına təsir edir",
+    "Şirkət 2027 və 2028-ci illərdə çətinlik gözləyir"
+   ]
+  },
+  {
+   "tag": "ŞƏBƏKƏ",
+   "headline": "Ethernet *1,6 Tbit/s* sürətinə çıxır",
+   "image": "assets/photos/shared/pexels_5380642.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "ShiftDelete",
+   "points": [
+    "IEEE 802.3dj standartını təsdiqlədi",
+    "Hər xətt üzrə sürət 200 Gbit/s-ə çatır",
+    "Yeni sürət ilk növbədə süni intellekt data mərkəzləri üçündür"
+   ]
+  }
+ ],
+ "caption": "APA-ya müsahibə verən ABŞ-ın Ascend Technology şirkətinin rəhbəri Syed Kavser Jamal Azərbaycanda süni intellekt data mərkəzi layihəsini nəzərdən keçirdiklərini deyib. Hələ imzalanmış memorandum yoxdur; yerli rəqəmsal şirkətlərlə əlaqə qurmaq planlaşdırılır.\n\nShiftDelete-nin yazdığına görə Huawei-nin rotasiyalı sədri Eric Xu yaddaş qiymətlərinin kəskin artımı və zəif tələb səbəbindən ağıllı cihaz sahəsində 2027 və 2028-ci illərin çətin keçəcəyini söyləyib.\n\nIEEE isə hər xətt üzrə 200 Gbit/s sürət gətirən və Ethernet-i 1,6 Tbit/s-ə çatdıran 802.3dj standartını təsdiqləyib. Yeni sürət əsasən süni intellekt data mərkəzlərini hədəfləyir.\n\nSizcə Azərbaycan region üçün data mərkəzi qovşağına çevrilə bilərmi?\n\n#azərbaycan #datamərkəzi #süniintellekt #huawei #ethernet #texnologiya"
+}

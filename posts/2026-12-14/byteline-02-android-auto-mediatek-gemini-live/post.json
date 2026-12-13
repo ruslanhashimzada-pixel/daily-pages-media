@@ -1,0 +1,68 @@
+{
+ "page": {
+  "name": "Byteline",
+  "handle": "@byteline.daily"
+ },
+ "theme": {
+  "bg": "#111111",
+  "fg": "#FFFFFF",
+  "accent": "#FF5A1F",
+  "muted": "#8C8C8C"
+ },
+ "swipe": "Kaydır →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Devamı profilde ↑"
+ },
+ "finance": false,
+ "closing_title": "Daha fazlası için takipte kalın",
+ "closing_sub": "Her gün teknoloji haberleri",
+ "style": "photo",
+ "stories": [
+  {
+   "tag": "MOBİL",
+   "headline": "Android 11 altı telefonlar *Android Auto'yu* kaybediyor",
+   "image": "assets/photos/shared/pexels_47261.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Engadget",
+   "sub": "Google, Android Auto için minimum sürümü Android 11'e çıkardı.",
+   "layout": "number",
+   "number": "4,8 mn",
+   "number_label": "kişi hâlâ Android 10 kullanıyor; 3,6 milyonu Android 9'da"
+  },
+  {
+   "tag": "GÜVENLİK",
+   "headline": "MediaTek Wi-Fi sürücüsünde *şifresiz giriş* açığı",
+   "image": "assets/photos/shared/pexels_373543.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "ShiftDelete",
+   "points": [
+    "Bir araştırmacı, mt_wifi sürücüsündeki yamalanmamış açıkları yayımladı",
+    "Açıklar şifreyi bilmeden Wi-Fi ağına girmeye izin veriyor",
+    "Asus, TP-Link ve Xiaomi'nin bazı modelleri risk altında"
+   ]
+  },
+  {
+   "tag": "YAPAY ZEKÂ",
+   "headline": "Gemini Live'da artık *konuşurken yazabilirsiniz*",
+   "image": "assets/photos/shared/pexels_1092644.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "ShiftDelete",
+   "points": [
+    "Google yeni bir Gemini Live arayüzünü kullanıcılara sunuyor",
+    "Sesli sohbet açıkken soru yazılabiliyor",
+    "Gemini'nin yanıtı sesinizle kesilebiliyor"
+   ]
+  }
+ ],
+ "caption": "Google, Android Auto'nun minimum sürüm şartını Android 11'e yükseltti. Engadget'in tahminine göre 4,8 milyon kişi hâlâ Android 10, 3,6 milyon kişi de Android 9 kullanıyor. İlk Galaxy Fold, OnePlus 5, ilk Pixel ve Galaxy S9'a kadar olan tüm modeller listeden düşüyor.\n\nBir araştırmacı MediaTek'in mt_wifi sürücüsündeki yamalanmamış açıkları paylaştı. ShiftDelete'e göre bu açıklar şifre bilmeden Wi-Fi ağına girmeye izin veriyor ve Asus, TP-Link ile Xiaomi'nin bazı modellerini etkiliyor.\n\nGemini Live tarafında ise yeni arayüz geliyor: sesli sohbet sürerken soru yazabiliyor, Gemini'nin cevabını sesinizle kesebiliyorsunuz.\n\nEski telefonunuzdan vazgeçmek zorunda kalsanız hangisini alırdınız?\n\n#androidauto #wifi #mediatek #gemini #güvenlik #mobil"
+}

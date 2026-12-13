@@ -1,0 +1,52 @@
+{
+ "page": {
+  "name": "TexnoVaxt",
+  "handle": "@texnovaxt"
+ },
+ "theme": {
+  "bg": "#0B2342",
+  "fg": "#FFFFFF",
+  "accent": "#F5B400",
+  "muted": "#8FA3BF",
+  "mark": [
+   "texno",
+   "vaxt",
+   1
+  ]
+ },
+ "clips": [
+  {
+   "path": "assets/video/mixkit_21921.mp4",
+   "seconds": 4.5,
+   "start": 1
+  },
+  {
+   "path": "assets/video/mixkit_242.mp4",
+   "seconds": 4.5,
+   "start": 1
+  },
+  {
+   "path": "assets/video/mixkit_12748.mp4",
+   "seconds": 4.5,
+   "start": 1
+  }
+ ],
+ "label": "Meta-nın AI-ı *beyin skanından* şəkil və səs yaradır",
+ "subs": [
+  [
+   0.8,
+   "Meta Brain Perception Decoder adlı sistemi təqdim etdi"
+  ],
+  [
+   4.8,
+   "Sistem beyin skanlarından insanın gördüyü görüntüləri bərpa edir"
+  ],
+  [
+   9.0,
+   "Eşidilən səsləri və nitqi də yenidən yaradır"
+  ]
+ ],
+ "mark": "© DonanımHaber",
+ "date": "2026-12-14",
+ "caption": "DonanımHaber-in yazdığına görə Meta Brain Perception Decoder adlı yeni süni intellekt sistemi hazırlayıb. Sistem beyin skanlarından insanların izlədiyi görüntüləri, eşitdiyi səsləri və nitqi yenidən yarada bilir.\n\nSizcə bu texnologiya gələcəkdə tibbdə necə istifadə oluna bilər?\n\n#meta #beyin #süniintellekt #elm #texnologiya"
+}

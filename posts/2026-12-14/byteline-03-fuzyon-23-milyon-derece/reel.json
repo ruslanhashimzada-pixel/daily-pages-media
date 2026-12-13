@@ -1,0 +1,47 @@
+{
+ "page": {
+  "name": "Byteline",
+  "handle": "@byteline.daily"
+ },
+ "theme": {
+  "bg": "#111111",
+  "fg": "#FFFFFF",
+  "accent": "#FF5A1F",
+  "muted": "#8C8C8C"
+ },
+ "clips": [
+  {
+   "path": "assets/video/mixkit_31497.mp4",
+   "seconds": 4.5,
+   "start": 1
+  },
+  {
+   "path": "assets/video/mixkit_20970.mp4",
+   "seconds": 4.5,
+   "start": 1
+  },
+  {
+   "path": "assets/video/mixkit_2230.mp4",
+   "seconds": 4.5,
+   "start": 1
+  }
+ ],
+ "label": "Füzyonda *23 milyon derece* aşıldı",
+ "subs": [
+  [
+   0.8,
+   "Realta Fusion, deneysel makinesinde plazmayı 23 milyon santigrat derecenin üzerine çıkardı"
+  ],
+  [
+   4.8,
+   "Şirket manyetik ayna teknolojisinde önemli bir eşiği geçti"
+  ],
+  [
+   9.0,
+   "Bu sıcaklık, Güneş'in çekirdeğini aşan bir değer"
+  ]
+ ],
+ "mark": "© DonanımHaber",
+ "date": "2026-12-14",
+ "caption": "DonanımHaber'in aktardığına göre Realta Fusion, deneysel füzyon makinesinde plazma sıcaklığını 23 milyon santigrat derecenin üzerine çıkardı. Şirket bunu manyetik ayna teknolojisinde önemli bir eşik olarak tanımlıyor.\n\nSizce füzyon enerjisi ne zaman günlük hayatımıza girer?\n\n#füzyon #enerji #bilim #realtafusion #teknoloji"
+}

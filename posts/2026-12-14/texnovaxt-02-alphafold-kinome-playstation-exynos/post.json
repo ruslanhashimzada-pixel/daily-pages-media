@@ -1,0 +1,71 @@
+{
+ "page": {
+  "name": "TexnoVaxt",
+  "handle": "@texnovaxt"
+ },
+ "theme": {
+  "bg": "#0B2342",
+  "fg": "#FFFFFF",
+  "accent": "#F5B400",
+  "muted": "#8FA3BF",
+  "mark": [
+   "texno",
+   "vaxt",
+   1
+  ]
+ },
+ "swipe": "Sürüşdür →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Davamı profildə ↑"
+ },
+ "finance": false,
+ "closing_title": "Daha çoxu üçün izləyin",
+ "closing_sub": "Hər gün texnologiya xəbərləri",
+ "style": "photo",
+ "stories": [
+  {
+   "tag": "ELM",
+   "headline": "DeepMind-ın yeni modeli *hüceyrə siqnal şəbəkələrini* xəritələyir",
+   "image": "assets/photos/shared/pexels_577585.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "DonanımHaber",
+   "sub": "AlphaFold Kinome hüceyrələrin daxili əlaqəsini anlamağa kömək edəcək.",
+   "layout": "band"
+  },
+  {
+   "tag": "OYUN",
+   "headline": "PlayStation: *200 milyon dolları* aşan büdcələr təhlükəlidir",
+   "image": "assets/photos/shared/pexels_442576.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "ShiftDelete",
+   "points": [
+    "PlayStation Studios-un CTO-su Luis Villegas böyük büdcələrdən narahatdır",
+    "Həll yolunu süni intellektlə gələn səmərəlilikdə görür",
+    "Bir də daha kiçik oyunlarda"
+   ]
+  },
+  {
+   "tag": "PROSESOR",
+   "headline": "Exynos 2700-ün 2 nm prosesi *2,6 dəfə* səmərəlidir",
+   "image": "assets/photos/shared/pexels_2582937.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "ShiftDelete",
+   "points": [
+    "Samsung ikinci nəsil SF2P prosesinin təfərrüatlarını açıqlayıb",
+    "Şirkətə görə vat başına performans 4 nm prosesdən 2,6 dəfə yaxşıdır",
+    "Prosesin Exynos 2700-də istifadəsi gözlənilir"
+   ]
+  }
+ ],
+ "caption": "Google DeepMind AlphaFold 3 üzərində qurulan yeni AlphaFold Kinome modelini təqdim edib. Model müxtəlif canlı növlərində kinaz-zülal qarşılıqlı təsirlərini proqnozlaşdıraraq hüceyrələrin daxili siqnal şəbəkəsini xəritələməyə kömək edir; DonanımHaber-ə görə bu, xüsusilə xərçəng kimi xəstəliklərin mexanizmini anlamaqda faydalı ola bilər.\n\nPlayStation Studios-un texniki direktoru Luis Villegas 200 milyon dolları aşan oyun büdcələrini sənaye üçün təhlükəli sayır. ShiftDelete-nin yazdığına görə o, həlli süni intellektlə gələn səmərəlilikdə və daha kiçik oyunlarda görür.\n\nSamsung isə Exynos 2700-də istifadəsi gözlənilən SF2P prosesi barədə danışıb: şirkətə görə 4 nm ilə müqayisədə vat başına performans 2,6 dəfə yüksəkdir.\n\nSizcə oyunlar daha kiçik, amma daha yaxşı ola bilərmi?\n\n#alphafold #deepmind #playstation #samsung #exynos #oyun"
+}

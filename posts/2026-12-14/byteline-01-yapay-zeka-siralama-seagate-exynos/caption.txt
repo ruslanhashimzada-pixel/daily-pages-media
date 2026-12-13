@@ -1,0 +1,9 @@
+Artificial Analysis'in küresel yapay zekâ modeli sıralamasında 12 Aralık itibarıyla ilk 10'da hiçbir Çinli model yok. Zirvede Anthropic, OpenAI ve Google modelleri yer alıyor; Aralık'ta çıkan MiniMax M4 11. sırada kaldı. Moonshot'un Kimi K3.1 Pro'su ise daha önce dördüncülüğe kadar çıkmıştı.
+
+Seagate, önümüzdeki dört çeyrekte üreteceği sabit disklerin miktarını ve fiyatını müşterileriyle şimdiden kesinleştirmiş. ShiftDelete'in aktardığına göre fazla üretim daha yüksek fiyattan satılıyor.
+
+Samsung de Exynos 2700'de kullanılması beklenen ikinci kuşak 2 nm sürecinin ayrıntılarını verdi: şirket, watt başına performansın 4 nm sürece göre 2,6 kat daha iyi olduğunu söylüyor.
+
+Sizce Çinli modeller önümüzdeki aylarda ilk 10'a geri döner mi?
+
+#yapayzeka #artificialanalysis #seagate #samsung #exynos #teknolojihaberleri

@@ -1,0 +1,74 @@
+{
+ "page": {
+  "name": "Portfel",
+  "handle": "@portfel.news"
+ },
+ "theme": {
+  "bg": "#0B3A2B",
+  "fg": "#F8F8F0",
+  "accent": "#D6A419",
+  "muted": "#9BB3A8",
+  "mark": [
+   "port",
+   "fel",
+   1
+  ],
+  "note": "Maliyyə məsləhəti deyil"
+ },
+ "swipe": "Sürüşdür →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Davamı profildə ↑"
+ },
+ "finance": true,
+ "closing_title": "Daha çoxu üçün izləyin",
+ "closing_sub": "Hər gün bazar xəbərləri",
+ "style": "photo",
+ "stories": [
+  {
+   "tag": "AZƏRBAYCAN",
+   "headline": "SOCAR və bp Luiziana-da *səkkiz qaz quyusu* üzrə saziş imzaladı",
+   "image": "assets/photos/shared/pexels_6120214.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Trend",
+   "sub": "Quyular ABŞ-ın əsas quru qaz hövzələrindən Haynesville-dədir.",
+   "layout": "number",
+   "number": "8",
+   "number_label": "qaz quyusu: SOCAR və bp-nin Luiziana-dakı ortaq layihəsi"
+  },
+  {
+   "tag": "AZƏRBAYCAN",
+   "headline": "Baker Hughes Azərbaycanda *30 ildən çoxdur* fəaliyyət göstərir",
+   "image": "assets/photos/shared/pexels_6693661.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Trend",
+   "points": [
+    "Şirkətin CEO-su Lorenzo Simonelli Mayami görüşündə çıxış edib",
+    "Azərbaycanda təxminən 500 əməkdaşı var",
+    "TANAP boru kəməri vasitəsilə qaz təchizatına toxundu"
+   ]
+  },
+  {
+   "tag": "NEFT",
+   "headline": "Aviaşirkətlərin yanacaq xərci 2027-də *438 milyard dollara* çatacaq",
+   "image": "assets/photos/shared/pexels_534229.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "IATA",
+   "points": [
+    "IATA proqnozu: yanacaq xərci 2026-da 372, 2027-də 438 milyard dollar",
+    "Ucuz hecc müqavilələrinin bitməsi ilə xərc gələn il 18% artacaq",
+    "Sektorun xalis mənfəətinin 21,6 milyarddan 13,9 milyard dollara enməsi gözlənilir"
+   ]
+  }
+ ],
+ "caption": "Trend-in məlumatına görə Mayamidə Prezident İlham Əliyevin bp-nin CEO-su ilə görüşündən sonra SOCAR və bp ABŞ-ın Luiziana ştatındakı səkkiz qaz quyusunun birgə işlənməsi haqqında saziş və çərçivə sazişi imzalayıb. Quyular Haynesville hövzəsindədir; bu hövzə ABŞ-ın bazara çıxarılan qazının 13-14%-ni verir.\n\nBaker Hughes-in CEO-su Lorenzo Simonelli isə Mayamidə bildirib ki, şirkət Azərbaycanda 30 ildən artıqdır fəaliyyət göstərir, təxminən 500 əməkdaşı var və TANAP vasitəsilə qaz təchizatında iştirak etməkdən məmnundur.\n\nIATA-nın dekabr proqnozuna görə aviaşirkətlərin yanacaq xərci 2026-da 372, 2027-də isə 438 milyard dollara çatacaq. OilPrice yazır ki, ucuz hecc müqavilələri bitdiyi üçün xərc gələn il 18% artacaq.\n\nSizcə SOCAR-ın ABŞ qaz layihələri daha da genişlənəcəkmi?\n\n#socar #bp #bakerhughes #qaz #enerji #luiziana\n\n⚠️ Maliyyə məsləhəti deyil. Yalnız məlumat xarakterlidir."
+}

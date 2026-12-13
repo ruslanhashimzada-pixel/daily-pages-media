@@ -1,0 +1,53 @@
+{
+ "page": {
+  "name": "Portfel",
+  "handle": "@portfel.news"
+ },
+ "theme": {
+  "bg": "#0B3A2B",
+  "fg": "#F8F8F0",
+  "accent": "#D6A419",
+  "muted": "#9BB3A8",
+  "mark": [
+   "port",
+   "fel",
+   1
+  ],
+  "note": "Maliyyə məsləhəti deyil"
+ },
+ "clips": [
+  {
+   "path": "assets/video/mixkit_14114.mp4",
+   "seconds": 4.5,
+   "start": 1
+  },
+  {
+   "path": "assets/video/mixkit_45661.mp4",
+   "seconds": 4.5,
+   "start": 1
+  },
+  {
+   "path": "assets/video/mixkit_18249.mp4",
+   "seconds": 4.5,
+   "start": 1
+  }
+ ],
+ "label": "Kanada və Hindistan *ticarət sazişini* yekunlaşdırdı",
+ "subs": [
+  [
+   0.8,
+   "Tərəflər 12 dekabrda geniş iqtisadi tərəfdaşlıq sazişi üzrə danışıqları bitirdi"
+  ],
+  [
+   4.8,
+   "Saziş ikitərəfli ticarətin 95%-dən çoxunda tarifləri azaldır və ya ləğv edir"
+  ],
+  [
+   9.0,
+   "Kanada kalisində 8%-dən yuxarı tarif aradan qalxacaq"
+  ]
+ ],
+ "mark": "© Hurriyet Daily News",
+ "date": "2026-12-14",
+ "caption": "Hurriyet Daily News-un yazdığına görə Kanada və Hindistan 12 dekabrda geniş iqtisadi tərəfdaşlıq sazişi üzrə danışıqları tamamlayıb. Kanada hökumətinə görə saziş ikitərəfli ticarətin 95%-dən çoxuna təsir edən tarif və maneələri azaldacaq və ya ləğv edəcək. Kanada kalisi üzərindəki 8%-dən yuxarı tariflər də aradan qalxacaq.\n\nSizcə ölkələr ticarət tərəfdaşlarını şaxələndirməkdə nə qədər uğurlu olacaq?\n\n#kanada #hindistan #ticarət #iqtisadiyyat #tarif\n\n⚠️ Maliyyə məsləhəti deyil. Yalnız məlumat xarakterlidir."
+}

@@ -1,0 +1,71 @@
+{
+ "page": {
+  "name": "BullByte",
+  "handle": "@bullbyte.daily"
+ },
+ "theme": {
+  "bg": "#0F1B2D",
+  "fg": "#F5F5F0",
+  "accent": "#2DB563",
+  "muted": "#8C96A3",
+  "mark": [
+   "bull",
+   "byte",
+   0
+  ],
+  "note": "Yatırım tavsiyesi değildir"
+ },
+ "swipe": "Kaydır →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Devamı profilde ↑"
+ },
+ "finance": true,
+ "closing_title": "Daha fazlası için takipte kalın",
+ "closing_sub": "Her gün piyasa haberleri",
+ "style": "photo",
+ "stories": [
+  {
+   "tag": "ALTIN",
+   "headline": "Türkiye'nin yıllık altın üretimi hedefi *100 ton*",
+   "image": "assets/photos/gold_bars.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Daily Sabah",
+   "sub": "Hedefe ulaşmak için yıllık üretimin 72 ton daha artması gerekiyor."
+  },
+  {
+   "tag": "ENERJİ",
+   "headline": "Rusya, Çin'e giden gaz hattının kapasitesini *44 milyar m³'e* çıkarıyor",
+   "image": "assets/photos/shared/pexels_247763.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Bloomberg HT",
+   "points": [
+    "Sibirya'nın Gücü'nün yıllık kapasitesi 38 milyar metreküpten 44 milyar metreküpe çıkacak",
+    "Artış yaklaşık yüzde 16",
+    "Hükümet kararı Rusya'nın resmi hukuk portalında yayımlandı"
+   ]
+  },
+  {
+   "tag": "ENERJİ",
+   "headline": "Türkiye'nin petrol ithalatı Ekim'de *yüzde 3,7 azaldı*",
+   "image": "assets/photos/shared/pexels_6770610.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Bloomberg HT",
+   "points": [
+    "Petrol ve ürünleri ithalatı 4,28 milyon ton oldu",
+    "Doğalgaz ithalatı yüzde 0,32 düşüşle 4,09 milyar metreküpe geriledi",
+    "Ham petrol ithalatı yüzde 20,3 arttı; motorin ithalatı yüzde 39,9 azaldı"
+   ]
+  }
+ ],
+ "caption": "Türkiye yıllık altın üretimini 100 tona çıkarmayı hedefliyor. Daily Sabah'ın aktardığı bir rapora göre bunun için üretimin 72 ton artması gerekiyor; 2025 ortalama fiyatlarıyla bu yaklaşık 8 milyar dolarlık brüt metal değeri anlamına geliyor. Ülkedeki ekonomik olarak çıkarılabilir yeraltı altın kaynağının yaklaşık 10 bin ton olduğu tahmin ediliyor.\n\nRus hükümeti, Çin'e doğalgaz taşıyan Sibirya'nın Gücü hattının yıllık kapasitesini 38 milyar metreküpten 44 milyar metreküpe, yani yaklaşık yüzde 16 artırmayı onayladı. Bloomberg HT'nin aktardığına göre karar resmi hukuk portalında yayımlandı.\n\nEPDK verilerine göre Türkiye'nin petrol ve petrol ürünleri ithalatı Ekim'de yıllık bazda yüzde 3,7 azalarak 4,28 milyon tona indi. Doğalgaz ithalatı da yüzde 0,32 düşerek 4,09 milyar metreküpe geriledi.\n\nSizce Türkiye altın üretiminde 100 ton hedefini yakalayabilir mi?\n\n#altın #madencilik #enerji #doğalgaz #petrol #ekonomi\n\n⚠️ Yatırım tavsiyesi değildir. Yalnızca bilgilendirme amaçlıdır."
+}

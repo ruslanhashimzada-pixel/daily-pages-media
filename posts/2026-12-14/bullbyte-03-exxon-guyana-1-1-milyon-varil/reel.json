@@ -1,0 +1,53 @@
+{
+ "page": {
+  "name": "BullByte",
+  "handle": "@bullbyte.daily"
+ },
+ "theme": {
+  "bg": "#0F1B2D",
+  "fg": "#F5F5F0",
+  "accent": "#2DB563",
+  "muted": "#8C96A3",
+  "mark": [
+   "bull",
+   "byte",
+   0
+  ],
+  "note": "Yatırım tavsiyesi değildir"
+ },
+ "clips": [
+  {
+   "path": "assets/video/mixkit_13935.mp4",
+   "seconds": 4.5,
+   "start": 1
+  },
+  {
+   "path": "assets/video/mixkit_20858.mp4",
+   "seconds": 4.5,
+   "start": 1
+  },
+  {
+   "path": "assets/video/mixkit_20857.mp4",
+   "seconds": 4.5,
+   "start": 1
+  }
+ ],
+ "label": "Exxon Guyana'da *günlük 1,1 milyon* varile ulaştı",
+ "subs": [
+  [
+   0.8,
+   "Exxon liderliğindeki konsorsiyum Guyana'da üretim kapasitesini günlük 1,1 milyon varile çıkardı"
+  ],
+  [
+   4.8,
+   "Guyana, Roraima bloğunu Exxon'a verdi; Exxon yüzde 80, Occidental yüzde 20 paya sahip"
+  ],
+  [
+   9.0,
+   "Venezuela bloktaki hak iddiasına itiraz ediyor"
+  ]
+ ],
+ "mark": "© OilPrice",
+ "date": "2026-12-14",
+ "caption": "OilPrice'ın aktardığına göre ExxonMobil'in liderlik ettiği konsorsiyum Guyana'daki Stabroek bloğunda üretim kapasitesini günlük 1,1 milyon varile çıkardı. Guyana ayrıca bitişikteki Roraima bloğunu Exxon'a verdi; projede Exxon'un payı yüzde 80, Occidental'ın yüzde 20. Venezuela ise bölgedeki hak iddiası yüzünden bu karara itiraz ediyor.\n\nSizce Guyana önümüzdeki yıllarda petrol piyasasında daha büyük bir rol oynar mı?\n\n#exxon #guyana #petrol #enerji #brent\n\n⚠️ Yatırım tavsiyesi değildir. Yalnızca bilgilendirme amaçlıdır."
+}

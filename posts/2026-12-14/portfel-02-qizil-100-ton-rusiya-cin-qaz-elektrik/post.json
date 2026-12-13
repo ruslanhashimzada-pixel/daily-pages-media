@@ -1,0 +1,72 @@
+{
+ "page": {
+  "name": "Portfel",
+  "handle": "@portfel.news"
+ },
+ "theme": {
+  "bg": "#0B3A2B",
+  "fg": "#F8F8F0",
+  "accent": "#D6A419",
+  "muted": "#9BB3A8",
+  "mark": [
+   "port",
+   "fel",
+   1
+  ],
+  "note": "Maliyyə məsləhəti deyil"
+ },
+ "swipe": "Sürüşdür →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Davamı profildə ↑"
+ },
+ "finance": true,
+ "closing_title": "Daha çoxu üçün izləyin",
+ "closing_sub": "Hər gün bazar xəbərləri",
+ "style": "photo",
+ "stories": [
+  {
+   "tag": "QIZIL",
+   "headline": "Türkiyə illik qızıl hasilatını *100 tona* çatdırmaq istəyir",
+   "image": "assets/photos/shared/pexels_534216.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Daily Sabah",
+   "sub": "Hədəfə çatmaq üçün illik hasilat 72 ton artmalıdır.",
+   "layout": "band"
+  },
+  {
+   "tag": "ENERJİ",
+   "headline": "Rusiya Çinə qaz boru kəmərinin gücünü *44 milyard m³-ə* qaldırır",
+   "image": "assets/photos/shared/pexels_210607.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Bloomberg HT",
+   "points": [
+    "Sibirin Gücü kəmərinin illik gücü 38 milyard kubmetrdən 44 milyard kubmetrə çıxacaq",
+    "Artım təxminən 16%-dir",
+    "Qərar Rusiyanın rəsmi hüquq portalında dərc olunub"
+   ]
+  },
+  {
+   "tag": "ENERJİ",
+   "headline": "Türkiyədə elektrik istehsalı oktyabrda *4,7% artdı*",
+   "image": "assets/photos/shared/pexels_414837.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "TRT Haber",
+   "points": [
+    "Lisenziyalı istehsal 26,6 milyon meqavatsaat oldu",
+    "İstehsalın 28,5%-i hidroelektrik, 20,7%-i idxal kömürü stansiyalarından",
+    "İstehlak isə 2% artdı"
+   ]
+  }
+ ],
+ "caption": "Daily Sabah-ın yazdığı hesabata görə Türkiyə illik qızıl hasilatını 100 tona çatdırmağı hədəfləyir. Bunun üçün hasilat 72 ton artmalıdır; 2025-ci ilin orta qiymətləri ilə bu, təxminən 8 milyard dollarlıq ümumi metal dəyəridir. Ölkədə iqtisadi cəhətdən çıxarıla bilən yeraltı qızıl ehtiyatının təxminən 10 min ton olduğu qiymətləndirilir.\n\nRusiya hökuməti Çinə qaz nəql edən Sibirin Gücü kəmərinin illik gücünü 38 milyard kubmetrdən 44 milyard kubmetrə, yəni təxminən 16% artırmağı təsdiqləyib. Bloomberg HT bunu rəsmi hüquq portalına istinadən yazır.\n\nTRT Haber-in EPDK hesabatına əsasən verdiyi məlumata görə Türkiyədə lisenziyalı elektrik istehsalı oktyabrda ötən ilin eyni ayına nisbətən 4,7% artaraq 26,6 milyon meqavatsaat olub.\n\nSizcə Türkiyə qızıl hasilatı hədəfinə çata bilərmi?\n\n#qızıl #türkiyə #enerji #qaz #elektrik #bazar\n\n⚠️ Maliyyə məsləhəti deyil. Yalnız məlumat xarakterlidir."
+}
