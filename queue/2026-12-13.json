@@ -246,7 +246,14 @@
         "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-13-02-spacex-vw-s27-ihracat/slide_05.jpg"
       ],
       "publish_at": "2026-12-13T18:00:00+04:00",
-      "status": "pending"
+      "status": "done",
+      "result": {
+        "post": {
+          "id": "18121439954604534",
+          "link": "https://www.instagram.com/p/Dg5DjbkDMZP/"
+        }
+      },
+      "at": "2026-12-13T14:07:42+00:00"
     }
   ]
 }
