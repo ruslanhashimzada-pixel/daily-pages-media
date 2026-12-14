@@ -52,7 +52,14 @@
         "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/bullbyte/2026-12-14-02-socar-bp-louisiana-iata-kanada-hindistan/slide_04.jpg"
       ],
       "publish_at": "2026-12-14T18:00:00+03:00",
-      "status": "pending"
+      "status": "done",
+      "result": {
+        "post": {
+          "id": "18120661645838149",
+          "link": "https://www.instagram.com/p/Dg7xYcYD-gt/"
+        }
+      },
+      "at": "2026-12-14T15:26:34+00:00"
     },
     {
       "id": "byteline-01-yapay-zeka-siralama-seagate-exynos",
