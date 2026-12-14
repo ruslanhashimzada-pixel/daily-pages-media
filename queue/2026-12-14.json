@@ -30,7 +30,14 @@
       "cover": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/bullbyte/2026-12-14-03-exxon-guyana-1-1-milyon-varil/cover.jpg",
       "music": "C",
       "publish_at": "2026-12-14T13:30:00+03:00",
-      "status": "pending"
+      "status": "done",
+      "result": {
+        "reel": {
+          "id": "17884827573547436",
+          "link": "https://www.instagram.com/reel/Dg7SexnywPL/"
+        }
+      },
+      "at": "2026-12-14T10:56:27+00:00"
     },
     {
       "id": "bullbyte-02-socar-bp-louisiana-iata-kanada-hindistan",
