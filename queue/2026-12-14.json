@@ -133,7 +133,14 @@
       "cover": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/portfel/2026-12-14-03-kanada-hindistan-ticaret/cover.jpg",
       "music": "D",
       "publish_at": "2026-12-14T13:30:00+04:00",
-      "status": "pending"
+      "status": "done",
+      "result": {
+        "reel": {
+          "id": "18114433745340004",
+          "link": "https://www.instagram.com/reel/Dg7JpFBhU-c/"
+        }
+      },
+      "at": "2026-12-14T09:39:17+00:00"
     },
     {
       "id": "portfel-02-qizil-100-ton-rusiya-cin-qaz-elektrik",
