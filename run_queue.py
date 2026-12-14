@@ -28,6 +28,10 @@ LATE = timedelta(hours=6)
 COOLDOWN = timedelta(hours=12)
 COOL_FILE = os.path.join(ROOT, "queue", "cooldown.json")
 LIMIT_WORDS = ("request limit", "2207051", "restrict certain activity")
+# 2026-12-14: "An unknown error has occurred" (code 1) is usually a passing hiccup at Meta's side.
+# Such an item gets ONE more try RETRY_AFTER later instead of being marked failed straight away.
+TRANSIENT_WORDS = ("unknown error", '"code":1,', '"code":2,', '"is_transient":true')
+RETRY_AFTER = timedelta(minutes=10)
 
 def jitter(item_id):
     """0-30 minutes, the same for the same item every time."""
@@ -72,6 +76,8 @@ def one_pass():
             when = datetime.fromisoformat(it["publish_at"]) + jitter(it["id"])
             if when > now:
                 continue
+            if it.get("retry_at") and datetime.fromisoformat(it["retry_at"]) > now:
+                continue  # waiting for its one retry
             until = cool.get(it["page"])
             if until and datetime.fromisoformat(until) > now and now - when <= LATE:
                 continue  # page is resting after a rate-limit error
@@ -94,6 +100,9 @@ def one_pass():
                 except (pg.PublishError, SystemExit, Exception) as e:
                     it["status"], it["error"] = "failed", str(e)[:500]
                     stop = True
+                    if not it.get("retried") and any(w in str(e) for w in TRANSIENT_WORDS):
+                        it["status"], it["retried"] = "pending", True
+                        it["retry_at"] = (now + RETRY_AFTER).isoformat(timespec="seconds")
                     if any(w in str(e) for w in LIMIT_WORDS):
                         cool[it["page"]] = (now + COOLDOWN).isoformat(timespec="seconds")
                         cool_dirty = True
