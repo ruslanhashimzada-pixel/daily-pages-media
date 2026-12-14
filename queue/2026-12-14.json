@@ -104,7 +104,9 @@
       ],
       "story": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/portfel/2026-12-14-01-socar-bp-louisiana-baker-hughes-iata/story.jpg",
       "publish_at": "2026-12-14T09:00:00+04:00",
-      "status": "pending"
+      "status": "failed",
+      "error": "Graph API error on POST 17841470555075797/media: {\"error\":{\"message\":\"An unknown error has occurred.\",\"type\":\"OAuthException\",\"code\":1,\"fbtrace_id\":\"APPi4YocZc3J86CsEgO9P7w\"}}",
+      "at": "2026-12-14T05:30:28+00:00"
     },
     {
       "id": "portfel-03-kanada-hindistan-ticaret",
