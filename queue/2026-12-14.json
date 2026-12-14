@@ -169,7 +169,14 @@
         "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/portfel/2026-12-14-02-qizil-100-ton-rusiya-cin-qaz-elektrik/slide_04.jpg"
       ],
       "publish_at": "2026-12-14T18:00:00+04:00",
-      "status": "pending"
+      "status": "done",
+      "result": {
+        "post": {
+          "id": "18105900632472298",
+          "link": "https://www.instagram.com/p/Dg7p_YEj4jG/"
+        }
+      },
+      "at": "2026-12-14T14:21:54+00:00"
     },
     {
       "id": "texnovaxt-01-azerbaycan-ai-data-merkezi-huawei-ieee",
