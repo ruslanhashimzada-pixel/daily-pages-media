@@ -61,7 +61,18 @@
       ],
       "story": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-14-01-yapay-zeka-siralama-seagate-exynos/story.jpg",
       "publish_at": "2026-12-14T09:00:00+03:00",
-      "status": "pending"
+      "status": "done",
+      "result": {
+        "post": {
+          "id": "18134643578490811",
+          "link": "https://www.instagram.com/p/Dg6zx7KDGw4/"
+        },
+        "story": {
+          "id": "18139302688775944",
+          "link": "https://www.instagram.com/stories/byteline.daily/4051779338088793835"
+        }
+      },
+      "at": "2026-12-14T06:29:42+00:00"
     },
     {
       "id": "byteline-03-fuzyon-23-milyon-derece",
