@@ -122,7 +122,14 @@
         "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-14-02-android-auto-mediatek-gemini-live/slide_04.jpg"
       ],
       "publish_at": "2026-12-14T18:00:00+03:00",
-      "status": "pending"
+      "status": "done",
+      "result": {
+        "post": {
+          "id": "17933409345449022",
+          "link": "https://www.instagram.com/p/Dg7xptGDzwt/"
+        }
+      },
+      "at": "2026-12-14T15:28:50+00:00"
     },
     {
       "id": "portfel-01-socar-bp-louisiana-baker-hughes-iata",
