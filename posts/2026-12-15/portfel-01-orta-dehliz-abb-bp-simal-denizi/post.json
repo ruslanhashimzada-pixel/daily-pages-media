@@ -1,0 +1,71 @@
+{
+ "page": {
+  "name": "Portfel",
+  "handle": "@portfel.news"
+ },
+ "theme": {
+  "bg": "#0B3A2B",
+  "fg": "#F8F8F0",
+  "accent": "#D6A419",
+  "muted": "#9BB3A8",
+  "mark": [
+   "port",
+   "fel",
+   1
+  ],
+  "note": "Maliyyə məsləhəti deyil"
+ },
+ "swipe": "Sürüşdür →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Davamı profildə ↑"
+ },
+ "finance": true,
+ "closing_title": "Daha çoxu üçün izləyin",
+ "closing_sub": "Hər gün bazar xəbərləri",
+ "style": "photo",
+ "stories": [
+  {
+   "tag": "NƏQLİYYAT",
+   "headline": "Orta Dəhlizdə yük daşımaları 2040-a qədər *4 dəfə* artacaq",
+   "image": "assets/photos/shared/pexels_3846205.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "AZƏRTAC",
+   "sub": "Dünya Bankının hesabatına istinadən Gürcüstanın iqtisadiyyat nazirinin müavini bildirib."
+  },
+  {
+   "tag": "BANK",
+   "headline": "Euromoney ABB-ni *ən yaxşı əməliyyat bankı* seçdi",
+   "image": "assets/photos/shared/pexels_6801648.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Qafqazinfo",
+   "points": [
+    "Transaction Banking Awards 2026-da ABB “Azərbaycanın ən yaxşı əməliyyat bankı” adını alıb",
+    "Nəşr təchizat zənciri maliyyələşdirilməsi modulunu və təcili avans qarantiyalarının rəqəmsallaşdırılmasını vurğulayıb",
+    "Biznes müştərilər üçün gömrük ödənişləri və elektron qaimə imkanları genişləndirilib"
+   ]
+  },
+  {
+   "tag": "NEFT",
+   "headline": "bp Şimal dənizindən *3,6 milyard dollara* çıxır",
+   "image": "assets/photos/shared/pexels_210607.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "BBC",
+   "points": [
+    "bp qalan Şimal dənizi aktivlərini Serica Energy-yə satır",
+    "Satışın 2027-ci ilin sonunadək tamamlanması gözlənilir",
+    "bp 60 ildən çox İngiltərə sularında fəaliyyət göstərib"
+   ]
+  }
+ ],
+ "caption": "Dünya Bankının son hesabatına əsasən, Orta Dəhliz üzrə yük daşımalarının həcmi 2040-cı ilədək dörd dəfə artacaq. AZƏRTAC bunu Gürcüstanın iqtisadiyyat nazirinin müavini Tamar İoseliani-yə istinadən yazır. O, marşrutun dərin dəniz limanına ehtiyacı olduğunu da bildirib.\n\n“Euromoney” ABB-ni “Euromoney Transaction Banking Awards 2026” çərçivəsində “Azərbaycanın ən yaxşı əməliyyat bankı” seçib. Qafqazinfo-nun yazdığına görə, nəşr bankın təchizat zənciri maliyyələşdirilməsi modulunu və təcili avans qarantiyalarının rəqəmsallaşdırılmasını xüsusi vurğulayıb.\n\nbp isə Şimal dənizindəki qalan aktivlərini 3,6 milyard dollara Serica Energy-yə satır. BBC-yə görə, razılaşmanın gələn ilin sonunadək tamamlanması gözlənilir.\n\nOrta Dəhliz Azərbaycan iqtisadiyyatına hansı imkanlar yarada bilər?\n\n#ortadəhliz #abb #bp #neft #azərbaycan #iqtisadiyyat\n\n⚠️ Maliyyə məsləhəti deyil. Yalnız məlumat xarakterlidir."
+}

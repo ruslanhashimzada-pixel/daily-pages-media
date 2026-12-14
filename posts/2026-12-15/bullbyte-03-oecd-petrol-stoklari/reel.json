@@ -1,0 +1,53 @@
+{
+ "page": {
+  "name": "BullByte",
+  "handle": "@bullbyte.daily"
+ },
+ "theme": {
+  "bg": "#0F1B2D",
+  "fg": "#F5F5F0",
+  "accent": "#2DB563",
+  "muted": "#8C96A3",
+  "mark": [
+   "bull",
+   "byte",
+   0
+  ],
+  "note": "Yatırım tavsiyesi değildir"
+ },
+ "clips": [
+  {
+   "path": "assets/video/mixkit_13935.mp4",
+   "seconds": 4.5,
+   "start": 1
+  },
+  {
+   "path": "assets/video/mixkit_20858.mp4",
+   "seconds": 4.5,
+   "start": 1
+  },
+  {
+   "path": "assets/video/mixkit_20857.mp4",
+   "seconds": 4.5,
+   "start": 1
+  }
+ ],
+ "label": "OECD'de *petrol stokları* eriyor",
+ "subs": [
+  [
+   0.8,
+   "OPEC raporuna göre OECD ticari petrol stokları Ekim'de 38,7 milyon varil azaldı"
+  ],
+  [
+   4.8,
+   "Stoklar 2,74 milyar varile geriledi; 2015-2019 ortalamasının 205,5 milyon varil altında"
+  ],
+  [
+   9.0,
+   "ABD stratejik petrol rezervi de Kasım'da 11,7 milyon varil düştü"
+  ]
+ ],
+ "mark": "© OilPrice",
+ "date": "2026-12-15",
+ "caption": "OilPrice'ın aktardığına göre OPEC'in aylık raporunda OECD ülkelerinin ticari petrol stokları Ekim'de 38,7 milyon varil azalarak 2,74 milyar varile indi. Bu seviye 2015-2019 ortalamasının 205,5 milyon varil altında. ABD Stratejik Petrol Rezervi de Kasım'da 11,7 milyon varil azalarak 270,5 milyon varile geriledi.\n\nSizce petrol stoklarındaki bu düşüş fiyatlara nasıl yansır?\n\n#petrol #opec #oecd #enerji #piyasalar\n\n⚠️ Yatırım tavsiyesi değildir. Yalnızca bilgilendirme amaçlıdır."
+}

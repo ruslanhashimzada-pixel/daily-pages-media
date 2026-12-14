@@ -1,0 +1,70 @@
+{
+ "page": {
+  "name": "TexnoVaxt",
+  "handle": "@texnovaxt"
+ },
+ "theme": {
+  "bg": "#0B2342",
+  "fg": "#FFFFFF",
+  "accent": "#F5B400",
+  "muted": "#8FA3BF",
+  "mark": [
+   "texno",
+   "vaxt",
+   1
+  ]
+ },
+ "swipe": "Sürüşdür →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Davamı profildə ↑"
+ },
+ "finance": false,
+ "closing_title": "Daha çoxu üçün izləyin",
+ "closing_sub": "Hər gün texnologiya xəbərləri",
+ "style": "photo",
+ "stories": [
+  {
+   "tag": "AZƏRBAYCAN",
+   "headline": "RİNN və Mastercard *süni intellekt mərkəzi* yaradır",
+   "image": "assets/photos/shared/pexels_6693661.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Qafqazinfo",
+   "sub": "Üçillik əməkdaşlıq kibertəhlükəsizliyi və yerli startapların qlobal bazara çıxışını dəstəkləyəcək."
+  },
+  {
+   "tag": "SÜNİ İNTELLEKT",
+   "headline": "ChatGPT-nin *Skydive* funksiyası Mac-i sizin əvəzinizə idarə edir",
+   "image": "assets/photos/shared/pexels_546819.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "9to5Mac",
+   "points": [
+    "OpenAI Skydive-ı ChatGPT-nin macOS tətbiqində təqdim etdi",
+    "Səslə və ya yazı ilə verilən əmrə uyğun ekranda klikləyir və yazır",
+    "Ekranı skrinşotlarla yox, canlı görüntü ilə izləyir"
+   ]
+  },
+  {
+   "tag": "SÜNİ İNTELLEKT",
+   "headline": "Claude ana ekran üçün *vidcet yarada* bilir",
+   "image": "assets/photos/shared/pexels_1092644.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Engadget",
+   "points": [
+    "Anthropic-in yeniliyi beta mərhələsindədir: Pro, Max və Ultra planlarda",
+    "iPhone üçün iOS 26.4, Android üçün ən azı Android 12 tələb olunur",
+    "Vidcet 15–60 dəqiqədən bir yenilənir"
+   ]
+  }
+ ],
+ "caption": "Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi ilə Mastercard arasında Regional Mükəmməllik Mərkəzinin yaradılması üzrə üçillik əməkdaşlıq başlayır. Qafqazinfo-nun yazdığına görə, İnnovasiya və Rəqəmsal İnkişaf Agentliyinin rəsmisi kibertəhlükəsizlik, süni intellekt və yerli startapların qlobal bazara çıxarılmasının əsas istiqamətlər olduğunu bildirib.\n\nOpenAI ChatGPT-nin macOS tətbiqinə Skydive funksiyasını əlavə etdi. 9to5Mac-ın yazdığına görə, funksiya səslə və ya yazı ilə verilən əmrə uyğun ekranda klikləyib yazır və ekranı canlı görüntü ilə izləyir.\n\nAnthropic isə Claude üçün ana ekran vidcetləri təqdim etdi. Engadget-in məlumatına görə, funksiya hələlik beta mərhələsindədir və yalnız Pro, Max və Ultra planlarında işləyir.\n\nKompüterinizi süni intellektə həvalə edərdiniz?\n\n#süniintellekt #mastercard #chatgpt #claude #azərbaycan #texnologiya"
+}

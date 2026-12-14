@@ -1,0 +1,9 @@
+OpenAI, ChatGPT'nin macOS uygulamasına Skydive'ı getirdi. 9to5Mac'in aktardığına göre özellik sesli ya da yazılı komutla Mac'inizde tıklayıp yazı yazabiliyor ve ekranı artık ardışık ekran görüntüleriyle değil canlı görüntüyle izliyor. OpenAI bu görüntüyü kaydetmediğini ve eğitimde kullanmadığını söylüyor.
+
+Apple da iOS 27.3'ü yayınladı. DonanımHaber'e göre güncellemeyle yeniden tasarlanan Sağlık uygulaması ve Türkçe Siri AI geliyor. 9to5Mac ise aynı sürümün 100'den fazla güvenlik açığını kapattığını yazıyor.
+
+Google'ın Gemini Agent'ı da bugün ABD, Kanada, Avustralya ve Güney Kore'de kullanıma açılmaya başladı. Ars Technica'ya göre asistan uygulamalar arasında çok adımlı işler yapabiliyor.
+
+Bilgisayarınızı bir yapay zekâya devretmek size güvenli gelir mi?
+
+#chatgpt #skydive #ios27 #gemini #yapayzeka #teknoloji

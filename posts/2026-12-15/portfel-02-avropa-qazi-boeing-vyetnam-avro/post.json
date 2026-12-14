@@ -1,0 +1,74 @@
+{
+ "page": {
+  "name": "Portfel",
+  "handle": "@portfel.news"
+ },
+ "theme": {
+  "bg": "#0B3A2B",
+  "fg": "#F8F8F0",
+  "accent": "#D6A419",
+  "muted": "#9BB3A8",
+  "mark": [
+   "port",
+   "fel",
+   1
+  ],
+  "note": "Maliyyə məsləhəti deyil"
+ },
+ "swipe": "Sürüşdür →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Davamı profildə ↑"
+ },
+ "finance": true,
+ "closing_title": "Daha çoxu üçün izləyin",
+ "closing_sub": "Hər gün bazar xəbərləri",
+ "style": "photo",
+ "stories": [
+  {
+   "tag": "QAZ",
+   "headline": "Avropada qaz *70 avrodan aşağı* düşdü",
+   "image": "assets/photos/shared/pexels_414837.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Bloomberg HT",
+   "sub": "Qiymət 6,55% azalıb; sentyabrın sonundan ilk dəfə 70 avronun altına enib.",
+   "layout": "number",
+   "number": "69,78 €",
+   "number_label": "meqavatt-saat üçün qaz qiyməti"
+  },
+  {
+   "tag": "AVİASİYA",
+   "headline": "Vyetnamdan *26 milyard dollarlıq* Boeing sazişi",
+   "image": "assets/photos/shared/pexels_534229.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "AZƏRTAC",
+   "points": [
+    "Sun Phu Quoc Airways 20-yədək Boeing 777X alacaq",
+    "Vietnam Airlines 19 ədəd 737 MAX 8 icarəyə götürür",
+    "Vyetnam və ABŞ idxal rüsumlarını da əhatə edən ticarət sazişi üzərində işləyir"
+   ]
+  },
+  {
+   "tag": "AVRO",
+   "headline": "Yeni avro əsginaslarının *dizaynı* seçildi",
+   "image": "assets/photos/shared/pexels_4386321.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "AZƏRTAC",
+   "points": [
+    "AMB quşlar, çaylar və Avropa institutlarının təsvirlərini seçdi",
+    "1200-dən çox iş arasından Almaniya studiyasının layihəsi qalib gəldi",
+    "Yeni əsginaslar 2030-cu illərin əvvəlində dövriyyəyə çıxacaq, mövcud olanlar qüvvədə qalacaq"
+   ]
+  }
+ ],
+ "caption": "Bloomberg HT-nin yazdığına görə, Avropada təbii qazın qiyməti 6,55% azalaraq meqavatt-saat üçün 69,78 avroya düşüb. Qiymət sentyabrın sonundan ilk dəfə 70 avronun altına enib. Səbəblər arasında ABŞ-dan rekord LNG göndərişləri, mülayim hava proqnozları və Asiyada zəif tələb göstərilir.\n\nVyetnamın iki aviaşirkəti “Boeing” ilə ümumi dəyəri 26 milyard dolları ötən saziş imzalayıb. AZƏRTAC-ın məlumatına görə, “Sun Phu Quoc Airways” 20-yədək 777X alacaq, “Vietnam Airlines” isə 19 ədəd 737 MAX 8 icarəyə götürəcək.\n\nAvropa Mərkəzi Bankı yeni avro əsginaslarının quşlar, çaylar və Avropa institutlarının təsvirləri olan dizaynını seçib. Onların 2030-cu illərin əvvəlində dövriyyəyə çıxması gözlənilir.\n\nAvropada qazın ucuzlaşması qışda enerji xərclərinə təsir edər?\n\n#qaz #avropa #boeing #vyetnam #avro #bazar\n\n⚠️ Maliyyə məsləhəti deyil. Yalnız məlumat xarakterlidir."
+}

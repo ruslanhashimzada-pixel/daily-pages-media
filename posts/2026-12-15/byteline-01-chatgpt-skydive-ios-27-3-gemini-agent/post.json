@@ -1,0 +1,65 @@
+{
+ "page": {
+  "name": "Byteline",
+  "handle": "@byteline.daily"
+ },
+ "theme": {
+  "bg": "#111111",
+  "fg": "#FFFFFF",
+  "accent": "#FF5A1F",
+  "muted": "#8C8C8C"
+ },
+ "swipe": "Kaydır →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Devamı profilde ↑"
+ },
+ "finance": false,
+ "closing_title": "Daha fazlası için takipte kalın",
+ "closing_sub": "Her gün teknoloji haberleri",
+ "style": "photo",
+ "stories": [
+  {
+   "tag": "YAPAY ZEKÂ",
+   "headline": "ChatGPT artık *Mac'inizi sizin yerinize* kullanıyor",
+   "image": "assets/photos/shared/pexels_1229861.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "9to5Mac",
+   "sub": "OpenAI'ın Skydive özelliği sesli ya da yazılı komutla ekranda tıklıyor ve yazıyor."
+  },
+  {
+   "tag": "APPLE",
+   "headline": "iOS 27.3 geldi: *Türkçe Siri AI* ve yeni Sağlık uygulaması",
+   "image": "assets/photos/shared/pexels_699122.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "DonanımHaber",
+   "points": [
+    "Apple iOS 27.3'ü yayınladı",
+    "Yeniden tasarlanan Sağlık uygulaması ve Türkçe Siri AI güncellemeyle geliyor",
+    "Güncelleme 100'den fazla güvenlik açığını da kapatıyor"
+   ]
+  },
+  {
+   "tag": "YAPAY ZEKÂ",
+   "headline": "Google'ın *Gemini Agent'ı* ücretsiz geliyor",
+   "image": "assets/photos/shared/pexels_8386440.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Ars Technica",
+   "points": [
+    "Yeni asistan uygulamalar arasında çok adımlı işler yapıyor",
+    "Bugün ABD, Kanada, Avustralya ve Güney Kore'de açılmaya başladı",
+    "Sohbet ve görevler bölümünün zamanla birleşmesi planlanıyor"
+   ]
+  }
+ ],
+ "caption": "OpenAI, ChatGPT'nin macOS uygulamasına Skydive'ı getirdi. 9to5Mac'in aktardığına göre özellik sesli ya da yazılı komutla Mac'inizde tıklayıp yazı yazabiliyor ve ekranı artık ardışık ekran görüntüleriyle değil canlı görüntüyle izliyor. OpenAI bu görüntüyü kaydetmediğini ve eğitimde kullanmadığını söylüyor.\n\nApple da iOS 27.3'ü yayınladı. DonanımHaber'e göre güncellemeyle yeniden tasarlanan Sağlık uygulaması ve Türkçe Siri AI geliyor. 9to5Mac ise aynı sürümün 100'den fazla güvenlik açığını kapattığını yazıyor.\n\nGoogle'ın Gemini Agent'ı da bugün ABD, Kanada, Avustralya ve Güney Kore'de kullanıma açılmaya başladı. Ars Technica'ya göre asistan uygulamalar arasında çok adımlı işler yapabiliyor.\n\nBilgisayarınızı bir yapay zekâya devretmek size güvenli gelir mi?\n\n#chatgpt #skydive #ios27 #gemini #yapayzeka #teknoloji"
+}

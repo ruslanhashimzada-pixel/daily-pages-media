@@ -1,0 +1,9 @@
+Windows'un IIS web sunucusundaki NemesIIS açığına saldırılar hafta sonu da sürdü. Ars Technica'ya göre saldırganlar ABD'de onlarca devlet sitesine ve yüzlerce üçüncü taraf sisteme girdi. Açığın önem derecesi 10 üzerinden 9,8; Huntress, Perşembe gününe kadar müşterilerinin 2.724 kurumunda 3 binden fazla sunucunun etkilendiğini söylüyor.
+
+Anthropic'in CEO'su Dario Amodei, CBS'in 60 Minutes programında yapay zekâ modellerinin içinde ne olduğunu tam bilmediklerini söyledi. BBC'nin aktardığına göre Amodei bunu 'köprü tasarlamaktan çok bitki yetiştirmeye' benzetti.
+
+Xbox tarafında ise GTA VI'daki bir başarım yüzünden birçok hesap yanlışlıkla 2 gün askıya alındı. Microsoft sorunu düzelttiğini açıkladı.
+
+Yapay zekânın nasıl çalıştığını bilmeden ona ne kadar güvenebiliriz?
+
+#windows #siberguvenlik #anthropic #xbox #gta6 #yapayzeka

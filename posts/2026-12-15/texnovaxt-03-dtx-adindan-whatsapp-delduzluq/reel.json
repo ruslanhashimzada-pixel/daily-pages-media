@@ -1,0 +1,52 @@
+{
+ "page": {
+  "name": "TexnoVaxt",
+  "handle": "@texnovaxt"
+ },
+ "theme": {
+  "bg": "#0B2342",
+  "fg": "#FFFFFF",
+  "accent": "#F5B400",
+  "muted": "#8FA3BF",
+  "mark": [
+   "texno",
+   "vaxt",
+   1
+  ]
+ },
+ "clips": [
+  {
+   "path": "assets/video/mixkit_29991.mp4",
+   "seconds": 4.5,
+   "start": 1
+  },
+  {
+   "path": "assets/video/pexels_7140931_device_closeup.mp4",
+   "seconds": 4.5,
+   "start": 1
+  },
+  {
+   "path": "assets/video/pexels_1085656_blue_cables.mp4",
+   "seconds": 4.5,
+   "start": 1
+  }
+ ],
+ "label": "DTX adından *WhatsApp dələduzluğu* davam edir",
+ "subs": [
+  [
+   0.8,
+   "Dələduzlar DTX-nin emblemindən və əməkdaşlarının adından istifadə edir"
+  ],
+  [
+   4.8,
+   "WhatsApp-da hesabınızın təhlükədə olduğunu deyib kart məlumatı istəyirlər"
+  ],
+  [
+   9.0,
+   "DTX: şübhəli zəng və mesaj olarsa, dərhal 1656 qaynar xəttinə bildirin"
+  ]
+ ],
+ "mark": "© APA",
+ "date": "2026-12-15",
+ "caption": "APA-nın yaydığı məlumata görə, Dövlət Təhlükəsizliyi Xidməti kiberdələduzların xidmətin emblemindən və əməkdaşlarının adından istifadə etməsi barədə növbəti dəfə xəbərdarlıq edib. Dələduzlar əsasən WhatsApp vasitəsilə əlaqə saxlayıb bank hesabının təhlükədə olduğunu deyir, şəxsi və kart məlumatlarını istəyir.\n\nQurum bildirir ki, dövlət qurumları və banklar belə tələbləri ani mesajlaşma tətbiqləri ilə irəli sürmür. Şübhəli hal olarsa, ünsiyyəti dayandırıb DTX-nin 1656 qaynar xəttinə məlumat verin.\n\nSizə belə mesaj gəlibmi?\n\n#kiberdələduzluq #DTX #whatsapp #təhlükəsizlik #azərbaycan"
+}

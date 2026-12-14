@@ -1,0 +1,73 @@
+{
+ "page": {
+  "name": "TexnoVaxt",
+  "handle": "@texnovaxt"
+ },
+ "theme": {
+  "bg": "#0B2342",
+  "fg": "#FFFFFF",
+  "accent": "#F5B400",
+  "muted": "#8FA3BF",
+  "mark": [
+   "texno",
+   "vaxt",
+   1
+  ]
+ },
+ "swipe": "Sürüşdür →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Davamı profildə ↑"
+ },
+ "finance": false,
+ "closing_title": "Daha çoxu üçün izləyin",
+ "closing_sub": "Hər gün texnologiya xəbərləri",
+ "style": "photo",
+ "stories": [
+  {
+   "tag": "AZƏRBAYCAN",
+   "headline": "Texnopark rezidentlərinə *20 illik* vergi güzəşti planlaşdırılır",
+   "image": "assets/photos/shared/pexels_2041627.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "APA",
+   "sub": "2027-ci il yanvarın 1-dən qüvvəyə minəcək qanun yeni rezidentlər üçün nəzərdə tutulur.",
+   "layout": "number",
+   "number": "20 il",
+   "number_label": "gəlir, mənfəət, dividend, əmlak və torpaq vergiləri üzrə güzəşt"
+  },
+  {
+   "tag": "TƏHLÜKƏSİZLİK",
+   "headline": "Windows-un *kritik açığı* hələ də istismar olunur",
+   "image": "assets/photos/shared/pexels_207580.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Ars Technica",
+   "points": [
+    "IIS veb serverindəki NemesIIS açığının ciddilik dərəcəsi 10-dan 9,8-dir",
+    "Huntress: 2 724 təşkilatda 3 mindən çox server təsirlənib",
+    "Yamanı ilk saatlarda quraşdırmayan serverlər təhlükəli sayılır"
+   ]
+  },
+  {
+   "tag": "APPLE",
+   "headline": "iOS 27.3 *100-dən çox* təhlükəsizlik boşluğunu bağlayır",
+   "image": "assets/photos/shared/pexels_2148222.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "9to5Mac",
+   "points": [
+    "Apple iOS 27.3-ü buraxdı",
+    "Yenilənmiş Health tətbiqi və Siri AI genişlənməsi gətirir",
+    "Apple həmişə ən son yeniləməni dərhal quraşdırmağı tövsiyə edir"
+   ]
+  }
+ ],
+ "caption": "Azərbaycan 2026–2028-ci illər üzrə rəqəmsal inkişaf planı çərçivəsində texnologiya şirkətləri üçün 20 illik vergi güzəştləri planlaşdırır. APA-nın “The Recursive” nəşrinə istinadən yazdığına görə, 2027-ci il yanvarın 1-dən texnoparkların yeni rezidentləri üçün güzəştləri nəzərdə tutan qanun qüvvəyə minəcək. Güzəştlər gəlir, mənfəət, dividend, əmlak və torpaq vergilərini əhatə edir.\n\nWindows-un IIS veb serverindəki NemesIIS açığına hücumlar həftə sonu da davam edib. Ars Technica-ya görə, hakerlər ABŞ-da onlarla dövlət saytına və yüzlərlə üçüncü tərəf sistemə daxil olub. Açığın ciddilik dərəcəsi 10 üzərindən 9,8-dir.\n\nApple isə iOS 27.3-ü buraxdı. 9to5Mac yeniləmənin 100-dən çox təhlükəsizlik boşluğunu bağladığını yazır.\n\nTexnopark güzəştləri Azərbaycana daha çox startap cəlb edə bilərmi?\n\n#texnopark #vergi #azərbaycan #windows #ios27 #texnologiya"
+}

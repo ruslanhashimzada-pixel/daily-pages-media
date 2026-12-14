@@ -1,0 +1,66 @@
+{
+ "page": {
+  "name": "Byteline",
+  "handle": "@byteline.daily"
+ },
+ "theme": {
+  "bg": "#111111",
+  "fg": "#FFFFFF",
+  "accent": "#FF5A1F",
+  "muted": "#8C8C8C"
+ },
+ "swipe": "Kaydır →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Devamı profilde ↑"
+ },
+ "finance": false,
+ "closing_title": "Daha fazlası için takipte kalın",
+ "closing_sub": "Her gün teknoloji haberleri",
+ "style": "photo",
+ "stories": [
+  {
+   "tag": "GÜVENLİK",
+   "headline": "Windows açığı *onlarca devlet sitesini* vurdu",
+   "image": "assets/photos/shared/pexels_5380642.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Ars Technica",
+   "sub": "IIS'teki 9,8 puanlık NemesIIS açığına saldırılar yamadan sonra da sürüyor.",
+   "layout": "boxes"
+  },
+  {
+   "tag": "YAPAY ZEKÂ",
+   "headline": "Anthropic CEO'su: Modellerin *nasıl çalıştığını bilmiyoruz*",
+   "image": "assets/photos/shared/pexels_2599244.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "BBC",
+   "points": [
+    "Dario Amodei, 60 Minutes'ta konuştu",
+    "Yapay zekâ için 'köprü tasarlamaktan çok bitki yetiştirmeye benziyor' dedi",
+    "İnsanlığı yok etme riskinin yüzde 10'dan 'çok daha düşük' olduğunu söyledi"
+   ]
+  },
+  {
+   "tag": "OYUN",
+   "headline": "Xbox'ta *GTA VI başarımı* hesapları askıya aldırdı",
+   "image": "assets/photos/shared/pexels_3165335.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Ars Technica",
+   "points": [
+    "Küfür içeren bir GTA VI başarımı herkese açık akışa otomatik düşüyordu",
+    "Şikâyet edilen hesaplar otomatik olarak 2 gün askıya alınıyordu",
+    "Microsoft hatalı askıya almaları düzelttiğini açıkladı"
+   ]
+  }
+ ],
+ "caption": "Windows'un IIS web sunucusundaki NemesIIS açığına saldırılar hafta sonu da sürdü. Ars Technica'ya göre saldırganlar ABD'de onlarca devlet sitesine ve yüzlerce üçüncü taraf sisteme girdi. Açığın önem derecesi 10 üzerinden 9,8; Huntress, Perşembe gününe kadar müşterilerinin 2.724 kurumunda 3 binden fazla sunucunun etkilendiğini söylüyor.\n\nAnthropic'in CEO'su Dario Amodei, CBS'in 60 Minutes programında yapay zekâ modellerinin içinde ne olduğunu tam bilmediklerini söyledi. BBC'nin aktardığına göre Amodei bunu 'köprü tasarlamaktan çok bitki yetiştirmeye' benzetti.\n\nXbox tarafında ise GTA VI'daki bir başarım yüzünden birçok hesap yanlışlıkla 2 gün askıya alındı. Microsoft sorunu düzelttiğini açıkladı.\n\nYapay zekânın nasıl çalıştığını bilmeden ona ne kadar güvenebiliriz?\n\n#windows #siberguvenlik #anthropic #xbox #gta6 #yapayzeka"
+}

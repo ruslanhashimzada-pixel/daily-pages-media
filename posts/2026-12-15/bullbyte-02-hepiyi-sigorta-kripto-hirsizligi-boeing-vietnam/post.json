@@ -1,0 +1,73 @@
+{
+ "page": {
+  "name": "BullByte",
+  "handle": "@bullbyte.daily"
+ },
+ "theme": {
+  "bg": "#0F1B2D",
+  "fg": "#F5F5F0",
+  "accent": "#2DB563",
+  "muted": "#8C96A3",
+  "mark": [
+   "bull",
+   "byte",
+   0
+  ],
+  "note": "Yatırım tavsiyesi değildir"
+ },
+ "swipe": "Kaydır →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Devamı profilde ↑"
+ },
+ "finance": true,
+ "closing_title": "Daha fazlası için takipte kalın",
+ "closing_sub": "Her gün piyasa haberleri",
+ "style": "photo",
+ "stories": [
+  {
+   "tag": "ŞİRKET",
+   "headline": "Hepiyi Sigorta'daki pay *UNIQA'ya* satılıyor",
+   "image": "assets/photos/shared/pexels_3183197.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "KAP / Bloomberg HT",
+   "sub": "Doğan Holding'in bağlı ortaklığı yüzde 65,01'lik payı için sözleşme imzaladı.",
+   "layout": "number",
+   "number": "682,6 mn $",
+   "number_label": "Hepiyi Sigorta'nın yüzde 65,01'lik payı için UNIQA ile anlaşıldı"
+  },
+  {
+   "tag": "KRİPTO",
+   "headline": "Kripto hırsızlığı 2026'da *9 milyar dolarla* rekor kırdı",
+   "image": "assets/photos/shared/pexels_730547.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Bloomberg HT",
+   "points": [
+    "TRM Labs'e göre çalınan varlıklar yıllık yüzde 210 arttı",
+    "Ekim'deki 6,36 milyar dolarlık Binance saldırısı toplamın yaklaşık yüzde 70'ini oluşturdu"
+   ]
+  },
+  {
+   "tag": "HAVACILIK",
+   "headline": "Vietnam'dan *26 milyar dolarlık* Boeing anlaşması",
+   "image": "assets/photos/shared/pexels_681335.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Trend",
+   "points": [
+    "Sun Phu Quoc Airways 20'ye kadar Boeing 777X alacak",
+    "Vietnam Airlines 19 adet 737 MAX 8 kiralayacak",
+    "Vietnam ile ABD ayrıca ithalat vergilerini de kapsayan bir ticaret anlaşması üzerinde çalışıyor"
+   ]
+  }
+ ],
+ "caption": "Doğan Holding'in bağlı ortaklığı Öncü Girişim, Hepiyi Sigorta'daki yüzde 65,01'lik payını 682,6 milyon dolara UNIQA Österreich Versicherungen'e satmak için sözleşme imzaladı. KAP açıklamasına göre işlem, yasal onayların alınmasıyla tamamlanacak.\n\nTRM Labs raporuna göre kripto saldırılarında çalınan varlıkların değeri 2026'da yüzde 210 artışla yaklaşık 9 milyar dolara çıkarak rekor kırdı. Ekim'deki 6,36 milyar dolarlık Binance saldırısı toplamın yaklaşık yüzde 70'ini oluşturuyor.\n\nVietnamlı iki havayolu ise Boeing ile toplam 26 milyar doları aşan anlaşma imzaladı: Sun Phu Quoc Airways 20'ye kadar 777X alacak, Vietnam Airlines 19 adet 737 MAX 8 kiralayacak.\n\nSizce kripto güvenliği gelecek yıl düzelir mi?\n\n#hepiyisigorta #kripto #boeing #vietnam #borsa #ekonomi\n\n⚠️ Yatırım tavsiyesi değildir. Yalnızca bilgilendirme amaçlıdır."
+}

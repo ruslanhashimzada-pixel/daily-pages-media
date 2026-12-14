@@ -1,0 +1,71 @@
+{
+ "page": {
+  "name": "BullByte",
+  "handle": "@bullbyte.daily"
+ },
+ "theme": {
+  "bg": "#0F1B2D",
+  "fg": "#F5F5F0",
+  "accent": "#2DB563",
+  "muted": "#8C96A3",
+  "mark": [
+   "bull",
+   "byte",
+   0
+  ],
+  "note": "Yatırım tavsiyesi değildir"
+ },
+ "swipe": "Kaydır →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Devamı profilde ↑"
+ },
+ "finance": true,
+ "closing_title": "Daha fazlası için takipte kalın",
+ "closing_sub": "Her gün piyasa haberleri",
+ "style": "photo",
+ "stories": [
+  {
+   "tag": "PETROL",
+   "headline": "bp, Kuzey Denizi'nden *3,6 milyar dolara* çekiliyor",
+   "image": "assets/photos/offshore_platform.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "BBC",
+   "sub": "Serica Energy'ye satışın 2027 sonunda tamamlanması bekleniyor; bp 60 yıllık Kuzey Denizi faaliyetini bitiriyor."
+  },
+  {
+   "tag": "DOĞALGAZ",
+   "headline": "Avrupa'da gaz fiyatı *70 euronun altına* indi",
+   "image": "assets/photos/shared/pexels_247763.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Bloomberg HT",
+   "points": [
+    "Fiyat yüzde 6,55 düşüşle MWh başına 69,78 euro oldu",
+    "Eylül sonundan bu yana ilk kez 70 euronun altına indi",
+    "Rekor ABD LNG sevkiyatları, ılıman hava tahminleri ve Asya'daki zayıf talep etkili oldu"
+   ]
+  },
+  {
+   "tag": "LNG",
+   "headline": "Katar, Hindistan'ın LNG sözleşmesini *üçte bir* kıstı",
+   "image": "assets/photos/shared/pexels_1105766.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "OilPrice",
+   "points": [
+    "Petronet LNG, QatarEnergy'nin 2027 hacmini üçte bir azalttığını bildirdi",
+    "Katar üretim tesislerindeki hasar gerekçe gösterildi",
+    "İtalya'nın Edison'ı da gelecek yıl sözleşmeli kargoların üçte ikisini bekliyor"
+   ]
+  }
+ ],
+ "caption": "bp, Kuzey Denizi'ndeki kalan varlıklarını 3,6 milyar dolara Serica Energy'ye satıyor. BBC'ye göre anlaşmanın gelecek yılın sonuna kadar tamamlanması bekleniyor ve bp bununla İngiliz sularındaki 60 yılı aşkın faaliyetine son veriyor. OilPrice'a göre Serica zaten ülkenin gaz üretiminin yaklaşık yüzde 10'unu işletiyor.\n\nAvrupa'da doğalgaz fiyatı Bloomberg HT'nin aktardığına göre yüzde 6,55 düşüp megavatsaat başına 69,78 euroya indi ve Eylül sonundan bu yana ilk kez 70 euronun altına geriledi.\n\nHindistan'ın en büyük gaz ithalatçısı Petronet LNG ise QatarEnergy'nin 2027 sözleşme hacmini üçte bir azalttığını bildirdi.\n\nEnerji fiyatlarında sizce bu sakin görünüm kalıcı olur mu?\n\n#bp #kuzeydenizi #doğalgaz #lng #enerji #piyasalar\n\n⚠️ Yatırım tavsiyesi değildir. Yalnızca bilgilendirme amaçlıdır."
+}

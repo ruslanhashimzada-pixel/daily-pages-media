@@ -1,0 +1,53 @@
+{
+ "page": {
+  "name": "Portfel",
+  "handle": "@portfel.news"
+ },
+ "theme": {
+  "bg": "#0B3A2B",
+  "fg": "#F8F8F0",
+  "accent": "#D6A419",
+  "muted": "#9BB3A8",
+  "mark": [
+   "port",
+   "fel",
+   1
+  ],
+  "note": "Maliyyə məsləhəti deyil"
+ },
+ "clips": [
+  {
+   "path": "assets/video/mixkit_45661.mp4",
+   "seconds": 4.5,
+   "start": 1
+  },
+  {
+   "path": "assets/video/mixkit_14114.mp4",
+   "seconds": 4.5,
+   "start": 1
+  },
+  {
+   "path": "assets/video/mixkit_2230.mp4",
+   "seconds": 4.5,
+   "start": 1
+  }
+ ],
+ "label": "Kərkük–Ceyhan *neft kəmərində* sızma",
+ "subs": [
+  [
+   0.8,
+   "İraqın Kərkük–Ceyhan neft kəmərində sızma səbəbindən axın dayandırıldı"
+  ],
+  [
+   4.8,
+   "Mənbəyə görə, dayanmazdan əvvəl kəmərdən gündə təxminən 300 min barel keçirdi"
+  ],
+  [
+   9.0,
+   "Təmir gedir, nasosun bir neçə saata bərpa olunması gözlənilir"
+  ]
+ ],
+ "mark": "© OilPrice",
+ "date": "2026-12-15",
+ "caption": "OilPrice-ın yazdığına görə, İraqın Kərkük–Ceyhan neft kəmərində sızma səbəbindən bazar ertəsi neft axını dayandırılıb. İraqın Şimal Neft Şirkətindən bir mənbə Shafaq News-a bildirib ki, dayanmadan əvvəl kəmərdən gündə təxminən 300 min barel neft keçirdi. Təmir işləri gedir, nasosun bir neçə saata bərpa olunması gözlənilir.\n\nSizcə bu cür fasilələr neft bazarına təsir edərmi?\n\n#neft #iraq #ceyhan #enerji #bazar\n\n⚠️ Maliyyə məsləhəti deyil. Yalnız məlumat xarakterlidir."
+}
