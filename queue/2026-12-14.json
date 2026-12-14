@@ -14,7 +14,9 @@
       ],
       "story": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/bullbyte/2026-12-14-01-altin-100-ton-rusya-cin-gaz-petrol-ithalati/story.jpg",
       "publish_at": "2026-12-14T09:00:00+03:00",
-      "status": "pending"
+      "status": "failed",
+      "error": "Graph API error on POST 17841480819811420/media_publish: {\"error\":{\"message\":\"An unknown error has occurred.\",\"code\":1,\"type\":\"OAuthException\",\"fbtrace_id\":\"AbLBEBMXcYxeYRX0OzuGLEm\"}}",
+      "at": "2026-12-14T06:15:53+00:00"
     },
     {
       "id": "bullbyte-03-exxon-guyana-1-1-milyon-varil",
