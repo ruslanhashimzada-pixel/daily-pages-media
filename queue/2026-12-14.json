@@ -223,7 +223,14 @@
         "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-14-02-alphafold-kinome-playstation-exynos/slide_04.jpg"
       ],
       "publish_at": "2026-12-14T18:00:00+04:00",
-      "status": "pending"
+      "status": "done",
+      "result": {
+        "post": {
+          "id": "18177464938505098",
+          "link": "https://www.instagram.com/p/Dg7pt44jVPQ/"
+        }
+      },
+      "at": "2026-12-14T14:19:30+00:00"
     }
   ]
 }
