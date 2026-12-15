@@ -166,7 +166,14 @@
         "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/portfel/2026-12-15-02-avropa-qazi-boeing-vyetnam-avro/slide_04.jpg"
       ],
       "publish_at": "2026-12-15T18:00:00+04:00",
-      "status": "pending"
+      "status": "done",
+      "result": {
+        "post": {
+          "id": "18141775090634246",
+          "link": "https://www.instagram.com/p/Dg-MwCqCSn-/"
+        }
+      },
+      "at": "2026-12-15T14:04:09+00:00"
     },
     {
       "id": "portfel-03-kerkuk-ceyhan-neft-kemeri-sizma",
