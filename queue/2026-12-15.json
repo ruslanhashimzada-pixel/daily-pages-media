@@ -236,7 +236,14 @@
         "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-15-02-texnopark-vergi-nemesiis-ios-27-3/slide_04.jpg"
       ],
       "publish_at": "2026-12-15T18:00:00+04:00",
-      "status": "pending"
+      "status": "done",
+      "result": {
+        "post": {
+          "id": "18363345802223563",
+          "link": "https://www.instagram.com/p/Dg-PVQ0kf1x/"
+        }
+      },
+      "at": "2026-12-15T14:26:41+00:00"
     },
     {
       "id": "texnovaxt-03-dtx-adindan-whatsapp-delduzluq",
