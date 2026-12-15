@@ -110,7 +110,14 @@
         "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-15-02-nemesiis-amodei-xbox-gta/slide_04.jpg"
       ],
       "publish_at": "2026-12-15T18:00:00+03:00",
-      "status": "pending"
+      "status": "done",
+      "result": {
+        "post": {
+          "id": "18113590892255750",
+          "link": "https://www.instagram.com/p/Dg-Vgd5lh7H/"
+        }
+      },
+      "at": "2026-12-15T15:20:37+00:00"
     },
     {
       "id": "byteline-03-meta-kesinti-siber-saldiri-degil",
