@@ -54,7 +54,14 @@
       "cover": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/bullbyte/2026-12-15-03-oecd-petrol-stoklari/cover.jpg",
       "music": "D",
       "publish_at": "2026-12-15T13:30:00+03:00",
-      "status": "pending"
+      "status": "done",
+      "result": {
+        "reel": {
+          "id": "17880259065587673",
+          "link": "https://www.instagram.com/reel/Dg92igIxrfV/"
+        }
+      },
+      "at": "2026-12-15T10:50:08+00:00"
     },
     {
       "id": "byteline-01-chatgpt-skydive-ios-27-3-gemini-agent",
