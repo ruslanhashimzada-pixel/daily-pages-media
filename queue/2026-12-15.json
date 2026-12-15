@@ -59,7 +59,18 @@
       ],
       "story": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-15-01-chatgpt-skydive-ios-27-3-gemini-agent/story.jpg",
       "publish_at": "2026-12-15T09:00:00+03:00",
-      "status": "pending"
+      "status": "done",
+      "result": {
+        "post": {
+          "id": "18215245975369087",
+          "link": "https://www.instagram.com/p/Dg9XTaYFfqX/"
+        },
+        "story": {
+          "id": "18030315947739569",
+          "link": "https://www.instagram.com/stories/byteline.daily/4052498473974420909"
+        }
+      },
+      "at": "2026-12-15T06:18:14+00:00"
     },
     {
       "id": "byteline-02-nemesiis-amodei-xbox-gta",
