@@ -104,7 +104,18 @@
       ],
       "story": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/portfel/2026-12-15-01-orta-dehliz-abb-bp-simal-denizi/story.jpg",
       "publish_at": "2026-12-15T09:00:00+04:00",
-      "status": "pending"
+      "status": "done",
+      "result": {
+        "post": {
+          "id": "17965655568011545",
+          "link": "https://www.instagram.com/p/Dg9QpB3jjla/"
+        },
+        "story": {
+          "id": "18120948929026653",
+          "link": "https://www.instagram.com/stories/portfel.news/4052468994325438257"
+        }
+      },
+      "at": "2026-12-15T05:19:38+00:00"
     },
     {
       "id": "portfel-02-avropa-qazi-boeing-vyetnam-avro",
