@@ -1,0 +1,53 @@
+{
+ "page": {
+  "name": "BullByte",
+  "handle": "@bullbyte.daily"
+ },
+ "theme": {
+  "bg": "#0F1B2D",
+  "fg": "#F5F5F0",
+  "accent": "#2DB563",
+  "muted": "#8C96A3",
+  "mark": [
+   "bull",
+   "byte",
+   0
+  ],
+  "note": "Yatırım tavsiyesi değildir"
+ },
+ "clips": [
+  {
+   "path": "assets/video/mixkit_13935.mp4",
+   "seconds": 4.5,
+   "start": 1
+  },
+  {
+   "path": "assets/video/mixkit_20857.mp4",
+   "seconds": 4.5,
+   "start": 1
+  },
+  {
+   "path": "assets/video/mixkit_20858.mp4",
+   "seconds": 4.5,
+   "start": 1
+  }
+ ],
+ "label": "Sinopec: Petrol talebi *2030'dan önce* zirve yapabilir",
+ "subs": [
+  [
+   0.8,
+   "Çinli rafineri devi Sinopec yıllık enerji görünümünü yayımladı"
+  ],
+  [
+   4.8,
+   "Küresel petrol talebi 2030'dan önce günlük yaklaşık 105,6 milyon varilde zirve yapabilir"
+  ],
+  [
+   9.0,
+   "Toplam birincil enerji tüketiminin ise 2040 civarında zirveye ulaşması bekleniyor"
+  ]
+ ],
+ "mark": "© OilPrice",
+ "date": "2026-12-16",
+ "caption": "OilPrice'ın aktardığına göre Çinli rafineri devi Sinopec yıllık enerji görünümünde küresel petrol talebinin 2030'dan önce günlük yaklaşık 105,6 milyon varilde zirve yapabileceğini söyledi. Şirkete göre toplam birincil enerji tüketimi ise 2040 civarında zirveye ulaşacak.\n\nSizce petrol talebi gerçekten 2030'dan önce zirve yapar mı?\n\n#sinopec #petrol #enerji #talep #piyasalar\n\n⚠️ Yatırım tavsiyesi değildir. Yalnızca bilgilendirme amaçlıdır."
+}

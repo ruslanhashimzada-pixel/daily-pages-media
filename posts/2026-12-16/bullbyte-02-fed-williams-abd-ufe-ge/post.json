@@ -1,0 +1,72 @@
+{
+ "page": {
+  "name": "BullByte",
+  "handle": "@bullbyte.daily"
+ },
+ "theme": {
+  "bg": "#0F1B2D",
+  "fg": "#F5F5F0",
+  "accent": "#2DB563",
+  "muted": "#8C96A3",
+  "mark": [
+   "bull",
+   "byte",
+   0
+  ],
+  "note": "Yatırım tavsiyesi değildir"
+ },
+ "swipe": "Kaydır →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Devamı profilde ↑"
+ },
+ "finance": true,
+ "closing_title": "Daha fazlası için takipte kalın",
+ "closing_sub": "Her gün piyasa haberleri",
+ "style": "photo",
+ "stories": [
+  {
+   "tag": "FED",
+   "headline": "Williams: 2027'de *ilave sıkılaşma* gerekebilir",
+   "image": "assets/photos/shared/pexels_534216.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Bloomberg HT",
+   "sub": "New York Fed Başkanı, enflasyondaki temel eğilimin henüz istenen yönde ilerlemediğini söyledi.",
+   "layout": "boxes"
+  },
+  {
+   "tag": "ABD VERİSİ",
+   "headline": "ABD'de üretici fiyatları *yıllık yüzde 5,7* arttı",
+   "image": "assets/photos/shared/pexels_6801648.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Bloomberg HT / AA",
+   "points": [
+    "Kasım'da ÜFE aylık yüzde 0,1 düştü, beklenti de düşüş yönündeydi",
+    "Çekirdek ÜFE aylık yüzde 0,4 ile tahminlerin üzerinde geldi",
+    "Enerji fiyatları aylık bazda yüzde 6,8 geriledi"
+   ]
+  },
+  {
+   "tag": "ŞİRKET",
+   "headline": "GE Aerospace ABD ordusu için *350 milyon dolarlık* motor tesisi kuruyor",
+   "image": "assets/photos/shared/pexels_1105766.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "AA / Bloomberg HT",
+   "points": [
+    "Tesis Ohio'nun güneybatısında kurulacak",
+    "Yaklaşık 250 kişiye istihdam bekleniyor",
+    "Tesisin 2030'ların başında faaliyete geçmesi hedefleniyor"
+   ]
+  }
+ ],
+ "caption": "New York Fed Başkanı John Williams, Bloomberg'in etkinliği için hazırladığı konuşmada gelecek yıl para politikasında bir miktar daha sıkılaştırmanın muhtemelen uygun olacağını söyledi. Bloomberg HT'ye göre Fed geçen hafta faizi 25 baz puan artırmıştı ve yetkililer 2027'de toplam 50 baz puanlık ek artışa işaret ediyor.\n\nABD'de üretici fiyat endeksi kasımda aylık yüzde 0,1 düşerken yıllık yüzde 5,7 arttı. Çekirdek ÜFE ise aylık yüzde 0,4 ile beklentinin üzerinde geldi.\n\nGE Aerospace, ABD ordusu için gelişmiş motor üretecek bir tesise Ohio'da yaklaşık 350 milyon dolar yatırım yapacağını açıkladı. Tesisin yaklaşık 250 kişiye istihdam sağlaması ve 2030'ların başında devreye girmesi bekleniyor.\n\nSizce enflasyon verisi faiz beklentilerini nasıl etkiler?\n\n#fed #enflasyon #üfe #geaerospace #faiz #piyasalar\n\n⚠️ Yatırım tavsiyesi değildir. Yalnızca bilgilendirme amaçlıdır."
+}

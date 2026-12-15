@@ -1,0 +1,71 @@
+{
+ "page": {
+  "name": "TexnoVaxt",
+  "handle": "@texnovaxt"
+ },
+ "theme": {
+  "bg": "#0B2342",
+  "fg": "#FFFFFF",
+  "accent": "#F5B400",
+  "muted": "#8FA3BF",
+  "mark": [
+   "texno",
+   "vaxt",
+   1
+  ]
+ },
+ "swipe": "Sürüşdür →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Davamı profildə ↑"
+ },
+ "finance": true,
+ "closing_title": "Daha çoxu üçün izləyin",
+ "closing_sub": "Hər gün texnologiya xəbərləri",
+ "style": "photo",
+ "stories": [
+  {
+   "tag": "AVTOMOBİL",
+   "headline": "AB ölkələri *Tesla*-nın sürücü dəstək sistemini təsdiqlədi",
+   "image": "assets/photos/shared/pexels_681335.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Reuters",
+   "sub": "Brüsseldə 27 üzv ölkənin nümayəndələri səsvermədə iştirak edib.",
+   "layout": "boxes"
+  },
+  {
+   "tag": "SOSİAL ŞƏBƏKƏ",
+   "headline": "Bluesky-da *postu redaktə etmək* funksiyası test olunur",
+   "image": "assets/photos/shared/pexels_699122.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "The Verge",
+   "points": [
+    "Funksiya beta rejimindədir: Settings > Beta features",
+    "Paylaşımdan sonra 5 dəqiqə vaxt var, mətn və alt mətn dəyişdirilir",
+    "Redaktə tarixçəsi hamıya açıqdır"
+   ]
+  },
+  {
+   "tag": "BULUD",
+   "headline": "Azure-dakı *11 saatlıq* nasazlıq Hindistanda uçuşlara təsir etdi",
+   "image": "assets/photos/shared/pexels_5473298.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Ars Technica",
+   "points": [
+    "Microsoft-a görə nasazlıq 13 dekabr 17:20 UTC-dən 14 dekabr 04:30 UTC-yə qədər davam edib",
+    "Saxlama klasterlərindəki xəta asılı xidmətlərə yayılıb",
+    "Microsoft kiber hücuma dair sübut tapılmadığını bildirib"
+   ]
+  }
+ ],
+ "caption": "AB ölkələri Tesla-nın \"Assisted Driving\" sürücü dəstək sistemini təsdiqlədi. Reuters və Bloomberg HT-nin yazdığına görə Brüsseldə 27 üzv ölkənin nümayəndələri səsvermədə iştirak edib. Tesla Avropa Komissiyasının qərarı dərc ediləndən sonra proqram təminatını müştərilərə təqdim etməyə başlayacaq.\n\nBluesky-da paylaşımı redaktə etmək funksiyası beta rejimində test olunur. The Verge-ə görə post dərc ediləndən sonra 5 dəqiqə ərzində mətni düzəltmək olur, redaktə tarixçəsi isə açıqdır.\n\nArs Technica Microsoft-un hesabatına əsasən yazır ki, Azure-da 11 saatdan uzun davam edən nasazlıq Hindistanda yüzlərlə uçuşun ləğvinə təsir edib. Microsoft kiber hücuma dair sübut olmadığını deyir, ətraflı hesabatı isə hələ dərc etməyib.\n\nMaşının sürücülüyünü tam etibar edərdinizmi?\n\n#tesla #bluesky #azure #microsoft #texnologiya #avtomobil\n\nℹ️ Yalnız məlumat üçündür, maliyyə məsləhəti deyil."
+}

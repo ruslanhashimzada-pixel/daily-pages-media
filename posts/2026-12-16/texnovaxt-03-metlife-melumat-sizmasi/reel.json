@@ -1,0 +1,52 @@
+{
+ "page": {
+  "name": "TexnoVaxt",
+  "handle": "@texnovaxt"
+ },
+ "theme": {
+  "bg": "#0B2342",
+  "fg": "#FFFFFF",
+  "accent": "#F5B400",
+  "muted": "#8FA3BF",
+  "mark": [
+   "texno",
+   "vaxt",
+   1
+  ]
+ },
+ "clips": [
+  {
+   "path": "assets/video/mixkit_29991.mp4",
+   "seconds": 4.5,
+   "start": 1
+  },
+  {
+   "path": "assets/video/mixkit_23282.mp4",
+   "seconds": 4.5,
+   "start": 1
+  },
+  {
+   "path": "assets/video/pexels_1085656_blue_cables.mp4",
+   "seconds": 4.5,
+   "start": 1
+  }
+ ],
+ "label": "MetLife *məlumat sızmasını* təsdiqlədi",
+ "subs": [
+  [
+   0.8,
+   "MetLife noyabrdakı kiber hücumda müştəri məlumatlarının oğurlandığını təsdiqlədi"
+  ],
+  [
+   4.8,
+   "Məlumatlar ABŞ-dakı qrup müavinətləri portalından açıqlanıb"
+  ],
+  [
+   9.0,
+   "Dəqiq hansı məlumatların və neçə nəfərin təsirləndiyi hələ bəlli deyil"
+  ]
+ ],
+ "mark": "© Bloomberg HT",
+ "date": "2026-12-16",
+ "caption": "Bloomberg HT-nin yazdığına görə sığorta şirkəti MetLife noyabrdakı kiber hücum zamanı ABŞ-dakı müştərilərinin məlumatlarının oğurlandığını təsdiqləyib. Şirkət ABŞ Qiymətli Kağızlar və Birja Komissiyasına təqdim etdiyi bildirişdə qrup müavinətləri portalındakı məlumatların açıqlandığını qeyd edib. Hansı məlumatların oğurlandığı və neçə nəfərin təsirləndiyi hələ bəlli deyil.\n\nŞirkətlərin sizin məlumatlarınızı qoruduğuna nə qədər güvənirsiniz?\n\n#metlife #kiberhücum #məlumatsızması #təhlükəsizlik #texnologiya"
+}

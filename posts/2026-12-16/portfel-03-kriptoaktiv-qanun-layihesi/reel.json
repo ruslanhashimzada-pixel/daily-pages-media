@@ -1,0 +1,53 @@
+{
+ "page": {
+  "name": "Portfel",
+  "handle": "@portfel.news"
+ },
+ "theme": {
+  "bg": "#0B3A2B",
+  "fg": "#F8F8F0",
+  "accent": "#D6A419",
+  "muted": "#9BB3A8",
+  "mark": [
+   "port",
+   "fel",
+   1
+  ],
+  "note": "Maliyyə məsləhəti deyil"
+ },
+ "clips": [
+  {
+   "path": "assets/video/mixkit_14114.mp4",
+   "seconds": 4.5,
+   "start": 1
+  },
+  {
+   "path": "assets/video/mixkit_45661.mp4",
+   "seconds": 4.5,
+   "start": 1
+  },
+  {
+   "path": "assets/video/mixkit_18249.mp4",
+   "seconds": 4.5,
+   "start": 1
+  }
+ ],
+ "label": "Kriptoaktivlər bazarı üçün *qanun layihəsi* qəbul olundu",
+ "subs": [
+  [
+   0.8,
+   "Milli Məclis \"Kriptoaktivlər bazarı haqqında\" qanun layihəsini birinci oxunuşda qəbul edib"
+  ],
+  [
+   4.8,
+   "Layihə bu sahədəki xidmətlərin hüquqi çərçivəsini müəyyən edir"
+  ],
+  [
+   9.0,
+   "Trend və Report.az-a görə token buraxılışı və xidmətlər üzrə dövlət rüsumları da nəzərdə tutulur"
+  ]
+ ],
+ "mark": "© Report.az",
+ "date": "2026-12-16",
+ "caption": "Report.az və Trend-in yazdığına görə Milli Məclis \"Kriptoaktivlər bazarı haqqında\" qanun layihəsini birinci oxunuşda qəbul edib. APA layihənin bu sahədəki xidmətləri müəyyən etdiyini qeyd edir. Sessiyada token buraxılışı və kriptoaktiv xidmət təchizatçıları üzrə dövlət rüsumları da müzakirə olunub.\n\nSizcə qanunla tənzimləmə kripto bazarına inamı artırar?\n\n#kriptoaktiv #milliməclis #qanunlayihəsi #kripto #bazar\n\n⚠️ Maliyyə məsləhəti deyil. Yalnız məlumat xarakterlidir."
+}

@@ -1,0 +1,184 @@
+{
+ "items": [
+  {
+   "id": "byteline-01-nyt-google-gemini-mac-tesla",
+   "page": "@byteline.daily",
+   "kind": "carousel",
+   "post": "posts/2026-12-16/byteline-01-nyt-google-gemini-mac-tesla/post.json",
+   "caption": "posts/2026-12-16/byteline-01-nyt-google-gemini-mac-tesla/caption.txt",
+   "media": [
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-16-01-nyt-google-gemini-mac-tesla/slide_01.jpg",
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-16-01-nyt-google-gemini-mac-tesla/slide_02.jpg",
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-16-01-nyt-google-gemini-mac-tesla/slide_03.jpg",
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-16-01-nyt-google-gemini-mac-tesla/slide_04.jpg"
+   ],
+   "story": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-16-01-nyt-google-gemini-mac-tesla/story.jpg",
+   "publish_at": "2026-12-16T09:00:00+03:00",
+   "status": "pending"
+  },
+  {
+   "id": "byteline-02-metlife-muse-azure",
+   "page": "@byteline.daily",
+   "kind": "carousel",
+   "post": "posts/2026-12-16/byteline-02-metlife-muse-azure/post.json",
+   "caption": "posts/2026-12-16/byteline-02-metlife-muse-azure/caption.txt",
+   "media": [
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-16-02-metlife-muse-azure/slide_01.jpg",
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-16-02-metlife-muse-azure/slide_02.jpg",
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-16-02-metlife-muse-azure/slide_03.jpg",
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-16-02-metlife-muse-azure/slide_04.jpg"
+   ],
+   "publish_at": "2026-12-16T18:00:00+03:00",
+   "status": "pending"
+  },
+  {
+   "id": "byteline-03-metr-yapay-zeka-gizleme",
+   "page": "@byteline.daily",
+   "kind": "reel",
+   "post": "posts/2026-12-16/byteline-03-metr-yapay-zeka-gizleme/reel.json",
+   "caption": "posts/2026-12-16/byteline-03-metr-yapay-zeka-gizleme/caption.txt",
+   "media": [
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-16-03-metr-yapay-zeka-gizleme/reel.mp4"
+   ],
+   "cover": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-16-03-metr-yapay-zeka-gizleme/cover.jpg",
+   "music": "C",
+   "publish_at": "2026-12-16T13:30:00+03:00",
+   "status": "pending"
+  },
+  {
+   "id": "texnovaxt-01-kripto-qanun-nyt-gemini-mac",
+   "page": "@texnovaxt",
+   "kind": "carousel",
+   "post": "posts/2026-12-16/texnovaxt-01-kripto-qanun-nyt-gemini-mac/post.json",
+   "caption": "posts/2026-12-16/texnovaxt-01-kripto-qanun-nyt-gemini-mac/caption.txt",
+   "media": [
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-16-01-kripto-qanun-nyt-gemini-mac/slide_01.jpg",
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-16-01-kripto-qanun-nyt-gemini-mac/slide_02.jpg",
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-16-01-kripto-qanun-nyt-gemini-mac/slide_03.jpg",
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-16-01-kripto-qanun-nyt-gemini-mac/slide_04.jpg"
+   ],
+   "story": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-16-01-kripto-qanun-nyt-gemini-mac/story.jpg",
+   "publish_at": "2026-12-16T09:00:00+04:00",
+   "status": "pending"
+  },
+  {
+   "id": "texnovaxt-02-tesla-bluesky-azure",
+   "page": "@texnovaxt",
+   "kind": "carousel",
+   "post": "posts/2026-12-16/texnovaxt-02-tesla-bluesky-azure/post.json",
+   "caption": "posts/2026-12-16/texnovaxt-02-tesla-bluesky-azure/caption.txt",
+   "media": [
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-16-02-tesla-bluesky-azure/slide_01.jpg",
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-16-02-tesla-bluesky-azure/slide_02.jpg",
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-16-02-tesla-bluesky-azure/slide_03.jpg",
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-16-02-tesla-bluesky-azure/slide_04.jpg"
+   ],
+   "publish_at": "2026-12-16T18:00:00+04:00",
+   "status": "pending"
+  },
+  {
+   "id": "texnovaxt-03-metlife-melumat-sizmasi",
+   "page": "@texnovaxt",
+   "kind": "reel",
+   "post": "posts/2026-12-16/texnovaxt-03-metlife-melumat-sizmasi/reel.json",
+   "caption": "posts/2026-12-16/texnovaxt-03-metlife-melumat-sizmasi/caption.txt",
+   "media": [
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-16-03-metlife-melumat-sizmasi/reel.mp4"
+   ],
+   "cover": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-16-03-metlife-melumat-sizmasi/cover.jpg",
+   "music": "D",
+   "publish_at": "2026-12-16T13:30:00+04:00",
+   "status": "pending"
+  },
+  {
+   "id": "bullbyte-01-tcmb-otv-butce",
+   "page": "@bullbyte.daily",
+   "kind": "carousel",
+   "post": "posts/2026-12-16/bullbyte-01-tcmb-otv-butce/post.json",
+   "caption": "posts/2026-12-16/bullbyte-01-tcmb-otv-butce/caption.txt",
+   "media": [
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/bullbyte/2026-12-16-01-tcmb-otv-butce/slide_01.jpg",
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/bullbyte/2026-12-16-01-tcmb-otv-butce/slide_02.jpg",
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/bullbyte/2026-12-16-01-tcmb-otv-butce/slide_03.jpg",
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/bullbyte/2026-12-16-01-tcmb-otv-butce/slide_04.jpg"
+   ],
+   "story": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/bullbyte/2026-12-16-01-tcmb-otv-butce/story.jpg",
+   "publish_at": "2026-12-16T09:00:00+03:00",
+   "status": "pending"
+  },
+  {
+   "id": "bullbyte-02-fed-williams-abd-ufe-ge",
+   "page": "@bullbyte.daily",
+   "kind": "carousel",
+   "post": "posts/2026-12-16/bullbyte-02-fed-williams-abd-ufe-ge/post.json",
+   "caption": "posts/2026-12-16/bullbyte-02-fed-williams-abd-ufe-ge/caption.txt",
+   "media": [
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/bullbyte/2026-12-16-02-fed-williams-abd-ufe-ge/slide_01.jpg",
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/bullbyte/2026-12-16-02-fed-williams-abd-ufe-ge/slide_02.jpg",
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/bullbyte/2026-12-16-02-fed-williams-abd-ufe-ge/slide_03.jpg",
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/bullbyte/2026-12-16-02-fed-williams-abd-ufe-ge/slide_04.jpg"
+   ],
+   "publish_at": "2026-12-16T18:00:00+03:00",
+   "status": "pending"
+  },
+  {
+   "id": "bullbyte-03-sinopec-petrol-talebi-zirve",
+   "page": "@bullbyte.daily",
+   "kind": "reel",
+   "post": "posts/2026-12-16/bullbyte-03-sinopec-petrol-talebi-zirve/reel.json",
+   "caption": "posts/2026-12-16/bullbyte-03-sinopec-petrol-talebi-zirve/caption.txt",
+   "media": [
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/bullbyte/2026-12-16-03-sinopec-petrol-talebi-zirve/reel.mp4"
+   ],
+   "cover": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/bullbyte/2026-12-16-03-sinopec-petrol-talebi-zirve/cover.jpg",
+   "music": "A",
+   "publish_at": "2026-12-16T13:30:00+03:00",
+   "status": "pending"
+  },
+  {
+   "id": "portfel-01-enerji-ehtiyat-api",
+   "page": "@portfel.news",
+   "kind": "carousel",
+   "post": "posts/2026-12-16/portfel-01-enerji-ehtiyat-api/post.json",
+   "caption": "posts/2026-12-16/portfel-01-enerji-ehtiyat-api/caption.txt",
+   "media": [
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/portfel/2026-12-16-01-enerji-ehtiyat-api/slide_01.jpg",
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/portfel/2026-12-16-01-enerji-ehtiyat-api/slide_02.jpg",
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/portfel/2026-12-16-01-enerji-ehtiyat-api/slide_03.jpg",
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/portfel/2026-12-16-01-enerji-ehtiyat-api/slide_04.jpg"
+   ],
+   "story": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/portfel/2026-12-16-01-enerji-ehtiyat-api/story.jpg",
+   "publish_at": "2026-12-16T09:00:00+04:00",
+   "status": "pending"
+  },
+  {
+   "id": "portfel-02-neft-fed-kpler",
+   "page": "@portfel.news",
+   "kind": "carousel",
+   "post": "posts/2026-12-16/portfel-02-neft-fed-kpler/post.json",
+   "caption": "posts/2026-12-16/portfel-02-neft-fed-kpler/caption.txt",
+   "media": [
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/portfel/2026-12-16-02-neft-fed-kpler/slide_01.jpg",
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/portfel/2026-12-16-02-neft-fed-kpler/slide_02.jpg",
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/portfel/2026-12-16-02-neft-fed-kpler/slide_03.jpg",
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/portfel/2026-12-16-02-neft-fed-kpler/slide_04.jpg"
+   ],
+   "publish_at": "2026-12-16T18:00:00+04:00",
+   "status": "pending"
+  },
+  {
+   "id": "portfel-03-kriptoaktiv-qanun-layihesi",
+   "page": "@portfel.news",
+   "kind": "reel",
+   "post": "posts/2026-12-16/portfel-03-kriptoaktiv-qanun-layihesi/reel.json",
+   "caption": "posts/2026-12-16/portfel-03-kriptoaktiv-qanun-layihesi/caption.txt",
+   "media": [
+    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/portfel/2026-12-16-03-kriptoaktiv-qanun-layihesi/reel.mp4"
+   ],
+   "cover": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/portfel/2026-12-16-03-kriptoaktiv-qanun-layihesi/cover.jpg",
+   "music": "B",
+   "publish_at": "2026-12-16T13:30:00+04:00",
+   "status": "pending"
+  }
+ ]
+}

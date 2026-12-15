@@ -1,0 +1,70 @@
+{
+ "page": {
+  "name": "Portfel",
+  "handle": "@portfel.news"
+ },
+ "theme": {
+  "bg": "#0B3A2B",
+  "fg": "#F8F8F0",
+  "accent": "#D6A419",
+  "muted": "#9BB3A8",
+  "mark": [
+   "port",
+   "fel",
+   1
+  ],
+  "note": "Maliyyə məsləhəti deyil"
+ },
+ "swipe": "Sürüşdür →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Davamı profildə ↑"
+ },
+ "finance": true,
+ "closing_title": "Daha çoxu üçün izləyin",
+ "closing_sub": "Hər gün bazar xəbərləri",
+ "style": "photo",
+ "stories": [
+  {
+   "tag": "ENERJİ",
+   "headline": "Azərbaycan *neft emalı gücünü* 40 milyon tona çatdıracaq",
+   "image": "assets/photos/shared/pexels_2800832.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "APA",
+   "sub": "İlham Əliyev: bərpaolunan enerjinin payı beş ilə 40 faizə çatacaq."
+  },
+  {
+   "tag": "İQTİSADİYYAT",
+   "headline": "Azərbaycan MDB-də adam başına *valyuta ehtiyatına* görə birincidir",
+   "image": "assets/photos/shared/pexels_164527.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Day.Az",
+   "points": [
+    "Məlumatı Əli Əsədov açıqlayıb",
+    "Ölkə xarici dövlət borcunun aşağı səviyyəsinə görə də dünyada liderlər sırasındadır"
+   ]
+  },
+  {
+   "tag": "NEFT",
+   "headline": "ABŞ-da xam neft ehtiyatları *gözləntinin əksinə* azaldı",
+   "image": "assets/photos/shared/pexels_577585.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "OilPrice",
+   "points": [
+    "API-yə görə 11 dekabrda bitən həftədə ehtiyatlar 1,432 milyon barel azalıb",
+    "Əvvəlki həftə ehtiyatlar 2,231 milyon barel artmışdı",
+    "Analitiklər 500 min barellik artım gözləyirdi"
+   ]
+  }
+ ],
+ "caption": "Prezident İlham Əliyev Mayami G20 sammitində çıxışında Azərbaycanın neft emalı gücünün 40 milyon tona çatacağını bildirib. APA-nın yazdığına görə o, həmçinin beş il ərzində enerji balansında bərpaolunan enerjinin payının 40 faizə çatdırılmasının planlaşdırıldığını deyib. Sputnik Azərbaycan hazırda ümumi gücün 30 milyon ton olduğunu və 2032-ci ilədək təxminən 8 QVt bərpaolunan güc yaradılacağını yazır.\n\nƏli Əsədovun açıqlamasına görə Azərbaycan MDB-də adam başına valyuta ehtiyatına görə birinci yerdədir. Day.Az və Sputnik Azərbaycan ölkənin xarici dövlət borcunun aşağı səviyyəsinə görə də liderlər sırasında olduğunu yazır.\n\nABŞ-da xam neft ehtiyatları isə azalıb. OilPrice API-yə istinad edərək yazır ki, 11 dekabrda bitən həftədə ehtiyatlar 1,432 milyon barel azalıb, analitiklər isə 500 min barellik artım gözləyirdi.\n\nBərpaolunan enerjiyə keçid Azərbaycan üçün nə dəyişəcək?\n\n#neft #enerji #azərbaycan #ehtiyat #bərpaolunan #iqtisadiyyat\n\n⚠️ Maliyyə məsləhəti deyil. Yalnız məlumat xarakterlidir."
+}

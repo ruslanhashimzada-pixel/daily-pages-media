@@ -1,0 +1,9 @@
+Sigorta devi MetLife, Kasım'daki siber saldırıda bilgisayar korsanlarının ABD'deki müşterilerine ait bilgileri çaldığını doğruladı. Bloomberg HT'nin aktardığına göre MetLife'ın ABD Menkul Kıymetler ve Borsa Komisyonu'na yaptığı bildirimde, grup yan haklar portalındaki bilgilerin açığa çıktığı belirtiliyor. Hangi verilerin çalındığı ve kaç kişinin etkilendiği henüz belli değil.
+
+Meta'nın Muse yapay zekâ ajanı da Windows'a geldi. The Verge'e göre uygulama Microsoft Store'dan indirilebiliyor ve Meta, Ekim'de 10 milyondan fazla kişinin Muse ajanı kurduğunu söylemişti.
+
+Ars Technica'nın aktardığına göre Microsoft'un Azure'daki 11 saatten uzun kesintisi Hindistan'da yüzlerce uçuşun iptaline katkıda bulundu. Microsoft siber saldırı kanıtı bulunmadığını söylüyor, ayrıntılı raporu henüz yayımlamadı.
+
+Bulut kesintileri artık hayatın bu kadar içinde olduğuna göre yedek planınız var mı?
+
+#metlife #siberguvenlik #muse #azure #microsoft #bulut

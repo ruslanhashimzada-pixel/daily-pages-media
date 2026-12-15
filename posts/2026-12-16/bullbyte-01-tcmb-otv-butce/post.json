@@ -1,0 +1,71 @@
+{
+ "page": {
+  "name": "BullByte",
+  "handle": "@bullbyte.daily"
+ },
+ "theme": {
+  "bg": "#0F1B2D",
+  "fg": "#F5F5F0",
+  "accent": "#2DB563",
+  "muted": "#8C96A3",
+  "mark": [
+   "bull",
+   "byte",
+   0
+  ],
+  "note": "Yatırım tavsiyesi değildir"
+ },
+ "swipe": "Kaydır →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Devamı profilde ↑"
+ },
+ "finance": true,
+ "closing_title": "Daha fazlası için takipte kalın",
+ "closing_sub": "Her gün piyasa haberleri",
+ "style": "photo",
+ "stories": [
+  {
+   "tag": "TCMB",
+   "headline": "TCMB kredi büyümesine bağlı *zorunlu karşılık* uygulamasını uzattı",
+   "image": "assets/photos/shared/pexels_6120214.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "AA / Bloomberg HT",
+   "sub": "Kredi ve KMH limit büyümesine dayalı uygulama 28 Ocak 2028'e kadar sürecek."
+  },
+  {
+   "tag": "AKARYAKIT",
+   "headline": "Akaryakıtta ÖTV *yeniden belirlendi*, pompa fiyatı aynı kalacak",
+   "image": "assets/photos/shared/pexels_247763.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "TRT Haber",
+   "points": [
+    "Resmi Gazete'deki karar bazı motorin ve benzin türlerinin ÖTV tutarlarını değiştirdi",
+    "Tutarlar piyasa fiyatını değiştirmeyecek şekilde belirlendi",
+    "Motorinde ÖTV tutarı bugünden itibaren 16,0166 lira"
+   ]
+  },
+  {
+   "tag": "BÜTÇE",
+   "headline": "Bütçe kasımda *143,7 milyar lira* fazla verdi",
+   "image": "assets/photos/shared/pexels_6693661.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "AA",
+   "points": [
+    "Kasımda gelirler 1 trilyon 768,2 milyar, giderler 1 trilyon 624,5 milyar lira",
+    "Faiz dışı fazla 276 milyar lira oldu",
+    "Ocak-kasımda bütçe açığı 2 trilyon 177,7 milyar lira"
+   ]
+  }
+ ],
+ "caption": "TCMB, kredi büyümesi ve kredili mevduat hesabı limitlerindeki artışa dayalı zorunlu karşılık uygulamalarının süresini 28 Ocak 2028'e kadar uzattı. AA ve Bloomberg HT bunu duyurdu.\n\nResmi Gazete'de yayımlanan Cumhurbaşkanı Kararı ile bazı benzin ve motorin türlerinin ÖTV tutarları, piyasa fiyatını değiştirmeyecek şekilde yeniden belirlendi. TRT Haber'e göre motorinde ÖTV tutarı bugünden itibaren 16,0166 lira.\n\nHazine ve Maliye Bakanlığı verilerine göre merkezi yönetim bütçesi kasımda 143,7 milyar lira fazla verdi. Ocak-kasım döneminde ise açık 2 trilyon 177,7 milyar lira oldu.\n\nSizce bütçe dengesi 2027'de nasıl şekillenir?\n\n#tcmb #ötv #akaryakıt #bütçe #ekonomi #borsa\n\n⚠️ Yatırım tavsiyesi değildir. Yalnızca bilgilendirme amaçlıdır."
+}

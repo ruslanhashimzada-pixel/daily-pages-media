@@ -1,0 +1,70 @@
+{
+ "page": {
+  "name": "TexnoVaxt",
+  "handle": "@texnovaxt"
+ },
+ "theme": {
+  "bg": "#0B2342",
+  "fg": "#FFFFFF",
+  "accent": "#F5B400",
+  "muted": "#8FA3BF",
+  "mark": [
+   "texno",
+   "vaxt",
+   1
+  ]
+ },
+ "swipe": "Sürüşdür →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Davamı profildə ↑"
+ },
+ "finance": true,
+ "closing_title": "Daha çoxu üçün izləyin",
+ "closing_sub": "Hər gün texnologiya xəbərləri",
+ "style": "photo",
+ "stories": [
+  {
+   "tag": "AZƏRBAYCAN",
+   "headline": "Milli Məclis *kriptoaktivlər bazarı* qanun layihəsini qəbul etdi",
+   "image": "assets/photos/shared/pexels_7788009.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "APA / Report.az",
+   "sub": "Layihə birinci oxunuşda qəbul olunub, bu sahədəki xidmətlərin çərçivəsini müəyyən edir."
+  },
+  {
+   "tag": "SÜNİ İNTELLEKT",
+   "headline": "*New York Times* və Google arasında süni intellekt sazişi",
+   "image": "assets/photos/shared/pexels_2599244.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "The Verge",
+   "points": [
+    "Çoxillik sazişlə Google NYT məqalələri ilə süni intellekt modellərini öyrədə biləcək",
+    "Məqalələrin xülasə və çıxarışları Google-ın SI məhsullarında göstəriləcək",
+    "Google oktyabrda 400-dən çox nəşriyyatla News AI pilot proqramını elan etmişdi"
+   ]
+  },
+  {
+   "tag": "SÜNİ İNTELLEKT",
+   "headline": "Gemini-nin *kompüter idarəetməsi* Mac-də pulsuz oldu",
+   "image": "assets/photos/shared/pexels_1229861.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "The Verge",
+   "points": [
+    "Funksiya arxa fon pəncərəsində işləyir, canlı önizləməni söhbətdən izləmək olur",
+    "İngilis dilində, 18 yaşdan yuxarı şəxsi hesablarla",
+    "ABŞ, Hindistan, Yaponiya və Cənubi Koreyada açılıb"
+   ]
+  }
+ ],
+ "caption": "Milli Məclis \"Kriptoaktivlər bazarı haqqında\" qanun layihəsini birinci oxunuşda qəbul etdi. Trend və Report.az-ın yazdığına görə sessiyada token buraxılışı və kriptoaktiv xidmət təchizatçıları üzrə dövlət rüsumları da səsə qoyulub. APA layihənin bu sahədəki xidmətləri müəyyən etdiyini qeyd edir. Sputnik Azərbaycan-a görə layihə kriptoşirkətlər üçün məcburi lisenziya və açıq reyestr nəzərdə tutur.\n\nNew York Times Google ilə süni intellekt kontent lisenziya sazişi imzaladı. The Verge-in yazdığına görə çoxillik saziş Google-a NYT məqalələri ilə modellərini öyrətməyə və xülasələri öz məhsullarında göstərməyə imkan verir.\n\nGemini-nin macOS tətbiqindəki kompüter idarəetməsi artıq pulsuzdur. Google-a görə funksiya arxa fonda işləyir və söhbətdən canlı önizləməsini izləmək olur. İngilis dilində və 18 yaşdan yuxarı şəxsi hesablarla ABŞ, Hindistan, Yaponiya və Cənubi Koreyada mövcuddur.\n\nKriptoaktivlərin qanunla tənzimlənməsi sizcə bazarı gücləndirər?\n\n#kriptoaktiv #milliməclis #gemini #newyorktimes #süniintellekt #azərbaycan\n\nℹ️ Yalnız məlumat üçündür, maliyyə məsləhəti deyil."
+}

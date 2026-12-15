@@ -1,0 +1,72 @@
+{
+ "page": {
+  "name": "Portfel",
+  "handle": "@portfel.news"
+ },
+ "theme": {
+  "bg": "#0B3A2B",
+  "fg": "#F8F8F0",
+  "accent": "#D6A419",
+  "muted": "#9BB3A8",
+  "mark": [
+   "port",
+   "fel",
+   1
+  ],
+  "note": "Maliyyə məsləhəti deyil"
+ },
+ "swipe": "Sürüşdür →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Davamı profildə ↑"
+ },
+ "finance": true,
+ "closing_title": "Daha çoxu üçün izləyin",
+ "closing_sub": "Hər gün bazar xəbərləri",
+ "style": "photo",
+ "stories": [
+  {
+   "tag": "NEFT",
+   "headline": "Neft *2027 üçün artıq təklif* qorxusu ilə ucuzlaşdı",
+   "image": "assets/photos/shared/pexels_210607.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "OilPrice",
+   "sub": "Gələn ilin artıq təklifi qiymətləri aşağı çəkir.",
+   "layout": "band"
+  },
+  {
+   "tag": "FED",
+   "headline": "Fed rəsmisi: 2027-də *əlavə sərtləşmə* ehtimal olunur",
+   "image": "assets/photos/shared/pexels_534229.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "Bloomberg HT",
+   "points": [
+    "Nyu-York Fed-in prezidenti Con Uilyams bunu çıxışında bildirib",
+    "Fed keçən həftə faizi 25 baz bəndi artırıb",
+    "Rəsmilər 2027-də ümumilikdə 50 baz bəndlik əlavə artıma işarə ediblər"
+   ]
+  },
+  {
+   "tag": "NEFT",
+   "headline": "Dənizdə olan Rusiya nefti *155 milyon barelə* çatdı",
+   "image": "assets/photos/shared/pexels_4386321.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "source_short": "OilPrice",
+   "points": [
+    "Kpler-in hesablamasına görə rekord göstəricidir",
+    "Səbəb neft emalı zavodlarındakı fasilələr və uzanan gəmi marşrutlarıdır",
+    "Barellərin yalnız bir hissəsi boş dayanır"
+   ]
+  }
+ ],
+ "caption": "Neft qiymətləri 2027-ci il üçün təklif artıqlığı qorxusu fonunda enməyə davam edir. OilPrice və WSJ-nin yazdığına görə bazar Hörmüz boğazı ətrafındakı risklərdən çox gələn ilin təklif artıqlığına reaksiya verir.\n\nNyu-York Fed-in prezidenti Con Uilyams gələn il pul siyasətində bir qədər də sərtləşmənin ehtimal olunduğunu bildirib. Bloomberg HT-yə görə Fed keçən həftə faizi 25 baz bəndi artırıb, rəsmilər isə 2027-də ümumilikdə 50 baz bəndlik əlavə artıma işarə edirlər.\n\nKpler-in hesablamasına görə dənizdə olan Rusiya nefti rekord 155 milyon barelə çatıb. OilPrice və ThePrint bunu neft emalı zavodlarındakı fasilələrlə və uzun gəmi marşrutları ilə əlaqələndirir.\n\nSizcə 2027-ci ildə neft qiymətləri hansı istiqamətdə gedər?\n\n#neft #brent #fed #faiz #enerji #bazar\n\n⚠️ Maliyyə məsləhəti deyil. Yalnız məlumat xarakterlidir."
+}
