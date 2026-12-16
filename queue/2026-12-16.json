@@ -180,7 +180,14 @@
         "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/bullbyte/2026-12-16-02-fed-williams-abd-ufe-ge/slide_04.jpg"
       ],
       "publish_at": "2026-12-16T18:00:00+03:00",
-      "status": "pending"
+      "status": "done",
+      "result": {
+        "post": {
+          "id": "17971279920239492",
+          "link": "https://www.instagram.com/p/DhA5ugyIDo8/"
+        }
+      },
+      "at": "2026-12-16T15:15:35+00:00"
     },
     {
       "id": "bullbyte-03-sinopec-petrol-talebi-zirve",
