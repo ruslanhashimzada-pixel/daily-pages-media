@@ -14,7 +14,18 @@
       ],
       "story": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-16-01-nyt-google-gemini-mac-tesla/story.jpg",
       "publish_at": "2026-12-16T09:00:00+03:00",
-      "status": "pending"
+      "status": "done",
+      "result": {
+        "post": {
+          "id": "18476667079141679",
+          "link": "https://www.instagram.com/p/Dg_75fqEV89/"
+        },
+        "story": {
+          "id": "17938850697143571",
+          "link": "https://www.instagram.com/stories/byteline.daily/4053222207118985889"
+        }
+      },
+      "at": "2026-12-16T06:16:17+00:00"
     },
     {
       "id": "byteline-02-metlife-muse-azure",
