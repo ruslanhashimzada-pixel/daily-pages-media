@@ -103,7 +103,14 @@
         "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-16-02-tesla-bluesky-azure/slide_04.jpg"
       ],
       "publish_at": "2026-12-16T18:00:00+04:00",
-      "status": "pending"
+      "status": "done",
+      "result": {
+        "post": {
+          "id": "18105823265075973",
+          "link": "https://www.instagram.com/p/DhAyXsVDQcm/"
+        }
+      },
+      "at": "2026-12-16T14:11:28+00:00"
     },
     {
       "id": "texnovaxt-03-metlife-melumat-sizmasi",
