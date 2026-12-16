@@ -40,7 +40,14 @@
         "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-16-02-metlife-muse-azure/slide_04.jpg"
       ],
       "publish_at": "2026-12-16T18:00:00+03:00",
-      "status": "pending"
+      "status": "done",
+      "result": {
+        "post": {
+          "id": "17962549014264188",
+          "link": "https://www.instagram.com/p/DhA44WfjXTR/"
+        }
+      },
+      "at": "2026-12-16T15:08:21+00:00"
     },
     {
       "id": "byteline-03-metr-yapay-zeka-gizleme",
