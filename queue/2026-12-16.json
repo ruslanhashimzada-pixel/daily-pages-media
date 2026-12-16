@@ -115,7 +115,18 @@
       ],
       "story": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/bullbyte/2026-12-16-01-tcmb-otv-butce/story.jpg",
       "publish_at": "2026-12-16T09:00:00+03:00",
-      "status": "pending"
+      "status": "done",
+      "result": {
+        "post": {
+          "id": "18110179967005276",
+          "link": "https://www.instagram.com/p/Dg_7SxujVWq/"
+        },
+        "story": {
+          "id": "18478316326191975",
+          "link": "https://www.instagram.com/stories/bullbyte.daily/4053219596013771642"
+        }
+      },
+      "at": "2026-12-16T06:11:04+00:00"
     },
     {
       "id": "bullbyte-02-fed-williams-abd-ufe-ge",
