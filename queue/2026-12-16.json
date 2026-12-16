@@ -54,7 +54,14 @@
       "cover": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-16-03-metr-yapay-zeka-gizleme/cover.jpg",
       "music": "C",
       "publish_at": "2026-12-16T13:30:00+03:00",
-      "status": "pending"
+      "status": "done",
+      "result": {
+        "reel": {
+          "id": "18099160379673480",
+          "link": "https://www.instagram.com/reel/DhAZc60tEmD/"
+        }
+      },
+      "at": "2026-12-16T10:33:38+00:00"
     },
     {
       "id": "texnovaxt-01-kripto-qanun-nyt-gemini-mac",
