@@ -1,0 +1,53 @@
+{
+ "page": {
+  "name": "Portfel",
+  "handle": "@portfel.news"
+ },
+ "theme": {
+  "bg": "#0B3A2B",
+  "fg": "#F8F8F0",
+  "accent": "#D6A419",
+  "muted": "#9BB3A8",
+  "mark": [
+   "port",
+   "fel",
+   1
+  ],
+  "note": "Maliyyə məsləhəti deyil"
+ },
+ "clips": [
+  {
+   "path": "assets/video/mixkit_13935.mp4",
+   "seconds": 4.5,
+   "start": 1
+  },
+  {
+   "path": "assets/video/mixkit_20858.mp4",
+   "seconds": 4.5,
+   "start": 1
+  },
+  {
+   "path": "assets/video/mixkit_20857.mp4",
+   "seconds": 4.5,
+   "start": 1
+  }
+ ],
+ "label": "OPEC: 2027-də neft tələbatı *2,6 milyon* barel artacaq",
+ "subs": [
+  [
+   0.8,
+   "OPEC dekabr hesabatında 2027-də qlobal neft tələbatının gündə 2,6 milyon barel artacağını gözləyir"
+  ],
+  [
+   4.8,
+   "2026 üçün artım gündə 100 min bareldən bir qədər çox görünür, proqnoz bir ay əvvəlkindən cüzi azaldılıb"
+  ],
+  [
+   9.0,
+   "Noyabrda Azərbaycanda orta gündəlik neft hasilatı 452 min barel olub"
+  ]
+ ],
+ "mark": "© Trend",
+ "date": "2026-12-17",
+ "caption": "OPEC-in dekabr hesabatına görə 2027-ci ildə qlobal neft tələbatı gündə təxminən 2,6 milyon barel artacaq. Trend yazır ki, bu proqnoz əvvəlki hesabatla eynidir. 2026 üçün artım isə gündə 100 min bareldən bir qədər çox gözlənilir və bu qiymətləndirmə bir ay əvvəlkindən cüzi aşağıdır. Eyni hesabata görə noyabrda Azərbaycanda orta gündəlik neft hasilatı 452 min barel olub.\n\nSizcə 2027-də neft tələbatı proqnoz qədər artacaq?\n\n#opec #neft #enerji #azərbaycan #proqnoz\n\n⚠️ Maliyyə məsləhəti deyil. Yalnız məlumat xarakterlidir."
+}

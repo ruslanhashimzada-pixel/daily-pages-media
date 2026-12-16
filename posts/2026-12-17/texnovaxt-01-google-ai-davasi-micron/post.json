@@ -1,0 +1,70 @@
+{
+ "page": {
+  "name": "TexnoVaxt",
+  "handle": "@texnovaxt"
+ },
+ "theme": {
+  "bg": "#0B2342",
+  "fg": "#FFFFFF",
+  "accent": "#F5B400",
+  "muted": "#8FA3BF",
+  "mark": [
+   "texno",
+   "vaxt",
+   1
+  ]
+ },
+ "swipe": "Sürüşdür →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Davamı profildə ↑"
+ },
+ "finance": true,
+ "closing_title": "Daha çoxu üçün izləyin",
+ "closing_sub": "Hər gün texnologiya xəbərləri",
+ "style": "photo",
+ "stories": [
+  {
+   "tag": "SÜNİ İNTELLEKT",
+   "headline": "Google uşaqlara süni intellekt tətbiqi iddiasında *1 milyard dollara* razılaşdı",
+   "image": "assets/photos/shared/pexels_546819.jpg",
+   "source_short": "BBC",
+   "sub": "ABŞ Federal Ticarət Komissiyası ilə razılaşma uşaqların məxfiliyini qoruyan COPPA qanunu üzrə ən böyük cərimədir.",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "tag": "SÜNİ İNTELLEKT",
+   "headline": "4 ABŞ ştatı süni intellekt şirkətlərini *məhkəməyə verdi*",
+   "image": "assets/photos/shared/pexels_8386440.jpg",
+   "source_short": "BBC",
+   "points": [
+    "Kentukki, Nyu-Hempşir, Nyu-Meksiko və Rod-Aylend prokurorları federal məhkəməyə müraciət edib",
+    "Cavabdehlər arasında OpenAI, Anthropic, Google, Meta, SpaceX, Alibaba və DeepSeek var",
+    "Müraciət ən qabaqcıl modellər üçün müstəqil nəzarət və zərərə görə məsuliyyət tələb edir"
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "tag": "ÇİP",
+   "headline": "Apple və Micron ABŞ-də *8,5 milyard dollarlıq* yaddaş çipi əməkdaşlığı elan etdi",
+   "image": "assets/photos/shared/pexels_2582928.jpg",
+   "source_short": "Bloomberg HT",
+   "points": [
+    "Şirkətlər Apple-ın öz 5G modemləri üçün yaddaş çipləri hazırlayacaq",
+    "İstehsalın 2028-də başlaması gözlənilir",
+    "ABŞ-də ilk dəfə qabaqcıl LPDDR5X yaddaş çipləri istehsal olunacaq"
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ]
+  }
+ ],
+ "caption": "Google uşaqlara süni intellekt alətlərini valideyn razılığı olmadan tətbiq etdiyi iddiası ilə bağlı ABŞ Federal Ticarət Komissiyası ilə 1 milyard dollarlıq razılaşmaya gəlib. BBC-nin yazdığına görə bu, uşaqların onlayn məxfiliyini qoruyan COPPA qanunu üzrə indiyədək ən böyük məbləğdir. Google məktəblərə və valideynlərə süni intellektsiz axtarış versiyası təklif edəcək.\n\nABŞ-nin dörd ştatının prokurorları qabaqcıl süni intellekt modellərinə qarşı federal məhkəməyə müraciət edib. BBC-yə görə cavabdehlər arasında OpenAI, Anthropic, Google, Meta və SpaceX də var.\n\nApple və Micron isə ABŞ-də yaddaş çipi istehsalı üçün 8,5 milyard dollarlıq əməkdaşlıq elan edib. Bloomberg HT-yə görə xəbərdən sonra Micron səhmləri ilk saatlarda 5 faizdən çox bahalaşıb.\n\nSizcə uşaqlar üçün süni intellektə nəzarəti kim təyin etməlidir?\n\n#süniintellekt #google #apple #micron #texnologiya #uşaqlar\n\nℹ️ Yalnız məlumat üçündür, maliyyə məsləhəti deyil."
+}

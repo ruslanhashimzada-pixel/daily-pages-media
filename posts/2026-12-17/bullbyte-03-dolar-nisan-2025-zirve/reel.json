@@ -1,0 +1,53 @@
+{
+ "page": {
+  "name": "BullByte",
+  "handle": "@bullbyte.daily"
+ },
+ "theme": {
+  "bg": "#0F1B2D",
+  "fg": "#F5F5F0",
+  "accent": "#2DB563",
+  "muted": "#8C96A3",
+  "mark": [
+   "bull",
+   "byte",
+   0
+  ],
+  "note": "Yatırım tavsiyesi değildir"
+ },
+ "clips": [
+  {
+   "path": "assets/video/mixkit_18249.mp4",
+   "seconds": 4.5,
+   "start": 1
+  },
+  {
+   "path": "assets/video/mixkit_14114.mp4",
+   "seconds": 4.5,
+   "start": 1
+  },
+  {
+   "path": "assets/video/mixkit_45661.mp4",
+   "seconds": 4.5,
+   "start": 1
+  }
+ ],
+ "label": "Dolar *Nisan 2025'ten* bu yana zirvede",
+ "subs": [
+  [
+   0.8,
+   "Bloomberg Dolar Spot Endeksi yüzde 0,2 yükselerek kazançlarını üçüncü güne taşıdı"
+  ],
+  [
+   4.8,
+   "Gecelik endeksli swaplar Fed'in gelecek ay faiz artırma ihtimalini yüzde 80'in üzerinde fiyatlıyor"
+  ],
+  [
+   9.0,
+   "Yatırımcılar ABD perakende satış ve sanayi üretimi verilerinde Fed ipuçları arıyor"
+  ]
+ ],
+ "mark": "© Bloomberg HT",
+ "date": "2026-12-17",
+ "caption": "Bloomberg HT'ye göre dolar Nisan 2025'ten bu yana en yüksek seviyesine çıktı. Bloomberg Dolar Spot Endeksi yüzde 0,2 yükselerek kazançlarını üçüncü güne taşıdı. Gecelik endeksli swaplar, Fed'in gelecek ay faiz artırma ihtimalinin yüzde 80'in üzerinde olduğuna işaret ediyor. Yatırımcılar ise ABD perakende satış ve sanayi üretimi verilerinde Fed'e dair ipuçları arıyor.\n\nSizce dolardaki bu güç kalıcı mı?\n\n#dolar #fed #faiz #döviz #piyasalar\n\n⚠️ Yatırım tavsiyesi değildir. Yalnızca bilgilendirme amaçlıdır."
+}

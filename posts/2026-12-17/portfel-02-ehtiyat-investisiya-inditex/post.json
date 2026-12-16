@@ -1,0 +1,72 @@
+{
+ "page": {
+  "name": "Portfel",
+  "handle": "@portfel.news"
+ },
+ "theme": {
+  "bg": "#0B3A2B",
+  "fg": "#F8F8F0",
+  "accent": "#D6A419",
+  "muted": "#9BB3A8",
+  "mark": [
+   "port",
+   "fel",
+   1
+  ],
+  "note": "Maliyyə məsləhəti deyil"
+ },
+ "swipe": "Sürüşdür →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Davamı profildə ↑"
+ },
+ "finance": true,
+ "closing_title": "Daha çoxu üçün izləyin",
+ "closing_sub": "Hər gün bazar xəbərləri",
+ "style": "photo",
+ "stories": [
+  {
+   "tag": "MALİYYƏ",
+   "headline": "Strateji valyuta ehtiyatları *86,4 milyard* dolları ötüb",
+   "image": "assets/photos/shared/pexels_164527.jpg",
+   "source_short": "Trend",
+   "sub": "Noyabrın 30-na ehtiyatlar xarici dövlət borcunu 19,5 dəfə üstələyib.",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "layout": "boxes"
+  },
+  {
+   "tag": "İNVESTİSİYA",
+   "headline": "Xarici mənbələrdən investisiya *4,34 milyard* manata çatıb",
+   "image": "assets/photos/shared/pexels_534229.jpg",
+   "source_short": "Trend",
+   "points": [
+    "Yanvar-noyabrda əsas kapitala xarici mənbələrdən 4 milyard 336,8 milyon manat yönəldilib",
+    "Artım ötən ilin eyni dövrünə görə 16,4 faizdir",
+    "3,58 milyard manat neft-qaz sektoruna gedib, qeyri-neft-qaz sektoruna yönələn vəsait isə 11,7 faiz azalıb"
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "tag": "BAZAR",
+   "headline": "Zara-nın sahibi *LVMH-ni* bazar dəyərinə görə ötdü",
+   "image": "assets/photos/shared/pexels_534216.jpg",
+   "source_short": "Bloomberg",
+   "points": [
+    "Inditex-in bazar dəyəri 180,1 milyard avro, LVMH-nin isə 178,8 milyard avrodur",
+    "Inditex bu göstəricidə LVMH-ni son dəfə 2017-ci ilin aprelində üstələmişdi",
+    "LVMH səhmləri bu il 43 faiz düşüb, Inditex səhmləri 2,6 faiz bahalaşıb"
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ]
+  }
+ ],
+ "caption": "Dövlət Statistika Komitəsinin məlumatına görə noyabrın 30-na Azərbaycanın strateji valyuta ehtiyatları 86 milyard 410,1 milyon dollar təşkil edib. Trend yazır ki, ehtiyatlar xarici dövlət borcunu 19,5 dəfə üstələyir. Borc isə bir ildə 7,8 faiz azalaraq 4 milyard 442,4 milyon dollara düşüb.\n\nYanvar-noyabrda əsas kapitala xarici mənbələrdən 4 milyard 336,8 milyon manat investisiya yönəldilib. Bu, ötən ilin eyni dövründən 16,4 faiz çoxdur. Vəsaitin böyük hissəsi neft-qaz sektoruna gedib.\n\nBloomberg-in məlumatına görə Zara-nın sahibi Inditex bazar dəyərinə görə LVMH-ni ötüb. Bloomberg HT-yə görə Inditex bunu son dəfə 2017-ci ilin aprelində etmişdi.\n\nSizcə xarici investisiyanın neft-qaz sektorundan kənara yönəlməsi üçün nə lazımdır?\n\n#iqtisadiyyat #investisiya #ehtiyat #inditex #lvmh #azərbaycan\n\n⚠️ Maliyyə məsləhəti deyil. Yalnız məlumat xarakterlidir."
+}

@@ -1,0 +1,71 @@
+{
+ "page": {
+  "name": "Portfel",
+  "handle": "@portfel.news"
+ },
+ "theme": {
+  "bg": "#0B3A2B",
+  "fg": "#F8F8F0",
+  "accent": "#D6A419",
+  "muted": "#9BB3A8",
+  "mark": [
+   "port",
+   "fel",
+   1
+  ],
+  "note": "Maliyyə məsləhəti deyil"
+ },
+ "swipe": "Sürüşdür →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Davamı profildə ↑"
+ },
+ "finance": true,
+ "closing_title": "Daha çoxu üçün izləyin",
+ "closing_sub": "Hər gün bazar xəbərləri",
+ "style": "photo",
+ "stories": [
+  {
+   "tag": "NEFT",
+   "headline": "Azərbaycanda neft hasilatı 11 ayda *3,2 faiz* azalıb",
+   "image": "assets/photos/offshore_platform.jpg",
+   "source_short": "Trend",
+   "sub": "Yanvar-noyabrda qaz kondensatı ilə birlikdə 24,52 milyon ton xam neft hasil edilib.",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "tag": "QAZ",
+   "headline": "Qaz hasilatı *46,2 milyard* kubmetrə çatıb",
+   "image": "assets/photos/shared/pexels_247763.jpg",
+   "source_short": "Trend",
+   "points": [
+    "Yanvar-noyabrda 46 milyard 178 milyon kubmetr təbii qaz hasil edilib",
+    "Bu, ötən ilin eyni dövründən 0,6 faiz azdır",
+    "Əmtəəlik qaz hasilatı 34 milyard 898 milyon kubmetr olub"
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "tag": "MANAT",
+   "headline": "Mərkəzi Bank UNESCO irsinə həsr olunan *gümüş sikkələr* buraxır",
+   "image": "assets/photos/shared/pexels_4386321.jpg",
+   "source_short": "APA",
+   "points": [
+    "Dörd mövzu: İçərişəhər, Qobustan, Şəki və Xınalıq",
+    "Hər mövzu üzrə limit 200 ədəd, ümumi limit 800 sikkədir",
+    "Nominalı 5 manat olan sikkələr 1 troy unsiya gümüşdəndir"
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ]
+  }
+ ],
+ "caption": "Dövlət Statistika Komitəsinin məlumatına görə yanvar-noyabrda Azərbaycanda qaz kondensatı ilə birlikdə 24,52 milyon ton xam neft hasil edilib. Trend-in hesablamasına görə bu göstərici ötən ilin eyni dövründən 805 min ton və ya 3,2 faiz azdır.\n\nEyni hesabata görə 11 ayda 46 milyard 178 milyon kubmetr təbii qaz hasil olunub, bu da bir il əvvəlkindən 0,6 faiz azdır.\n\nMərkəzi Bank isə UNESCO Ümumdünya İrs Siyahısındakı İçərişəhər, Qobustan, Şəki və Xınalıq mövzusunda 5 manat nominallı gümüş xatirə sikkələri buraxır. APA-ya görə ümumi limit 800 sikkədir və onlar onlayn satılacaq.\n\nSizcə hasilatın azalması manat bazarına necə təsir edəcək?\n\n#neft #qaz #azərbaycan #statistika #mərkəzibank #xatirəsikkə\n\n⚠️ Maliyyə məsləhəti deyil. Yalnız məlumat xarakterlidir."
+}

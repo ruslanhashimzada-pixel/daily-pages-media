@@ -1,0 +1,64 @@
+{
+ "page": {
+  "name": "Byteline",
+  "handle": "@byteline.daily"
+ },
+ "theme": {
+  "bg": "#111111",
+  "fg": "#FFFFFF",
+  "accent": "#FF5A1F",
+  "muted": "#8C8C8C"
+ },
+ "swipe": "Kaydır →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Devamı profilde ↑"
+ },
+ "closing_title": "Daha fazlası için takipte kalın",
+ "closing_sub": "Her gün teknoloji haberleri",
+ "style": "photo",
+ "stories": [
+  {
+   "tag": "YAPAY ZEKÂ",
+   "headline": "Google, çocuklara yapay zekâ dayatma davasında *1 milyar dolara* uzlaştı",
+   "image": "assets/photos/shared/pexels_2599244.jpg",
+   "source_short": "BBC",
+   "sub": "ABD Federal Ticaret Komisyonu'yla varılan anlaşma, çocukların çevrimiçi gizliliğini koruyan COPPA kapsamındaki en büyük ceza.",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "tag": "YAZILIM",
+   "headline": "Photoshop ve Lightroom'a *yapay zekâ kapatma* düğmesi geldi",
+   "image": "assets/photos/shared/pexels_1229861.jpg",
+   "source_short": "Engadget",
+   "points": [
+    "Tercihlerdeki “Enable generative AI features” kutusu tüm üretken yapay zekâ araçlarını kapatıyor",
+    "Generative Fill ve Generative Remove devre dışı kalıyor; Select Subject gibi üretken olmayan araçlar çalışmaya devam ediyor",
+    "Illustrator ve InDesign'a ocakta, Premiere ve After Effects'e ilkbaharda gelecek"
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "tag": "SOSYAL MEDYA",
+   "headline": "Meta gençlere *günde 2 saat* sınır getiriyor",
+   "image": "assets/photos/shared/pexels_1092644.jpg",
+   "source_short": "Gizmodo",
+   "points": [
+    "Şubat'tan itibaren Instagram ve Facebook'ta gençler için varsayılan iki saatlik süre sınırı gelecek",
+    "Gece 00.00-06.00 arasında gönderi paylaşılamayacak ve akış görüntülenemeyecek",
+    "Süre sınırını yalnızca ebeveyn izniyle kapatmak mümkün olacak"
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ]
+  }
+ ],
+ "caption": "Google, çocuklara yapay zekâ araçlarını ebeveyn izni olmadan dayattığı iddiasıyla açılan davada ABD Federal Ticaret Komisyonu'yla 1 milyar dolarlık uzlaşmaya vardı. BBC'ye göre bu, çocukların çevrimiçi gizliliğini koruyan COPPA yasası kapsamında verilen en büyük ceza. Google okullara ve ebeveynlere yapay zekâsız bir Arama sürümü sunacak.\n\nAdobe, Photoshop ve Lightroom'a tek tıkla tüm üretken yapay zekâ özelliklerini kapatan bir seçenek ekledi. Engadget'e göre Illustrator ve InDesign'a da gelecek.\n\nMeta, gençler için yeni sınırlar açıkladı. Gizmodo'nun aktardığına göre şubattan itibaren Instagram ve Facebook'ta varsayılan iki saatlik süre sınırı ve gece saatlerinde gönderi ve akış kısıtı devreye girecek.\n\nSiz de telefonunuzda günlük bir süre sınırı kullanıyor musunuz?\n\n#yapayzeka #google #adobe #photoshop #meta #instagram"
+}

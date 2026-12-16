@@ -1,0 +1,73 @@
+{
+ "page": {
+  "name": "BullByte",
+  "handle": "@bullbyte.daily"
+ },
+ "theme": {
+  "bg": "#0F1B2D",
+  "fg": "#F5F5F0",
+  "accent": "#2DB563",
+  "muted": "#8C96A3",
+  "mark": [
+   "bull",
+   "byte",
+   0
+  ],
+  "note": "Yatırım tavsiyesi değildir"
+ },
+ "swipe": "Kaydır →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Devamı profilde ↑"
+ },
+ "finance": true,
+ "closing_title": "Daha fazlası için takipte kalın",
+ "closing_sub": "Her gün piyasa haberleri",
+ "style": "photo",
+ "stories": [
+  {
+   "tag": "PİYASALAR",
+   "headline": "Küresel hisseler *2026 kazançlarını* silmenin eşiğinde",
+   "image": "assets/photos/shared/pexels_6770610.jpg",
+   "source_short": "Bloomberg HT",
+   "number": "%0,5",
+   "number_label": "MSCI Dünya Endeksi'nin yıl başından bu yana getirisi",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "layout": "number"
+  },
+  {
+   "tag": "ABD",
+   "headline": "ABD'de *iş dünyası* ivme kaybediyor",
+   "image": "assets/photos/shared/pexels_6801648.jpg",
+   "source_short": "Bloomberg HT",
+   "points": [
+    "S&P Global bileşik PMI aralıkta 51,3'e geriledi, mart ayından bu yana en düşük seviye",
+    "Kasımda sanayi üretimi yüzde 0,1 düştü; Bloomberg ekonomistleri yüzde 0,1 artış bekliyordu",
+    "İmalat üretimi ağustos ayından beri ilk kez geriledi"
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "tag": "ÇİP",
+   "headline": "Apple ve Micron'dan *8,5 milyar dolarlık* bellek çipi ortaklığı",
+   "image": "assets/photos/shared/pexels_2148222.jpg",
+   "source_short": "Bloomberg HT",
+   "points": [
+    "İki şirket Apple'ın kendi 5G modemleri için bellek çipi tasarlayacak",
+    "Üretimin 2028'de başlaması bekleniyor",
+    "Micron hisseleri açıklamanın ardından ilk saatlerde yüzde 5'in üzerinde yükseldi"
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ]
+  }
+ ],
+ "caption": "Bloomberg HT'ye göre küresel hisse senetleri yıl başından bu yana elde ettikleri kazançları silmenin eşiğinde. MSCI Tüm Ülkeler Dünya Endeksi'nin yıllık getirisi yüzde 0,5'e geriledi. S&P 500'ün yıllık kazancı ise yüzde 1'in altına inerek 2022'den bu yana en kötü performansa işaret ediyor.\n\nABD'de S&P Global bileşik PMI aralıkta 51,3'e düştü. Kasımda sanayi üretimi yüzde 0,1 geriledi, imalat üretimi ağustos ayından beri ilk kez düştü.\n\nApple ve Micron ise ABD'de bellek çipi üretmek için 8,5 milyar dolarlık ortaklık duyurdu. Micron hisseleri ilk saatlerde yüzde 5'in üzerinde yükseldi.\n\nSizce piyasalardaki bu gerilim yıl sonuna kadar sürer mi?\n\n#piyasalar #hisse #borsa #fed #micron #ekonomi\n\n⚠️ Yatırım tavsiyesi değildir. Yalnızca bilgilendirme amaçlıdır."
+}

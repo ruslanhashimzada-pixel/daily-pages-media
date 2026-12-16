@@ -1,0 +1,71 @@
+{
+ "page": {
+  "name": "TexnoVaxt",
+  "handle": "@texnovaxt"
+ },
+ "theme": {
+  "bg": "#0B2342",
+  "fg": "#FFFFFF",
+  "accent": "#F5B400",
+  "muted": "#8FA3BF",
+  "mark": [
+   "texno",
+   "vaxt",
+   1
+  ]
+ },
+ "swipe": "Sürüşdür →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Davamı profildə ↑"
+ },
+ "finance": true,
+ "closing_title": "Daha çoxu üçün izləyin",
+ "closing_sub": "Hər gün texnologiya xəbərləri",
+ "style": "photo",
+ "stories": [
+  {
+   "tag": "APPLE",
+   "headline": "Apple *Vision Pro* satışlarını azaldır",
+   "image": "assets/photos/shared/pexels_5380642.jpg",
+   "source_short": "Bloomberg",
+   "sub": "Bloomberg-ə görə mağazadan götürmə demək olar bitib.",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "layout": "band"
+  },
+  {
+   "tag": "PROQRAM",
+   "headline": "Photoshop və Lightroom-da *süni intellekti söndürmək* mümkün olacaq",
+   "image": "assets/photos/shared/pexels_356056.jpg",
+   "source_short": "Engadget",
+   "points": [
+    "Parametrlərdəki “Enable generative AI features” seçimi bütün generativ alətləri bağlayır",
+    "Generative Fill və Generative Remove kimi alətlər deaktiv olur, Select Subject kimi alətlər işləməyə davam edir",
+    "Illustrator və InDesign-a yanvarda, Premiere və After Effects-ə yazda gələcək"
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "tag": "ÇİP",
+   "headline": "Samsung ABŞ-də çip investisiyasını *133 milyard dollara* çatdırır",
+   "image": "assets/photos/shared/pexels_1432675.jpg",
+   "source_short": "Bloomberg HT",
+   "points": [
+    "Təxminən 75 milyard dollar Texasın Taylor şəhərində üç yeni zavoda ayrılacaq",
+    "Taylor-dakı ilk zavodda 2027-də kütləvi istehsal hədəflənir, ikincisində 2030-da",
+    "Əvvəlki plan 37 milyard dollardan çox idi"
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ]
+  }
+ ],
+ "caption": "Bloomberg-ə görə Apple Vision Pro satışlarını azaldır. ABŞ-dakı 269 Apple mağazasının yalnız üçündə onlayn sifarişi mağazadan götürmək olur, o da fevraldan əvvəl yox. The Verge-in yazdığına görə mağaza işçilərindən biri məhsulu \"ölü məhsul kimi\" təsvir edib. Apple şərh verməyib.\n\nAdobe Photoshop və Lightroom-a bütün generativ süni intellekt alətlərini bir kliklə söndürən seçim əlavə edib. Engadget-ə görə eyni seçim sonradan digər Adobe proqramlarına da gələcək.\n\nSamsung isə ABŞ-dəki yarımkeçirici investisiyasını 133 milyard dollara çatdıracağını açıqlayıb. Təxminən 75 milyardı Texasda üç yeni zavoda gedəcək.\n\nSizcə Vision Pro-nun uğursuzluğunun əsas səbəbi nə idi?\n\n#visionpro #apple #adobe #samsung #çip #texnologiya\n\nℹ️ Yalnız məlumat üçündür, maliyyə məsləhəti deyil."
+}

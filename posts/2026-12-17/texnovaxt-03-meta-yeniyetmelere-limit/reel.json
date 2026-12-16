@@ -1,0 +1,52 @@
+{
+ "page": {
+  "name": "TexnoVaxt",
+  "handle": "@texnovaxt"
+ },
+ "theme": {
+  "bg": "#0B2342",
+  "fg": "#FFFFFF",
+  "accent": "#F5B400",
+  "muted": "#8FA3BF",
+  "mark": [
+   "texno",
+   "vaxt",
+   1
+  ]
+ },
+ "clips": [
+  {
+   "path": "assets/video/mixkit_242.mp4",
+   "seconds": 4.5,
+   "start": 1
+  },
+  {
+   "path": "assets/video/mixkit_12748.mp4",
+   "seconds": 4.5,
+   "start": 1
+  },
+  {
+   "path": "assets/video/mixkit_29991.mp4",
+   "seconds": 4.5,
+   "start": 1
+  }
+ ],
+ "label": "Meta gənclərə *gündə 2 saat* limit qoyur",
+ "subs": [
+  [
+   0.8,
+   "Meta, Instagram və Facebook-da yeniyetmələr üçün yeni məhdudiyyətlər açıqladı"
+  ],
+  [
+   4.8,
+   "Fevraldan standart iki saatlıq limit gələcək, onu yalnız valideyn icazəsi ilə söndürmək olacaq"
+  ],
+  [
+   9.0,
+   "Gecə 00:00-06:00 arası paylaşım və lentə baxış məhdudlaşdırılacaq"
+  ]
+ ],
+ "mark": "© Gizmodo",
+ "date": "2026-12-17",
+ "caption": "Meta, Instagram və Facebook-da yeniyetmələr üçün yeni məhdudiyyətlər elan etdi. Gizmodo-nun yazdığına görə fevraldan etibarən standart iki saatlıq vaxt limiti tətbiq olunacaq və onu yalnız valideyn icazəsi ilə söndürmək mümkün olacaq. Gecə 00:00-06:00 arası paylaşım və lentə baxış məhdudlaşdırılacaq, bildirişlər isə 22:00-07:00 arası səssiz olacaq.\n\nSizcə vaxt limiti yeniyetmələr üçün işləyəcək?\n\n#meta #instagram #facebook #yeniyetmələr #texnologiya"
+}

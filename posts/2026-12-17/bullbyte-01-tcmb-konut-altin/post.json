@@ -1,0 +1,71 @@
+{
+ "page": {
+  "name": "BullByte",
+  "handle": "@bullbyte.daily"
+ },
+ "theme": {
+  "bg": "#0F1B2D",
+  "fg": "#F5F5F0",
+  "accent": "#2DB563",
+  "muted": "#8C96A3",
+  "mark": [
+   "bull",
+   "byte",
+   0
+  ],
+  "note": "Yatırım tavsiyesi değildir"
+ },
+ "swipe": "Kaydır →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Devamı profilde ↑"
+ },
+ "finance": true,
+ "closing_title": "Daha fazlası için takipte kalın",
+ "closing_sub": "Her gün piyasa haberleri",
+ "style": "photo",
+ "stories": [
+  {
+   "tag": "TCMB",
+   "headline": "TCMB reeskont ve avans faizlerini *200 baz puan* indirdi",
+   "image": "assets/photos/shared/pexels_6120214.jpg",
+   "source_short": "Bloomberg HT",
+   "sub": "Reeskontta oran yüzde 38,75'ten 36,75'e, avans işlemlerinde yüzde 39,75'ten 37,75'e düştü.",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "tag": "KONUT",
+   "headline": "Konut fiyatları kasımda yıllık *yüzde 19,5* arttı, reel olarak düştü",
+   "image": "assets/photos/shared/pexels_1105766.jpg",
+   "source_short": "TRT Haber",
+   "points": [
+    "TCMB verisine göre Konut Fiyat Endeksi aylık yüzde 1,3 yükselerek 243,9 oldu",
+    "Yıllık artış İstanbul'da yüzde 24,3, Ankara'da yüzde 19,3, İzmir'de yüzde 16,4",
+    "Reel bazda konut fiyatları yıllık yüzde 8,1 geriledi"
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "tag": "ALTIN",
+   "headline": "Dünya Altın Konseyi 2027 için *dört etkene* işaret etti",
+   "image": "assets/photos/gold_bars.jpg",
+   "source_short": "Bloomberg HT",
+   "points": [
+    "Konseyin Küresel Araştırma Başkanı Artigas, Bloomberg HT'ye konuştu",
+    "Etkenler: faizler, doların yönü, jeopolitik gelişmeler ve merkez bankası alımları",
+    "Ek baskıda bile fiyatların mevcut seviyeden yüzde 10-15'ten fazla düşmesini düşük ihtimal görüyor"
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ]
+  }
+ ],
+ "caption": "TCMB, Resmi Gazete'de yayımlanan tebliğle reeskont ve avans işlemlerinde uygulanan yıllık faiz oranlarını 200 baz puan indirdi. Bloomberg HT'ye göre reeskont oranı yüzde 36,75'e, avans oranı yüzde 37,75'e düştü.\n\nTCMB'nin kasım verilerine göre Konut Fiyat Endeksi yıllık yüzde 19,5 arttı. Enflasyondan arındırıldığında ise konut fiyatları yüzde 8,1 geriledi. TRT Haber'e göre yeni kiracı kirası reel olarak yüzde 4 düştü.\n\nDünya Altın Konseyi'nden Juan Carlos Artigas, Bloomberg HT'ye 2027 için dört ana etkeni sıraladı: faizler, dolar, jeopolitik gelişmeler ve merkez bankası alımları.\n\nSizce konut fiyatlarındaki reel düşüş 2027'de de sürer mi?\n\n#tcmb #konutfiyatları #altın #faiz #ekonomi #piyasalar\n\n⚠️ Yatırım tavsiyesi değildir. Yalnızca bilgilendirme amaçlıdır."
+}
