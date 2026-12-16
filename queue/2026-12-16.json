@@ -110,7 +110,14 @@
       "cover": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-16-03-metlife-melumat-sizmasi/cover.jpg",
       "music": "D",
       "publish_at": "2026-12-16T13:30:00+04:00",
-      "status": "pending"
+      "status": "done",
+      "result": {
+        "reel": {
+          "id": "18149094286612887",
+          "link": "https://www.instagram.com/reel/DhAU7OKgIvt/"
+        }
+      },
+      "at": "2026-12-16T09:54:23+00:00"
     },
     {
       "id": "bullbyte-01-tcmb-otv-butce",
