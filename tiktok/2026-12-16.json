@@ -1,1 +1,15 @@
-{"day":"2026-12-16","status":"done","by":"phone","note":"PC did not upload; links sent to Ruslan"}
+{
+ "day": "2026-12-16",
+ "status": "done",
+ "by": "phone",
+ "note": "PC did not upload; links sent to Ruslan",
+ "done": [
+  "reel",
+  "p1"
+ ],
+ "last_upload": "2026-12-16T06:40:00Z",
+ "used": [
+  "New York Times və Google arasında süni intellekt sazişi"
+ ],
+ "p1_note": "uploaded 10:40 Baku by the 10:30 run; status recorded by the 14:30 run"
+}
