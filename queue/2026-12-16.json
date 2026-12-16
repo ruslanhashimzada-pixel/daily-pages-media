@@ -236,7 +236,14 @@
         "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/portfel/2026-12-16-02-neft-fed-kpler/slide_04.jpg"
       ],
       "publish_at": "2026-12-16T18:00:00+04:00",
-      "status": "pending"
+      "status": "done",
+      "result": {
+        "post": {
+          "id": "18087187049746483",
+          "link": "https://www.instagram.com/p/DhA0QF9jvT3/"
+        }
+      },
+      "at": "2026-12-16T14:27:45+00:00"
     },
     {
       "id": "portfel-03-kriptoaktiv-qanun-layihesi",
