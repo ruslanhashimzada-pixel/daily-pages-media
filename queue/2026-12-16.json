@@ -229,7 +229,14 @@
       "cover": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/portfel/2026-12-16-03-kriptoaktiv-qanun-layihesi/cover.jpg",
       "music": "B",
       "publish_at": "2026-12-16T13:30:00+04:00",
-      "status": "pending"
+      "status": "done",
+      "result": {
+        "reel": {
+          "id": "18474362521187635",
+          "link": "https://www.instagram.com/reel/DhAVud6N-oY/"
+        }
+      },
+      "at": "2026-12-16T10:01:08+00:00"
     }
   ]
 }
