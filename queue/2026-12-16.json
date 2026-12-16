@@ -160,7 +160,18 @@
       ],
       "story": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/portfel/2026-12-16-01-enerji-ehtiyat-api/story.jpg",
       "publish_at": "2026-12-16T09:00:00+04:00",
-      "status": "pending"
+      "status": "done",
+      "result": {
+        "post": {
+          "id": "18138980237575643",
+          "link": "https://www.instagram.com/p/Dg_0nXyjYlo/"
+        },
+        "story": {
+          "id": "18124117111974741",
+          "link": "https://www.instagram.com/stories/portfel.news/4053190203984141823"
+        }
+      },
+      "at": "2026-12-16T05:12:34+00:00"
     },
     {
       "id": "portfel-02-neft-fed-kpler",
