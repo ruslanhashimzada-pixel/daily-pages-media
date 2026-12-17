@@ -59,7 +59,18 @@
       ],
       "story": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-17-01-google-ai-davasi-micron/story.jpg",
       "publish_at": "2026-12-17T09:00:00+04:00",
-      "status": "pending"
+      "status": "done",
+      "result": {
+        "post": {
+          "id": "18142771999653093",
+          "link": "https://www.instagram.com/p/DhCbpqonbMz/"
+        },
+        "story": {
+          "id": "17975421144076159",
+          "link": "https://www.instagram.com/stories/texnovaxt/4053924881528364500"
+        }
+      },
+      "at": "2026-12-17T05:32:21+00:00"
     },
     {
       "id": "texnovaxt-02-vision-pro-adobe-samsung",
