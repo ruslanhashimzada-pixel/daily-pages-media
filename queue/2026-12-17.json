@@ -149,7 +149,18 @@
       ],
       "story": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/portfel/2026-12-17-01-neft-qaz-hasilat-sikke/story.jpg",
       "publish_at": "2026-12-17T09:00:00+04:00",
-      "status": "pending"
+      "status": "done",
+      "result": {
+        "post": {
+          "id": "18221912941361695",
+          "link": "https://www.instagram.com/p/DhCbJHmHR56/"
+        },
+        "story": {
+          "id": "18041459306890279",
+          "link": "https://www.instagram.com/stories/portfel.news/4053922733759490823"
+        }
+      },
+      "at": "2026-12-17T05:27:58+00:00"
     },
     {
       "id": "portfel-02-ehtiyat-investisiya-inditex",
