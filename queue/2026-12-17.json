@@ -236,7 +236,14 @@
         "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/portfel/2026-12-17-02-ehtiyat-investisiya-inditex/slide_04.jpg"
       ],
       "publish_at": "2026-12-17T18:00:00+04:00",
-      "status": "pending"
+      "status": "done",
+      "result": {
+        "post": {
+          "id": "18147622945594830",
+          "link": "https://www.instagram.com/p/DhDX--cj19q/"
+        }
+      },
+      "at": "2026-12-17T14:18:28+00:00"
     },
     {
       "id": "portfel-03-opec-2027-neft-telebati",
