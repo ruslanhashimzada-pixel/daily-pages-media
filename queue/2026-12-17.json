@@ -103,7 +103,14 @@
         "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-17-02-vision-pro-adobe-samsung/slide_04.jpg"
       ],
       "publish_at": "2026-12-17T18:00:00+04:00",
-      "status": "pending"
+      "status": "done",
+      "result": {
+        "post": {
+          "id": "17890590747506308",
+          "link": "https://www.instagram.com/p/DhDWH9cFmPL/"
+        }
+      },
+      "at": "2026-12-17T14:02:13+00:00"
     },
     {
       "id": "texnovaxt-03-meta-yeniyetmelere-limit",
