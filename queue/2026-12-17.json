@@ -126,7 +126,18 @@
       ],
       "story": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/bullbyte/2026-12-17-01-tcmb-konut-altin/story.jpg",
       "publish_at": "2026-12-17T09:00:00+03:00",
-      "status": "pending"
+      "status": "done",
+      "result": {
+        "post": {
+          "id": "18031200419948262",
+          "link": "https://www.instagram.com/p/DhChQK_nfAR/"
+        },
+        "story": {
+          "id": "17915690523309200",
+          "link": "https://www.instagram.com/stories/bullbyte.daily/4053949525329277361"
+        }
+      },
+      "at": "2026-12-17T06:21:20+00:00"
     },
     {
       "id": "bullbyte-02-kuresel-hisse-abd-micron",
