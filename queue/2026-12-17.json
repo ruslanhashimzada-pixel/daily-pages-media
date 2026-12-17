@@ -14,7 +14,18 @@
       ],
       "story": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-17-01-google-adobe-meta/story.jpg",
       "publish_at": "2026-12-17T09:00:00+03:00",
-      "status": "pending"
+      "status": "done",
+      "result": {
+        "post": {
+          "id": "18508160110102763",
+          "link": "https://www.instagram.com/p/DhCgLKAnZN9/"
+        },
+        "story": {
+          "id": "18140710705759991",
+          "link": "https://www.instagram.com/stories/byteline.daily/4053944823640337883"
+        }
+      },
+      "at": "2026-12-17T06:11:58+00:00"
     },
     {
       "id": "byteline-02-vision-pro-samsung-lg",
