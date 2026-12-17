@@ -40,7 +40,14 @@
         "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-17-02-vision-pro-samsung-lg/slide_04.jpg"
       ],
       "publish_at": "2026-12-17T18:00:00+03:00",
-      "status": "pending"
+      "status": "done",
+      "result": {
+        "post": {
+          "id": "18433847437156183",
+          "link": "https://www.instagram.com/p/DhDe4VpiVEk/"
+        }
+      },
+      "at": "2026-12-17T15:18:44+00:00"
     },
     {
       "id": "byteline-03-abd-eyaletleri-yapay-zeka-davasi",
@@ -173,7 +180,14 @@
         "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/bullbyte/2026-12-17-02-kuresel-hisse-abd-micron/slide_04.jpg"
       ],
       "publish_at": "2026-12-17T18:00:00+03:00",
-      "status": "pending"
+      "status": "done",
+      "result": {
+        "post": {
+          "id": "18104028962420404",
+          "link": "https://www.instagram.com/p/DhDfBgBDaPt/"
+        }
+      },
+      "at": "2026-12-17T15:20:07+00:00"
     },
     {
       "id": "bullbyte-03-dolar-nisan-2025-zirve",
