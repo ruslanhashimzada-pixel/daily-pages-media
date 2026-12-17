@@ -222,7 +222,14 @@
       "cover": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/portfel/2026-12-17-03-opec-2027-neft-telebati/cover.jpg",
       "music": "C",
       "publish_at": "2026-12-17T13:30:00+04:00",
-      "status": "pending"
+      "status": "done",
+      "result": {
+        "reel": {
+          "id": "18112425740342123",
+          "link": "https://www.instagram.com/reel/DhC4N9CIb4O/"
+        }
+      },
+      "at": "2026-12-17T09:40:58+00:00"
     }
   ]
 }
