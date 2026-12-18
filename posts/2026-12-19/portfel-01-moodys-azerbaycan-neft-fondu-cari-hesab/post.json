@@ -1,0 +1,71 @@
+{
+ "page": {
+  "name": "Portfel",
+  "handle": "@portfel.news"
+ },
+ "theme": {
+  "bg": "#0B3A2B",
+  "fg": "#F8F8F0",
+  "accent": "#D6A419",
+  "muted": "#9BB3A8",
+  "mark": [
+   "port",
+   "fel",
+   1
+  ],
+  "note": "Maliyyə məsləhəti deyil"
+ },
+ "swipe": "Sürüşdür →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Davamı profildə ↑"
+ },
+ "closing_title": "Daha çoxu üçün izləyin",
+ "closing_sub": "Hər gün bazar xəbərləri",
+ "style": "photo",
+ "finance": true,
+ "stories": [
+  {
+   "tag": "MOODY'S",
+   "headline": "Moody's Azərbaycanın *maliyyə gücünü* ən yüksək «aaa» səviyyəsində qiymətləndirdi",
+   "image": "assets/photos/shared/pexels_6801648.jpg",
+   "source_short": "Trend",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "sub": "Agentlik güclü balansı, aşağı borc yükünü və Neft Fondu aktivlərinin dövlət borcunu tam örtməsini əsas gətirib."
+  },
+  {
+   "tag": "NEFT FONDU",
+   "headline": "Neft Fondunun aktivləri *74 milyard dollara* çatıb",
+   "image": "assets/photos/shared/pexels_534229.jpg",
+   "source_short": "Trend",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "points": [
+    "Sentyabr 2026-ya olan məlumata görə bu, Moody's-in 2026 ÜDM proqnozunun təxminən 84%-dir",
+    "Aktivlər əsasən likvid və xarici valyutadadır",
+    "Agentlik orta müddətdə aktivlərin artmasını gözləyir"
+   ]
+  },
+  {
+   "tag": "MAKRO",
+   "headline": "Cari əməliyyatlar profisiti 2026-da *ÜDM-in 9%-nə* çata bilər",
+   "image": "assets/photos/shared/pexels_164527.jpg",
+   "source_short": "Trend",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "points": [
+    "2025-də göstərici 4,6% idi",
+    "Karbohidrogen ixracı 2026-nın 2-ci və 3-cü rüblərində 35% artıb",
+    "Mərkəzi Bankın valyuta ehtiyatları 11,5 milyarddan 15,5 milyard dollara yüksəlib"
+   ]
+  }
+ ],
+ "caption": "Moody's son hesabatında Azərbaycanın maliyyə gücünü ən yüksək «aaa» səviyyəsində qiymətləndirib. Agentlik güclü balansı, aşağı borc yükünü və Neft Fondunun aktivlərinin dövlətin birbaşa borcunu və zəmanətlərini tam örtməsini əsas gətirir.\n\nTrend-in yaydığı məlumata görə Neft Fondunun aktivləri sentyabr 2026-ya 74,0 milyard dollar olub. Bu, Moody's-in 2026 nominal ÜDM proqnozunun təxminən 84%-nə bərabərdir.\n\nCari əməliyyatlar profisitinin 2026-da ÜDM-in 8,5-9%-nə çatacağı gözlənilir, 2025-də bu rəqəm 4,6% idi. Mərkəzi Bankın valyuta ehtiyatları noyabrda 15,5 milyard dollara çatıb.\n\nSizcə neft qiymətlərinin sakitləşməsi bu göstəricilərə nə qədər təsir edəcək?\n\n#azərbaycan #moodys #neftfondu #iqtisadiyyat #kreditreytinqi #makro\n\n⚠️ Maliyyə məsləhəti deyil. Yalnız məlumat xarakterlidir."
+}

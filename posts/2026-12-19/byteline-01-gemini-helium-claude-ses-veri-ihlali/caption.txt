@@ -1,0 +1,9 @@
+Google, bir ay önce çıkardığı Gemini 4 Hydrogen'ın yerini alacak hafif modeli Gemini Helium'u duyurdu. Ars Technica'ya göre model Artificial Analysis Zekâ Endeksi'nde 55 puan aldı, yani Hydrogen'ın 5 puan üzerinde. Fiyat aynı kalıyor, kodlama görevleri Google'ın iddiasına göre iki kata kadar daha hızlı.
+
+Anthropic, Claude'un ses moduna yeni yetenekler ekledi: artık sesli komutla sunum, belge ya da e-posta görevleri başlatabiliyorsunuz. Ayrıca telefonda canlı çeviri geldi, Türkçe de dil listesinde.
+
+KVKK, Erikli Su, Teknosa ve Nestle Türkiye'deki veri ihlallerini duyurdu. DonanımHaber'in aktardığına göre toplam 124 binden fazla kişinin kişisel verisi risk altında. Erikli ile Nestle aynı saldırıdan etkilenmiş, Teknosa'daki ihlal ise sitedeki bir güvenlik açığından çıkmış.
+
+Siz yapay zekâ asistanlarını daha çok yazarak mı, konuşarak mı kullanıyorsunuz?
+
+#gemini #claude #yapayzeka #siberguvenlik #kvkk #teknoloji

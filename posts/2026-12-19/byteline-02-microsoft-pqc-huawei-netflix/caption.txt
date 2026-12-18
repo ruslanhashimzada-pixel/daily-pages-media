@@ -1,0 +1,9 @@
+Microsoft, kuantum sonrası kriptografiye (PQC) geçiş hedefini 2029'dan 2027 sonuna çekti. Bloomberg HT'nin aktardığına göre Azure'un teknoloji sorumlusu Mark Russinovich, yapay zekâdaki gelişmelerin mevcut şifreleme algoritmalarındaki açıkların bulunmasını kolaylaştırabileceğini yazdı.
+
+Huawei'nin 2027'de 2 milyondan fazla yapay zekâ çipi sevk etmeyi planladığı söyleniyor. DonanımHaber'e göre bu kesin bir tahmin değil, tedarikçilere iletilen bir üretim hedefi. Önündeki en büyük engeller çip üretim kapasitesi ve HBM bellek sıkıntısı.
+
+Netflix, 2030 ve 2034 Dünya Kupası'nın ABD ve Porto Riko'daki İngilizce ve İspanyolca yayın haklarını aldı. Webtekno'ya göre 104 maçın hepsi tüm abonelik planlarında olacak. Bizde ise henüz haber yok.
+
+Sizce spor yayınları yavaş yavaş hep dijital platformlara mı geçecek?
+
+#netflix #dünyakupası #huawei #kuantum #şifreleme #microsoft

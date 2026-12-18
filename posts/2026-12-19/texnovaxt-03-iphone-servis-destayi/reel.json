@@ -1,0 +1,52 @@
+{
+ "page": {
+  "name": "TexnoVaxt",
+  "handle": "@texnovaxt"
+ },
+ "theme": {
+  "bg": "#0B2342",
+  "fg": "#FFFFFF",
+  "accent": "#F5B400",
+  "muted": "#8FA3BF",
+  "mark": [
+   "texno",
+   "vaxt",
+   1
+  ]
+ },
+ "clips": [
+  {
+   "path": "assets/video/mixkit_29991.mp4",
+   "seconds": 4.5,
+   "start": 1
+  },
+  {
+   "path": "assets/video/mixkit_20858.mp4",
+   "seconds": 4.5,
+   "start": 1
+  },
+  {
+   "path": "assets/video/mixkit_242.mp4",
+   "seconds": 4.5,
+   "start": 1
+  }
+ ],
+ "label": "Apple iki *iPhone* üçün servis dəstəyini dayandırdı",
+ "subs": [
+  [
+   0.8,
+   "iPhone XS Max və iPhone 6s Plus köhnəlmiş məhsullar siyahısına salındı"
+  ],
+  [
+   4.8,
+   "Satışı 7 ildən çox əvvəl bitən modellər artıq Apple servislərində təmir olunmayacaq"
+  ],
+  [
+   9.0,
+   "Türkiyədəki səlahiyyətli servislər də bu telefonlara baxmayacaq"
+  ]
+ ],
+ "mark": "© DonanımHaber",
+ "date": "2026-12-19",
+ "caption": "Apple iPhone XS Max və iPhone 6s Plus modellərini rəsmən köhnəlmiş məhsullar siyahısına əlavə etdi. DonanımHaber-ə görə bu telefonların sahibləri artıq Apple mağazalarında və səlahiyyətli servislərdə təmir xidməti ala bilməyəcək.\n\nSizdə hələ də bu qədər köhnə iPhone işlədənlər var?\n\n#iphone #apple #servis #telefon #texnologiya"
+}

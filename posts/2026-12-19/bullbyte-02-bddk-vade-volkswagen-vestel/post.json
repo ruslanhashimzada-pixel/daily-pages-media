@@ -1,0 +1,74 @@
+{
+ "page": {
+  "name": "BullByte",
+  "handle": "@bullbyte.daily"
+ },
+ "theme": {
+  "bg": "#0F1B2D",
+  "fg": "#F5F5F0",
+  "accent": "#2DB563",
+  "muted": "#8C96A3",
+  "mark": [
+   "bull",
+   "byte",
+   0
+  ],
+  "note": "Yatırım tavsiyesi değildir"
+ },
+ "swipe": "Kaydır →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Devamı profilde ↑"
+ },
+ "closing_title": "Daha fazlası için takipte kalın",
+ "closing_sub": "Her gün piyasa haberleri",
+ "style": "photo",
+ "finance": true,
+ "stories": [
+  {
+   "tag": "BDDK",
+   "headline": "BDDK ihtiyaç kredisinde *vade sınırlarını* değiştirdi",
+   "image": "assets/photos/shared/pexels_4386321.jpg",
+   "source_short": "DonanımHaber",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "sub": "250 bin TL ve altındaki kredilerde azami vade 36 aya, üzerindekilerde 24 aya çıkarıldı.",
+   "layout": "number",
+   "number": "36 ay",
+   "number_label": "250 bin TL'ye kadar ihtiyaç kredilerinde azami vade"
+  },
+  {
+   "tag": "KREDİ NOTU",
+   "headline": "Moody's Volkswagen'in *görünümünü negatife* çevirdi",
+   "image": "assets/photos/shared/pexels_3846205.jpg",
+   "source_short": "Bloomberg HT",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "points": [
+    "Uzun vadeli not 'Baa1' olarak teyit edildi",
+    "Gerekçe: kârlılık ve serbest nakit akışının uzun süre zayıf kalması beklentisi",
+    "Çin'deki rekabet, ABD gümrük vergileri ve elektrikli araç satışları marjları baskılıyor"
+   ]
+  },
+  {
+   "tag": "KREDİ NOTU",
+   "headline": "Fitch, Vestel'in notunu *CCC'ye* yükseltti",
+   "image": "assets/photos/shared/pexels_356056.jpg",
+   "source_short": "KAP",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "points": [
+    "Uzun vadeli notlar 'C' seviyesinden 'CCC'ye çıktı",
+    "Eurobond takasının ardından not önce 'RD'ye indirilip sonra yükseltildi",
+    "2035 vadeli tahvil 'CC'ye çıktı, yeni 2032 vadeli tahvillere 'CC' verildi"
+   ]
+  }
+ ],
+ "caption": "BDDK ihtiyaç kredilerinde vade sınırlarını değiştirdi. DonanımHaber'e göre 250 bin TL ve altındaki kredilerde azami vade 36 aya, 250 bin TL üzerindekilerde ise 24 aya çıkarıldı.\n\nMoody's, Volkswagen'in uzun vadeli notunu \"Baa1\" olarak teyit etti ancak görünümü durağandan negatife çevirdi. Bloomberg HT'ye göre gerekçe, kârlılık ve serbest nakit akışının uzun süre zayıf kalacağı beklentisi.\n\nFitch, Vestel'in uzun vadeli notlarını \"C\"den \"CCC\"ye yükseltti. Vestel'in KAP açıklamasına göre not, Eurobond takasının tamamlanmasıyla önce \"RD\"ye inmiş, ardından yükseltilmişti.\n\nSizce uzun vadeler kredi kullanımını nasıl etkiler?\n\n#bddk #ihtiyaçkredisi #moodys #volkswagen #vestel #kredinotu\n\n⚠️ Yatırım tavsiyesi değildir. Yalnızca bilgilendirme amaçlıdır."
+}

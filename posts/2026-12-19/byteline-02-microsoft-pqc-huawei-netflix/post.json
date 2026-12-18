@@ -1,0 +1,64 @@
+{
+ "page": {
+  "name": "Byteline",
+  "handle": "@byteline.daily"
+ },
+ "theme": {
+  "bg": "#111111",
+  "fg": "#FFFFFF",
+  "accent": "#FF5A1F",
+  "muted": "#8C8C8C"
+ },
+ "swipe": "Kaydır →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Devamı profilde ↑"
+ },
+ "closing_title": "Daha fazlası için takipte kalın",
+ "closing_sub": "Her gün teknoloji haberleri",
+ "style": "photo",
+ "stories": [
+  {
+   "tag": "GÜVENLİK",
+   "headline": "Microsoft kuantum sonrası şifrelemeye geçişi *2027 sonuna* çekti",
+   "image": "assets/photos/shared/pexels_207580.jpg",
+   "source_short": "Bloomberg HT",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "sub": "Hedef daha önce 2029'du; şirket, yapay zekânın şifreleme açıklarını bulmayı kolaylaştırmasını gerekçe gösterdi."
+  },
+  {
+   "tag": "ÇİP",
+   "headline": "Huawei 2027'de *2 milyondan fazla* yapay zekâ çipi sevk etmeyi planlıyor",
+   "image": "assets/photos/shared/pexels_1432675.jpg",
+   "source_short": "DonanımHaber",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "points": [
+    "Rakam, 2026'da ulaşılan yaklaşık 1 milyon adedin iki katından fazla",
+    "Kesin tahmin değil, tedarikçilere iletilen üretim planlama hedefi",
+    "Gelişmiş çip üretim kapasitesi ve HBM bellek sıkıntısı hedefin önündeki engeller"
+   ]
+  },
+  {
+   "tag": "SPOR",
+   "headline": "Netflix 2030 ve 2034 Dünya Kupası'nın *ABD yayın haklarını* aldı",
+   "image": "assets/photos/shared/pexels_442576.jpg",
+   "source_short": "Webtekno",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "points": [
+    "Haklar ABD ve Porto Riko'daki İngilizce ve İspanyolca yayınları kapsıyor",
+    "Toplam 104 maç tüm abonelik planlarında izlenebilecek",
+    "Netflix, ABD'de erkek ve kadın Dünya Kupası haklarına sahip ilk dijital platform oldu"
+   ]
+  }
+ ],
+ "caption": "Microsoft, kuantum sonrası kriptografiye (PQC) geçiş hedefini 2029'dan 2027 sonuna çekti. Bloomberg HT'nin aktardığına göre Azure'un teknoloji sorumlusu Mark Russinovich, yapay zekâdaki gelişmelerin mevcut şifreleme algoritmalarındaki açıkların bulunmasını kolaylaştırabileceğini yazdı.\n\nHuawei'nin 2027'de 2 milyondan fazla yapay zekâ çipi sevk etmeyi planladığı söyleniyor. DonanımHaber'e göre bu kesin bir tahmin değil, tedarikçilere iletilen bir üretim hedefi. Önündeki en büyük engeller çip üretim kapasitesi ve HBM bellek sıkıntısı.\n\nNetflix, 2030 ve 2034 Dünya Kupası'nın ABD ve Porto Riko'daki İngilizce ve İspanyolca yayın haklarını aldı. Webtekno'ya göre 104 maçın hepsi tüm abonelik planlarında olacak. Bizde ise henüz haber yok.\n\nSizce spor yayınları yavaş yavaş hep dijital platformlara mı geçecek?\n\n#netflix #dünyakupası #huawei #kuantum #şifreleme #microsoft"
+}

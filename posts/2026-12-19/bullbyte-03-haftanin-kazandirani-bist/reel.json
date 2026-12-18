@@ -1,0 +1,48 @@
+{
+ "page": {
+  "name": "BullByte",
+  "handle": "@bullbyte.daily"
+ },
+ "theme": {
+  "bg": "#0F1B2D",
+  "fg": "#F5F5F0",
+  "accent": "#2DB563",
+  "muted": "#8C96A3",
+  "mark": [
+   "bull",
+   "byte",
+   0
+  ],
+  "note": "Yatırım tavsiyesi değildir"
+ },
+ "clips": [
+  {
+   "path": "assets/video/mixkit_14114.mp4",
+   "seconds": 6.5,
+   "start": 1
+  },
+  {
+   "path": "assets/video/mixkit_45661.mp4",
+   "seconds": 6.5,
+   "start": 1
+  }
+ ],
+ "label": "Haftanın kazandıranı *Borsa İstanbul* oldu",
+ "subs": [
+  [
+   0.8,
+   "BIST 100 haftayı yüzde 2,17 artışla 11.009,96 puandan kapattı"
+  ],
+  [
+   4.8,
+   "Gram altın bu hafta yüzde 1,32 düşüşle 6 bin liraya geriledi"
+  ],
+  [
+   8.8,
+   "Dolar yüzde 0,40 artışla 51,4130 liraya çıktı, euro yüzde 0,49 düşüşle 55,0120 lirada"
+  ]
+ ],
+ "mark": "© TRT Haber",
+ "date": "2026-12-19",
+ "caption": "TRT Haber'in haftalık derlemesine göre BIST 100 endeksi haftayı önceki hafta kapanışına göre yüzde 2,17 artışla 11.009,96 puandan tamamladı. Gram altın yüzde 1,32 düşüşle 6 bin liraya geriledi; dolar yüzde 0,40 artışla 51,4130 liraya çıktı, euro yüzde 0,49 düşüşle 55,0120 lirada.\n\nSizce gelecek hafta piyasaların gündemini ne belirler?\n\n#borsaistanbul #bist100 #haftalıközet #altın #dolar\n\n⚠️ Yatırım tavsiyesi değildir. Yalnızca bilgilendirme amaçlıdır."
+}

@@ -1,0 +1,72 @@
+{
+ "page": {
+  "name": "TexnoVaxt",
+  "handle": "@texnovaxt"
+ },
+ "theme": {
+  "bg": "#0B2342",
+  "fg": "#FFFFFF",
+  "accent": "#F5B400",
+  "muted": "#8FA3BF",
+  "mark": [
+   "texno",
+   "vaxt",
+   1
+  ]
+ },
+ "swipe": "Sürüşdür →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Davamı profildə ↑"
+ },
+ "closing_title": "Daha çoxu üçün izləyin",
+ "closing_sub": "Hər gün texnologiya xəbərləri",
+ "style": "photo",
+ "stories": [
+  {
+   "tag": "TƏHLÜKƏSİZLİK",
+   "headline": "Microsoft kvant sonrası şifrələməyə keçidi *2027-nin sonuna* çəkdi",
+   "image": "assets/photos/shared/pexels_5380642.jpg",
+   "source_short": "Bloomberg HT",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "sub": "Hədəf əvvəl 2029 idi; şirkət süni intellektin şifrələmə boşluqlarını tapmağı asanlaşdırmasını əsas gətirib.",
+   "layout": "number",
+   "number": "2027",
+   "number_label": "kvant sonrası kriptoqrafiyaya keçid üçün yeni son tarix (əvvəl 2029)"
+  },
+  {
+   "tag": "ANTHROPIC",
+   "headline": "Claude-a *səsli tapşırıq* və canlı tərcümə gəldi",
+   "image": "assets/photos/shared/pexels_3825517.jpg",
+   "source_short": "Bloomberg HT",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "points": [
+    "Səslə təqdimat, sənəd və e-poçt tapşırıqları başlatmaq olur",
+    "Tapşırıq icra olunarkən danışmağa davam etmək mümkündür",
+    "Telefonda canlı tərcümə onlarla dildə işləyir"
+   ]
+  },
+  {
+   "tag": "YAYIM",
+   "headline": "Netflix 2030 və 2034 Dünya Çempionatının *ABŞ yayım hüquqlarını* aldı",
+   "image": "assets/photos/shared/pexels_1229861.jpg",
+   "source_short": "Webtekno",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "points": [
+    "Hüquqlar ABŞ və Puerto-Rikoda ingilis və ispan dilli yayımı əhatə edir",
+    "Cəmi 104 oyun bütün abunə planlarında izlənəcək",
+    "Netflix ABŞ-də kişi və qadın Dünya Çempionatı hüquqlarına sahib ilk rəqəmsal platformadır"
+   ]
+  }
+ ],
+ "caption": "Microsoft kvant sonrası kriptoqrafiyaya (PQC) keçid hədəfini 2029-dan 2027-nin sonuna çəkdi. Bloomberg HT-nin yazdığına görə Azure-un texnologiya rəhbəri Mark Russinovich bloqunda süni intellektin mövcud şifrələmə alqoritmlərindəki boşluqların tapılmasını asanlaşdıra biləcəyini bildirib.\n\nAnthropic Claude-un səs rejiminə yeni imkanlar əlavə etdi: indi səslə təqdimat, sənəd və ya e-poçt tapşırığı vermək olur. Telefonda canlı tərcümə funksiyası da var.\n\nNetflix 2030 və 2034 Dünya Çempionatının ABŞ və Puerto-Rikodakı ingilis və ispan dilli yayım hüquqlarını aldı. Webtekno-ya görə cəmi 104 oyun bütün abunə planlarında olacaq.\n\nSizcə idman yayımları tədricən tamamilə rəqəmsal platformalara keçəcək?\n\n#kvant #şifrələmə #claude #netflix #dünyaçempionatı #microsoft"
+}

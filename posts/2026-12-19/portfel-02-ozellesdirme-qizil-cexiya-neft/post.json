@@ -1,0 +1,74 @@
+{
+ "page": {
+  "name": "Portfel",
+  "handle": "@portfel.news"
+ },
+ "theme": {
+  "bg": "#0B3A2B",
+  "fg": "#F8F8F0",
+  "accent": "#D6A419",
+  "muted": "#9BB3A8",
+  "mark": [
+   "port",
+   "fel",
+   1
+  ],
+  "note": "Maliyyə məsləhəti deyil"
+ },
+ "swipe": "Sürüşdür →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Davamı profildə ↑"
+ },
+ "closing_title": "Daha çoxu üçün izləyin",
+ "closing_sub": "Hər gün bazar xəbərləri",
+ "style": "photo",
+ "finance": true,
+ "stories": [
+  {
+   "tag": "BÜDCƏ",
+   "headline": "Dövlət əmlakından büdcəyə *180,5 milyon manat* daxil olub",
+   "image": "assets/photos/shared/pexels_3183197.jpg",
+   "source_short": "Trend",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "sub": "Yanvar-noyabrda 53 hərracda 7 səhmdar cəmiyyətin səhmləri, 2 kiçik müəssisə və 1107 nəqliyyat vasitəsi özəlləşdirilib.",
+   "layout": "number",
+   "number": "180,5 mln",
+   "number_label": "manat: özəlləşdirmə və icarədən büdcəyə yanvar-noyabrda daxil olan vəsait"
+  },
+  {
+   "tag": "QIZIL",
+   "headline": "Azərbaycanda qızıl hasilatı *5,1% artıb*",
+   "image": "assets/photos/gold_bars.jpg",
+   "source_short": "AZƏRTAC",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "points": [
+    "Yanvar-noyabrda 2957,5 kiloqram qızıl hasil edilib",
+    "Gümüş hasilatı 2,4% azalaraq 3420,5 kiloqram olub",
+    "Anbarlardakı hazır qızıl ehtiyatı 2,1 dəfə artaraq 320,6 kiloqrama çatıb"
+   ]
+  },
+  {
+   "tag": "İXRAC",
+   "headline": "Çexiyaya xam neft ixracı dəyərcə *42,4% artıb*",
+   "image": "assets/photos/offshore_platform.jpg",
+   "source_short": "AZƏRTAC",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "points": [
+    "Yanvar-noyabrda 1,51 milyon ton, 1,57 milyard dollarlıq neft göndərilib",
+    "Həcm 7,5%, dəyər isə 42,4% artıb",
+    "Çexiya xam neft ixracının 7,7%-ni təşkil edib"
+   ]
+  }
+ ],
+ "caption": "Dövlət Əmlak Xidmətinin məlumatına görə yanvar-noyabrda dövlət əmlakının özəlləşdirilməsi və icarəsindən büdcəyə 180,5 milyon manat (106,2 milyon dollar) daxil olub. Trend yazır ki, özəlləşdirmədən gəlir 128,2 milyon manatdır.\n\nDövlət Statistika Komitəsinin məlumatına görə yanvar-noyabrda qızıl hasilatı 5,1% artaraq 2957,5 kiloqram olub. Gümüş hasilatı isə 2,4% azalıb.\n\nDövlət Gömrük Komitəsinə görə Çexiyaya xam neft ixracı yanvar-noyabrda 1,57 milyard dollar təşkil edib: dəyərcə 42,4%, həcmcə 7,5% artım var.\n\nSizcə bu artım gələn ildə də davam edəcək?\n\n#azərbaycan #qızıl #neftixracı #özəlləşdirmə #statistika #manat\n\n⚠️ Maliyyə məsləhəti deyil. Yalnız məlumat xarakterlidir."
+}

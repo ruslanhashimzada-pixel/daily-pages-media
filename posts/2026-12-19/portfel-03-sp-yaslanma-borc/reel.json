@@ -1,0 +1,48 @@
+{
+ "page": {
+  "name": "Portfel",
+  "handle": "@portfel.news"
+ },
+ "theme": {
+  "bg": "#0B3A2B",
+  "fg": "#F8F8F0",
+  "accent": "#D6A419",
+  "muted": "#9BB3A8",
+  "mark": [
+   "port",
+   "fel",
+   1
+  ],
+  "note": "Maliyyə məsləhəti deyil"
+ },
+ "clips": [
+  {
+   "path": "assets/video/mixkit_12748.mp4",
+   "seconds": 6.5,
+   "start": 1
+  },
+  {
+   "path": "assets/video/mixkit_18249.mp4",
+   "seconds": 6.5,
+   "start": 1
+  }
+ ],
+ "label": "S&P: yaşlanan əhali *dövlət borcunu* artıra bilər",
+ "subs": [
+  [
+   0.8,
+   "S&P: yaşla bağlı xərclər azaldılmasa, orta xalis dövlət borcu 2070-ə qədər ÜDM-in 186%-nə çata bilər"
+  ],
+  [
+   5.0,
+   "Hazırda bu göstərici ÜDM-in təxminən 44%-dir"
+  ],
+  [
+   8.8,
+   "92 iqtisadiyyatı əhatə edən hesabata görə 15 ölkədə borc ÜDM-in 300%-ni keçə bilər"
+  ]
+ ],
+ "mark": "© AZƏRTAC",
+ "date": "2026-12-19",
+ "caption": "S&P Global Ratings xəbərdarlıq edib: yaşla bağlı xərclər azaldılmasa, orta xalis dövlət borcu hazırkı ÜDM-in 44%-dən 2070-ə qədər 186%-ə qalxa bilər. AZƏRTAC-ın Anadolu Agentliyinə istinadən yaydığı məlumata görə, 92 iqtisadiyyatı əhatə edən hesabatda 15 ölkədə borc ÜDM-in 300%-ni keçə bilər.\n\nSizcə dövlətlər bu riskə hazırdırmı?\n\n#s&p #dövlətborcu #demoqrafiya #iqtisadiyyat #hesabat\n\n⚠️ Maliyyə məsləhəti deyil. Yalnız məlumat xarakterlidir."
+}

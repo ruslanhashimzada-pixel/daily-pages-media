@@ -1,0 +1,71 @@
+{
+ "page": {
+  "name": "BullByte",
+  "handle": "@bullbyte.daily"
+ },
+ "theme": {
+  "bg": "#0F1B2D",
+  "fg": "#F5F5F0",
+  "accent": "#2DB563",
+  "muted": "#8C96A3",
+  "mark": [
+   "bull",
+   "byte",
+   0
+  ],
+  "note": "Yatırım tavsiyesi değildir"
+ },
+ "swipe": "Kaydır →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Devamı profilde ↑"
+ },
+ "closing_title": "Daha fazlası için takipte kalın",
+ "closing_sub": "Her gün piyasa haberleri",
+ "style": "photo",
+ "finance": true,
+ "stories": [
+  {
+   "tag": "TCMB",
+   "headline": "TCMB 2027 için *8 PPK toplantısı* ve yüzde 5 orta vadeli hedef açıkladı",
+   "image": "assets/photos/shared/pexels_1105766.jpg",
+   "source_short": "Bloomberg HT",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "sub": "Faiz adımları toplantı bazlı ve ihtiyatlı biçimde, enflasyon görünümüne göre belirlenecek."
+  },
+  {
+   "tag": "KREDİ NOTU",
+   "headline": "Fitch'in Türkiye için *2027 takvimi* belli oldu",
+   "image": "assets/photos/shared/pexels_6120214.jpg",
+   "source_short": "Bloomberg HT",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "points": [
+    "Gözden geçirme tarihleri 15 Ocak, 9 Temmuz ve 17 Aralık 2027",
+    "S&P 16 Nisan ve 15 Ekim, Scope 19 Mart ve 17 Eylül tarihlerini açıklamıştı",
+    "Moody's 2027 takvimini henüz yayımlamadı"
+   ]
+  },
+  {
+   "tag": "ABD",
+   "headline": "ABD'de tüketici güveni *10 ayın zirvesinde*",
+   "image": "assets/photos/shared/pexels_6693661.jpg",
+   "source_short": "Bloomberg HT",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "points": [
+    "Michigan endeksi Aralık'ta yaklaşık 5 puan artışla 56,4'e çıktı",
+    "Bloomberg anketinde medyan beklenti 55,8 idi",
+    "Önümüzdeki yıl için enflasyon beklentisi yüzde 3,5 ile Şubat'tan bu yana en düşük"
+   ]
+  }
+ ],
+ "caption": "TCMB, 2027 Para Politikası Metni'ni yayımladı. Orta vadeli enflasyon hedefi yüzde 5 olarak korunuyor, PPK gelecek yıl 8 kez toplanacak. Bloomberg HT'nin aktardığına göre faiz adımlarının zamanlaması ve büyüklüğü her toplantıda enflasyon görünümüne göre belirlenecek.\n\nFitch, Türkiye için 2027 kredi notu gözden geçirme tarihlerini açıkladı: 15 Ocak, 9 Temmuz ve 17 Aralık. Moody's takvimini henüz yayımlamadı.\n\nABD'de Michigan Üniversitesi'nin tüketici güven endeksi Aralık'ta 56,4'e çıkarak son 10 ayın en yüksek seviyesini gördü. Beklenti 55,8'di.\n\nSizce 2027'de en çok hangi veri takvimi piyasaları belirleyecek?\n\n#tcmb #ppk #kreditnotu #fitch #tüketicigüveni #makro\n\n⚠️ Yatırım tavsiyesi değildir. Yalnızca bilgilendirme amaçlıdır."
+}

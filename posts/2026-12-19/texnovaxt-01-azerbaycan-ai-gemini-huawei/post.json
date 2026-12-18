@@ -1,0 +1,69 @@
+{
+ "page": {
+  "name": "TexnoVaxt",
+  "handle": "@texnovaxt"
+ },
+ "theme": {
+  "bg": "#0B2342",
+  "fg": "#FFFFFF",
+  "accent": "#F5B400",
+  "muted": "#8FA3BF",
+  "mark": [
+   "texno",
+   "vaxt",
+   1
+  ]
+ },
+ "swipe": "Sürüşdür →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Davamı profildə ↑"
+ },
+ "closing_title": "Daha çoxu üçün izləyin",
+ "closing_sub": "Hər gün texnologiya xəbərləri",
+ "style": "photo",
+ "stories": [
+  {
+   "tag": "AZƏRBAYCAN",
+   "headline": "Azərbaycan bizneslərdə *süni intellekt* tətbiqində dünyada 3-cüdür",
+   "image": "assets/photos/shared/pexels_373543.jpg",
+   "source_short": "DCO",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "sub": "Rəqəmsal Əməkdaşlıq Təşkilatının hesabatında ölkə 100 baldan 72 xal toplayıb."
+  },
+  {
+   "tag": "SÜNİ İNTELLEKT",
+   "headline": "Google *Gemini Helium* modelini təqdim etdi",
+   "image": "assets/photos/shared/pexels_546819.jpg",
+   "source_short": "Ars Technica",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "points": [
+    "Bir ay əvvəl çıxan Gemini 4 Hydrogen-i əvəz edəcək yüngül modeldir",
+    "Qiymət dəyişmir, kodlaşdırma tapşırıqları Google-un iddiasına görə 2 dəfəyədək sürətlidir",
+    "Beş düşünmə səviyyəsi və 1 milyon tokenlik kontekst pəncərəsi var"
+   ]
+  },
+  {
+   "tag": "ÇİP",
+   "headline": "Huawei 2027-də *2 milyondan çox* süni intellekt çipi hədəfləyir",
+   "image": "assets/photos/shared/pexels_2582937.jpg",
+   "source_short": "DonanımHaber",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "points": [
+    "Rəqəm 2026-dakı təxminən 1 milyon ədədin iki mislindən çoxdur",
+    "Bu dəqiq proqnoz deyil, təchizatçılara göndərilən istehsal planlaşdırma hədəfidir",
+    "Əsas maneələr çip istehsal gücü və HBM yaddaş qıtlığıdır"
+   ]
+  }
+ ],
+ "caption": "Rəqəmsal Əməkdaşlıq Təşkilatının (DCO) \"Digital Economy Trends 2027\" hesabatına görə Azərbaycan bizneslərdə süni intellekt tətbiqi üzrə dünyada üçüncü yerdədir: 72 bal. Birinci Norveç (74), ikinci ABŞ (73) olub, dünya üzrə orta göstərici isə 48-dir.\n\nGoogle, bir ay əvvəl çıxan Gemini 4 Hydrogen-i əvəz edəcək yüngül Gemini Helium modelini təqdim etdi. Ars Technica yazır ki, model Artificial Analysis indeksində 55 xal toplayıb, qiymət isə dəyişməyib.\n\nHuawei-nin 2027-ci ildə 2 milyondan çox süni intellekt çipi göndərməyi planlaşdırdığı bildirilir. DonanımHaber qeyd edir ki, bu dəqiq proqnoz yox, təchizatçılara verilən istehsal hədəfidir.\n\nSizcə Azərbaycan bu mövqeyi növbəti ildə də qoruya biləcək?\n\n#süniintellekt #azərbaycan #gemini #huawei #texnologiya"
+}

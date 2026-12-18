@@ -1,0 +1,47 @@
+{
+ "page": {
+  "name": "Byteline",
+  "handle": "@byteline.daily"
+ },
+ "theme": {
+  "bg": "#111111",
+  "fg": "#FFFFFF",
+  "accent": "#FF5A1F",
+  "muted": "#8C8C8C"
+ },
+ "clips": [
+  {
+   "path": "assets/video/mixkit_31497.mp4",
+   "seconds": 4.5,
+   "start": 1
+  },
+  {
+   "path": "assets/video/mixkit_23282.mp4",
+   "seconds": 4.5,
+   "start": 1
+  },
+  {
+   "path": "assets/video/pexels_7140931_device_closeup.mp4",
+   "seconds": 4.5,
+   "start": 1
+  }
+ ],
+ "label": "Micron'un *HBM* belleği 2027 için tükendi",
+ "subs": [
+  [
+   0.8,
+   "Micron rekor gelir açıkladı"
+  ],
+  [
+   4.8,
+   "HBM bellek üretimi 2027 için tamamen satıldı"
+  ],
+  [
+   9.0,
+   "DRAM ve NAND fiyatları çeyrek içinde arttı, sıkı arzın 2028'e kadar sürmesi bekleniyor"
+  ]
+ ],
+ "mark": "© ShiftDelete",
+ "date": "2026-12-19",
+ "caption": "Micron rekor gelir açıkladı. ShiftDelete'nin aktardığına göre şirketin HBM bellek üretimi 2027 için tamamen satıldı, DRAM ve NAND fiyatları çeyrek içinde arttı ve Micron sıkı arzın 2028'e kadar süreceğini öngörüyor.\n\nSizce bellek çiplerindeki kıtlık telefon ve bilgisayar fiyatlarına yansır mı?\n\n#micron #hbm #bellek #yapayzeka #çip\n\nℹ️ Yalnızca bilgilendirme amaçlıdır, yatırım tavsiyesi değildir."
+}
