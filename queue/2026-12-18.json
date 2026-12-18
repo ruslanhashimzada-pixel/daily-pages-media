@@ -14,7 +14,9 @@
       ],
       "story": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-18-01-tiktok-chatgpt-watch-anthropic/story.jpg",
       "publish_at": "2026-12-18T09:00:00+03:00",
-      "status": "pending"
+      "status": "skipped",
+      "note": "more than 6 hours late",
+      "at": "2026-12-18T14:40:17+00:00"
     },
     {
       "id": "byteline-02-nvidia-sony-turkcell",
@@ -43,7 +45,14 @@
       "cover": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-18-03-bydnin-denza-z-nurburgring-rekoru/cover.jpg",
       "music": "A",
       "publish_at": "2026-12-18T13:30:00+03:00",
-      "status": "pending"
+      "status": "done",
+      "result": {
+        "reel": {
+          "id": "18681506563035579",
+          "link": "https://www.instagram.com/reel/DhF_WGjIcy_/"
+        }
+      },
+      "at": "2026-12-18T14:41:05+00:00"
     },
     {
       "id": "texnovaxt-01-baki-metrosu-tiktok-chatgpt",
@@ -59,7 +68,9 @@
       ],
       "story": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-18-01-baki-metrosu-tiktok-chatgpt/story.jpg",
       "publish_at": "2026-12-18T09:00:00+04:00",
-      "status": "pending"
+      "status": "skipped",
+      "note": "more than 6 hours late",
+      "at": "2026-12-18T14:40:17+00:00"
     },
     {
       "id": "texnovaxt-02-nvidia-sony-byd",
@@ -74,7 +85,14 @@
         "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-18-02-nvidia-sony-byd/slide_04.jpg"
       ],
       "publish_at": "2026-12-18T18:00:00+04:00",
-      "status": "pending"
+      "status": "done",
+      "result": {
+        "post": {
+          "id": "18000288501103303",
+          "link": "https://www.instagram.com/p/DhF_ur_INFQ/"
+        }
+      },
+      "at": "2026-12-18T14:44:15+00:00"
     },
     {
       "id": "texnovaxt-03-anthropic-100-milyon-elm",
@@ -88,7 +106,14 @@
       "cover": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-18-03-anthropic-100-milyon-elm/cover.jpg",
       "music": "B",
       "publish_at": "2026-12-18T13:30:00+04:00",
-      "status": "pending"
+      "status": "done",
+      "result": {
+        "reel": {
+          "id": "18152643001561713",
+          "link": "https://www.instagram.com/reel/DhF_gaYBvip/"
+        }
+      },
+      "at": "2026-12-18T14:42:21+00:00"
     },
     {
       "id": "bullbyte-01-bddk-yapilandirma-tmsf-eft",
@@ -104,7 +129,9 @@
       ],
       "story": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/bullbyte/2026-12-18-01-bddk-yapilandirma-tmsf-eft/story.jpg",
       "publish_at": "2026-12-18T09:00:00+03:00",
-      "status": "pending"
+      "status": "skipped",
+      "note": "more than 6 hours late",
+      "at": "2026-12-18T14:40:17+00:00"
     },
     {
       "id": "bullbyte-02-boj-altin-abd-cari-acik",
@@ -133,7 +160,14 @@
       "cover": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/bullbyte/2026-12-18-03-ihtiyac-kredisinde-takip-orani/cover.jpg",
       "music": "C",
       "publish_at": "2026-12-18T13:30:00+03:00",
-      "status": "pending"
+      "status": "done",
+      "result": {
+        "reel": {
+          "id": "18094891982259486",
+          "link": "https://www.instagram.com/reel/DhF_bpqtFxy/"
+        }
+      },
+      "at": "2026-12-18T14:41:44+00:00"
     },
     {
       "id": "portfel-01-socar-reytinq-sgc-volvo",
@@ -149,7 +183,9 @@
       ],
       "story": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/portfel/2026-12-18-01-socar-reytinq-sgc-volvo/story.jpg",
       "publish_at": "2026-12-18T09:00:00+04:00",
-      "status": "pending"
+      "status": "skipped",
+      "note": "more than 6 hours late",
+      "at": "2026-12-18T14:40:17+00:00"
     },
     {
       "id": "portfel-02-yaponiya-faiz-abs-qizil",
@@ -164,7 +200,14 @@
         "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/portfel/2026-12-18-02-yaponiya-faiz-abs-qizil/slide_04.jpg"
       ],
       "publish_at": "2026-12-18T18:00:00+04:00",
-      "status": "pending"
+      "status": "done",
+      "result": {
+        "post": {
+          "id": "18088475414709795",
+          "link": "https://www.instagram.com/p/DhF_3OnDCPM/"
+        }
+      },
+      "at": "2026-12-18T14:45:25+00:00"
     },
     {
       "id": "portfel-03-cin-qenaet-siyaseti",
@@ -178,7 +221,14 @@
       "cover": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/portfel/2026-12-18-03-cin-qenaet-siyaseti/cover.jpg",
       "music": "D",
       "publish_at": "2026-12-18T13:30:00+04:00",
-      "status": "pending"
+      "status": "done",
+      "result": {
+        "reel": {
+          "id": "18114617480343774",
+          "link": "https://www.instagram.com/reel/DhF_lH3xnNX/"
+        }
+      },
+      "at": "2026-12-18T14:43:02+00:00"
     }
   ]
 }
