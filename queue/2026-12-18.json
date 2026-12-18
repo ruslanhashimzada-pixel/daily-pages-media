@@ -31,7 +31,14 @@
         "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-18-02-nvidia-sony-turkcell/slide_04.jpg"
       ],
       "publish_at": "2026-12-18T18:00:00+03:00",
-      "status": "pending"
+      "status": "done",
+      "result": {
+        "post": {
+          "id": "18111491317975139",
+          "link": "https://www.instagram.com/p/DhGEowXkYHN/"
+        }
+      },
+      "at": "2026-12-18T15:27:08+00:00"
     },
     {
       "id": "byteline-03-bydnin-denza-z-nurburgring-rekoru",
