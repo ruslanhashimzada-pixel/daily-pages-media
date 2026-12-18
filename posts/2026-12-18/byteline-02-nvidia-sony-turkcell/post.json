@@ -1,0 +1,64 @@
+{
+ "page": {
+  "name": "Byteline",
+  "handle": "@byteline.daily"
+ },
+ "theme": {
+  "bg": "#111111",
+  "fg": "#FFFFFF",
+  "accent": "#FF5A1F",
+  "muted": "#8C8C8C"
+ },
+ "swipe": "Kaydır →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Devamı profilde ↑"
+ },
+ "closing_title": "Daha fazlası için takipte kalın",
+ "closing_sub": "Her gün teknoloji haberleri",
+ "style": "photo",
+ "stories": [
+  {
+   "tag": "GÜVENLİK",
+   "headline": "Kaliforniya'da *200 milyon dolarlık* çalıntı Nvidia çipi ele geçirildi",
+   "image": "assets/photos/shared/pexels_2582928.jpg",
+   "source_short": "Engadget",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "sub": "Polis iki çalıntı tır dorsesi buldu, iki kişi gözaltına alındı."
+  },
+  {
+   "tag": "OYUN",
+   "headline": "Sony: PS6 için *acele yok*",
+   "image": "assets/photos/shared/pexels_442576.jpg",
+   "source_short": "GamesRadar",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "points": [
+    "Sony CEO'su Hiroki Totoki, PS5'in fiyat artışlarına rağmen iyi satmaya devam ettiğini söyledi",
+    "Dünya genelinde 100 milyondan fazla PS5 sevk edildi",
+    "Totoki'ye göre yeni nesle geçişi hızlandırmak için bir neden yok"
+   ]
+  },
+  {
+   "tag": "TÜRKİYE",
+   "headline": "Turkcell'de *2 binden fazla* çalışan kendi yapay zekâ ajanını geliştirdi",
+   "image": "assets/photos/shared/pexels_2041627.jpg",
+   "source_short": "Webtekno",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "points": [
+    "AI Native Turkcell Masters programı Google ve MEXT iş birliğiyle yürütüldü",
+    "Mezun olan çalışanlar kendi yapay zekâ ajanlarını geliştirdi",
+    "Son aşamada 45 çalışan yapay zekâ elçisi olarak yetiştirilecek"
+   ]
+  }
+ ],
+ "caption": "Kaliforniya polisi, perakende değeri 200 milyon doları aşan çalıntı Nvidia çiplerini ele geçirdi. 9 Aralık'ta Los Angeles'ın doğusundaki Ontario'da durdurulan çalıntı bir tırla başlayan operasyonda iki dorse bulundu, iki şüpheli gözaltına alındı.\n\nSony'nin CEO'su Hiroki Totoki, PS5 fiyat artışlarına rağmen iyi satıldığı için PS6'ya geçişi hızlandırmaya gerek görmediğini söyledi. Şu ana kadar 100 milyondan fazla PS5 sevk edilmiş durumda.\n\nTurkcell'de ise Google ve MEXT iş birliğiyle yürütülen programdan 2 binden fazla çalışan mezun oldu. Çalışanlar kendi yapay zekâ ajanlarını geliştirdi, son etapta 45 kişi yapay zekâ elçisi olacak.\n\nSizce PS6'yı beklemek mi, şimdi PS5 almak mı daha mantıklı?\n\n#nvidia #ps6 #playstation #turkcell #yapayzekâ #teknoloji"
+}

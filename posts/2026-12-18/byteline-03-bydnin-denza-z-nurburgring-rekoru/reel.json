@@ -1,0 +1,47 @@
+{
+ "page": {
+  "name": "Byteline",
+  "handle": "@byteline.daily"
+ },
+ "theme": {
+  "bg": "#111111",
+  "fg": "#FFFFFF",
+  "accent": "#FF5A1F",
+  "muted": "#8C8C8C"
+ },
+ "clips": [
+  {
+   "path": "assets/video/mixkit_20858.mp4",
+   "seconds": 4.5,
+   "start": 1
+  },
+  {
+   "path": "assets/video/mixkit_31497.mp4",
+   "seconds": 4.5,
+   "start": 1
+  },
+  {
+   "path": "assets/video/pexels_7140931_device_closeup.mp4",
+   "seconds": 4.5,
+   "start": 1
+  }
+ ],
+ "label": "BYD, Nürburgring'de *Porsche'yi* geçti",
+ "subs": [
+  [
+   0.8,
+   "Denza Z Racing, 6:50,964 ile seri üretim elektrikli otomobillerin Nürburgring rekorunu kırdı"
+  ],
+  [
+   4.8,
+   "Porsche Taycan Turbo GT'nin 6:55,533'lük derecesi 4,6 saniye geride kaldı"
+  ],
+  [
+   9.0,
+   "BYD bu rekoru son 14 ayda ikinci kez aldı"
+  ]
+ ],
+ "mark": "© DonanımHaber",
+ "date": "2026-12-18",
+ "caption": "BYD'nin performans odaklı elektrikli modeli Denza Z Racing, Nürburgring Nordschleife'de 6:50,964'lük turla seri üretim elektrikli otomobiller için yeni rekoru kırdı. DonanımHaber'e göre bu süre, geçen ilkbaharda 6:55,533 yapan Porsche Taycan Turbo GT'nin 4,6 saniye önünde. Rekor son 18 ayda dört kez el değiştirdi.\n\nSizce elektrikli otomobillerin rekor yarışında bir sonraki lider kim olur?\n\n#byd #denza #nürburgring #elektrikliaraç #otomotiv"
+}

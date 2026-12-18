@@ -1,0 +1,72 @@
+{
+ "page": {
+  "name": "TexnoVaxt",
+  "handle": "@texnovaxt"
+ },
+ "theme": {
+  "bg": "#0B2342",
+  "fg": "#FFFFFF",
+  "accent": "#F5B400",
+  "muted": "#8FA3BF",
+  "mark": [
+   "texno",
+   "vaxt",
+   1
+  ]
+ },
+ "swipe": "Sürüşdür →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Davamı profildə ↑"
+ },
+ "closing_title": "Daha çoxu üçün izləyin",
+ "closing_sub": "Hər gün texnologiya xəbərləri",
+ "style": "photo",
+ "stories": [
+  {
+   "tag": "TƏHLÜKƏSİZLİK",
+   "headline": "Kaliforniyada oğurlanmış *Nvidia çipləri* ələ keçirildi",
+   "image": "assets/photos/shared/pexels_1432675.jpg",
+   "source_short": "Engadget",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "sub": "Polis iki oğurlanmış yük qoşqusu tapıb, iki nəfər saxlanılıb.",
+   "layout": "number",
+   "number": "200 mln $",
+   "number_label": "dəyərində oğurlanmış Nvidia çipi tapıldı"
+  },
+  {
+   "tag": "OYUN",
+   "headline": "Sony: PS6 üçün *tələsmirik*",
+   "image": "assets/photos/shared/pexels_3165335.jpg",
+   "source_short": "GamesRadar",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "points": [
+    "Sony-nin rəhbəri Hiroki Totoki bildirib ki, PS5 qiymət artımlarına baxmayaraq yaxşı satılır",
+    "Dünya üzrə 100 milyondan çox PS5 göndərilib",
+    "Totokiyə görə yeni nəslə keçidi sürətləndirmək üçün səbəb yoxdur"
+   ]
+  },
+  {
+   "tag": "AVTOMOBİL",
+   "headline": "BYD-nin *Denza Z* modeli Nürburqrinqdə rekord vurdu",
+   "image": "assets/photos/shared/pexels_3846205.jpg",
+   "source_short": "DonanımHaber",
+   "focus": [
+    0.15,
+    0.62
+   ],
+   "points": [
+    "Denza Z Racing dövrəni 6:50,964-də başa vurub",
+    "Bu, seriya istehsalı elektrik avtomobilləri üçün yeni rekorddur",
+    "Porsche Taycan Turbo GT-nin 6:55,533 nəticəsindən 4,6 saniyə sürətlidir"
+   ]
+  }
+ ],
+ "caption": "Kaliforniya polisi dəyəri 200 milyon dollardan çox olan oğurlanmış Nvidia çiplərini ələ keçirib. Engadget-in yazdığına görə iki oğurlanmış yük qoşqusu tapılıb və iki nəfər saxlanılıb.\n\nSony-nin rəhbəri Hiroki Totoki deyib ki, PS5 qiymətlər artsa da yaxşı satılır, ona görə PS6-ya keçidi sürətləndirməyə ehtiyac yoxdur. İndiyə qədər 100 milyondan çox PS5 göndərilib.\n\nBYD-nin Denza Z Racing modeli isə Nürburqrinq Nordschleife pistində 6:50,964 nəticəsi ilə seriya istehsalı elektrik avtomobilləri üçün yeni rekord müəyyən edib. DonanımHaber yazır ki, bu, Porsche Taycan Turbo GT-dən 4,6 saniyə sürətlidir.\n\nSizcə PS6 üçün gözləmək yoxsa indi PS5 almaq daha düzgündür?\n\n#nvidia #ps6 #playstation #byd #nürburqrinq #avtomobil"
+}

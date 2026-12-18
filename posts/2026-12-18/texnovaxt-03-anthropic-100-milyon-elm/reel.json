@@ -1,0 +1,52 @@
+{
+ "page": {
+  "name": "TexnoVaxt",
+  "handle": "@texnovaxt"
+ },
+ "theme": {
+  "bg": "#0B2342",
+  "fg": "#FFFFFF",
+  "accent": "#F5B400",
+  "muted": "#8FA3BF",
+  "mark": [
+   "texno",
+   "vaxt",
+   1
+  ]
+ },
+ "clips": [
+  {
+   "path": "assets/video/mixkit_23282.mp4",
+   "seconds": 4.5,
+   "start": 1
+  },
+  {
+   "path": "assets/video/mixkit_12748.mp4",
+   "seconds": 4.5,
+   "start": 1
+  },
+  {
+   "path": "assets/video/mixkit_29991.mp4",
+   "seconds": 4.5,
+   "start": 1
+  }
+ ],
+ "label": "Anthropic elm üçün *100 milyon dollar* ayırdı",
+ "subs": [
+  [
+   0.8,
+   "Claude agentləri genom və zülal məlumatlarından on minlərlə mümkün kəşf üzə çıxarıb"
+  ],
+  [
+   4.8,
+   "Şirkət yüzlərlə kəşfi \"Claude Conjectures\" adı ilə yayımlayıb və onları yoxlayacaq tədqiqatçılar axtarır"
+  ],
+  [
+   9.0,
+   "Seçilən komandalara 20 min dollar ümumi xərc və 100 min dollarlıq Claude krediti veriləcək"
+  ]
+ ],
+ "mark": "© Engadget",
+ "date": "2026-12-18",
+ "caption": "Anthropic elm adamlarını Claude agentlərinin tapdığı mümkün kəşfləri yoxlamağa dəvət edir və bunun üçün 100 milyon dollara qədər qrant ayırıb. Engadget-in yazdığına görə agentlər açıq genom və zülal məlumatlarından on minlərlə namizəd kəşf çıxarıb, şirkət isə onların yüzlərlə seçilmişini \"Claude Conjectures\" adı ilə yayımlayıb. Qrant alan tədqiqatçılara 20 min dollar ümumi xərc və 100 min dollarlıq Claude krediti veriləcək.\n\nSizcə süni intellekt elmi kəşflərdə insanları nə dərəcədə əvəz edə bilər?\n\n#anthropic #claude #süni_intellekt #elm #texnologiya"
+}

@@ -1,0 +1,53 @@
+{
+ "page": {
+  "name": "Portfel",
+  "handle": "@portfel.news"
+ },
+ "theme": {
+  "bg": "#0B3A2B",
+  "fg": "#F8F8F0",
+  "accent": "#D6A419",
+  "muted": "#9BB3A8",
+  "mark": [
+   "port",
+   "fel",
+   1
+  ],
+  "note": "Maliyyə məsləhəti deyil"
+ },
+ "clips": [
+  {
+   "path": "assets/video/mixkit_20970.mp4",
+   "seconds": 4.5,
+   "start": 1
+  },
+  {
+   "path": "assets/video/mixkit_2230.mp4",
+   "seconds": 4.5,
+   "start": 1
+  },
+  {
+   "path": "assets/video/mixkit_242.mp4",
+   "seconds": 4.5,
+   "start": 1
+  }
+ ],
+ "label": "Çin yenidən *qənaət siyasətinə* qayıdır",
+ "subs": [
+  [
+   0.8,
+   "Çin noyabrda büdcə xərclərini yenidən azaldıb"
+  ],
+  [
+   4.8,
+   "Bloomberg-in hesablamalarına görə sıx maliyyə siyasəti bu il Çin iqtisadiyyatının ən böyük əngəli olub"
+  ],
+  [
+   9.0,
+   "Rəsmi artım hədəfi 4,5-5 faiz arasındadır"
+  ]
+ ],
+ "mark": "© Bloomberg HT",
+ "date": "2026-12-18",
+ "caption": "Bloomberg HT-nin yazdığına görə Çin bir ay qısa müddətli yüngülləşmədən sonra noyabrda büdcə xərclərini yenidən azaldıb. Bloomberg-in hesablamalarına görə sıx maliyyə siyasəti bu il Çin iqtisadi artımının qarşısındakı ən böyük əngəl olub, rəsmi artım hədəfi isə 4,5-5 faizdir.\n\nSizcə Çin bu il artım hədəfinə çatacaq?\n\n#çin #iqtisadiyyat #büdcə #bloomberg #bazarlar\n\n⚠️ Maliyyə məsləhəti deyil. Yalnız məlumat xarakterlidir."
+}

@@ -1,0 +1,72 @@
+{
+ "page": {
+  "name": "BullByte",
+  "handle": "@bullbyte.daily"
+ },
+ "theme": {
+  "bg": "#0F1B2D",
+  "fg": "#F5F5F0",
+  "accent": "#2DB563",
+  "muted": "#8C96A3",
+  "mark": [
+   "bull",
+   "byte",
+   0
+  ],
+  "note": "Yatırım tavsiyesi değildir"
+ },
+ "swipe": "Kaydır →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Devamı profilde ↑"
+ },
+ "closing_title": "Daha fazlası için takipte kalın",
+ "closing_sub": "Her gün piyasa haberleri",
+ "style": "photo",
+ "stories": [
+  {
+   "tag": "JAPONYA",
+   "headline": "Japonya faizi *1995'ten beri* en yüksek seviyeye çıkardı",
+   "image": "assets/photos/shared/pexels_6770610.jpg",
+   "source_short": "Bloomberg HT",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "sub": "Politika faizi 25 baz puan artışla yüzde 1,5 oldu.",
+   "layout": "band"
+  },
+  {
+   "tag": "ALTIN",
+   "headline": "Ons altın *3.670 dolara* geriledi",
+   "image": "assets/photos/gold_bars.jpg",
+   "source_short": "Bloomberg HT",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "points": [
+    "Altın, Japonya Merkez Bankası'nın faiz artırmasıyla baskı altında kaldı",
+    "Ons altın ikinci haftayı da kayıpla kapatmaya hazırlanıyor",
+    "Altın bu yıl yüzde 15 değer kaybetti; 2013'ten beri en kötü yıllık performans"
+   ]
+  },
+  {
+   "tag": "ABD",
+   "headline": "ABD'nin cari açığı üçüncü çeyrekte *361,4 milyar dolara* çıktı",
+   "image": "assets/photos/shared/pexels_681335.jpg",
+   "source_short": "Bloomberg HT",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "points": [
+    "Açık bir önceki çeyreğe göre yüzde 39 arttı",
+    "Piyasa beklentisi 328 milyar dolardı",
+    "Cari açığın GSYH'ye oranı yüzde 3,2'den yüzde 4,4'e yükseldi"
+   ]
+  }
+ ],
+ "caption": "Japonya Merkez Bankası politika faizini 25 baz puan artırarak 1995'ten bu yana en yüksek seviye olan yüzde 1,5'e çıkardı. Banka, ekonomik ve finansal gelişmelere bağlı olarak faiz artırımlarının sürebileceğini de bildirdi.\n\nBloomberg HT'ye göre bu karar altına baskı yaptı. Ons altın 3.670 dolara indi ve ikinci haftayı da kayıpla kapatmaya hazırlanıyor. Altın bu yıl yüzde 15 değer kaybetti.\n\nABD Ticaret Bakanlığı verilerine göre cari işlemler açığı üçüncü çeyrekte bir önceki çeyreğe göre yüzde 39 artarak 361,4 milyar dolara çıktı. Beklenti 328 milyar dolardı.\n\nSizce küresel merkez bankalarının sıkılaşma dalgası 2027'de de sürecek mi?\n\n#japonya #altın #faiz #merkezbankası #abd #piyasalar\n\n⚠️ Yatırım tavsiyesi değildir. Yalnızca bilgilendirme amaçlıdır.",
+ "finance": true
+}

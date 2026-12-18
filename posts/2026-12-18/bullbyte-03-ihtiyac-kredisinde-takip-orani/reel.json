@@ -1,0 +1,53 @@
+{
+ "page": {
+  "name": "BullByte",
+  "handle": "@bullbyte.daily"
+ },
+ "theme": {
+  "bg": "#0F1B2D",
+  "fg": "#F5F5F0",
+  "accent": "#2DB563",
+  "muted": "#8C96A3",
+  "mark": [
+   "bull",
+   "byte",
+   0
+  ],
+  "note": "Yatırım tavsiyesi değildir"
+ },
+ "clips": [
+  {
+   "path": "assets/video/mixkit_18249.mp4",
+   "seconds": 4.5,
+   "start": 1
+  },
+  {
+   "path": "assets/video/mixkit_45661.mp4",
+   "seconds": 4.5,
+   "start": 1
+  },
+  {
+   "path": "assets/video/mixkit_14114.mp4",
+   "seconds": 4.5,
+   "start": 1
+  }
+ ],
+ "label": "İhtiyaç kredisinde takip oranı *yüzde 7,3*",
+ "subs": [
+  [
+   0.8,
+   "11 Aralık itibarıyla ihtiyaç kredilerinde takibe dönüşüm oranı yüzde 7,3'e çıktı"
+  ],
+  [
+   4.8,
+   "Bu oran 2014'ten bu yana en yüksek seviye; bireysel kredi kartlarında oran yüzde 6,3"
+  ],
+  [
+   9.0,
+   "Bankacılık sektörünün toplam takibe dönüşüm oranı ise yüzde 3,5"
+  ]
+ ],
+ "mark": "© Bloomberg HT",
+ "date": "2026-12-18",
+ "caption": "Bloomberg HT'nin BDDK verilerinden derlediği bilgilere göre 11 Aralık itibarıyla ihtiyaç kredilerinde takibe dönüşüm oranı yüzde 7,3'e yükselerek 2014'ten bu yana en yüksek seviyesini gördü. Bireysel kredi kartlarında oran yüzde 6,3, bankacılık sektörünün geneli ise yüzde 3,5 oldu. Yani ihtiyaç kredilerindeki oran sektör ortalamasının iki katından fazla.\n\nSizce bu tablo kredi koşullarının daha da sıkılaşacağı anlamına mı geliyor?\n\n#krediler #bddk #bankacılık #ekonomi #takiporanı\n\n⚠️ Yatırım tavsiyesi değildir. Yalnızca bilgilendirme amaçlıdır."
+}

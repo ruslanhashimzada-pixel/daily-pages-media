@@ -1,0 +1,69 @@
+{
+ "page": {
+  "name": "TexnoVaxt",
+  "handle": "@texnovaxt"
+ },
+ "theme": {
+  "bg": "#0B2342",
+  "fg": "#FFFFFF",
+  "accent": "#F5B400",
+  "muted": "#8FA3BF",
+  "mark": [
+   "texno",
+   "vaxt",
+   1
+  ]
+ },
+ "swipe": "Sürüşdür →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Davamı profildə ↑"
+ },
+ "closing_title": "Daha çoxu üçün izləyin",
+ "closing_sub": "Hər gün texnologiya xəbərləri",
+ "style": "photo",
+ "stories": [
+  {
+   "tag": "TƏHLÜKƏSİZLİK",
+   "headline": "Bakı Metropoliteni ilk dəfə *beynəlxalq sertifikat* aldı",
+   "image": "assets/photos/shared/pexels_5380642.jpg",
+   "source_short": "Trend",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "sub": "ISO/IEC 27001:2022 informasiya təhlükəsizliyi sertifikatı TÜV AUSTRIA auditi əsasında verilib."
+  },
+  {
+   "tag": "AVROPA BİRLİYİ",
+   "headline": "Aİ TikTok-u *1,91 milyard avro* cərimələdi",
+   "image": "assets/photos/shared/pexels_1092644.jpg",
+   "source_short": "Ars Technica",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "points": [
+    "Avropa Komissiyası sonsuz sürüşdürmə, avtomatik oynatma və fərdi lentin asılılıq yarada biləcəyini bildirib",
+    "Aİ-də 189 milyon istifadəçisi olan TikTok funksiyaları dəyişməli və gecə saatlarında yetkinlik yaşına çatmayanlar üçün sürüşdürməni məhdudlaşdırmalıdır",
+    "TikTok qərardan şikayət edəcəyini açıqlayıb"
+   ]
+  },
+  {
+   "tag": "SÜNİ İNTELLEKT",
+   "headline": "ChatGPT-nin ilk *Apple Watch* tətbiqi gəldi",
+   "image": "assets/photos/shared/pexels_373543.jpg",
+   "source_short": "Engadget",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "points": [
+    "OpenAI-ın şəxsi agentləri Dots indi biləkdən mesaj və zəng imkanı verir",
+    "Tətbiq watchOS 26 və ya daha yeni versiya tələb edir",
+    "Dots yalnız ödənişli ChatGPT hesablarında işləyir"
+   ]
+  }
+ ],
+ "caption": "Bakı Metropoliteni informasiya təhlükəsizliyi sahəsində ilk beynəlxalq sertifikatını aldı. Trend-in yazdığına görə ISO/IEC 27001:2022 standartı üzrə sertifikat TÜV AUSTRIA auditinin nəticələrinə əsasən verilib və 2029-cu il noyabrın 11-dək qüvvədədir. Sertifikat həm İT, həm də qatarların hərəkətində istifadə olunan əməliyyat texnologiyalarının qorunmasını əhatə edir.\n\nAvropa Komissiyası TikTok-a 1,91 milyard avro cərimə kəsdi. Səbəb sonsuz sürüşdürmə, avtomatik oynatma və fərdi lent kimi asılılıq yarada bilən funksiyalardır. TikTok qərardan şikayət edəcəyini bildirib.\n\nOpenAI ChatGPT-nin ilk Apple Watch tətbiqini yayımladı. İndi şəxsi agent Dots ilə biləkdən yazışa, ona zəng edə bilərsiniz, amma bunun üçün ödənişli hesab lazımdır.\n\nSizcə metro kimi böyük şəbəkələrdə kibertəhlükəsizlik sertifikatı sərnişinlər üçün nə dəyişir?\n\n#bakımetrosu #kibertəhlükəsizlik #tiktok #chatgpt #applewatch #texnologiya"
+}

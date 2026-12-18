@@ -1,0 +1,71 @@
+{
+ "page": {
+  "name": "Portfel",
+  "handle": "@portfel.news"
+ },
+ "theme": {
+  "bg": "#0B3A2B",
+  "fg": "#F8F8F0",
+  "accent": "#D6A419",
+  "muted": "#9BB3A8",
+  "mark": [
+   "port",
+   "fel",
+   1
+  ],
+  "note": "Maliyyə məsləhəti deyil"
+ },
+ "swipe": "Sürüşdür →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Davamı profildə ↑"
+ },
+ "closing_title": "Daha çoxu üçün izləyin",
+ "closing_sub": "Hər gün bazar xəbərləri",
+ "style": "photo",
+ "stories": [
+  {
+   "tag": "REYTİNQ",
+   "headline": "S&P SOCAR-ın kredit reytinqini *BB+* səviyyəsinə qaldırdı",
+   "image": "assets/photos/offshore_platform.jpg",
+   "source_short": "Trend",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "sub": "Uzunmüddətli reytinq BB səviyyəsindən BB+ səviyyəsinə yüksəldilib, proqnoz stabildir."
+  },
+  {
+   "tag": "ENERJİ",
+   "headline": "Moody's: *Cənub Qaz Dəhlizi* şirkətinin likvidliyi yüksək qalacaq",
+   "image": "assets/photos/shared/pexels_1105766.jpg",
+   "source_short": "Trend",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "points": [
+    "Agentlik likvidliyin növbəti 12-18 ayda yüksək səviyyədə qalacağını proqnozlaşdırır",
+    "Sentyabrın 30-na şirkətin pul vəsaiti təxminən 3,2 milyard dollar olub",
+    "Bunun 2,6 milyard dolları SOCAR Capital ilə xəzinədarlıq sazişi çərçivəsində yerləşdirilib"
+   ]
+  },
+  {
+   "tag": "ŞİRKƏT",
+   "headline": "Volvo Çindəki aktivlərini *Geely*-yə satır",
+   "image": "assets/photos/shared/pexels_247763.jpg",
+   "source_short": "AZƏRTAC",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "points": [
+    "Volvo Car Çindəki istehsal aktivlərini və Belçikadakı zavodunun nəzarət səhm paketini Geely-yə satmağa razılaşıb",
+    "Sövdələşmələrin ümumi dəyəri 6,1 milyard İsveç kronu, yəni 580 milyon dollardır",
+    "Gəlir Geely ilə əməkdaşlıqda yeni məhsulların hazırlanmasına yönələcək"
+   ]
+  }
+ ],
+ "caption": "Beynəlxalq reytinq agentliyi S&P Global Ratings SOCAR-ın uzunmüddətli kredit reytinqini BB səviyyəsindən BB+ səviyyəsinə yüksəldib. Trend-in məlumatına görə qərar Azərbaycanın kredit qabiliyyətinin yaxşılaşması, həmçinin şirkətin coğrafi fəaliyyət dairəsinin genişlənməsi fonunda verilib. Proqnoz stabildir.\n\nMoody's isə Cənub Qaz Dəhlizi QSC-nin likvidliyinin növbəti 12-18 ayda yüksək qalacağını gözləyir. Hesabata görə sentyabrın 30-na şirkətin pul vəsaitləri təxminən 3,2 milyard dollar olub.\n\nAZƏRTAC xarici mediaya istinadən yazır ki, Volvo Çindəki istehsal aktivlərini və Belçika zavodunun nəzarət səhm paketini Geely-yə satır. Sövdələşmənin dəyəri 6,1 milyard İsveç kronudur.\n\nSizcə reytinqin yüksəlməsi SOCAR-ın xarici maliyyələşməyə çıxışını asanlaşdıracaq?\n\n#socar #reytinq #moodys #sp #azərbaycan #iqtisadiyyat\n\n⚠️ Maliyyə məsləhəti deyil. Yalnız məlumat xarakterlidir.",
+ "finance": true
+}

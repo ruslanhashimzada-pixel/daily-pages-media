@@ -1,0 +1,71 @@
+{
+ "page": {
+  "name": "BullByte",
+  "handle": "@bullbyte.daily"
+ },
+ "theme": {
+  "bg": "#0F1B2D",
+  "fg": "#F5F5F0",
+  "accent": "#2DB563",
+  "muted": "#8C96A3",
+  "mark": [
+   "bull",
+   "byte",
+   0
+  ],
+  "note": "Yatırım tavsiyesi değildir"
+ },
+ "swipe": "Kaydır →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Devamı profilde ↑"
+ },
+ "closing_title": "Daha fazlası için takipte kalın",
+ "closing_sub": "Her gün piyasa haberleri",
+ "style": "photo",
+ "stories": [
+  {
+   "tag": "BDDK",
+   "headline": "BDDK kredi kartı ve ihtiyaç kredisi borçlarına *48 aya* kadar yapılandırma getirdi",
+   "image": "assets/photos/shared/pexels_6693661.jpg",
+   "source_short": "Bloomberg HT",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "sub": "Başvuru için karar tarihinden itibaren üç ay süre var; 250 bin liraya kadar kredilerde azami vade 36 aya çıktı."
+  },
+  {
+   "tag": "MEVDUAT",
+   "headline": "Mevduat sigortası limiti 2027'de *1,6 milyon liraya* çıkıyor",
+   "image": "assets/photos/shared/pexels_4386321.jpg",
+   "source_short": "Bloomberg HT",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "points": [
+    "TMSF sigortaya tabi mevduat ve katılım fonu tutarını 1,2 milyon liradan 1,6 milyon liraya yükseltti",
+    "Karar Resmi Gazete'de yayımlandı",
+    "Yeni tutar 2027 takvim yılı başından itibaren geçerli olacak"
+   ]
+  },
+  {
+   "tag": "TCMB",
+   "headline": "EFT ve FAST ücretlerinin üst sınırı 2027'de *yüzde 21* artıyor",
+   "image": "assets/photos/shared/pexels_210607.jpg",
+   "source_short": "Bloomberg HT",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "points": [
+    "TCMB para transferi ücretlerini bu kez gelecek yılın enflasyon hedefine göre belirledi",
+    "Mobil ve internet bankacılığında 10 bin 100 liraya kadar EFT ve FAST işlemlerinde azami ücret 9,64 lira olacak",
+    "Yeni tutarlar 1 Ocak 2027'de başlıyor"
+   ]
+  }
+ ],
+ "caption": "BDDK, dönem borcu kısmen veya tamamen ödenmemiş kredi kartları ile 30 günden fazla gecikmiş ihtiyaç kredileri için 48 aya kadar yeniden yapılandırma imkânı getirdi. Başvuru süresi karar tarihinden itibaren üç ay. Aynı düzenlemeyle 250 bin liraya kadar tüketici kredilerinde azami vade 36 aya çıkarıldı, bu tutarın üstünde 24 ay uygulanacak.\n\nTMSF, 2027 için sigortaya tabi mevduat ve katılım fonu tutarını 1,2 milyon liradan 1,6 milyon liraya yükseltti. Karar Resmi Gazete'de yayımlandı.\n\nTCMB de EFT, FAST ve havale işlemlerindeki azami ücretleri 2027 için yüzde 21 artırdı. Bloomberg HT'nin aktardığına göre yeni tutarlar 1 Ocak 2027'den itibaren geçerli olacak.\n\nSizce yeniden yapılandırma borcu olanlara gerçekten nefes aldıracak mı?\n\n#bddk #kredikartı #mevduat #tmsf #tcmb #bankacılık\n\n⚠️ Yatırım tavsiyesi değildir. Yalnızca bilgilendirme amaçlıdır.",
+ "finance": true
+}

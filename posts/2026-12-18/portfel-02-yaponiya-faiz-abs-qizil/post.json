@@ -1,0 +1,74 @@
+{
+ "page": {
+  "name": "Portfel",
+  "handle": "@portfel.news"
+ },
+ "theme": {
+  "bg": "#0B3A2B",
+  "fg": "#F8F8F0",
+  "accent": "#D6A419",
+  "muted": "#9BB3A8",
+  "mark": [
+   "port",
+   "fel",
+   1
+  ],
+  "note": "Maliyyə məsləhəti deyil"
+ },
+ "swipe": "Sürüşdür →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Davamı profildə ↑"
+ },
+ "closing_title": "Daha çoxu üçün izləyin",
+ "closing_sub": "Hər gün bazar xəbərləri",
+ "style": "photo",
+ "stories": [
+  {
+   "tag": "YAPONİYA",
+   "headline": "Yaponiya faizi *1995-ci ildən bəri* ən yüksək səviyyəyə qaldırdı",
+   "image": "assets/photos/shared/pexels_534216.jpg",
+   "source_short": "Bloomberg HT",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "sub": "Bank siyasət faizini 25 baza punkt artırıb və yeni artımların davam edə biləcəyini bildirib.",
+   "layout": "number",
+   "number": "1,5%",
+   "number_label": "Yaponiya Mərkəzi Bankının yeni faizi"
+  },
+  {
+   "tag": "ABŞ",
+   "headline": "ABŞ-ın cari hesab kəsiri *361,4 milyard dollara* çatdı",
+   "image": "assets/photos/shared/pexels_6801648.jpg",
+   "source_short": "Bloomberg HT",
+   "focus": [
+    0.5,
+    0.85
+   ],
+   "points": [
+    "Üçüncü rübdə kəsir əvvəlki rübə nisbətən 39 faiz artıb",
+    "Bazar gözləntisi 328 milyard dollar idi",
+    "Kəsirin ÜDM-ə nisbəti 3,2 faizdən 4,4 faizə yüksəlib"
+   ]
+  },
+  {
+   "tag": "QIZIL",
+   "headline": "Unsiya qızıl *3670 dollara* düşdü",
+   "image": "assets/photos/shared/pexels_164527.jpg",
+   "source_short": "Bloomberg HT",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "points": [
+    "Yaponiya Mərkəzi Bankının faiz artırması qızıla təzyiq göstərib",
+    "Qızıl ikinci həftəni də itkiylə bağlamağa hazırlaşır",
+    "Qızıl bu il 15 faiz dəyər itirib, bu, 2013-cü ildən bəri ən pis illik göstəricidir"
+   ]
+  }
+ ],
+ "caption": "Yaponiya Mərkəzi Bankı siyasət faizini 25 baza punkt artıraraq 1995-ci ildən bəri ən yüksək səviyyə olan 1,5 faizə qaldırdı. Bloomberg HT yazır ki, bank iqtisadi və maliyyə inkişaflarından asılı olaraq yeni artımların davam edə biləcəyini də bildirib.\n\nABŞ Ticarət Nazirliyinin məlumatına görə cari hesab kəsiri üçüncü rübdə əvvəlki rübə nisbətən 39 faiz artaraq 361,4 milyard dollara çatıb. Gözlənti 328 milyard dollar idi.\n\nQızıl isə Yaponiyanın faiz artımından sonra təzyiq altında qaldı. Bloomberg HT-yə görə unsiya qızıl 3670 dollara düşüb və bu il 15 faiz dəyər itirib.\n\nSizcə mərkəzi bankların sərtləşmə dalğası 2027-də də davam edəcək?\n\n#yaponiya #faiz #qızıl #abş #mərkəzibank #bazarlar\n\n⚠️ Maliyyə məsləhəti deyil. Yalnız məlumat xarakterlidir.",
+ "finance": true
+}
