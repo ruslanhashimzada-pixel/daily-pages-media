@@ -115,7 +115,18 @@
       ],
       "story": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/bullbyte/2026-12-19-01-tcmb-2027-fitch-takvim-abd-guven/story.jpg",
       "publish_at": "2026-12-19T09:00:00+03:00",
-      "status": "pending"
+      "status": "done",
+      "result": {
+        "post": {
+          "id": "18657759271040670",
+          "link": "https://www.instagram.com/p/DhHpNTbkYUj/"
+        },
+        "story": {
+          "id": "18137674930783566",
+          "link": "https://www.instagram.com/stories/bullbyte.daily/4055391896125424716"
+        }
+      },
+      "at": "2026-12-19T06:07:03+00:00"
     },
     {
       "id": "bullbyte-02-bddk-vade-volkswagen-vestel",
