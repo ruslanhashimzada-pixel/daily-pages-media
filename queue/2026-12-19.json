@@ -229,7 +229,14 @@
         "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/portfel/2026-12-19-02-ozellesdirme-qizil-cexiya-neft/slide_04.jpg"
       ],
       "publish_at": "2026-12-19T18:00:00+04:00",
-      "status": "pending"
+      "status": "done",
+      "result": {
+        "post": {
+          "id": "17924272932534873",
+          "link": "https://www.instagram.com/p/DhIgPvpj2U3/"
+        }
+      },
+      "at": "2026-12-19T14:06:52+00:00"
     },
     {
       "id": "portfel-03-sp-yaslanma-borc",
