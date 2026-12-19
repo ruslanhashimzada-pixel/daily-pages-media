@@ -14,7 +14,18 @@
       ],
       "story": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-19-01-gemini-helium-claude-ses-veri-ihlali/story.jpg",
       "publish_at": "2026-12-19T09:00:00+03:00",
-      "status": "pending"
+      "status": "done",
+      "result": {
+        "post": {
+          "id": "18117609143334203",
+          "link": "https://www.instagram.com/p/DhHpm8_kYJD/"
+        },
+        "story": {
+          "id": "18087179636404406",
+          "link": "https://www.instagram.com/stories/byteline.daily/4055393704382106730"
+        }
+      },
+      "at": "2026-12-19T06:10:39+00:00"
     },
     {
       "id": "byteline-02-microsoft-pqc-huawei-netflix",
