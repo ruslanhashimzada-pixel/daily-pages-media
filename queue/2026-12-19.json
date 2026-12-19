@@ -54,7 +54,14 @@
       "cover": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-19-03-micron-hbm-2027/cover.jpg",
       "music": "B",
       "publish_at": "2026-12-19T13:30:00+03:00",
-      "status": "pending"
+      "status": "done",
+      "result": {
+        "reel": {
+          "id": "18002107922832739",
+          "link": "https://www.instagram.com/reel/DhIItZqB2Zh/"
+        }
+      },
+      "at": "2026-12-19T10:41:19+00:00"
     },
     {
       "id": "texnovaxt-01-azerbaycan-ai-gemini-huawei",
