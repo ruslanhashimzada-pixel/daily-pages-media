@@ -103,7 +103,14 @@
         "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-19-02-microsoft-pqc-claude-netflix/slide_04.jpg"
       ],
       "publish_at": "2026-12-19T18:00:00+04:00",
-      "status": "pending"
+      "status": "done",
+      "result": {
+        "post": {
+          "id": "18260821870308853",
+          "link": "https://www.instagram.com/p/DhIggNQj3Ud/"
+        }
+      },
+      "at": "2026-12-19T14:09:07+00:00"
     },
     {
       "id": "texnovaxt-03-iphone-servis-destayi",
