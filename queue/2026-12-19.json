@@ -160,7 +160,18 @@
       ],
       "story": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/portfel/2026-12-19-01-moodys-azerbaycan-neft-fondu-cari-hesab/story.jpg",
       "publish_at": "2026-12-19T09:00:00+04:00",
-      "status": "pending"
+      "status": "done",
+      "result": {
+        "post": {
+          "id": "17924313306537061",
+          "link": "https://www.instagram.com/p/DhHkXWDDRv7/"
+        },
+        "story": {
+          "id": "18119453840150713",
+          "link": "https://www.instagram.com/stories/portfel.news/4055370514771558040"
+        }
+      },
+      "at": "2026-12-19T05:24:27+00:00"
     },
     {
       "id": "portfel-02-ozellesdirme-qizil-cexiya-neft",
