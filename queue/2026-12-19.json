@@ -180,7 +180,14 @@
       "cover": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/bullbyte/2026-12-19-03-haftanin-kazandirani-bist/cover.jpg",
       "music": "D",
       "publish_at": "2026-12-19T13:30:00+03:00",
-      "status": "pending"
+      "status": "done",
+      "result": {
+        "reel": {
+          "id": "17960138658036312",
+          "link": "https://www.instagram.com/reel/DhII6GUTkAO/"
+        }
+      },
+      "at": "2026-12-19T10:43:02+00:00"
     },
     {
       "id": "portfel-01-moodys-azerbaycan-neft-fondu-cari-hesab",
