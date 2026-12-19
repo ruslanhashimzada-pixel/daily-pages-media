@@ -1,0 +1,71 @@
+{
+ "page": {
+  "name": "BullByte",
+  "handle": "@bullbyte.daily"
+ },
+ "theme": {
+  "bg": "#0F1B2D",
+  "fg": "#F5F5F0",
+  "accent": "#2DB563",
+  "muted": "#8C96A3",
+  "mark": [
+   "bull",
+   "byte",
+   0
+  ],
+  "note": "Yatırım tavsiyesi değildir"
+ },
+ "swipe": "Kaydır →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Devamı profilde ↑"
+ },
+ "closing_title": "Daha fazlası için takipte kalın",
+ "closing_sub": "Her gün piyasa haberleri",
+ "finance": true,
+ "style": "photo",
+ "stories": [
+  {
+   "tag": "BORSA",
+   "headline": "Anthropic'in piyasa değeri *2 trilyon doları* aştı",
+   "image": "assets/photos/shared/pexels_5380642.jpg",
+   "source_short": "Bloomberg HT",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "sub": "Hisse 18 Aralık'ta yüzde 12,78 artışla 155,07 dolara çıktı, şirket dünyanın en büyük halka açık yedinci firması oldu."
+  },
+  {
+   "tag": "HEPSİBURADA",
+   "headline": "Hepsiburada *Nasdaq'tan çıkıyor*",
+   "image": "assets/photos/shared/pexels_6693661.jpg",
+   "source_short": "Bloomberg HT",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "points": [
+    "Yönetim kurulu, ADS'lerin Nasdaq kotasyonundan gönüllü çıkma kararını oybirliğiyle aldı",
+    "SEC nezdindeki kayıt da sonlandırılacak",
+    "Gerekçe: kotasyonun getirdiği mali ve idari maliyetlerden tasarruf"
+   ]
+  },
+  {
+   "tag": "BIST 30",
+   "headline": "Halkbank *BIST 30'a giriyor*, Astor Enerji çıkıyor",
+   "image": "assets/photos/shared/pexels_210607.jpg",
+   "source_short": "Bloomberg HT",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "points": [
+    "Değişiklik 1 Ocak – 31 Mart 2027 dönemi için geçerli",
+    "BIST 30 yedekleri: Borusan Boru, Aksa Enerji, Türkiye Sigorta",
+    "BIST 50'ye Enerjisa, Sarkuysan ve Şekerbank giriyor"
+   ]
+  }
+ ],
+ "caption": "Anthropic hisseleri 18 Aralık'ta yüzde 12,78 yükselerek 155,07 dolara çıktı ve piyasa değeri ilk kez 2 trilyon doları geçti (2,07 trilyon dolar). Bloomberg HT'ye göre şirket Broadcom, TSMC ve Meta'yı geride bırakıp dünyanın en büyük halka açık yedinci şirketi oldu; hisse haftalık bazda yüzde 27,48 kazandı.\n\nHepsiburada, Nasdaq'taki ADS kotasyonundan gönüllü olarak çıkma ve SEC kaydını sonlandırma kararı aldı. Şirket, kotasyonun mali ve idari maliyetlerinden tasarruf etmeyi hedeflediğini açıkladı.\n\nBorsa İstanbul 2027'nin ilk çeyreği için endeks değişikliklerini duyurdu: Halkbank BIST 30'a girerken Astor Enerji endeksten çıkarıldı. Değişiklikler 1 Ocak'ta geçerli olacak.\n\nSizce yapay zekâ şirketlerindeki bu değerleme yükselişi sürer mi?\n\n#anthropic #hepsiburada #nasdaq #bist30 #halkbank #borsa\n\n⚠️ Yatırım tavsiyesi değildir. Yalnızca bilgilendirme amaçlıdır."
+}

@@ -1,0 +1,53 @@
+{
+ "page": {
+  "name": "Portfel",
+  "handle": "@portfel.news"
+ },
+ "theme": {
+  "bg": "#0B3A2B",
+  "fg": "#F8F8F0",
+  "accent": "#D6A419",
+  "muted": "#9BB3A8",
+  "mark": [
+   "port",
+   "fel",
+   1
+  ],
+  "note": "Maliyyə məsləhəti deyil"
+ },
+ "clips": [
+  {
+   "path": "assets/video/mixkit_13935.mp4",
+   "seconds": 4.5,
+   "start": 1
+  },
+  {
+   "path": "assets/video/mixkit_20857.mp4",
+   "seconds": 4.5,
+   "start": 1
+  },
+  {
+   "path": "assets/video/mixkit_12748.mp4",
+   "seconds": 4.5,
+   "start": 1
+  }
+ ],
+ "label": "İraq *ABŞ neft şirkətlərini* yenidən cəlb edir",
+ "subs": [
+  [
+   0.8,
+   "Bloomberg: İraq ExxonMobil və Chevron-a cəlbedici müqavilələr təklif edir"
+  ],
+  [
+   5.0,
+   "Danışıqlar son həftələrdə sürətlənib"
+  ],
+  [
+   9.0,
+   "Məqsəd gəliri artırmaq və Hörmüz boğazını yan keçən boru kəmərlərinin maliyyələşməsinə kömək etməkdir"
+  ]
+ ],
+ "mark": "© Bloomberg HT",
+ "date": "2026-12-20",
+ "caption": "Bloomberg-in məlumatına görə İraq ABŞ neft şirkətlərini iri xam neft yataqlarına qaytarmaq üçün cəlbedici yeni müqavilələr təklif edir. Bloomberg HT-nin yazdığına görə ExxonMobil və Chevron ilə danışıqlar son həftələrdə sürətlənib. İraq liderləri bu addımın gəlirləri artıracağını və Hörmüz boğazını yan keçən boru kəmərlərinin maliyyələşməsinə kömək edəcəyini bildirir.\n\nSizcə bu müqavilələr İraqın neft hasilatına necə təsir edəcək?\n\n#iraq #neft #exxon #chevron #enerji\n\n⚠️ Maliyyə məsləhəti deyil. Yalnız məlumat xarakterlidir."
+}

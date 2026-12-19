@@ -1,0 +1,74 @@
+{
+ "page": {
+  "name": "BullByte",
+  "handle": "@bullbyte.daily"
+ },
+ "theme": {
+  "bg": "#0F1B2D",
+  "fg": "#F5F5F0",
+  "accent": "#2DB563",
+  "muted": "#8C96A3",
+  "mark": [
+   "bull",
+   "byte",
+   0
+  ],
+  "note": "Yatırım tavsiyesi değildir"
+ },
+ "swipe": "Kaydır →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Devamı profilde ↑"
+ },
+ "closing_title": "Daha fazlası için takipte kalın",
+ "closing_sub": "Her gün piyasa haberleri",
+ "finance": true,
+ "style": "photo",
+ "stories": [
+  {
+   "tag": "TURKCELL",
+   "headline": "Turkcell'den Çin bankasıyla *1,62 milyar yuanlık* kredi",
+   "image": "assets/photos/shared/pexels_373543.jpg",
+   "source_short": "Bloomberg HT",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "sub": "China Development Bank kredisi 10 yıl vadeli, yıllık sabit faiz yüzde 3,20.",
+   "layout": "number",
+   "number": "3,20%",
+   "number_label": "yıllık sabit faiz; ilk 3 yıl anapara ödemesi yok"
+  },
+  {
+   "tag": "FRANSA",
+   "headline": "Fransa'nın kamu borcu *1946'dan beri* en yüksek seviyede",
+   "image": "assets/photos/shared/pexels_1105766.jpg",
+   "source_short": "Bloomberg HT",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "points": [
+    "Borç üçüncü çeyrekte 37,4 milyar euro artarak 3 trilyon 631,2 milyar euroya çıktı",
+    "Borcun milli gelire oranı yüzde 119,6",
+    "Oran 1946'dan bu yana en yüksek seviye"
+   ]
+  },
+  {
+   "tag": "ALMANYA",
+   "headline": "Bundesbank Almanya için *enflasyon tahminini yükseltti*",
+   "image": "assets/photos/shared/pexels_247763.jpg",
+   "source_short": "Bloomberg HT",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "points": [
+    "2027 enflasyon tahmini yüzde 3,2'ye çıkarıldı; yüksek enerji fiyatları etkili",
+    "Kamu harcamaları, ihracat ve iç talep büyümeyi 2029'a kadar destekleyecek",
+    "Bundesbank enflasyonun 2029'da yüzde 2,1'e inmesini bekliyor"
+   ]
+  }
+ ],
+ "caption": "Turkcell, altyapı yatırımlarını finanse etmek için China Development Bank ile 1,62 milyar yuanlık kredi anlaşması imzaladı. Bloomberg HT'nin aktardığına göre kredinin vadesi 10 yıl, ilk üç yılda anapara ödemesi yok, yıllık sabit faiz yüzde 3,20.\n\nFransa'nın kamu borcu üçüncü çeyrekte 37,4 milyar euro artışla 3 trilyon 631,2 milyar euroya ulaştı. Borcun milli gelire oranı yüzde 119,6 ile 1946'dan bu yana en yüksek seviyede.\n\nBundesbank, Almanya için büyüme tahminini korurken 2027 enflasyon beklentisini yüzde 3,2'ye çıkardı. Banka, yüksek enerji fiyatlarının etkisine dikkat çekti.\n\nSizce Avrupa'da yüksek borç ve enflasyon birlikte nasıl bir yol çizer?\n\n#turkcell #fransa #bundesbank #enflasyon #kamuborcu #ekonomi\n\n⚠️ Yatırım tavsiyesi değildir. Yalnızca bilgilendirme amaçlıdır."
+}

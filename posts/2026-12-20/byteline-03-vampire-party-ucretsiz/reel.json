@@ -1,0 +1,47 @@
+{
+ "page": {
+  "name": "Byteline",
+  "handle": "@byteline.daily"
+ },
+ "theme": {
+  "bg": "#111111",
+  "fg": "#FFFFFF",
+  "accent": "#FF5A1F",
+  "muted": "#8C8C8C"
+ },
+ "clips": [
+  {
+   "path": "assets/video/mixkit_31497.mp4",
+   "seconds": 4.5,
+   "start": 1
+  },
+  {
+   "path": "assets/video/mixkit_242.mp4",
+   "seconds": 4.5,
+   "start": 1
+  },
+  {
+   "path": "assets/video/mixkit_29991.mp4",
+   "seconds": 4.5,
+   "start": 1
+  }
+ ],
+ "label": "*Vampire Survivors* yapımcısından ücretsiz parti oyunu",
+ "subs": [
+  [
+   0.8,
+   "Poncle, Vampire Survivors'tan sonra sürpriz bir oyun çıkardı"
+  ],
+  [
+   4.8,
+   "Vampire Party: arkadaşlarınıza kaya fırlattığınız bir parti oyunu"
+  ],
+  [
+   9.2,
+   "Steam'de 20 Aralık'a kadar ücretsiz"
+  ]
+ ],
+ "mark": "© PC Gamer",
+ "date": "2026-12-20",
+ "caption": "Vampire Survivors'ın yapımcısı Poncle, Steam'de sürpriz bir parti oyunu yayımladı: Vampire Party. PC Gamer'a göre oyunda arkadaşlarınıza kaya fırlatıyorsunuz. IGN'e göre oyun 20 Aralık'a kadar ücretsiz.\n\nParti oyunlarını arkadaşlarla mı oynarsınız, tek başınıza mı?\n\n#vampiresurvivors #vampireparty #steam #bedavaoyun #oyun"
+}

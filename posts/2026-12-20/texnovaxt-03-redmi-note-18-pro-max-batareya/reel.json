@@ -1,0 +1,52 @@
+{
+ "page": {
+  "name": "TexnoVaxt",
+  "handle": "@texnovaxt"
+ },
+ "theme": {
+  "bg": "#0B2342",
+  "fg": "#FFFFFF",
+  "accent": "#F5B400",
+  "muted": "#8FA3BF",
+  "mark": [
+   "texno",
+   "vaxt",
+   1
+  ]
+ },
+ "clips": [
+  {
+   "path": "assets/video/mixkit_20858.mp4",
+   "seconds": 4.5,
+   "start": 1
+  },
+  {
+   "path": "assets/video/mixkit_2230.mp4",
+   "seconds": 4.5,
+   "start": 1
+  },
+  {
+   "path": "assets/video/mixkit_21921.mp4",
+   "seconds": 4.5,
+   "start": 1
+  }
+ ],
+ "label": "Redmi Note 18 Pro Max *10 080 mAh* batareya ilə gəlir",
+ "subs": [
+  [
+   0.8,
+   "Xiaomi Redmi Note 18 Pro Max-ın batareya tutumunu təsdiqlədi"
+  ],
+  [
+   4.8,
+   "Batareya 10 080 mAh-dır"
+  ],
+  [
+   9.0,
+   "Telefon bu şirkətin indiyə qədərki ən böyük batareyalarından birini daşıyır"
+  ]
+ ],
+ "mark": "© GSMArena",
+ "date": "2026-12-20",
+ "caption": "Xiaomi Redmi Note 18 Pro Max-ın batareya tutumunu rəsmən təsdiqlədi: 10 080 mAh. GSMArena-nın və Gizmochina-nın yazdığına görə bu, şirkətin indiyə qədərki ən böyük Jinshajiang batareyasıdır.\n\nSizcə smartfonda batareya tutumu daha vacibdir, yoxsa qalınlıq?\n\n#redmi #xiaomi #smartfon #batareya #texnologiya"
+}

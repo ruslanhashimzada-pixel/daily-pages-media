@@ -1,0 +1,74 @@
+{
+ "page": {
+  "name": "Portfel",
+  "handle": "@portfel.news"
+ },
+ "theme": {
+  "bg": "#0B3A2B",
+  "fg": "#F8F8F0",
+  "accent": "#D6A419",
+  "muted": "#9BB3A8",
+  "mark": [
+   "port",
+   "fel",
+   1
+  ],
+  "note": "Maliyyə məsləhəti deyil"
+ },
+ "swipe": "Sürüşdür →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Davamı profildə ↑"
+ },
+ "closing_title": "Daha çoxu üçün izləyin",
+ "closing_sub": "Hər gün bazar xəbərləri",
+ "finance": true,
+ "style": "photo",
+ "stories": [
+  {
+   "tag": "RUSİYA",
+   "headline": "Rusiya Mərkəzi Bankı faizi *14%-də saxladı*, 2027-də artım mümkündür",
+   "image": "assets/photos/shared/pexels_534216.jpg",
+   "source_short": "Bloomberg HT",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "sub": "Bank ardıcıl üçüncü iclasda faizə toxunmadı və növbəti iclaslarda artımı da nəzərdən keçirəcəyini bildirdi.",
+   "layout": "number",
+   "number": "14%",
+   "number_label": "Rusiya MB-nin əsas faiz dərəcəsi, ardıcıl üçüncü iclasda dəyişmədi"
+  },
+  {
+   "tag": "METAL",
+   "headline": "Avropa alüminium sektoru *LME-dən araşdırma* tələb edir",
+   "image": "assets/photos/shared/pexels_6801648.jpg",
+   "source_short": "Bloomberg HT",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "points": [
+    "European Aluminium Londra Metal Birjasının rəhbərinə məktub göndərib",
+    "Sektor kiçik investor qrupunun iri mövqelərinin tarixi təchizat sıxlığına təsir edib-etmədiyini soruşur",
+    "Hecinq xərclərinin kəskin artması Avropa istehsalçılarına təhlükə yaradır"
+   ]
+  },
+  {
+   "tag": "AZƏRBAYCAN",
+   "headline": "Kənd təsərrüfatı proqramına təxminən *450 milyon manat* investisiya yatırılıb",
+   "image": "assets/photos/shared/pexels_534229.jpg",
+   "source_short": "Trend",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "points": [
+    "Dövlət Proqramı üzrə cəmi 264,6 milyon dollar yatırım edilib",
+    "Prezident Administrasiyasının şöbə müdiri Zeynal Nağdəliyev Bərdədə məlumat verib",
+    "Məqsəd istehsalı artırmaq, ərzaq təhlükəsizliyini gücləndirmək və idxaldan asılılığı azaltmaqdır"
+   ]
+  }
+ ],
+ "caption": "Rusiya Mərkəzi Bankı əsas faiz dərəcəsini 14%-də saxladı. Bloomberg HT-yə görə bu, ardıcıl üçüncü iclasdır ki, faizə toxunulmur. Bank növbəti iclaslarda faizin artırılmasını da nəzərdən keçirəcəyini bildirdi.\n\nAvropa alüminium sektoru Londra Metal Birjasından bazarda tarixi təchizat sıxlığına səbəb olan iri mövqelərin araşdırılmasını istəyib. Sektor təşkilatı European Aluminium birjanın rəhbərinə göndərdiyi məktubda hecinq xərclərinin kəskin artmasına diqqət çəkib.\n\nAzərbaycanda Kənd Təsərrüfatı, Balıqçılıq və Akvakultura sahələrinin inkişafı üzrə Dövlət Proqramı çərçivəsində indiyədək təxminən 450 milyon manat (264,6 milyon dollar) investisiya yatırılıb. Məlumatı Trend-ə Prezident Administrasiyasının əməkdaşı Zeynal Nağdəliyev verib.\n\nSizcə Azərbaycanda yerli istehsalın artması idxalı nə qədər azalda bilər?\n\n#rusiya #mərkəzibank #alüminium #kəndtəsərrüfatı #azərbaycan #investisiya\n\n⚠️ Maliyyə məsləhəti deyil. Yalnız məlumat xarakterlidir."
+}

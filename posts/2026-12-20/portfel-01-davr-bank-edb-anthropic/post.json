@@ -1,0 +1,71 @@
+{
+ "page": {
+  "name": "Portfel",
+  "handle": "@portfel.news"
+ },
+ "theme": {
+  "bg": "#0B3A2B",
+  "fg": "#F8F8F0",
+  "accent": "#D6A419",
+  "muted": "#9BB3A8",
+  "mark": [
+   "port",
+   "fel",
+   1
+  ],
+  "note": "Maliyyə məsləhəti deyil"
+ },
+ "swipe": "Sürüşdür →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Davamı profildə ↑"
+ },
+ "closing_title": "Daha çoxu üçün izləyin",
+ "closing_sub": "Hər gün bazar xəbərləri",
+ "finance": true,
+ "style": "photo",
+ "stories": [
+  {
+   "tag": "BANK",
+   "headline": "S&P: ABB Davr Bank-ın kredit portfeli *2027-28-də 30-35%* artacaq",
+   "image": "assets/photos/shared/pexels_6120214.jpg",
+   "source_short": "Trend",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "sub": "Agentlik portfelin 2026-da 10-20% artmasını gözləyir; kapital qaytarımı 20%-dən yuxarı qalacaq."
+  },
+  {
+   "tag": "İNVESTİSİYA",
+   "headline": "Rusiya və Azərbaycan Asiyada Avrasiya *birbaşa investisiyalarının 95%-ni* təşkil edir",
+   "image": "assets/photos/shared/pexels_3183197.jpg",
+   "source_short": "Trend",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "points": [
+    "Avrasiya İnkişaf Bankının hesabatına görə Rusiyanın payı 42,5 milyard dollardır",
+    "Azərbaycanın payı 13,4 milyard dollardır",
+    "Rəqəmlər Avrasiya regionunun Asiya ölkələrindəki yığılmış birbaşa xarici investisiyalarını əhatə edir"
+   ]
+  },
+  {
+   "tag": "BİRJA",
+   "headline": "Anthropic-in bazar dəyəri ilk dəfə *2 trilyon dolları* ötdü",
+   "image": "assets/photos/shared/pexels_577585.jpg",
+   "source_short": "Bloomberg HT",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "points": [
+    "Səhm 18 dekabrda 12,78% bahalaşaraq 155,07 dollara çatdı",
+    "Şirkət dünyanın ən böyük səhmdar cəmiyyətləri sırasında 7-ci oldu",
+    "Anthropic bir həftədə 27,48% qazandı"
+   ]
+  }
+ ],
+ "caption": "S&P Global Ratings ABB Davr Bank-ın kredit portfelinin 2026-da 10-20%, 2027 və 2028-də isə 30-35% artacağını gözləyir. Trend-in yazdığına görə agentlik bankın kapital qaytarımının proqnoz dövründə 20%-dən yuxarı qalacağını bildirib.\n\nAvrasiya İnkişaf Bankının hesabatına görə Rusiya və Azərbaycan Avrasiya regionunun Asiya ölkələrindəki yığılmış birbaşa xarici investisiyalarının 95%-ni təşkil edir: müvafiq olaraq 42,5 və 13,4 milyard dollar.\n\nAnthropic səhmləri 18 dekabrda 12,78% bahalaşaraq 155,07 dollara çatdı, şirkətin bazar dəyəri ilk dəfə 2 trilyon dolları keçdi (2,07 trilyon dollar). Bloomberg HT-yə görə Anthropic dünyanın ən böyük səhmdar cəmiyyətləri sırasında yeddinci oldu.\n\nSizcə Azərbaycanın investisiya gücü gələn ildə necə dəyişəcək?\n\n#azərbaycan #sp #edb #investisiya #anthropic #iqtisadiyyat\n\n⚠️ Maliyyə məsləhəti deyil. Yalnız məlumat xarakterlidir."
+}

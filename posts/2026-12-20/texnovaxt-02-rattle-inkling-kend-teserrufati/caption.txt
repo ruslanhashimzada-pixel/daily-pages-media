@@ -1,0 +1,9 @@
+Anthropic Rattle adlı yeni proqramlaşdırma dilini araşdırma önizləməsi kimi təqdim etdi. DonanımHaber-ə görə Rust-a bənzər dil süni intellektin yazdığı proqramların düzgünlüyünü riyazi olaraq sübut etməyi və bunu x86 maşın koduna qədər aparmağı hədəfləyir. Debug yığımlarda Rust-dan 10 dəfə yüksək sürət hədəflənir.
+
+Mira Muratinin Thinking Machines şirkəti real vaxt rejimində işləyən Inkling Interaction modelinin məhdud önizləməsini açdı. Model danışarkən sizi dinləyə, ekranı izləyə və arxa planda iş görə bilir.
+
+Azərbaycanın kənd təsərrüfatı naziri Məcnun Məmmədov Pakistana səfəri çərçivəsində kənd təsərrüfatında rəqəmsal həllərlə tanış olub. Trend-in məlumatına görə, nazir süni intellektin fermerlərə xidmətləri yaxşılaşdırmaqda və torpaq və su resurslarından səmərəli istifadədə rolunu vurğulayıb.
+
+Sizcə süni intellekt kənd təsərrüfatında ən çox hansı sahəyə kömək edəcək?
+
+#anthropic #rattle #süniintellekt #thinkingmachines #rəqəmsalkənd #texnologiya

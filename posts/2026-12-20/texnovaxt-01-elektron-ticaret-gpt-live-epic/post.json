@@ -1,0 +1,69 @@
+{
+ "page": {
+  "name": "TexnoVaxt",
+  "handle": "@texnovaxt"
+ },
+ "theme": {
+  "bg": "#0B2342",
+  "fg": "#FFFFFF",
+  "accent": "#F5B400",
+  "muted": "#8FA3BF",
+  "mark": [
+   "texno",
+   "vaxt",
+   1
+  ]
+ },
+ "swipe": "Sürüşdür →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Davamı profildə ↑"
+ },
+ "closing_title": "Daha çoxu üçün izləyin",
+ "closing_sub": "Hər gün texnologiya xəbərləri",
+ "style": "photo",
+ "stories": [
+  {
+   "tag": "QANUN",
+   "headline": "Elektron ticarət qanununa dəyişiklik: *ödəniş üsulları* açıq göstəriləcək",
+   "image": "assets/photos/shared/pexels_4386321.jpg",
+   "source_short": "Trend",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "sub": "Prezident İlham Əliyev «Elektron ticarət haqqında» qanuna dəyişikliyi təsdiqləyib."
+  },
+  {
+   "tag": "OPENAI",
+   "headline": "ChatGPT-nin yeni səs modeli *həm görür, həm danışır*",
+   "image": "assets/photos/shared/pexels_47261.jpg",
+   "source_short": "OpenAI",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "points": [
+    "GPT-Live-1.2 eyni anda dinləyir, danışır və kameradan görüntünü izləyir",
+    "Canlı video və ekran paylaşımı iOS və Android-də işləyir",
+    "Kamera yalnız siz canlı videonu açanda aktiv olur"
+   ]
+  },
+  {
+   "tag": "PULSUZ OYUN",
+   "headline": "*1000xRESIST* Epic Games-də bu gün pulsuzdur",
+   "image": "assets/photos/shared/pexels_3165335.jpg",
+   "source_short": "Epic Games",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "points": [
+    "Peabody mükafatlı elmi-fantastik macəra Bakı vaxtı ilə 20:00-a qədər pulsuz",
+    "Steam-də siyahı qiyməti 19,99 dollardır",
+    "Oyunda Azərbaycan dili dəstəyi yoxdur"
+   ]
+  }
+ ],
+ "caption": "Prezident İlham Əliyev «Elektron ticarət haqqında» qanuna dəyişikliyi təsdiqləyib. Trend-in yazdığına görə, elektron ticarətlə məşğul olan satıcılar ödəniş üsulları, o cümlədən POS-terminal və ya elektron pul kisəsi ilə nağdsız ödənişlər barədə məlumatı alıcılara və səlahiyyətli dövlət orqanlarına çatdırmalıdır. Nağdsız ödənişlər ödəniş xidməti provayderləri vasitəsilə aparılmalıdır, qanunun yalnız Azərbaycan daxilindəki ticarətə şamil olunması məhdudiyyəti isə ləğv edilir.\n\nOpenAI ChatGPT-nin səs modeli GPT-Live-1.2-ni təqdim etdi. Model eyni anda dinləyir, danışır və kameradan gördüyünüzü anlayır: məsələn, mebel yığarkən addım-addım kömək edə, küçə lövhəsini tərcümə edə bilər. Canlı video və ekran paylaşımı iOS və Android-də var.\n\nEpic Games Store-un il sonu sürpriz oyun kampaniyasında bu günün oyunu 1000xRESIST-dir. Peabody mükafatlı elmi-fantastik macəra Bakı vaxtı ilə bu gün 20:00-a qədər pulsuzdur, Steam-də siyahı qiyməti 19,99 dollardır.\n\nSizcə onlayn alış-verişdə şəffaflıq artması alıcılara nə qədər kömək edəcək?\n\n#elektronticarət #azərbaycan #chatgpt #gptlive #epicgames #pulsuzoyun"
+}

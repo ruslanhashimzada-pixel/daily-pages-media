@@ -1,0 +1,53 @@
+{
+ "page": {
+  "name": "BullByte",
+  "handle": "@bullbyte.daily"
+ },
+ "theme": {
+  "bg": "#0F1B2D",
+  "fg": "#F5F5F0",
+  "accent": "#2DB563",
+  "muted": "#8C96A3",
+  "mark": [
+   "bull",
+   "byte",
+   0
+  ],
+  "note": "Yatırım tavsiyesi değildir"
+ },
+ "clips": [
+  {
+   "path": "assets/video/mixkit_14114.mp4",
+   "seconds": 4.5,
+   "start": 1
+  },
+  {
+   "path": "assets/video/mixkit_45661.mp4",
+   "seconds": 4.5,
+   "start": 1
+  },
+  {
+   "path": "assets/video/mixkit_18249.mp4",
+   "seconds": 4.5,
+   "start": 1
+  }
+ ],
+ "label": "*Bitcoin* yüzde 6 yükselip 47 bin doları aştı",
+ "subs": [
+  [
+   0.8,
+   "CoinDesk: Bitcoin yüzde 6 yükselişle 47 bin doları aştı"
+  ],
+  [
+   4.8,
+   "Yükselişte 313 milyon dolarlık kısa pozisyon tasfiye edildi"
+  ],
+  [
+   9.0,
+   "Bitcoin Aralık'ta yüzde 20'den fazla değer kaybetmişti"
+  ]
+ ],
+ "mark": "© CoinDesk",
+ "date": "2026-12-20",
+ "caption": "CoinDesk'e göre Bitcoin yüzde 6'lık yükselişle 47 bin doları aştı ve yükseliş sırasında 313 milyon dolarlık BTC ve ETH kısa pozisyonu tasfiye oldu. Bloomberg HT'nin aktardığına göre Bitcoin Aralık ayında yüzde 20'den fazla düşmüş, yılbaşından bu yana değerinin yaklaşık yarısını kaybetmişti.\n\nSizce bu yükseliş kalıcı olur mu?\n\n#bitcoin #kripto #btc #coindesk #piyasalar\n\n⚠️ Yatırım tavsiyesi değildir. Yalnızca bilgilendirme amaçlıdır."
+}

@@ -1,0 +1,72 @@
+{
+ "page": {
+  "name": "TexnoVaxt",
+  "handle": "@texnovaxt"
+ },
+ "theme": {
+  "bg": "#0B2342",
+  "fg": "#FFFFFF",
+  "accent": "#F5B400",
+  "muted": "#8FA3BF",
+  "mark": [
+   "texno",
+   "vaxt",
+   1
+  ]
+ },
+ "swipe": "Sürüşdür →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Davamı profildə ↑"
+ },
+ "closing_title": "Daha çoxu üçün izləyin",
+ "closing_sub": "Hər gün texnologiya xəbərləri",
+ "style": "photo",
+ "stories": [
+  {
+   "tag": "ANTHROPIC",
+   "headline": "Anthropic Rust-dan *10 dəfə sürətli* dil hədəfləyir: Rattle",
+   "image": "assets/photos/shared/pexels_270348.jpg",
+   "source_short": "DonanımHaber",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "sub": "Süni intellektin yazdığı proqramın düzgünlüyünü riyazi olaraq sübut etməyə yönəlmiş yeni dil.",
+   "layout": "number",
+   "number": "10×",
+   "number_label": "Rust-dan sürət hədəfi (debug yığımlarda), Rattle araşdırma önizləməsi kimi təqdim olunub"
+  },
+  {
+   "tag": "YENİ MODEL",
+   "headline": "Mira Muratinin şirkətindən *real vaxt* modeli: Inkling Interaction",
+   "image": "assets/photos/shared/pexels_8386440.jpg",
+   "source_short": "TechCrunch",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "points": [
+    "Model sizi dinləyə-dinləyə danışa, ekranı izləyə və arxa planda iş görə bilir",
+    "The Next Web-ə görə nitq indeksində Gemini 4 Live-dan azca öndədir: 86,9 və 86,6",
+    "Hələlik ABŞ-də məhdud pulsuz önizləmədədir"
+   ]
+  },
+  {
+   "tag": "KƏND TƏSƏRRÜFATI",
+   "headline": "Azərbaycan kənd təsərrüfatında *rəqəmsal həllər* üçün Pakistanla əməkdaşlıq edir",
+   "image": "assets/photos/shared/pexels_681335.jpg",
+   "source_short": "Trend",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "points": [
+    "Kənd təsərrüfatı naziri Məcnun Məmmədovun başçılıq etdiyi nümayəndə heyəti Pakistanda işgüzar səfərdədir",
+    "Punjab İnformasiya Texnologiyaları Şurasında fermerlər üçün rəqəmsal platformalarla tanış olublar",
+    "Nazir süni intellekt və müasir texnologiyaların tətbiqinin vacibliyini vurğulayıb"
+   ]
+  }
+ ],
+ "caption": "Anthropic Rattle adlı yeni proqramlaşdırma dilini araşdırma önizləməsi kimi təqdim etdi. DonanımHaber-ə görə Rust-a bənzər dil süni intellektin yazdığı proqramların düzgünlüyünü riyazi olaraq sübut etməyi və bunu x86 maşın koduna qədər aparmağı hədəfləyir. Debug yığımlarda Rust-dan 10 dəfə yüksək sürət hədəflənir.\n\nMira Muratinin Thinking Machines şirkəti real vaxt rejimində işləyən Inkling Interaction modelinin məhdud önizləməsini açdı. Model danışarkən sizi dinləyə, ekranı izləyə və arxa planda iş görə bilir.\n\nAzərbaycanın kənd təsərrüfatı naziri Məcnun Məmmədov Pakistana səfəri çərçivəsində kənd təsərrüfatında rəqəmsal həllərlə tanış olub. Trend-in məlumatına görə, nazir süni intellektin fermerlərə xidmətləri yaxşılaşdırmaqda və torpaq və su resurslarından səmərəli istifadədə rolunu vurğulayıb.\n\nSizcə süni intellekt kənd təsərrüfatında ən çox hansı sahəyə kömək edəcək?\n\n#anthropic #rattle #süniintellekt #thinkingmachines #rəqəmsalkənd #texnologiya"
+}
