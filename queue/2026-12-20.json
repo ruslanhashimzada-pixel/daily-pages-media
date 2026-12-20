@@ -149,7 +149,18 @@
       ],
       "story": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/portfel/2026-12-20-01-davr-bank-edb-anthropic/story.jpg",
       "publish_at": "2026-12-20T09:00:00+04:00",
-      "status": "pending"
+      "status": "done",
+      "result": {
+        "post": {
+          "id": "17979562023169588",
+          "link": "https://www.instagram.com/p/DhKHAu9kRkR/"
+        },
+        "story": {
+          "id": "18011636219791272",
+          "link": "https://www.instagram.com/stories/portfel.news/4056085836659124363"
+        }
+      },
+      "at": "2026-12-20T05:05:40+00:00"
     },
     {
       "id": "portfel-02-rusiya-mb-aluminium-kend-teserrufati",
