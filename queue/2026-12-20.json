@@ -110,7 +110,14 @@
       "cover": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-20-03-redmi-note-18-pro-max-batareya/cover.jpg",
       "music": "D",
       "publish_at": "2026-12-20T13:30:00+04:00",
-      "status": "pending"
+      "status": "done",
+      "result": {
+        "reel": {
+          "id": "18081692987788042",
+          "link": "https://www.instagram.com/reel/DhKlwRuBXsi/"
+        }
+      },
+      "at": "2026-12-20T09:33:38+00:00"
     },
     {
       "id": "bullbyte-01-anthropic-hepsiburada-bist30",
