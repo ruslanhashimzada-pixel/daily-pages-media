@@ -229,7 +229,14 @@
         "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/portfel/2026-12-20-02-rusiya-mb-aluminium-kend-teserrufati/slide_04.jpg"
       ],
       "publish_at": "2026-12-20T18:00:00+04:00",
-      "status": "pending"
+      "status": "done",
+      "result": {
+        "post": {
+          "id": "18128255618315999",
+          "link": "https://www.instagram.com/p/DhLFqsPj7rM/"
+        }
+      },
+      "at": "2026-12-20T14:12:29+00:00"
     },
     {
       "id": "portfel-03-iraq-abs-neft-sirketleri",
