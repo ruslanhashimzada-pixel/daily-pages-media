@@ -180,7 +180,14 @@
         "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/bullbyte/2026-12-20-02-turkcell-fransa-bundesbank/slide_04.jpg"
       ],
       "publish_at": "2026-12-20T18:00:00+03:00",
-      "status": "pending"
+      "status": "done",
+      "result": {
+        "post": {
+          "id": "18120816581027789",
+          "link": "https://www.instagram.com/p/DhLMPxzjwT3/"
+        }
+      },
+      "at": "2026-12-20T15:09:59+00:00"
     },
     {
       "id": "bullbyte-03-bitcoin-47-bin",
