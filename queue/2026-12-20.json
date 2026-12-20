@@ -115,7 +115,18 @@
       ],
       "story": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/bullbyte/2026-12-20-01-anthropic-hepsiburada-bist30/story.jpg",
       "publish_at": "2026-12-20T09:00:00+03:00",
-      "status": "pending"
+      "status": "done",
+      "result": {
+        "post": {
+          "id": "17896254939455179",
+          "link": "https://www.instagram.com/p/DhKNj_Mjesc/"
+        },
+        "story": {
+          "id": "18435545344158681",
+          "link": "https://www.instagram.com/stories/bullbyte.daily/4056114763088820863"
+        }
+      },
+      "at": "2026-12-20T06:03:08+00:00"
     },
     {
       "id": "bullbyte-02-turkcell-fransa-bundesbank",
