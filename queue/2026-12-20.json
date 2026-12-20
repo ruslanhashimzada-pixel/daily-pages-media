@@ -14,7 +14,18 @@
       ],
       "story": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-20-01-gpt-live-epic-rattle/story.jpg",
       "publish_at": "2026-12-20T09:00:00+03:00",
-      "status": "pending"
+      "status": "done",
+      "result": {
+        "post": {
+          "id": "17896567836458255",
+          "link": "https://www.instagram.com/p/DhKQ7zfITBd/"
+        },
+        "story": {
+          "id": "18123174692008249",
+          "link": "https://www.instagram.com/stories/byteline.daily/4056129638614295920"
+        }
+      },
+      "at": "2026-12-20T06:32:41+00:00"
     },
     {
       "id": "byteline-02-anthropic-2-trilyon-muse-cascade",
