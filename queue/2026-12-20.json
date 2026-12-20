@@ -59,7 +59,18 @@
       ],
       "story": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-20-01-elektron-ticaret-gpt-live-epic/story.jpg",
       "publish_at": "2026-12-20T09:00:00+04:00",
-      "status": "pending"
+      "status": "done",
+      "result": {
+        "post": {
+          "id": "17932465287439439",
+          "link": "https://www.instagram.com/p/DhKIK1GDrZr/"
+        },
+        "story": {
+          "id": "17981706339149720",
+          "link": "https://www.instagram.com/stories/texnovaxt/4056090986660284511"
+        }
+      },
+      "at": "2026-12-20T05:15:53+00:00"
     },
     {
       "id": "texnovaxt-02-rattle-inkling-kend-teserrufati",
