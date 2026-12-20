@@ -103,7 +103,14 @@
         "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-20-02-rattle-inkling-kend-teserrufati/slide_04.jpg"
       ],
       "publish_at": "2026-12-20T18:00:00+04:00",
-      "status": "pending"
+      "status": "done",
+      "result": {
+        "post": {
+          "id": "18114132794627261",
+          "link": "https://www.instagram.com/p/DhLGg-6DxP2/"
+        }
+      },
+      "at": "2026-12-20T14:19:54+00:00"
     },
     {
       "id": "texnovaxt-03-redmi-note-18-pro-max-batareya",
