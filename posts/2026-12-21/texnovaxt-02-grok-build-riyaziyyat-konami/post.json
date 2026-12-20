@@ -1,0 +1,70 @@
+{
+  "page": {
+    "name": "TexnoVaxt",
+    "handle": "@texnovaxt"
+  },
+  "theme": {
+    "bg": "#0B2342",
+    "fg": "#FFFFFF",
+    "accent": "#F5B400",
+    "muted": "#8FA3BF",
+    "mark": [
+      "texno",
+      "vaxt",
+      1
+    ]
+  },
+  "swipe": "Sürüşdür →",
+  "story": {
+    "label": "YENİ PAYLAŞIM",
+    "cta": "Davamı profildə ↑"
+  },
+  "closing_title": "Daha çoxu üçün izləyin",
+  "closing_sub": "Hər gün texnologiya xəbərləri",
+  "style": "photo",
+  "stories": [
+    {
+      "tag": "GROK",
+      "headline": "Grok agentləri artıq öz virtual Mac-lərində tətbiq qurur",
+      "image": "assets/photos/shared/pexels_2148222.jpg",
+      "source_short": "9to5Mac",
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "sub": "Xcode ilə iPhone tətbiqləri qurur və sınaqdan keçirir.",
+      "layout": "band"
+    },
+    {
+      "tag": "OPENAI",
+      "headline": "OpenAI *Minillik Mükafat problemlərindən* birini həll etdiyini iddia edir",
+      "image": "assets/photos/shared/pexels_1229861.jpg",
+      "source_short": "The Verge",
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "points": [
+        "OpenAI alimi Dan Roberts X-də Birch və Swinnerton-Dyer fərziyyəsinə həll tapıldığını bildirib",
+        "Fərziyyə yeddi Minillik Mükafat probleminin biridir və onilliklərdir həll olunmayıb",
+        "İddia hələ təsdiqlənməyib"
+      ]
+    },
+    {
+      "tag": "SIZMA",
+      "headline": "Konami *məlumat sızmasını* təsdiqlədi",
+      "image": "assets/photos/shared/pexels_2882552.jpg",
+      "source_short": "ShiftDelete",
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "points": [
+        "Konami Style mağazasında ad, ünvan, doğum tarixi və sifariş tarixçəsi risk altındadır",
+        "Şirkət parolların və bank kartı məlumatlarının sızmadığını bildirir",
+        "Mağaza hesabınız varsa şirkətin açıqlamalarını izləyin"
+      ]
+    }
+  ],
+  "caption": "9to5Mac-ın yazdığına görə, Grok Build indi süni intellektli proqramlaşdırma agentlərinə öz virtual Mac-lərini verir. Agentlər iPhone tətbiqlərini özləri qurub sınaqdan keçirir, istəsəniz Mac-i özünüz də idarə edə bilərsiniz.\n\nThe Verge-ə görə OpenAI Minillik Mükafat problemlərindən biri olan Birch və Swinnerton-Dyer fərziyyəsini həll etdiyini iddia edir. İddia hələ təsdiqlənməyib.\n\nShiftDelete-nin məlumatına görə Konami Style mağazasındakı məlumat sızmasını təsdiqləyib. Ad, ünvan, doğum tarixi və sifariş tarixçəsi risk altındadır; şirkət parolların və kart məlumatlarının sızmadığını deyir.\n\nSüni intellektin tək başına tətbiq yazıb sınaqdan keçirməsi sizi sevindirir, yoxsa narahat edir?\n\n#grok #xcode #openai #konami #təhlükəsizlik #texnologiya"
+}

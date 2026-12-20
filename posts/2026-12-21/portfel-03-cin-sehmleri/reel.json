@@ -1,0 +1,53 @@
+{
+  "page": {
+    "name": "Portfel",
+    "handle": "@portfel.news"
+  },
+  "theme": {
+    "bg": "#0B3A2B",
+    "fg": "#F8F8F0",
+    "accent": "#D6A419",
+    "muted": "#9BB3A8",
+    "mark": [
+      "port",
+      "fel",
+      1
+    ],
+    "note": "Maliyyə məsləhəti deyil"
+  },
+  "clips": [
+    {
+      "path": "assets/video/mixkit_12748.mp4",
+      "seconds": 4.5,
+      "start": 1
+    },
+    {
+      "path": "assets/video/mixkit_23282.mp4",
+      "seconds": 4.5,
+      "start": 1
+    },
+    {
+      "path": "assets/video/pexels_7140931_device_closeup.mp4",
+      "seconds": 4.5,
+      "start": 1
+    }
+  ],
+  "label": "*Çin səhmləri* 2026-da Wall Street-in gözləntisini doğrultmadı",
+  "subs": [
+    [
+      0.8,
+      "JPMorgan, Goldman və Morgan Stanley 2026-ya 20%-ə qədər artım gözləyirdi"
+    ],
+    [
+      5.0,
+      "MSCI China indeksi 23%, CSI 300 isə 14% geriləyib"
+    ],
+    [
+      9.4,
+      "Üç bank yenə də 2027-də yüksəliş proqnozlaşdırır"
+    ]
+  ],
+  "mark": "© Bloomberg HT",
+  "date": "2026-12-21",
+  "caption": "Bloomberg HT-nin yazdığına görə JPMorgan, Goldman Sachs və Morgan Stanley 2026-ya Çin səhmlərində 20%-ə qədər yüksəliş gözləntisi ilə girmişdi. Əslində MSCI China indeksi 23%, daxili CSI 300 indeksi isə 14% geriləyib. Daşınmaz əmlak böhranı istehlakı sıxmağa davam edir, qiymət müharibələri mənfəəti aşındırır. Üç bank yenə də 2027-də yüksəliş proqnozlaşdırır.\n\nSizcə Çin bazarları 2027-də bərpa ola bilər?\n\n#çin #səhmlər #msci #bazar #iqtisadiyyat\n\n⚠️ Maliyyə məsləhəti deyil. Yalnız məlumat xarakterlidir."
+}

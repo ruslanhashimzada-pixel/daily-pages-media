@@ -1,0 +1,64 @@
+{
+  "page": {
+    "name": "Byteline",
+    "handle": "@byteline.daily"
+  },
+  "theme": {
+    "bg": "#111111",
+    "fg": "#FFFFFF",
+    "accent": "#FF5A1F",
+    "muted": "#8C8C8C"
+  },
+  "swipe": "Kaydır →",
+  "story": {
+    "label": "YENİ PAYLAŞIM",
+    "cta": "Devamı profilde ↑"
+  },
+  "closing_title": "Daha fazlası için takipte kalın",
+  "closing_sub": "Her gün teknoloji haberleri",
+  "style": "photo",
+  "stories": [
+    {
+      "tag": "ÇİP",
+      "headline": "ABD Senatosu *Çin'e yapay zekâ çipi* satışını sınırlayan paketi kabul etti",
+      "image": "assets/photos/shared/pexels_2582937.jpg",
+      "source_short": "Bloomberg HT",
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "sub": "Paket gelişmiş çiplerin Çin'e satışını engellemeyi hedefliyor; Temsilciler Meclisi'nin pazartesi gündemine alması bekleniyor."
+    },
+    {
+      "tag": "GOOGLE",
+      "headline": "Google'dan *Gemini Decision 2*: daha hızlı karar modeli",
+      "image": "assets/photos/shared/pexels_8386440.jpg",
+      "source_short": "Google",
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "points": [
+        "Google modeli 15 Aralık'ta Decisions API için yenilenmiş nesil olarak duyurdu",
+        "Uzun bağlam, çok modlu ve yönlendirme görevlerinde belirgin iyileşme vaat ediliyor",
+        "DonanımHaber'e göre model büyük veri kümelerinde yüzlerce soruya tek adımda yanıt veriyor"
+      ]
+    },
+    {
+      "tag": "OPENAI",
+      "headline": "OpenAI araştırmacıları *kendi ajanlarının kararlarını* anlamakta zorlanıyor",
+      "image": "assets/photos/shared/pexels_546819.jpg",
+      "source_short": "Bloomberg HT",
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "points": [
+        "94 araştırmacıya Codex'in kararlarıyla ilgili 540 soru soruldu",
+        "Araştırmacılar soruların yüzde 43'ünde ajanın ne yaptığından emin olmadığını söyledi",
+        "Yanıtların yalnızca yüzde 45'i doğru çıktı"
+      ]
+    }
+  ],
+  "caption": "ABD Senatosu, Çin'in gelişmiş yapay zekâ çiplerine ve ekipmanlarına erişimini kısıtlamayı hedefleyen yeni bir ihracat kontrolü paketini kabul etti. Bloomberg HT'ye göre Temsilciler Meclisi'nin paketi pazartesi günü gündemine alması bekleniyor.\n\nGoogle, 15 Aralık'ta Gemini Decision 2'yi duyurdu. Şirket modelin uzun bağlam, çok modlu ve yönlendirme görevlerinde belirgin iyileşme sunduğunu söylüyor.\n\nOpenAI'ın yayımladığı bir iç araştırmaya göre araştırmacılar Codex'in aldığı kararları anlamakta zorlanıyor. 94 araştırmacıya 540 soru soruldu; yanıtların yalnızca yüzde 45'i doğru çıktı.\n\nYapay zekâ ajanlarına işlerimizi bırakırken ne kadar şeffaflık isterdiniz?\n\n#yapayzeka #gemini #openai #codex #nvidia #çip"
+}

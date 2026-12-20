@@ -1,0 +1,69 @@
+{
+  "page": {
+    "name": "TexnoVaxt",
+    "handle": "@texnovaxt"
+  },
+  "theme": {
+    "bg": "#0B2342",
+    "fg": "#FFFFFF",
+    "accent": "#F5B400",
+    "muted": "#8FA3BF",
+    "mark": [
+      "texno",
+      "vaxt",
+      1
+    ]
+  },
+  "swipe": "Sürüşdür →",
+  "story": {
+    "label": "YENİ PAYLAŞIM",
+    "cta": "Davamı profildə ↑"
+  },
+  "closing_title": "Daha çoxu üçün izləyin",
+  "closing_sub": "Hər gün texnologiya xəbərləri",
+  "style": "photo",
+  "stories": [
+    {
+      "tag": "PULSUZ OYUN",
+      "headline": "Epic-də bu günün sirli oyunu *Graveyard Keeper* pulsuzdur",
+      "image": "assets/photos/shared/pexels_7915357.jpg",
+      "source_short": "Epic Games",
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "sub": "Orta əsrlər qəbiristanlıq simulyatoru bu gün Bakı vaxtı ilə 20:00-dək kitabxanaya əlavə olunur."
+    },
+    {
+      "tag": "GOOGLE",
+      "headline": "Google *Gemini Decision 2* modelini təqdim etdi",
+      "image": "assets/photos/shared/pexels_373543.jpg",
+      "source_short": "Google",
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "points": [
+        "Model 15 dekabrda Decisions API üçün yenilənmiş nəsil kimi elan edilib",
+        "Google uzun kontekst, multimodal və yönləndirmə tapşırıqlarında nəzərəçarpan artım vəd edir",
+        "DonanımHaber-ə görə model böyük data dəstlərində yüzlərlə suala bir addımda cavab verir"
+      ]
+    },
+    {
+      "tag": "APPLE",
+      "headline": "Apple *Siri üçün cihazda işləyən agentlər* hazırlayır",
+      "image": "assets/photos/shared/pexels_47261.jpg",
+      "source_short": "9to5Mac",
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "points": [
+        "Siri komandasının yeni vakansiyası agent modellərinin birbaşa iPhone kimi cihazlarda işləməsini hədəfləyir",
+        "Elanda agentlərin \"dünyanın ən böyük müştəri miqyasında\" təqdim olunmasından söz gedir",
+        "Apple çıxış tarixini açıqlamayıb"
+      ]
+    }
+  ],
+  "caption": "Epic Games Store-un il sonu kampaniyasında bu günün sirli oyunu Graveyard Keeper oldu. Orta əsrlər qəbiristanlığını idarə etdiyiniz qara yumorlu simulyator bu gün Bakı vaxtı ilə 20:00-dək pulsuzdur.\n\nGoogle 15 dekabrda Gemini Decision 2-ni təqdim etdi. Şirkətin sözlərinə görə, model uzun kontekst, multimodal və yönləndirmə tapşırıqlarında daha yaxşı nəticə verir. DonanımHaber-in yazdığına görə, model böyük data dəstləri üzərində yüzlərlə suala bir addımda cavab verə bilir.\n\n9to5Mac-ın məlumatına görə, Apple Siri komandası üçün yeni vakansiya yerləşdirib. Elan agentlərin birbaşa cihazlarda işləməsini hədəfləyir. Çıxış tarixi açıqlanmayıb.\n\nSiri-nin cihaz daxilində işləyən agentlərlə daha faydalı olacağını düşünürsünüz?\n\n#epicgames #pulsuzoyun #gemini #siri #süniintellekt #texnologiya"
+}

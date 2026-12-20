@@ -1,0 +1,73 @@
+{
+  "page": {
+    "name": "Portfel",
+    "handle": "@portfel.news"
+  },
+  "theme": {
+    "bg": "#0B3A2B",
+    "fg": "#F8F8F0",
+    "accent": "#D6A419",
+    "muted": "#9BB3A8",
+    "mark": [
+      "port",
+      "fel",
+      1
+    ],
+    "note": "Maliyyə məsləhəti deyil"
+  },
+  "swipe": "Sürüşdür →",
+  "story": {
+    "label": "YENİ PAYLAŞIM",
+    "cta": "Davamı profildə ↑"
+  },
+  "closing_title": "Daha çoxu üçün izləyin",
+  "closing_sub": "Hər gün bazar xəbərləri",
+  "finance": true,
+  "style": "photo",
+  "stories": [
+    {
+      "tag": "NƏQLİYYAT",
+      "headline": "Azərbaycan Dəmir Yolları və Samruk-Kazyna Invest *müştərək müəssisə* qurur",
+      "image": "assets/photos/shared/pexels_681335.jpg",
+      "source_short": "AzerNews",
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "layout": "number",
+      "number": "50%",
+      "number_label": "ADY və Qazaxıstanın Samruk-Kazyna Invest şirkəti yeni müəssisənin kapitalında hər biri bu payı alacaq"
+    },
+    {
+      "tag": "MANAT",
+      "headline": "Manatın dollara qarşı məzənnəsi bir həftə *dəyişməz qaldı*: 1,7000",
+      "image": "assets/photos/shared/pexels_534229.jpg",
+      "source_short": "Trend",
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "points": [
+        "Avroya qarşı manat həftə ərzində möhkəmlənib: avronun qiyməti 0,0095 manat azalıb",
+        "100 rubl üçün orta həftəlik məzənnə 2,0422 manata düşüb",
+        "Türk lirasının orta məzənnəsi 0,0332 manat olub"
+      ]
+    },
+    {
+      "tag": "ƏMLAK",
+      "headline": "Gürcüstanda 2021-2026-da *67 min mənzili* əcnəbilər alıb",
+      "image": "assets/photos/shared/pexels_1105766.jpg",
+      "source_short": "AzerNews",
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "points": [
+        "Satılan 405 min mənzilin 16,5%-i əcnəbilərin payına düşüb",
+        "Ən böyük alıcılar Rusiya, İsrail, Ukrayna və Belarus vətəndaşlarıdır",
+        "Azərbaycan vətəndaşları əcnəbi alıcılar arasında altıncı yerdədir"
+      ]
+    }
+  ],
+  "caption": "AzerNews-un yazdığına görə Azərbaycan Dəmir Yolları (ADY) və Qazaxıstanın Samruk-Kazyna Invest şirkəti Astana Beynəlxalq Maliyyə Mərkəzində bərabər paylarla müştərək müəssisə yaratmağı planlaşdırır. Hər tərəf 50% paya sahib olacaq. Qeydiyyat və fəaliyyətin başlanması ilə bağlı təfərrüatlar hələ açıqlanmayıb.\n\nTrend-in hesablamalarına görə 14-18 dekabr həftəsində manatın dollara qarşı orta həftəlik məzənnəsi dəyişməyib: 1,7000. Avroya qarşı manat möhkəmlənib.\n\nAzerNews-un yazdığına görə Gürcüstan Baş naziri 2021-2026-cı illərdə satılan 405 min mənzilin 67 minini əcnəbilərin aldığını bildirib. Azərbaycan vətəndaşları əcnəbi alıcılar arasında altıncı yerdədir.\n\nSizcə Azərbaycanın tranzit layihələri iqtisadiyyata nə qədər töhfə verəcək?\n\n#adı #dəmiryolu #manat #gürcüstan #əmlak #iqtisadiyyat\n\n⚠️ Maliyyə məsləhəti deyil. Yalnız məlumat xarakterlidir."
+}

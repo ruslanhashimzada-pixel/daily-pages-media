@@ -1,0 +1,52 @@
+{
+  "page": {
+    "name": "TexnoVaxt",
+    "handle": "@texnovaxt"
+  },
+  "theme": {
+    "bg": "#0B2342",
+    "fg": "#FFFFFF",
+    "accent": "#F5B400",
+    "muted": "#8FA3BF",
+    "mark": [
+      "texno",
+      "vaxt",
+      1
+    ]
+  },
+  "clips": [
+    {
+      "path": "assets/video/mixkit_242.mp4",
+      "seconds": 4.5,
+      "start": 1
+    },
+    {
+      "path": "assets/video/mixkit_29991.mp4",
+      "seconds": 4.5,
+      "start": 1
+    },
+    {
+      "path": "assets/video/mixkit_31497.mp4",
+      "seconds": 4.5,
+      "start": 1
+    }
+  ],
+  "label": "*Steam Qış Endirimi*: RDR2 14,99 dollar, Dying Light 2 3,99",
+  "subs": [
+    [
+      0.8,
+      "Steam Qış Endirimi 4 yanvar 2027-dək davam edir"
+    ],
+    [
+      4.8,
+      "Red Dead Redemption 2 75% ucuz: 59,99 əvəzinə 14,99 dollar"
+    ],
+    [
+      9.2,
+      "Dying Light 2 90% ucuz: 3,99. GTA V 50% ucuz: 14,99 dollar"
+    ]
+  ],
+  "mark": "© Steam",
+  "date": "2026-12-21",
+  "caption": "Steam Qış Endirimi davam edir və 4 yanvar 2027-dək keçərlidir. Steam-in mağaza səhifəsinə görə Red Dead Redemption 2 75% ucuzdur: 59,99 əvəzinə 14,99 dollar. Dying Light 2 Reloaded Edition 90% endirimlə 3,99 dollara satılır, GTA V Enhanced isə 50% ucuz: 14,99 dollar. Qiymətlər ABŞ dolları ilə göstərilir.\n\nSiz bu endirimdə hansı oyunu alacaqsınız?\n\n#steam #endirim #oyun #rdr2 #dyinglight2 #gta5"
+}

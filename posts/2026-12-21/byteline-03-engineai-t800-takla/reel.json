@@ -1,0 +1,47 @@
+{
+  "page": {
+    "name": "Byteline",
+    "handle": "@byteline.daily"
+  },
+  "theme": {
+    "bg": "#111111",
+    "fg": "#FFFFFF",
+    "accent": "#FF5A1F",
+    "muted": "#8C8C8C"
+  },
+  "clips": [
+    {
+      "path": "assets/video/mixkit_21921.mp4",
+      "seconds": 4.5,
+      "start": 1
+    },
+    {
+      "path": "assets/video/mixkit_20970.mp4",
+      "seconds": 4.5,
+      "start": 1
+    },
+    {
+      "path": "assets/video/mixkit_2230.mp4",
+      "seconds": 4.5,
+      "start": 1
+    }
+  ],
+  "label": "*T800* robotu olduğu yerde üç takla attı",
+  "subs": [
+    [
+      0.8,
+      "EngineAI'nin insansı robotu T800 art arda üç takla attı"
+    ],
+    [
+      4.8,
+      "Robot havada toplam 1.080 derece döndü, iki ayağı üzerine indi"
+    ],
+    [
+      9.2,
+      "1,73 m boyunda, 75-80 kg ağırlığında"
+    ]
+  ],
+  "mark": "© DonanımHaber",
+  "date": "2026-12-21",
+  "caption": "Çinli EngineAI'nin geliştirdiği insansı robot T800, şirketin WeChat'ten duyurduğu görüntülere göre olduğu yerde art arda üç takla attı. DonanımHaber'in aktardığına göre robot havada toplam 1.080 derece döndü ve iki ayağının üzerine dengeli biçimde indi. T800 1,73 metre boyunda ve 75-80 kilogram ağırlığında.\n\nBir robotun yapabileceği en şaşırtıcı hareket sizce ne olur?\n\n#robot #insansırobot #engineai #robotik #teknoloji"
+}

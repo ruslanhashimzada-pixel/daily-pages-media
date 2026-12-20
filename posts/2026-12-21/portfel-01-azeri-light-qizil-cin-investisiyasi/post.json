@@ -1,0 +1,71 @@
+{
+  "page": {
+    "name": "Portfel",
+    "handle": "@portfel.news"
+  },
+  "theme": {
+    "bg": "#0B3A2B",
+    "fg": "#F8F8F0",
+    "accent": "#D6A419",
+    "muted": "#9BB3A8",
+    "mark": [
+      "port",
+      "fel",
+      1
+    ],
+    "note": "Maliyyə məsləhəti deyil"
+  },
+  "swipe": "Sürüşdür →",
+  "story": {
+    "label": "YENİ PAYLAŞIM",
+    "cta": "Davamı profildə ↑"
+  },
+  "closing_title": "Daha çoxu üçün izləyin",
+  "closing_sub": "Hər gün bazar xəbərləri",
+  "finance": true,
+  "style": "photo",
+  "stories": [
+    {
+      "tag": "NEFT",
+      "headline": "Azeri Light bir həftədə *4,5% ucuzlaşaraq* 94,98 dollara düşdü",
+      "image": "assets/photos/offshore_platform.jpg",
+      "source_short": "Trend",
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "sub": "Dated Brent-in orta qiyməti isə 7,1% azalaraq 90,86 dollar oldu (14-18 dekabr)."
+    },
+    {
+      "tag": "QIZIL",
+      "headline": "Azərbaycanda qızılın orta həftəlik qiyməti *6 270,81 manat* oldu",
+      "image": "assets/photos/shared/pexels_210607.jpg",
+      "source_short": "Trend",
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "points": [
+        "Bir troy unsiyanın orta qiyməti əvvəlki həftəyə görə 1,8% azalıb ($3 688,71)",
+        "Gümüşün orta qiyməti 5,2% ucuzlaşaraq 72,80 manat olub ($42,82)",
+        "Platin 3,6% azalaraq 2 223,51 manata düşüb"
+      ]
+    },
+    {
+      "tag": "İNVESTİSİYA",
+      "headline": "Çinin Azərbaycana birbaşa investisiyası *iki dəfədən çox* artıb",
+      "image": "assets/photos/shared/pexels_3183197.jpg",
+      "source_short": "Trend",
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "points": [
+        "Yanvar-sentyabrda Çindən 38,9 milyon dollar investisiya daxil olub (+103,7%)",
+        "Çinin payı 0,4%-dən 0,6%-ə yüksəlib",
+        "Ümumi birbaşa xarici investisiya 6,2778 milyard dollar olub (+32,6%)"
+      ]
+    }
+  ],
+  "caption": "Trend-in hesablamalarına görə 14-18 dekabr həftəsində Azeri Light neftinin (CIF) orta qiyməti 4,5% azalaraq barelə 94,98 dollar olub. Həftə ərzində ən yüksək qiymət 98,19, ən aşağı qiymət 91,34 dollar təşkil edib. Dated Brent isə 7,1% ucuzlaşaraq 90,86 dollara düşüb.\n\nMərkəzi Bankın məlumatları əsasında Trend yazır ki, Azərbaycanda bir troy unsiya qızılın orta həftəlik qiyməti 1,8% azalaraq 6 270,81 manat (3 688,71 dollar) olub.\n\nYanvar-sentyabr aylarında Çindən Azərbaycana 38,9 milyon dollar birbaşa investisiya daxil olub. Bu, ötən ilin eyni dövrü ilə müqayisədə 103,7% çoxdur.\n\nSizcə neft qiymətləri gələn ay necə dəyişəcək?\n\n#neft #azerilight #qızıl #investisiya #manat #iqtisadiyyat\n\n⚠️ Maliyyə məsləhəti deyil. Yalnız məlumat xarakterlidir."
+}

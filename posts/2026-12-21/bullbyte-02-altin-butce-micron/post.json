@@ -1,0 +1,72 @@
+{
+  "page": {
+    "name": "BullByte",
+    "handle": "@bullbyte.daily"
+  },
+  "theme": {
+    "bg": "#0F1B2D",
+    "fg": "#F5F5F0",
+    "accent": "#2DB563",
+    "muted": "#8C96A3",
+    "mark": [
+      "bull",
+      "byte",
+      0
+    ],
+    "note": "Yatırım tavsiyesi değildir"
+  },
+  "swipe": "Kaydır →",
+  "story": {
+    "label": "YENİ PAYLAŞIM",
+    "cta": "Devamı profilde ↑"
+  },
+  "closing_title": "Daha fazlası için takipte kalın",
+  "closing_sub": "Her gün piyasa haberleri",
+  "finance": true,
+  "style": "photo",
+  "stories": [
+    {
+      "tag": "ALTIN",
+      "headline": "Altın 2025'teki *yüzde 65'lik* yükselişin ardından 2026'nın hayal kırıklığı oldu",
+      "image": "assets/photos/gold_bars.jpg",
+      "source_short": "Bloomberg HT",
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "layout": "number",
+      "number": "3.700$",
+      "number_label": "Ons altın Aralık ortasında bu seviyenin altına indi; Ocak'ta 5.500 doların üzerinde rekor görmüştü"
+    },
+    {
+      "tag": "BÜTÇE",
+      "headline": "2027 merkezi yönetim bütçesi *TBMM'de kabul edildi*",
+      "image": "assets/photos/shared/pexels_4386321.jpg",
+      "source_short": "Hürriyet",
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "points": [
+        "2027 Yılı Merkezi Yönetim Bütçe Kanunu Teklifi Genel Kurul'da kabul edildi",
+        "2025 Yılı Merkezi Yönetim Kesin Hesap Kanunu Teklifi de kabul edildi",
+        "Cevdet Yılmaz hizmet enflasyonundaki ataletin kırılacağını söyledi"
+      ]
+    },
+    {
+      "tag": "MICRON",
+      "headline": "Micron, S&P 500'de *Nvidia'dan sonra* en yüksek işletme kârı beklenen şirket",
+      "image": "assets/photos/shared/pexels_2582928.jpg",
+      "source_short": "MarketWatch",
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "points": [
+        "MarketWatch'ın analizine göre S&P 500 içinde gelecek yıl yalnızca Nvidia Micron'dan daha fazla işletme kârı açıklayacak",
+        "Bellek çipi üreticisi üç grafikle ABD'nin en çok kazanan şirketlerinden biri olarak anlatılıyor"
+      ]
+    }
+  ],
+  "caption": "Bloomberg HT'nin analizine göre 2025'te yatırımcısına yaklaşık yüzde 65 kazandıran altın, 2026'nın en büyük hayal kırıklıklarından biri oldu. Ons altın Ocak'ta 5.500 doların üzerinde rekor görmüş, Aralık ortasında 3.700 doların altına inmişti.\n\nTBMM Genel Kurulu, 2027 Yılı Merkezi Yönetim Bütçe Kanunu Teklifi'ni ve 2025 Yılı Merkezi Yönetim Kesin Hesap Kanunu Teklifi'ni kabul etti.\n\nMarketWatch'ın hesabına göre S&P 500 içinde gelecek yıl yalnızca Nvidia, Micron'dan daha fazla işletme kârı açıklayacak.\n\nSizce altın 2027'de nasıl bir yıl geçirir?\n\n#altın #bütçe #micron #nvidia #piyasalar #ekonomi\n\n⚠️ Yatırım tavsiyesi değildir. Yalnızca bilgilendirme amaçlıdır."
+}

@@ -1,0 +1,9 @@
+9to5Mac-ın yazdığına görə, Grok Build indi süni intellektli proqramlaşdırma agentlərinə öz virtual Mac-lərini verir. Agentlər iPhone tətbiqlərini özləri qurub sınaqdan keçirir, istəsəniz Mac-i özünüz də idarə edə bilərsiniz.
+
+The Verge-ə görə OpenAI Minillik Mükafat problemlərindən biri olan Birch və Swinnerton-Dyer fərziyyəsini həll etdiyini iddia edir. İddia hələ təsdiqlənməyib.
+
+ShiftDelete-nin məlumatına görə Konami Style mağazasındakı məlumat sızmasını təsdiqləyib. Ad, ünvan, doğum tarixi və sifariş tarixçəsi risk altındadır; şirkət parolların və kart məlumatlarının sızmadığını deyir.
+
+Süni intellektin tək başına tətbiq yazıb sınaqdan keçirməsi sizi sevindirir, yoxsa narahat edir?
+
+#grok #xcode #openai #konami #təhlükəsizlik #texnologiya
