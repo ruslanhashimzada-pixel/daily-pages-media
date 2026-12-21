@@ -2,12 +2,14 @@
   "day": "2026-12-21",
   "done": [
     "p1",
-    "reel"
+    "reel",
+    "p2"
   ],
-  "last_upload": "2026-12-21T10:39:25Z",
+  "last_upload": "2026-12-21T13:39:10Z",
   "used": [
     "Google Gemini Decision 2 modelini təqdim etdi",
-    "Steam Qış Endirimi: RDR2 75%, Dying Light 2 90% endirimli"
+    "Steam Qış Endirimi: RDR2 75%, Dying Light 2 90% endirimli",
+    "OpenAI Minillik Mükafat problemlərindən birini həll etdiyini iddia edir"
   ],
   "status": "done"
 }
