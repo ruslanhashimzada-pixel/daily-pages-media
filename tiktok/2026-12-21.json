@@ -1,10 +1,13 @@
 {
   "day": "2026-12-21",
   "done": [
-    "p1"
+    "p1",
+    "reel"
   ],
-  "last_upload": "2026-12-21T06:39:18Z",
+  "last_upload": "2026-12-21T10:39:25Z",
   "used": [
-    "Google Gemini Decision 2 modelini təqdim etdi"
-  ]
+    "Google Gemini Decision 2 modelini təqdim etdi",
+    "Steam Qış Endirimi: RDR2 75%, Dying Light 2 90% endirimli"
+  ],
+  "status": "done"
 }
