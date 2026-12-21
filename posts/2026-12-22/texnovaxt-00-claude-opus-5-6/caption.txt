@@ -1,0 +1,9 @@
+Anthropic dekabrın 21-də iki yeni model təqdim etdi: Claude Opus 5.6 və Claude Sonnet 5.6. Şirkətin yazdığına görə, Opus 5.6 mənbələri daha diqqətlə oxuyur, öz işini daha çox yoxlayır, sayt, 3D model və simulyasiya hazırlamaqda əvvəlki versiyadan xeyli güclüdür. Qiymət Opus 5.5 ilə eynidir.
+
+Sonnet 5.6 claude.ai-ın pulsuz planında əsas model olub. Opus 5.6 ödənişli planlarda işləyir. Bayram üçün uyğun ödənişli planlarda istifadə limitləri 3 yanvara qədər 2 dəfəyədək artırılıb.
+
+Anthropic-in dərc etdiyi nəticələrə görə, FrontierCode 2.0 kod testində Opus 5.6 57,6% toplayıb, Gemini 4 Neon 46,2%, GPT-6.3 Astra 44,1%. AutomationBench testində isə Gemini 4 Neon qabaqdadır: 71%, Opus 5.6-da 63%.
+
+Siz hansını işlədirsiniz: Claude, ChatGPT, yoxsa Gemini?
+
+#claude #opus #anthropic #süniintellekt #texnologiya
