@@ -207,7 +207,14 @@
       "cover": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/portfel/2026-12-21-03-cin-sehmleri/cover.jpg",
       "music": "C",
       "publish_at": "2026-12-21T13:30:00+04:00",
-      "status": "pending"
+      "status": "done",
+      "result": {
+        "reel": {
+          "id": "18139303081669917",
+          "link": "https://www.instagram.com/reel/DhNLMTUNxvK/"
+        }
+      },
+      "at": "2026-12-21T09:39:09+00:00"
     },
     {
       "id": "portfel-02-ady-samruk-manat-gurcustan",
