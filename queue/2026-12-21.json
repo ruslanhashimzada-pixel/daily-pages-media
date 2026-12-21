@@ -160,7 +160,18 @@
       ],
       "story": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/portfel/2026-12-21-01-azeri-light-qizil-cin-investisiyasi/story.jpg",
       "publish_at": "2026-12-21T09:00:00+04:00",
-      "status": "pending"
+      "status": "done",
+      "result": {
+        "post": {
+          "id": "18653711668024271",
+          "link": "https://www.instagram.com/p/DhMuByYDR_J/"
+        },
+        "story": {
+          "id": "18012293196008430",
+          "link": "https://www.instagram.com/stories/portfel.news/4056820415678126492"
+        }
+      },
+      "at": "2026-12-21T05:25:07+00:00"
     },
     {
       "id": "portfel-03-cin-sehmleri",
