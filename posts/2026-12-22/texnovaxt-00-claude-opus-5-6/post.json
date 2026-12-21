@@ -1,0 +1,69 @@
+{
+ "page": {
+  "name": "TexnoVaxt",
+  "handle": "@texnovaxt"
+ },
+ "theme": {
+  "bg": "#0B2342",
+  "fg": "#FFFFFF",
+  "accent": "#F5B400",
+  "muted": "#8FA3BF",
+  "mark": [
+   "texno",
+   "vaxt",
+   1
+  ]
+ },
+ "swipe": "Sürüşdür →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Davamı profildə ↑"
+ },
+ "closing_title": "Daha çoxu üçün izləyin",
+ "closing_sub": "Hər gün texnologiya xəbərləri",
+ "style": "photo",
+ "stories": [
+  {
+   "tag": "YENİ MODEL",
+   "headline": "Claude *Opus 5.6* çıxdı: daha güclü, qiyməti eyni",
+   "image": "assets/photos/shared/pexels_177598.jpg",
+   "source_short": "Anthropic",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "sub": "Anthropic 21 dekabrda iki yeni model təqdim etdi: Opus 5.6 və Sonnet 5.6."
+  },
+  {
+   "tag": "PULSUZ",
+   "headline": "Yeni *Sonnet 5.6* Claude-un pulsuz versiyasına da gəldi",
+   "image": "assets/photos/shared/pexels_1181271.jpg",
+   "source_short": "Anthropic",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "points": [
+    "Pulsuz hesablarda artıq əsas model budur",
+    "Opus 5.6 bütün ödənişli planlarda açıqdır",
+    "3 yanvara qədər uyğun ödənişli planlarda limitlər 2 dəfəyədək artırılıb"
+   ]
+  },
+  {
+   "tag": "TEST",
+   "headline": "Kod testində Opus 5.6 *GPT və Gemini-ni* ötdü",
+   "image": "assets/photos/shared/pexels_8294606.jpg",
+   "source_short": "Anthropic",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "points": [
+    "FrontierCode 2.0: Opus 5.6 57,6%, Gemini 4 Neon 46,2%, GPT-6.3 Astra 44,1%",
+    "Robot simulyasiyası (Anthropic-in öz testi): Opus 5.5-də 39,4% idi, indi 82,2%",
+    "Avtomatlaşdırmada isə Gemini 4 Neon öndədir: 71%, Opus 5.6-da 63%"
+   ]
+  }
+ ],
+ "caption": "Anthropic dekabrın 21-də iki yeni model təqdim etdi: Claude Opus 5.6 və Claude Sonnet 5.6. Şirkətin yazdığına görə, Opus 5.6 mənbələri daha diqqətlə oxuyur, öz işini daha çox yoxlayır, sayt, 3D model və simulyasiya hazırlamaqda əvvəlki versiyadan xeyli güclüdür. Qiymət Opus 5.5 ilə eynidir.\n\nSonnet 5.6 claude.ai-ın pulsuz planında əsas model olub. Opus 5.6 ödənişli planlarda işləyir. Bayram üçün uyğun ödənişli planlarda istifadə limitləri 3 yanvara qədər 2 dəfəyədək artırılıb.\n\nAnthropic-in dərc etdiyi nəticələrə görə, FrontierCode 2.0 kod testində Opus 5.6 57,6% toplayıb, Gemini 4 Neon 46,2%, GPT-6.3 Astra 44,1%. AutomationBench testində isə Gemini 4 Neon qabaqdadır: 71%, Opus 5.6-da 63%.\n\nSiz hansını işlədirsiniz: Claude, ChatGPT, yoxsa Gemini?\n\n#claude #opus #anthropic #süniintellekt #texnologiya"
+}
