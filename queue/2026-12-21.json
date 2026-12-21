@@ -201,7 +201,14 @@
         "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/bullbyte/2026-12-21-02-altin-butce-micron/slide_04.jpg"
       ],
       "publish_at": "2026-12-21T18:00:00+03:00",
-      "status": "pending"
+      "status": "done",
+      "result": {
+        "post": {
+          "id": "18000699552058128",
+          "link": "https://www.instagram.com/p/DhNx-vaoKmD/"
+        }
+      },
+      "at": "2026-12-21T15:18:01+00:00"
     },
     {
       "id": "portfel-01-azeri-light-qizil-cin-investisiyasi",
