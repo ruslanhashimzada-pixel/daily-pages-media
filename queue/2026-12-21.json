@@ -279,6 +279,36 @@
         }
       },
       "at": "2026-12-21T14:27:06+00:00"
+    },
+    {
+      "id": "texnovaxt-00-claude-opus-5-6",
+      "page": "@texnovaxt",
+      "kind": "carousel",
+      "post": "posts/2026-12-22/texnovaxt-00-claude-opus-5-6/post.json",
+      "caption": "posts/2026-12-22/texnovaxt-00-claude-opus-5-6/caption.txt",
+      "media": [
+        "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-22-00-claude-opus-5-6/slide_01.jpg",
+        "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-22-00-claude-opus-5-6/slide_02.jpg",
+        "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-22-00-claude-opus-5-6/slide_03.jpg",
+        "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-22-00-claude-opus-5-6/slide_04.jpg"
+      ],
+      "publish_at": "2026-12-22T02:18:23+04:00",
+      "status": "pending"
+    },
+    {
+      "id": "byteline-00-claude-opus-5-6",
+      "page": "@byteline.daily",
+      "kind": "carousel",
+      "post": "posts/2026-12-22/byteline-00-claude-opus-5-6/post.json",
+      "caption": "posts/2026-12-22/byteline-00-claude-opus-5-6/caption.txt",
+      "media": [
+        "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-22-00-claude-opus-5-6/slide_01.jpg",
+        "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-22-00-claude-opus-5-6/slide_02.jpg",
+        "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-22-00-claude-opus-5-6/slide_03.jpg",
+        "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-22-00-claude-opus-5-6/slide_04.jpg"
+      ],
+      "publish_at": "2026-12-22T01:18:23+03:00",
+      "status": "pending"
     }
   ]
 }
