@@ -14,7 +14,18 @@
       ],
       "story": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-21-01-epic-graveyard-keeper-siri-openai/story.jpg",
       "publish_at": "2026-12-21T09:00:00+03:00",
-      "status": "pending"
+      "status": "done",
+      "result": {
+        "post": {
+          "id": "18162840109507061",
+          "link": "https://www.instagram.com/p/DhM0WPEnSAu/"
+        },
+        "story": {
+          "id": "18363736279218547",
+          "link": "https://www.instagram.com/stories/byteline.daily/4056848319191483929"
+        }
+      },
+      "at": "2026-12-21T06:20:34+00:00"
     },
     {
       "id": "byteline-03-engineai-t800-takla",
