@@ -1,0 +1,53 @@
+{
+  "page": {
+    "name": "Portfel",
+    "handle": "@portfel.news"
+  },
+  "theme": {
+    "bg": "#0B3A2B",
+    "fg": "#F8F8F0",
+    "accent": "#D6A419",
+    "muted": "#9BB3A8",
+    "mark": [
+      "port",
+      "fel",
+      1
+    ],
+    "note": "Maliyyə məsləhəti deyil"
+  },
+  "clips": [
+    {
+      "path": "assets/video/mixkit_20857.mp4",
+      "seconds": 5.0,
+      "start": 1
+    },
+    {
+      "path": "assets/video/mixkit_20858.mp4",
+      "seconds": 5.0,
+      "start": 1
+    },
+    {
+      "path": "assets/video/mixkit_13935.mp4",
+      "seconds": 5.0,
+      "start": 1
+    }
+  ],
+  "label": "*SOCAR* Romada ilk üç yanacaqdoldurma məntəqəsini açdı",
+  "subs": [
+    [
+      0.8,
+      "SOCAR brendi altında ilk üç məntəqə 21 dekabrda Romada açıldı"
+    ],
+    [
+      4.8,
+      "Açılışda SOCAR prezidenti Rövşən Nəcəf və İtaliyanın sahibkarlıq naziri Adolfo Urso iştirak edib"
+    ],
+    [
+      9.2,
+      "Mərasimdə Italiana Petroli şirkətinin icraçı direktoru da olub"
+    ]
+  ],
+  "mark": "© Trend",
+  "date": "2026-12-22",
+  "caption": "SOCAR İtaliyanın paytaxtı Romada öz brendi altında ilk üç yanacaqdoldurma məntəqəsini açdı. Trend-in yazdığına görə, açılış mərasimində SOCAR prezidenti Rövşən Nəcəf, İtaliyanın Sahibkarlıq və \"Made in Italy\" naziri Adolfo Urso və Italiana Petroli (IP) şirkətinin icraçı direktoru Levan Davitaşvili iştirak edib. APA da açılışı xəbər verib.\n\nNazir Urso bunu İtaliya ilə Azərbaycan arasında iqtisadi əlaqələrin inkişafında mühüm addım adlandırıb.\n\nSizcə SOCAR-ın Avropa bazarında yeni məntəqələri açılacaq?\n\n#socar #italiya #roma #yanacaq #azərbaycan\n\n⚠️ Maliyyə məsləhəti deyil. Yalnız məlumat xarakterlidir."
+}

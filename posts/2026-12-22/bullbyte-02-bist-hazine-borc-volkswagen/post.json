@@ -1,0 +1,73 @@
+{
+  "page": {
+    "name": "BullByte",
+    "handle": "@bullbyte.daily"
+  },
+  "theme": {
+    "bg": "#0F1B2D",
+    "fg": "#F5F5F0",
+    "accent": "#2DB563",
+    "muted": "#8C96A3",
+    "mark": [
+      "bull",
+      "byte",
+      0
+    ],
+    "note": "Yatırım tavsiyesi değildir"
+  },
+  "swipe": "Kaydır →",
+  "story": {
+    "label": "YENİ PAYLAŞIM",
+    "cta": "Devamı profilde ↑"
+  },
+  "closing_title": "Daha fazlası için takipte kalın",
+  "closing_sub": "Her gün piyasa haberleri",
+  "finance": true,
+  "style": "photo",
+  "stories": [
+    {
+      "tag": "BORSA",
+      "headline": "Borsa İstanbul haftaya yükselişle başladı",
+      "image": "assets/photos/shared/pexels_210607.jpg",
+      "source_short": "Bloomberg HT",
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "layout": "number",
+      "number": "11.098",
+      "number_label": "BIST 100 21 Aralık'ı yüzde 0,80 artışla kapattı; gün içinde en yüksek 11.165, en düşük 11.049 puanı gördü"
+    },
+    {
+      "tag": "BORÇ",
+      "headline": "Hazinenin borç stoku Kasım sonunda *16 trilyon 651 milyar* lira oldu",
+      "image": "assets/photos/shared/pexels_4386321.jpg",
+      "source_short": "Bloomberg HT",
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "points": [
+        "Borç stoku Kasım'da yaklaşık 210 milyar lira arttı",
+        "8 trilyon 338 milyar lirası TL, 8 trilyon 313 milyar lirası döviz cinsi",
+        "Hazine alacakları 255,2 milyar lira; en büyük pay Türkiye Varlık Fonu'nda"
+      ]
+    },
+    {
+      "tag": "OTOMOTİV",
+      "headline": "Volkswagen'de *ocak ayında uyarı grevleri* için yol açıldı",
+      "image": "assets/photos/shared/pexels_3846205.jpg",
+      "source_short": "AA",
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "points": [
+        "IG Metall, ücret kesintileri ve olası fabrika kapanmaları nedeniyle uyarı grevine gidebilecek",
+        "Anlaşmazlık Almanya'nın en büyük otomotiv üreticisinde sürüyor",
+        "Uyarı grevleri ocak ayından itibaren başlayabilecek"
+      ]
+    }
+  ],
+  "caption": "Borsa İstanbul haftaya yükselişle başladı. Bloomberg HT'ye göre BIST 100 endeksi yüzde 0,80 artışla 11.098 puandan kapandı. Dolar 51,44 lirayı gördü, Kapalıçarşı'da gram altın yüzde 0,68 düşüşle 5.989 lira oldu.\n\nHazine ve Maliye Bakanlığı verilerine göre merkezi yönetim borç stoku 30 Kasım itibarıyla 16 trilyon 651 milyar liraya ulaştı. Borç stoku Kasım'da yaklaşık 210 milyar lira arttı.\n\nAlmanya'nın en büyük sendikası IG Metall, Volkswagen'de ücret kesintileri ve olası fabrika kapanmaları nedeniyle ocak ayından itibaren uyarı grevlerinin önünü açtı.\n\nSizce yılın son haftalarında borsa hangi veriye bakacak?\n\n#bist100 #borsaistanbul #hazine #volkswagen #dolar #ekonomi\n\n⚠️ Yatırım tavsiyesi değildir. Yalnızca bilgilendirme amaçlıdır."
+}

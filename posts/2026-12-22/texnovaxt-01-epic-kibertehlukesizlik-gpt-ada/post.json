@@ -1,0 +1,69 @@
+{
+  "page": {
+    "name": "TexnoVaxt",
+    "handle": "@texnovaxt"
+  },
+  "theme": {
+    "bg": "#0B2342",
+    "fg": "#FFFFFF",
+    "accent": "#F5B400",
+    "muted": "#8FA3BF",
+    "mark": [
+      "texno",
+      "vaxt",
+      1
+    ]
+  },
+  "swipe": "Sürüşdür →",
+  "story": {
+    "label": "YENİ PAYLAŞIM",
+    "cta": "Davamı profildə ↑"
+  },
+  "closing_title": "Daha çoxu üçün izləyin",
+  "closing_sub": "Hər gün texnologiya xəbərləri",
+  "style": "photo",
+  "stories": [
+    {
+      "tag": "PULSUZ OYUN",
+      "headline": "Epic-də bu günün sirli oyunu *Demonic Mahjong* pulsuzdur",
+      "image": "assets/photos/shared/pexels_7915357.jpg",
+      "source_short": "Epic Games",
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "sub": "Mahjong ilə roguelike kart yığımını birləşdirən oyun bu gün Bakı vaxtı ilə 20:00-dək kitabxanaya əlavə oluna bilər."
+    },
+    {
+      "tag": "AZƏRBAYCAN",
+      "headline": "Azərbaycanda 2027-də *süni intellekt kibertəhlükələrinə* xüsusi diqqət olacaq",
+      "image": "assets/photos/shared/pexels_207580.jpg",
+      "source_short": "APA",
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "points": [
+        "Kibertəhlükəsizlik Təşkilatları Assosiasiyasının icraçı direktoru Rauf Cabbarov belə bildirib",
+        "Onun sözlərinə görə, süni intellekt yeni hücum yolları və təhlükəsizlik üsulları yaradır",
+        "Ölkədə bu sahəni bilən şirkət və mütəxəssislərin sayının artması prioritet olacaq"
+      ]
+    },
+    {
+      "tag": "OPENAI",
+      "headline": "OpenAI *GPT-Ada* modelini yalnız seçilmiş tərəfdaşlara açır",
+      "image": "assets/photos/shared/pexels_8386440.jpg",
+      "source_short": "Engadget",
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "points": [
+        "Yeni Voyager proqramı seçilmiş şirkət və tədqiqatçılara ən qabaqcıl modellərə çıxış verəcək",
+        "İlk model GPT-Ada-dır; giriş müraciət və istifadə ssenarisinə görə verilir",
+        "Çip dizaynı və animasiya nəticələri OpenAI-nin daxili testlərinə əsaslanır"
+      ]
+    }
+  ],
+  "caption": "Epic Games Store-un il sonu kampaniyasında bu günün sirli oyunu Demonic Mahjong oldu. Mahjong ilə roguelike kart yığımını birləşdirən oyun bu gün Bakı vaxtı ilə 20:00-dək pulsuzdur.\n\nAPA-nın yazdığına görə, Azərbaycan Kibertəhlükəsizlik Təşkilatları Assosiasiyası 2027-ci ildə süni intellektin yaratdığı yeni kibertəhlükələrə xüsusi diqqət yetirəcək. İcraçı direktor Rauf Cabbarov deyir ki, ölkədə bu sahəni bilən şirkət və ekspertlərin sayı artmalıdır.\n\nOpenAI Voyager adlı yeni proqram elan etdi. Proqram seçilmiş şirkət və tədqiqatçılara şirkətin ən qabaqcıl modellərinə çıxış verir, ilk model GPT-Ada-dır. Engadget qeyd edir ki, çip dizaynı və animasiya üzrə nəticələri OpenAI özü paylaşıb.\n\nSüni intellektin kibertəhlükəsizliyi sizcə daha çox təhlükəyə, yoxsa müdafiəyə xidmət edir?\n\n#epicgames #pulsuzoyun #kibertəhlükəsizlik #openai #süniintellekt #texnologiya"
+}

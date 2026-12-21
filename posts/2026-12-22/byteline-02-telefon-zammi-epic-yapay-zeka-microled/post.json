@@ -1,0 +1,66 @@
+{
+  "page": {
+    "name": "Byteline",
+    "handle": "@byteline.daily"
+  },
+  "theme": {
+    "bg": "#111111",
+    "fg": "#FFFFFF",
+    "accent": "#FF5A1F",
+    "muted": "#8C8C8C"
+  },
+  "swipe": "Kaydır →",
+  "story": {
+    "label": "YENİ PAYLAŞIM",
+    "cta": "Devamı profilde ↑"
+  },
+  "closing_title": "Daha fazlası için takipte kalın",
+  "closing_sub": "Her gün teknoloji haberleri",
+  "style": "photo",
+  "stories": [
+    {
+      "tag": "TELEFON",
+      "headline": "2027'de telefon fiyatlarına yeni zam sinyali: çip maliyetleri artıyor",
+      "image": "assets/photos/shared/pexels_47261.jpg",
+      "source_short": "Webtekno",
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "layout": "number",
+      "number": "%20-30",
+      "number_label": "Çiplerin toptan satış fiyatında 2027'nin ilk çeyreğinde beklenen artış; Gizmochina'ya göre bu oran mağaza fiyatını değil üreticinin maliyetini gösteriyor"
+    },
+    {
+      "tag": "OYUN",
+      "headline": "Epic Games, oyunlarının kodunu *yapay zekâ eğitiminde* yasakladı",
+      "image": "assets/photos/shared/pexels_442576.jpg",
+      "source_short": "Engadget",
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "points": [
+        "Güncellenen şartlar, oyunların kod ve içeriğinin üretken yapay zekâ eğitiminde kullanılmasını yasaklıyor",
+        "Kural oyunlar için geçerli; Unreal Engine ve Epic Games Store kapsamda değil",
+        "Tim Sweeney'e göre amaç, Fortnite'ta içeriği olan diğer yaratıcıların emeğini korumak"
+      ]
+    },
+    {
+      "tag": "EKRAN",
+      "headline": "Samsung Galaxy Watch için *6.000 nit* MicroLED ekran test ediyor",
+      "image": "assets/photos/shared/pexels_5380642.jpg",
+      "source_short": "DonanımHaber",
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "points": [
+        "Samsung Display, ams Osram'ın yüzde 9,1 hissesini yaklaşık 232 milyon dolara aldı",
+        "Haberlere göre pilot üretim tesisi 2026'da tamamlandı, deneme üretimi başladı",
+        "Prototip panelin tepe parlaklığı 6.000 nite ulaşıyor; ürün tarihi açıklanmadı"
+      ]
+    }
+  ],
+  "caption": "Gizmochina'nın 21 Aralık tarihli haberine göre 2027'nin ilk çeyreğinde çiplerin toptan satış fiyatları yüzde 20-30 veya daha fazla artabilir. Bu oran mağazadaki telefon fiyatını değil, üreticilerin ödediği bileşen maliyetini gösteriyor. Xiaomi, Çin'de 14 telefon ve tablet modelinin fiyatını şimdiden yükseltti.\n\nEpic Games, oyunlarının kod ve içeriğinin üretken yapay zekâ eğitiminde kullanılmasını yasakladı. Engadget'e göre kural Unreal Engine'i ve Epic Games Store'u kapsamıyor. Tim Sweeney, Fortnite'ın başka yaratıcıların işlerini de içerdiğini söyleyerek bunu gerekçe gösterdi.\n\nDonanımHaber'in yazdığına göre Samsung, Galaxy Watch için 6.000 nit parlaklıkta MicroLED paneller test ediyor. Ürünün ne zaman geleceği belli değil.\n\nYeni telefon almayı düşünüyorsanız fiyatlar sizi acele ettirir mi?\n\n#telefon #zam #epicgames #microled #galaxywatch #teknoloji"
+}

@@ -1,0 +1,53 @@
+{
+  "page": {
+    "name": "BullByte",
+    "handle": "@bullbyte.daily"
+  },
+  "theme": {
+    "bg": "#0F1B2D",
+    "fg": "#F5F5F0",
+    "accent": "#2DB563",
+    "muted": "#8C96A3",
+    "mark": [
+      "bull",
+      "byte",
+      0
+    ],
+    "note": "Yatırım tavsiyesi değildir"
+  },
+  "clips": [
+    {
+      "path": "assets/video/mixkit_45661.mp4",
+      "seconds": 5.0,
+      "start": 1
+    },
+    {
+      "path": "assets/video/mixkit_14114.mp4",
+      "seconds": 5.0,
+      "start": 1
+    },
+    {
+      "path": "assets/video/mixkit_12748.mp4",
+      "seconds": 5.0,
+      "start": 1
+    }
+  ],
+  "label": "*Strategy* sekiz haftadır üst üste Bitcoin alıyor",
+  "subs": [
+    [
+      0.8,
+      "Bloomberg HT'ye göre Strategy son 7 günde 68,3 milyon dolarlık Bitcoin aldı"
+    ],
+    [
+      4.8,
+      "Şirket böylece sekiz hafta üst üste alım yaptı"
+    ],
+    [
+      9.2,
+      "Bitcoin Aralık'ta yüzde 20'den fazla değer kaybetmişti"
+    ]
+  ],
+  "mark": "© Bloomberg HT",
+  "date": "2026-12-22",
+  "caption": "Bloomberg HT'nin aktardığına göre Strategy, 20 Aralık'ta sona eren yedi günlük dönemde 68,3 milyon dolar değerinde Bitcoin satın aldı. Şirket böylece sekiz hafta üst üste alım yaptı. Bitcoin Aralık ayında yapay zekâ ve kuantum bilişimin güvenliğe etkisine dair endişelerle yüzde 20'den fazla değer kaybetmişti.\n\nŞirketin CEO'su Michael Saylor, kuantum tehdidine karşı yeni güvenlik önlemlerinin zarardan çok yarar getireceğini söyledi.\n\nKripto piyasasında en çok hangi risk sizi düşündürüyor?\n\n#strategy #bitcoin #kripto #saylor #piyasa\n\n⚠️ Yatırım tavsiyesi değildir. Yalnızca bilgilendirme amaçlıdır."
+}

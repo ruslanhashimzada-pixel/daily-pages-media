@@ -1,0 +1,52 @@
+{
+  "page": {
+    "name": "TexnoVaxt",
+    "handle": "@texnovaxt"
+  },
+  "theme": {
+    "bg": "#0B2342",
+    "fg": "#FFFFFF",
+    "accent": "#F5B400",
+    "muted": "#8FA3BF",
+    "mark": [
+      "texno",
+      "vaxt",
+      1
+    ]
+  },
+  "clips": [
+    {
+      "path": "assets/video/mixkit_242.mp4",
+      "seconds": 5.0,
+      "start": 1
+    },
+    {
+      "path": "assets/video/mixkit_29991.mp4",
+      "seconds": 5.0,
+      "start": 1
+    },
+    {
+      "path": "assets/video/pexels_1085656_blue_cables.mp4",
+      "seconds": 5.0,
+      "start": 1
+    }
+  ],
+  "label": "*Antigravity* indi telefonda: agentləri cibdən idarə edin",
+  "subs": [
+    [
+      0.8,
+      "Google Antigravity tətbiqi Android və iPhone üçün buraxıldı"
+    ],
+    [
+      4.8,
+      "Agent dayananda və ya işi bitirəndə push bildiriş gəlir"
+    ],
+    [
+      9.2,
+      "Masaüstü tətbiqi və CLI ilə şifrələnmiş bağlantı üzərindən birləşmək olur"
+    ]
+  ],
+  "mark": "© 9to5Google",
+  "date": "2026-12-22",
+  "caption": "Google Antigravity indi Android və iPhone üçün də mövcuddur. 9to5Google-un yazdığına görə, tətbiq süni intellekt agentlərinin işini telefondan izləməyə, suallara cavab verməyə və vacib addımları təsdiqləməyə imkan verir.\n\nPush bildiriş yalnız agent dayananda və ya işi bitirəndə gəlir, hətta telefon kilidli olsa belə. Tətbiq masaüstü Antigravity və CLI ilə şifrələnmiş bağlantı vasitəsilə də işləyir.\n\nAgentlərə işi telefondan tapşırmaq sizə rahat görünür?\n\n#google #antigravity #süniintellekt #android #iphone"
+}

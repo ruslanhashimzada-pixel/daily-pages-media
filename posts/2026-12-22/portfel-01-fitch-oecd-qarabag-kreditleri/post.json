@@ -1,0 +1,71 @@
+{
+  "page": {
+    "name": "Portfel",
+    "handle": "@portfel.news"
+  },
+  "theme": {
+    "bg": "#0B3A2B",
+    "fg": "#F8F8F0",
+    "accent": "#D6A419",
+    "muted": "#9BB3A8",
+    "mark": [
+      "port",
+      "fel",
+      1
+    ],
+    "note": "Maliyyə məsləhəti deyil"
+  },
+  "swipe": "Sürüşdür →",
+  "story": {
+    "label": "YENİ PAYLAŞIM",
+    "cta": "Davamı profildə ↑"
+  },
+  "closing_title": "Daha çoxu üçün izləyin",
+  "closing_sub": "Hər gün bazar xəbərləri",
+  "finance": true,
+  "style": "photo",
+  "stories": [
+    {
+      "tag": "İQTİSADİYYAT",
+      "headline": "Fitch: qeyri-neft sektoru *2027-2028-də artımı* dəstəkləyəcək",
+      "image": "assets/photos/shared/pexels_6801648.jpg",
+      "source_short": "Trend",
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "sub": "Azərbaycanın ÜDM-i yanvar-noyabrda 2,1% artıb, qeyri-neft-qaz sektorunda artım 3,3% olub."
+    },
+    {
+      "tag": "TİCARƏT",
+      "headline": "OECD: Azərbaycan *ticarətin asanlaşdırılmasında* son on ildə irəliləyib",
+      "image": "assets/photos/shared/pexels_681335.jpg",
+      "source_short": "Trend",
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "points": [
+        "Ən güclü sahələr: məlumatın əlçatanlığı, rüsumların sadələşdirilməsi və sərhəd prosedurlarının avtomatlaşdırılması",
+        "Ən çox irəliləyiş sənədlərin sadələşdirilməsində və sərhəd qurumlarının əməkdaşlığında olub",
+        "İlkin qərarlar və rüsum sahələrində irəliləyiş yavaşlayıb"
+      ]
+    },
+    {
+      "tag": "KREDİT",
+      "headline": "Qarabağda *güzəştli kreditlərin* həcmi 2030-dək 105 milyon manata çatdırılacaq",
+      "image": "assets/photos/shared/pexels_3183197.jpg",
+      "source_short": "APA",
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "points": [
+        "Böyük Qayıdışa dair II Dövlət Proqramı belə nəzərdə tutur",
+        "Dövlət zəmanəti və faiz subsidiyası ilə bank kreditlərinin həcmi 180 milyon manata çatdırılacaq",
+        "Hər iki tədbirin əsas icraçısı İqtisadiyyat Nazirliyidir"
+      ]
+    }
+  ],
+  "caption": "Fitch Ratings-in \"Azerbaijan - Ratings Navigator\" hesabatına görə, qeyri-neft-qaz sektorunun genişlənməsi 2027-2028-də iqtisadi artımı mülayim şəkildə sürətləndirə bilər. Dövlət Statistika Komitəsinin məlumatına görə, yanvar-noyabrda ÜDM 128,2 milyard manat olub və 2,1% artıb. Qeyri-neft-qaz sektorunda əlavə dəyər 3,3% artıb.\n\nOECD-nin hesabatına görə, Azərbaycan son on ildə ticarətin asanlaşdırılması göstəricilərini davamlı şəkildə yaxşılaşdırıb. Ən çox irəliləyiş sənədlərin sadələşdirilməsində və sərhəd qurumlarının əməkdaşlığında olub.\n\nAPA-nın yazdığına görə, Böyük Qayıdışa dair II Dövlət Proqramı 2030-cu ilədək azad edilmiş ərazilərdə güzəştli kreditlərin həcminin 105 milyon manata, dövlət zəmanətli kreditlərin həcminin 180 milyon manata çatdırılmasını nəzərdə tutur.\n\nSizcə qeyri-neft sektoru artımın əsas mühərriki ola biləcək?\n\n#fitch #oecd #iqtisadiyyat #qeyrineft #kredit #azərbaycan\n\n⚠️ Maliyyə məsləhəti deyil. Yalnız məlumat xarakterlidir."
+}

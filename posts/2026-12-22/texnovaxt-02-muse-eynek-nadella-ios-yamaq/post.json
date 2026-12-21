@@ -1,0 +1,70 @@
+{
+  "page": {
+    "name": "TexnoVaxt",
+    "handle": "@texnovaxt"
+  },
+  "theme": {
+    "bg": "#0B2342",
+    "fg": "#FFFFFF",
+    "accent": "#F5B400",
+    "muted": "#8FA3BF",
+    "mark": [
+      "texno",
+      "vaxt",
+      1
+    ]
+  },
+  "swipe": "Sürüşdür →",
+  "story": {
+    "label": "YENİ PAYLAŞIM",
+    "cta": "Davamı profildə ↑"
+  },
+  "closing_title": "Daha çoxu üçün izləyin",
+  "closing_sub": "Hər gün texnologiya xəbərləri",
+  "style": "photo",
+  "stories": [
+    {
+      "tag": "META",
+      "headline": "Meta *Muse* agentini ağıllı eynəklərə gətirir",
+      "image": "assets/photos/shared/pexels_373543.jpg",
+      "source_short": "Gizmodo",
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "layout": "boxes",
+      "sub": "Beta mərhələ ABŞ-dakı Meta AI eynəklərində başlayır; funksiyalar hələlik məhduddur."
+    },
+    {
+      "tag": "MICROSOFT",
+      "headline": "Nadella: süni intellekt *daimi kibertəhlükəsizlik vergisi* yarada bilər",
+      "image": "assets/photos/shared/pexels_2882552.jpg",
+      "source_short": "BBC",
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "points": [
+        "Microsoft-un rəhbəri X-də yazıb ki, süni intellekt kiberhücumların əngəllərini xeyli azaldır",
+        "O, qabaqcıl modellərə müdafiəçilərin də erkən çıxış əldə etməsini təklif edir",
+        "Hər yeni model müəssisələrin təhlükəsizlik xərclərini artırır, Nadella bunu tənqid edib"
+      ]
+    },
+    {
+      "tag": "APPLE",
+      "headline": "Apple *iOS 27.3.1* ilə istismar olunmuş ola bilən boşluğu bağladı",
+      "image": "assets/photos/shared/pexels_699122.jpg",
+      "source_short": "Engadget",
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "points": [
+        "Yamaq MobileBackup-dakı zəifliyi aradan qaldırır",
+        "Apple bildirir ki, boşluq iOS 27.3-dən əvvəlki versiyalarda konkret hədəflərə qarşı hücumda istifadə olunmuş ola bilər",
+        "Yeniləmə iPhone 11 və daha yeni modellər üçün buraxılıb"
+      ]
+    }
+  ],
+  "caption": "Gizmodo-nun məlumatına görə, Meta Muse agentini ABŞ-dakı ağıllı eynəklərində beta formatında istifadəyə verməyə başlayıb. İlk mərhələdə funksiyalar məhduddur: canlı AI, avtomatik çəkiliş və naviqasiya hələlik dəstəklənmir. İstifadə limiti var, artığı üçün ödəniş tələb oluna bilər.\n\nMicrosoft-un rəhbəri Satya Nadella X-də yazıb ki, süni intellekt kiberhücumların əngəllərini xeyli azaldır. DonanımHaber və BBC-nin yazdığına görə, o, hər yeni modelin şirkətləri təhlükəsizliyə daha çox xərcləməyə məcbur etməsini daimi vergiyə bənzədib.\n\nApple iOS 27.3.1 yeniləməsi ilə təhlükəsizlik boşluğunu bağladı. Şirkət bildirir ki, boşluq iOS 27.3-dən əvvəlki versiyalarda konkret hədəflərə qarşı hücumda istifadə olunmuş ola bilər. Yeniləməni telefonunuza yükləməyi unutmayın.\n\nSiz telefonunuzu avtomatik yeniləyirsiniz, yoxsa özünüz yoxlayırsınız?\n\n#meta #muse #microsoft #apple #ios #texnologiya"
+}

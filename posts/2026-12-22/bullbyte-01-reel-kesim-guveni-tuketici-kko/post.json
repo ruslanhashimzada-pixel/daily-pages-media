@@ -1,0 +1,71 @@
+{
+  "page": {
+    "name": "BullByte",
+    "handle": "@bullbyte.daily"
+  },
+  "theme": {
+    "bg": "#0F1B2D",
+    "fg": "#F5F5F0",
+    "accent": "#2DB563",
+    "muted": "#8C96A3",
+    "mark": [
+      "bull",
+      "byte",
+      0
+    ],
+    "note": "Yatırım tavsiyesi değildir"
+  },
+  "swipe": "Kaydır →",
+  "story": {
+    "label": "YENİ PAYLAŞIM",
+    "cta": "Devamı profilde ↑"
+  },
+  "closing_title": "Daha fazlası için takipte kalın",
+  "closing_sub": "Her gün piyasa haberleri",
+  "finance": true,
+  "style": "photo",
+  "stories": [
+    {
+      "tag": "EKONOMİ",
+      "headline": "Reel kesim güveni *Haziran 2020'den bu yana* en düşük seviyede",
+      "image": "assets/photos/shared/pexels_247763.jpg",
+      "source_short": "Bloomberg HT",
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "sub": "TCMB verilerine göre arındırılmamış endeks Aralık'ta 4,7 puan düşüp 94,5'e indi."
+    },
+    {
+      "tag": "SANAYİ",
+      "headline": "İmalat sanayinde *kapasite kullanımı* geriledi",
+      "image": "assets/photos/shared/pexels_6120214.jpg",
+      "source_short": "AA",
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "points": [
+        "Mevsimsellikten arındırılmış oran Aralık'ta 0,8 puan düşüp yüzde 73,3 oldu",
+        "Arındırılmamış oran 1 puan azalarak yüzde 73,4'e indi",
+        "Sonuçlar 1.960 iş yerinin yanıtlarına dayanıyor"
+      ]
+    },
+    {
+      "tag": "TÜKETİCİ",
+      "headline": "Tüketici güven endeksi Aralık'ta *85,6'ya* geriledi",
+      "image": "assets/photos/shared/pexels_6693661.jpg",
+      "source_short": "Bloomberg HT",
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "points": [
+        "Endeks Kasım'daki 86,8'den yüzde 1,4 azaldı",
+        "Gelecek 12 ayda genel ekonomik durum beklentisi 84,1'den 82,4'e düştü",
+        "Hanenin maddi durum beklentisi 89,4'ten 89'a indi"
+      ]
+    }
+  ],
+  "caption": "TCMB'nin verilerine göre reel kesim güven endeksi Aralık'ta mevsimsellikten arındırılmış olarak 3,8 puan düşüp 97,5'e indi. Arındırılmamış endeks ise 4,7 puan azalarak 94,5 oldu ve Haziran 2020'den bu yana en düşük seviyeyi gördü. Bloomberg HT'nin aktardığına göre endeksi oluşturan tüm sorular aşağı yönde etkili oldu.\n\nAynı bültende imalat sanayi kapasite kullanım oranı mevsimsellikten arındırılmış olarak yüzde 73,3'e geriledi. Arındırılmamış oran yüzde 73,4 oldu.\n\nTÜİK ve TCMB'nin tüketici eğilim anketine göre tüketici güven endeksi Aralık'ta Kasım'daki 86,8'den 85,6'ya indi.\n\nÜç göstergenin birden gerilemesi sizce ilk çeyrekte neyi değiştirir?\n\n#reelkesimgüveni #tcmb #tüketicigüveni #kapasitekullanımı #ekonomi #piyasa\n\n⚠️ Yatırım tavsiyesi değildir. Yalnızca bilgilendirme amaçlıdır."
+}

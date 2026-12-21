@@ -1,0 +1,7 @@
+Google Antigravity indi Android və iPhone üçün də mövcuddur. 9to5Google-un yazdığına görə, tətbiq süni intellekt agentlərinin işini telefondan izləməyə, suallara cavab verməyə və vacib addımları təsdiqləməyə imkan verir.
+
+Push bildiriş yalnız agent dayananda və ya işi bitirəndə gəlir, hətta telefon kilidli olsa belə. Tətbiq masaüstü Antigravity və CLI ilə şifrələnmiş bağlantı vasitəsilə də işləyir.
+
+Agentlərə işi telefondan tapşırmaq sizə rahat görünür?
+
+#google #antigravity #süniintellekt #android #iphone

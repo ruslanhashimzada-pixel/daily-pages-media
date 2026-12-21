@@ -1,0 +1,47 @@
+{
+  "page": {
+    "name": "Byteline",
+    "handle": "@byteline.daily"
+  },
+  "theme": {
+    "bg": "#111111",
+    "fg": "#FFFFFF",
+    "accent": "#FF5A1F",
+    "muted": "#8C8C8C"
+  },
+  "clips": [
+    {
+      "path": "assets/video/mixkit_31497.mp4",
+      "seconds": 5.0,
+      "start": 1
+    },
+    {
+      "path": "assets/video/mixkit_20970.mp4",
+      "seconds": 5.0,
+      "start": 1
+    },
+    {
+      "path": "assets/video/mixkit_2230.mp4",
+      "seconds": 5.0,
+      "start": 1
+    }
+  ],
+  "label": "*Lazerle şarj* edilen dron 12 saat havada kaldı",
+  "subs": [
+    [
+      0.8,
+      "Japon girişim SolaNika dronu 12 saat boyunca lazerle besledi"
+    ],
+    [
+      4.8,
+      "Enerji, 100 metreden uzak mesafedeki yer istasyonundan dronun alıcı paneline gönderildi"
+    ],
+    [
+      9.2,
+      "Şirket, geliştirdiği sistemi orman yangını izleme ve arama kurtarma için düşünüyor"
+    ]
+  ],
+  "mark": "© DonanımHaber",
+  "date": "2026-12-22",
+  "caption": "Japon girişim SolaNika, bir dronu 12 saat boyunca kesintisiz uçurdu. Enerji, yerdeki bir lazer kaynağından dronun altındaki alıcı panele kablosuz gönderildi. DonanımHaber'in aktardığına göre gösterim 100 metreden uzak bir mesafeden ve uçuş sırasında mesafe değişirken yapıldı. Tom's Hardware ve DroneXL da gösterimi 225 watt'lık lazerle gerçekleşen bir uçuş testi olarak aktardı.\n\nŞirket, sistemin orman yangını izleme, arama kurtarma ve afet müdahalesinde kullanılabileceğini söylüyor. Sistemin açık havada da denenmesi gerekecek.\n\nKablosuz şarjlı dronlar sizce ne zaman gerçek hayata geçer?\n\n#dron #lazer #teknoloji #japonya #inovasyon"
+}

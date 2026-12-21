@@ -1,0 +1,73 @@
+{
+  "page": {
+    "name": "Portfel",
+    "handle": "@portfel.news"
+  },
+  "theme": {
+    "bg": "#0B3A2B",
+    "fg": "#F8F8F0",
+    "accent": "#D6A419",
+    "muted": "#9BB3A8",
+    "mark": [
+      "port",
+      "fel",
+      1
+    ],
+    "note": "Maliyyə məsləhəti deyil"
+  },
+  "swipe": "Sürüşdür →",
+  "story": {
+    "label": "YENİ PAYLAŞIM",
+    "cta": "Davamı profildə ↑"
+  },
+  "closing_title": "Daha çoxu üçün izləyin",
+  "closing_sub": "Hər gün bazar xəbərləri",
+  "finance": true,
+  "style": "photo",
+  "stories": [
+    {
+      "tag": "NEFT",
+      "headline": "ABŞ-nin strateji neft ehtiyatları *44 ilin minimumunda*",
+      "image": "assets/photos/shared/pexels_534216.jpg",
+      "source_short": "APA",
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "layout": "number",
+      "number": "259,4 mln",
+      "number_label": "barel: dekabrın 18-də bitən həftədə ehtiyat 3,7 milyon barel azalaraq 1982-ci ilin aprelindən bəri ən aşağı səviyyəyə düşüb"
+    },
+    {
+      "tag": "NEFT",
+      "headline": "Səudiyyə Ərəbistanı noyabrda *Çinin əsas neft tədarükçüsü* oldu",
+      "image": "assets/photos/offshore_platform.jpg",
+      "source_short": "Oilprice",
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "points": [
+        "Çin gömrük məlumatına görə noyabrda Səudiyyə nefti gündə 2,93 milyon barel olub",
+        "Bu, illik 60% və aylıq 53% artım deməkdir",
+        "Rusiyadan idxal 9,76 milyon ton təşkil edib, ilbəil 18% artıb"
+      ]
+    },
+    {
+      "tag": "SƏRVƏT",
+      "headline": "Uolton ailəsinin sərvəti *576 milyard dolları* ötüb",
+      "image": "assets/photos/shared/pexels_164527.jpg",
+      "source_short": "Bloomberg",
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "points": [
+        "Bloomberg-in reytinqində Uolton ailəsi bir ildə 62,7 milyard dollar qazanıb",
+        "İkinci yerdə 306,5 milyard dollarla Əbu-Dabinin Əl-Nəhyan ailəsi gəlir",
+        "Ən böyük itki Hermes varislərində olub: 184,5 milyarddan 109,6 milyard dollara"
+      ]
+    }
+  ],
+  "caption": "APA-nın ABŞ Energetika Nazirliyinə istinadən verdiyi məlumata görə, ölkənin strateji neft ehtiyatları dekabrın 18-də bitən həftədə təxminən 3,7 milyon barel azalaraq 259,4 milyon barelə düşüb. Bu, 1982-ci ilin aprelindən bəri ən aşağı səviyyədir.\n\nOilprice Çin gömrük məlumatına istinad edərək yazır ki, noyabrda Səudiyyə Ərəbistanından Çinə gündə 2,93 milyon barel neft göndərilib. Noyabr ayı üzrə Səudiyyə Ərəbistanı Rusiyanı ötərək Çinin əsas tədarükçüsü olub.\n\nBloomberg-in dünyanın ən varlı ailələri reytinqinə görə, Uolton ailəsinin sərvəti 576,1 milyard dollara çatıb. Hermes varislərinin sərvəti isə lüks məhsullara tələbin azalması fonunda 184,5 milyarddan 109,6 milyard dollara düşüb.\n\nSizcə neft ehtiyatlarının azalması qiymətlərə necə təsir edəcək?\n\n#neft #strateji #çin #uolton #bloomberg #iqtisadiyyat\n\n⚠️ Maliyyə məsləhəti deyil. Yalnız məlumat xarakterlidir."
+}
