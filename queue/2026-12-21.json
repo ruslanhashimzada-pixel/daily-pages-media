@@ -61,7 +61,14 @@
         "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-21-02-cip-paketi-gemini-codex/slide_04.jpg"
       ],
       "publish_at": "2026-12-21T18:00:00+03:00",
-      "status": "pending"
+      "status": "done",
+      "result": {
+        "post": {
+          "id": "18176307472508992",
+          "link": "https://www.instagram.com/p/DhNwcTCmRbF/"
+        }
+      },
+      "at": "2026-12-21T15:04:36+00:00"
     },
     {
       "id": "texnovaxt-01-epic-gemini-siri",
