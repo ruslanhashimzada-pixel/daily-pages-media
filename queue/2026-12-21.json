@@ -124,7 +124,14 @@
         "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-21-02-grok-build-riyaziyyat-konami/slide_04.jpg"
       ],
       "publish_at": "2026-12-21T18:00:00+04:00",
-      "status": "pending"
+      "status": "done",
+      "result": {
+        "post": {
+          "id": "18082930793438158",
+          "link": "https://www.instagram.com/p/DhNrF-qgCJY/"
+        }
+      },
+      "at": "2026-12-21T14:17:53+00:00"
     },
     {
       "id": "bullbyte-01-cin-hisseleri-maliye-cip",
