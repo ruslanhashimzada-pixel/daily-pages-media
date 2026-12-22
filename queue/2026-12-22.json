@@ -173,7 +173,14 @@
         "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/bullbyte/2026-12-22-02-bist-hazine-borc-volkswagen/slide_04.jpg"
       ],
       "publish_at": "2026-12-22T18:00:00+03:00",
-      "status": "pending"
+      "status": "done",
+      "result": {
+        "post": {
+          "id": "18095315528252211",
+          "link": "https://www.instagram.com/p/DhQXp4Jmu3c/"
+        }
+      },
+      "at": "2026-12-22T15:25:50+00:00"
     },
     {
       "id": "bullbyte-03-strategy-bitcoin-sekiz-hafta",
