@@ -14,7 +14,18 @@
       ],
       "story": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-22-01-epic-demonic-mahjong-gpt-ada-antigravity/story.jpg",
       "publish_at": "2026-12-22T09:00:00+03:00",
-      "status": "pending"
+      "status": "done",
+      "result": {
+        "post": {
+          "id": "18142693549639954",
+          "link": "https://www.instagram.com/p/DhPZH5djXbw/"
+        },
+        "story": {
+          "id": "17955218751361888",
+          "link": "https://www.instagram.com/stories/byteline.daily/4057572887732535959"
+        }
+      },
+      "at": "2026-12-22T06:20:17+00:00"
     },
     {
       "id": "byteline-02-telefon-zammi-epic-yapay-zeka-microled",
