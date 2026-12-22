@@ -59,7 +59,18 @@
       ],
       "story": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-22-01-epic-kibertehlukesizlik-gpt-ada/story.jpg",
       "publish_at": "2026-12-22T09:00:00+04:00",
-      "status": "pending"
+      "status": "done",
+      "result": {
+        "post": {
+          "id": "17995569423087157",
+          "link": "https://www.instagram.com/p/DhPRrBUjdh9/"
+        },
+        "story": {
+          "id": "18139280554853870",
+          "link": "https://www.instagram.com/stories/texnovaxt/4057540100447099291"
+        }
+      },
+      "at": "2026-12-22T05:15:10+00:00"
     },
     {
       "id": "texnovaxt-02-muse-eynek-nadella-ios-yamaq",
