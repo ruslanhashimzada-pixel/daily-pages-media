@@ -1,0 +1,72 @@
+{
+  "page": {
+    "name": "Portfel",
+    "handle": "@portfel.news"
+  },
+  "theme": {
+    "bg": "#0B3A2B",
+    "fg": "#F8F8F0",
+    "accent": "#D6A419",
+    "muted": "#9BB3A8",
+    "mark": [
+      "port",
+      "fel",
+      1
+    ],
+    "note": "Maliyyə məsləhəti deyil"
+  },
+  "swipe": "Sürüşdür →",
+  "story": {
+    "label": "YENİ PAYLAŞIM",
+    "cta": "Davamı profildə ↑"
+  },
+  "closing_title": "Daha çoxu üçün izləyin",
+  "closing_sub": "Hər gün bazar xəbərləri",
+  "finance": true,
+  "style": "photo",
+  "stories": [
+    {
+      "tag": "REYTİNQ",
+      "headline": "S&P Nvidia-nın reytinqini endirdi",
+      "image": "assets/photos/shared/pexels_2582937.jpg",
+      "source_short": "Bloomberg HT",
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "sub": "Uzunmüddətli reytinq AA-dan AA-yə düşüb, proqnoz mənfidir; səbəb daxili nəzarət çatışmazlıqları və davam edən araşdırmalardır.",
+      "layout": "band"
+    },
+    {
+      "tag": "KRİPTO",
+      "headline": "Bitcoin *2022-dən bəri* ən pis rüblük göstəriciyə doğru gedir",
+      "image": "assets/photos/shared/pexels_6770610.jpg",
+      "source_short": "Bloomberg HT",
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "points": [
+        "Bitcoin çərşənbə axşamı 45 000 dollar ətrafında ticarət edib",
+        "Son üç ayda təxminən 46,5% ucuzlaşıb",
+        "Dekabrın əvvəlində sürətlənən satışlar kvant dayanıqlı kriptoqrafiyaya keçid müzakirələri ilə əlaqələndirilir"
+      ]
+    },
+    {
+      "tag": "QIZIL",
+      "headline": "Qızılın unsiyası *3600 dollar* ətrafında; 2026-da 17% ucuzlaşıb",
+      "image": "assets/photos/shared/pexels_534229.jpg",
+      "source_short": "Bloomberg HT",
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "points": [
+        "Unsiya qızıl 0,7% ucuzlaşaraq 3605 dollardan ticarət edib",
+        "Qızıl 2026-da 17% itirərək 2013-dən bəri ən pis ilini yaşayır",
+        "Yüksək enerji qiymətləri inflyasiya və Fed-in faiz artımı gözləntilərini saxlayır"
+      ]
+    }
+  ],
+  "caption": "Bloomberg HT-nin yazdığına görə, S&P Global Ratings Nvidia-nın uzunmüddətli kredit reytinqini AA-dan AA-yə endirib. Proqnoz mənfi olaraq müəyyən edilib; səbəb kimi daxili nəzarət sistemlərindəki çatışmazlıqlar və davam edən araşdırmalar göstərilib. Qısamüddətli reytinq A-1+ olaraq qalıb.\n\nBitcoin çərşənbə axşamı 45 000 dollar ətrafında ticarət edib. Bloomberg HT-yə görə son üç ayda təxminən 46,5% ucuzlaşıb və 2022-dən bəri ən pis rüblük göstəriciyə doğru gedir.\n\nUnsiya qızıl 3605 dollardan ticarət edib. Eyni mənbəyə görə qızıl 2026-da 17% ucuzlaşıb və 2013-dən bəri ən pis ilini yaşayır.\n\nQiymətlərdəki bu dəyişikliklər sizcə ilin son günlərində bazarın əhval-ruhiyyəsini necə dəyişəcək?\n\n#nvidia #bitcoin #qızıl #reytinq #bazarlar #maliyyə\n\n⚠️ Maliyyə məsləhəti deyil. Yalnız məlumat xarakterlidir."
+}

@@ -1,0 +1,47 @@
+{
+  "page": {
+    "name": "Byteline",
+    "handle": "@byteline.daily"
+  },
+  "theme": {
+    "bg": "#111111",
+    "fg": "#FFFFFF",
+    "accent": "#FF5A1F",
+    "muted": "#8C8C8C"
+  },
+  "clips": [
+    {
+      "path": "assets/video/mixkit_20970.mp4",
+      "seconds": 5.0,
+      "start": 1
+    },
+    {
+      "path": "assets/video/mixkit_31497.mp4",
+      "seconds": 5.0,
+      "start": 1
+    },
+    {
+      "path": "assets/video/mixkit_21921.mp4",
+      "seconds": 5.0,
+      "start": 1
+    }
+  ],
+  "label": "*10.080 mAh* bataryalı Redmi Note 18 Pro Max geldi",
+  "subs": [
+    [
+      0.8,
+      "Xiaomi, Redmi Note 18 Pro Max'i Çin'de tanıttı"
+    ],
+    [
+      4.8,
+      "Batarya 10.080 mAh; şarj hızı 100 W'tan 67 W'a geriledi"
+    ],
+    [
+      9.2,
+      "6,83 inç AMOLED ekran ve 3.500 nit parlaklık; fiyat 2.099 yuandan başlıyor"
+    ]
+  ],
+  "mark": "© DonanımHaber",
+  "date": "2026-12-23",
+  "caption": "Xiaomi, Redmi Note 18 Pro Max'i Çin'de tanıttı. DonanımHaber'in aktardığına göre telefon 10.080 mAh bataryayla geliyor; selefindeki 10.000 mAh'ye çok yakın, ama şarj hızı 100 W'tan 67 W'a düşüyor. 6,83 inç AMOLED ekranın tepe parlaklığı 3.500 nit. Fiyat 8 GB RAM ve 128 GB depolamalı modelde 2.099 yuandan (yaklaşık 313 dolar) başlıyor.\n\nBu kadar büyük bataryalı bir telefonu günlük kullanımda tercih eder miydiniz?\n\n#redmi #xiaomi #batarya #akıllıtelefon #teknoloji"
+}

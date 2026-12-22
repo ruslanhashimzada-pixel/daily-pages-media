@@ -1,0 +1,73 @@
+{
+  "page": {
+    "name": "BullByte",
+    "handle": "@bullbyte.daily"
+  },
+  "theme": {
+    "bg": "#0F1B2D",
+    "fg": "#F5F5F0",
+    "accent": "#2DB563",
+    "muted": "#8C96A3",
+    "mark": [
+      "bull",
+      "byte",
+      0
+    ],
+    "note": "Yatırım tavsiyesi değildir"
+  },
+  "swipe": "Kaydır →",
+  "story": {
+    "label": "YENİ PAYLAŞIM",
+    "cta": "Devamı profilde ↑"
+  },
+  "closing_title": "Daha fazlası için takipte kalın",
+  "closing_sub": "Her gün piyasa haberleri",
+  "finance": true,
+  "style": "photo",
+  "stories": [
+    {
+      "tag": "EKONOMİ",
+      "headline": "2027 net asgari ücreti belli oldu",
+      "image": "assets/photos/shared/pexels_164527.jpg",
+      "source_short": "Bloomberg HT",
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "layout": "number",
+      "number": "36.521 TL",
+      "number_label": "2027'de uygulanacak net asgari ücret; Çalışma Bakanı Işıkhan'a göre bunun içinde aylık 2.270 liralık asgari ücret desteği var"
+    },
+    {
+      "tag": "ALTIN",
+      "headline": "Ons altın *3.600 dolar* civarında; 2026'da yüzde 17 değer kaybetti",
+      "image": "assets/photos/gold_bars.jpg",
+      "source_short": "Bloomberg HT",
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "points": [
+        "Ons altın yüzde 0,7 düşüşle 3.605 dolardan işlem gördü",
+        "Altın 2026'da yüzde 17 gerileyerek 2013'ten bu yana en kötü yılını geçiriyor",
+        "Gram altın Salı sabahı yaklaşık 5.966 liradan işlem gördü"
+      ]
+    },
+    {
+      "tag": "KRİPTO",
+      "headline": "Ethereum için *kuantum sonrası* güvenlik ittifakı kuruldu",
+      "image": "assets/photos/shared/pexels_730547.jpg",
+      "source_short": "Bloomberg HT",
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "points": [
+        "Bitmine; Anchorage Digital, BitGo, BNY, Coinbase, Fireblocks, Kraken ve diğer kurumlarla ittifak oluşturdu",
+        "Amaç, saklama platformlarının kuantum sonrası Ethereum'a koordineli geçişini kolaylaştırmak",
+        "Ethereum çekirdek geliştiricileri de ağı bu tehditlere dayanıklı hale getirecek güncellemeler üzerinde çalışıyor"
+      ]
+    }
+  ],
+  "caption": "Çalışma ve Sosyal Güvenlik Bakanı Vedat Işıkhan, 2027'de uygulanacak net asgari ücretin 36.521 lira olduğunu açıkladı. Bu tutarın içinde aylık 2.270 liralık asgari ücret desteği de bulunuyor. Bloomberg HT'ye göre asgari ücretin işverene aylık maliyeti 51 bin lirayı aşıyor.\n\nOns altın Salı günü yüzde 0,7 düşüşle 3.605 dolardan işlem gördü. Bloomberg HT'nin aktardığına göre altın 2026'da yüzde 17 değer kaybederek 2013'ten bu yana en kötü yılını yaşıyor. TRT Haber'e göre gram altın sabah saatlerinde yaklaşık 5.966 liradan işlem gördü.\n\nBitmine, Ethereum'un kuantum sonrası güvenliğe geçişini desteklemek için Coinbase, Kraken, BNY ve Fireblocks'un da aralarında bulunduğu kurumlarla bir ittifak kurdu.\n\n2027 için en çok hangi ekonomik gelişmeyi takip edeceksiniz?\n\n#asgariücret #altın #ethereum #ons #ekonomi #kripto\n\n⚠️ Yatırım tavsiyesi değildir. Yalnızca bilgilendirme amaçlıdır."
+}

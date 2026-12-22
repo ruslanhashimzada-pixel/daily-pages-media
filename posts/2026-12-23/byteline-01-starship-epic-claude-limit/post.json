@@ -1,0 +1,64 @@
+{
+  "page": {
+    "name": "Byteline",
+    "handle": "@byteline.daily"
+  },
+  "theme": {
+    "bg": "#111111",
+    "fg": "#FFFFFF",
+    "accent": "#FF5A1F",
+    "muted": "#8C8C8C"
+  },
+  "swipe": "Kaydır →",
+  "story": {
+    "label": "YENİ PAYLAŞIM",
+    "cta": "Devamı profilde ↑"
+  },
+  "closing_title": "Daha fazlası için takipte kalın",
+  "closing_sub": "Her gün teknoloji haberleri",
+  "style": "photo",
+  "stories": [
+    {
+      "tag": "UZAY",
+      "headline": "SpaceX Starship'in *iki aşamasını da* kuleyle yakaladı",
+      "image": "assets/photos/spacex_launch_arc.jpg",
+      "source_short": "DonanımHaber",
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "sub": "16. test uçuşunda Super Heavy ve Starship, Teksas'taki kulenin kollarıyla tutuldu; gemi yörüngede yaklaşık 22 saat kaldı."
+    },
+    {
+      "tag": "ÜCRETSİZ OYUN",
+      "headline": "Epic'te bugünün sürpriz oyunu *Dungeon Clawler* ücretsiz",
+      "image": "assets/photos/shared/pexels_442576.jpg",
+      "source_short": "Epic Games",
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "points": [
+        "Pençe makinesi mekaniğini roguelike deste kurmayla birleştiren oyun, yıl sonu gizemli oyun kampanyasında ücretsiz",
+        "Epic Games Store'da bugün Türkiye saatiyle 19.00'a kadar kütüphaneye eklenebiliyor",
+        "Oyun Türkçe dil desteği sunuyor; yeni sürpriz oyun aynı saatte açılacak"
+      ]
+    },
+    {
+      "tag": "YAPAY ZEKÂ",
+      "headline": "Claude'da kullanım limitleri *yılbaşına kadar 2 katına* çıktı",
+      "image": "assets/photos/shared/pexels_8386440.jpg",
+      "source_short": "Webtekno",
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "points": [
+        "Anthropic'in 'Holiday 2026' kampanyasında her işlem kotadan normalde harcananın yarısını düşüyor",
+        "Kampanya 21 Aralık 22.00 ile 4 Ocak 03.00 arasında (Türkiye saati); Claude Code da dahil",
+        "Ücretsiz hesaplar ve API kampanyanın dışında"
+      ]
+    }
+  ],
+  "caption": "SpaceX, Starship'in 16. test uçuşunda hem Super Heavy güçlendiricisini hem de üst aşamayı Teksas'taki kulenin kollarıyla yakaladı. Report.az'ın aktardığına göre gemi yörüngede yaklaşık 22 saat kaldı, Dünya'nın çevresinde 14 tur attı ve 24 Starlink V3 uydusunu bıraktı.\n\nEpic Games Store'un yıl sonu kampanyasındaki bugünün sürpriz oyunu Dungeon Clawler ücretsiz. Türkiye saatiyle 19.00'a kadar kütüphanenize ekleyebilirsiniz; yeni sürpriz oyun aynı saatte açılacak.\n\nWebtekno'nun yazdığına göre Anthropic, Claude için 'Holiday 2026' kampanyası başlattı. 4 Ocak 03.00'a kadar her işlem kotadan normalde harcananın yarısını götürüyor. Ücretsiz hesaplar ve API kapsam dışında.\n\nBir roketi iki kez havada yakalamak sizce uzay yolculuğunu ucuzlatır mı?\n\n#spacex #starship #epicgames #claude #anthropic #teknoloji"
+}

@@ -1,0 +1,52 @@
+{
+  "page": {
+    "name": "BullByte",
+    "handle": "@bullbyte.daily"
+  },
+  "theme": {
+    "bg": "#0F1B2D",
+    "fg": "#F5F5F0",
+    "accent": "#2DB563",
+    "muted": "#8C96A3",
+    "mark": [
+      "bull",
+      "byte",
+      0
+    ]
+  },
+  "clips": [
+    {
+      "path": "assets/video/mixkit_18249.mp4",
+      "seconds": 5.0,
+      "start": 1
+    },
+    {
+      "path": "assets/video/mixkit_14114.mp4",
+      "seconds": 5.0,
+      "start": 1
+    },
+    {
+      "path": "assets/video/mixkit_12748.mp4",
+      "seconds": 5.0,
+      "start": 1
+    }
+  ],
+  "label": "AMB'den *2027 için* faiz artışı sinyali",
+  "subs": [
+    [
+      0.8,
+      "AMB Yönetim Konseyi üyesi Kazaks: bir miktar daha faiz artışı gerekebilir"
+    ],
+    [
+      4.8,
+      "Letonyalı yetkili en büyük artışların geride kaldığını söyledi"
+    ],
+    [
+      9.2,
+      "Piyasalar şimdilik çeyrek puanlık bir artış daha bekliyor"
+    ]
+  ],
+  "mark": "© Bloomberg HT",
+  "date": "2026-12-23",
+  "caption": "Avrupa Merkez Bankası Yönetim Konseyi üyesi Martins Kazaks, bir miktar daha faiz artışına ihtiyaç duyulabileceğini söyledi. Bloomberg HT'nin aktardığına göre Letonyalı yetkili, en büyük artışların geride kaldığını ama enflasyonun başka alanlara sıçrayıp kalıcı hale gelme riskinin sürdüğünü belirtti. AMB geçen hafta mevduat faizini üçüncü kez artırmıştı; yetkililer 2027 için ilave adımların mümkün olduğu sinyalini veriyor. Piyasalar ve ekonomistler şimdilik çeyrek puanlık bir artış daha bekliyor.\n\nAvrupa'da faizlerin yönü sizce 2027'de neye bağlı olacak?\n\n#amb #faiz #euro #enflasyon #merkezbankası\n\n⚠️ Yatırım tavsiyesi değildir. Yalnızca bilgilendirme amaçlıdır."
+}

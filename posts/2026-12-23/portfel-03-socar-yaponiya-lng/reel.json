@@ -1,0 +1,52 @@
+{
+  "page": {
+    "name": "Portfel",
+    "handle": "@portfel.news"
+  },
+  "theme": {
+    "bg": "#0B3A2B",
+    "fg": "#F8F8F0",
+    "accent": "#D6A419",
+    "muted": "#9BB3A8",
+    "mark": [
+      "port",
+      "fel",
+      1
+    ]
+  },
+  "clips": [
+    {
+      "path": "assets/video/mixkit_13935.mp4",
+      "seconds": 5.0,
+      "start": 1
+    },
+    {
+      "path": "assets/video/mixkit_20857.mp4",
+      "seconds": 5.0,
+      "start": 1
+    },
+    {
+      "path": "assets/video/mixkit_45661.mp4",
+      "seconds": 5.0,
+      "start": 1
+    }
+  ],
+  "label": "SOCAR Yaponiya şirkətləri ilə *LNG ticarətini* müzakirə etdi",
+  "subs": [
+    [
+      0.8,
+      "SOCAR prezidenti Rövşən Nəcəf Yaponiyanın xarici işlər üzrə dövlət naziri ilə görüşüb"
+    ],
+    [
+      4.8,
+      "Neft-qaz hasilatı, xam neft və LNG ticarəti müzakirə olunub"
+    ],
+    [
+      9.2,
+      "Neft emalı, neft-kimya və birgə investisiya imkanlarına da baxılıb"
+    ]
+  ],
+  "mark": "© Report",
+  "date": "2026-12-23",
+  "caption": "Report-un SOCAR-a istinadən yazdığına görə, SOCAR və Yaponiya şirkətləri arasında neft-qaz yataqlarının kəşfiyyatı və işlənməsi, neft və qaz hasilatı, xam neftin, neft məhsullarının və LNG-nin ticarəti müzakirə olunub. Müzakirə Azərbaycan–Yaponiya iqtisadi əməkdaşlıq üzrə Dövlət Komissiyasının sədri, SOCAR prezidenti Rövşən Nəcəfin Yaponiyanın xarici işlər üzrə dövlət naziri ilə görüşündə aparılıb. Tərəflər neft emalı, neft-kimya və birgə investisiya imkanlarına da baxıb.\n\nSizcə Azərbaycan LNG ixracında Asiya bazarına nə qədər maraq göstərəcək?\n\n#socar #yaponiya #lng #enerji #azərbaycan\n\n⚠️ Maliyyə məsləhəti deyil. Yalnız məlumat xarakterlidir."
+}

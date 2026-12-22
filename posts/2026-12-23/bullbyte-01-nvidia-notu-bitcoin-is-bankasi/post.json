@@ -1,0 +1,71 @@
+{
+  "page": {
+    "name": "BullByte",
+    "handle": "@bullbyte.daily"
+  },
+  "theme": {
+    "bg": "#0F1B2D",
+    "fg": "#F5F5F0",
+    "accent": "#2DB563",
+    "muted": "#8C96A3",
+    "mark": [
+      "bull",
+      "byte",
+      0
+    ],
+    "note": "Yatırım tavsiyesi değildir"
+  },
+  "swipe": "Kaydır →",
+  "story": {
+    "label": "YENİ PAYLAŞIM",
+    "cta": "Devamı profilde ↑"
+  },
+  "closing_title": "Daha fazlası için takipte kalın",
+  "closing_sub": "Her gün piyasa haberleri",
+  "finance": true,
+  "style": "photo",
+  "stories": [
+    {
+      "tag": "KREDİ NOTU",
+      "headline": "S&P, Nvidia'nın kredi notunu *AA'dan AA-'ye* indirdi",
+      "image": "assets/photos/shared/pexels_2582928.jpg",
+      "source_short": "Bloomberg HT",
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "sub": "Not görünümü negatif; S&P iç kontrollerdeki eksiklikleri ve devam eden soruşturmaları gerekçe gösterdi. Kısa vadeli not A-1+ olarak korundu."
+    },
+    {
+      "tag": "KRİPTO",
+      "headline": "Bitcoin *2022'den bu yana* en kötü üç aylık performansa gidiyor",
+      "image": "assets/photos/shared/pexels_7788009.jpg",
+      "source_short": "Bloomberg HT",
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "points": [
+        "Bitcoin Salı günü 45.000 dolar civarında işlem gördü",
+        "Son üç ayda yaklaşık yüzde 46,5 değer kaybetti",
+        "Aralık başında hızlanan satışlar, kuantuma dayanıklı kriptografiye geçiş tartışmalarıyla ilişkilendiriliyor"
+      ]
+    },
+    {
+      "tag": "BANKA",
+      "headline": "İş Bankası *15 milyar liralık* hisse geri alım programı başlattı",
+      "image": "assets/photos/shared/pexels_534216.jpg",
+      "source_short": "Bloomberg HT",
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "points": [
+        "Yönetim Kurulu en fazla 1 milyar adet C Grubu payın geri alımı için 15 milyar liraya kadar kaynak ayırdı",
+        "Program 23 Aralık 2026'dan itibaren uygulanacak",
+        "Genel Müdürlük, işlemler için 31 Aralık 2027'ye kadar yetkilendirildi"
+      ]
+    }
+  ],
+  "caption": "S&P Global Ratings, Nvidia'nın uzun vadeli kredi notunu AA'dan AA-'ye indirdi. Bloomberg HT'nin aktardığına göre kuruluş not görünümünü negatif olarak belirledi; gerekçe olarak iç kontrol sistemlerindeki eksiklikleri ve devam eden soruşturmaları gösterdi. Kısa vadeli not A-1+ olarak korundu.\n\nBitcoin Salı günü 45.000 dolar civarında işlem gördü. Bloomberg HT'ye göre son üç ayda yaklaşık yüzde 46,5 düştü ve 2022'den bu yana en kötü üç aylık performansa doğru gidiyor.\n\nTürkiye İş Bankası, KAP'a yaptığı açıklamayla en fazla 1 milyar adet C Grubu payı geri almak için 15 milyar liraya kadar kaynak ayırdı. Program 23 Aralık'tan itibaren uygulanacak.\n\nBüyük şirketlerin kredi notlarındaki değişiklikler sizce piyasa algısını ne kadar etkiler?\n\n#nvidia #kredinotu #bitcoin #işbankası #borsa #piyasalar\n\n⚠️ Yatırım tavsiyesi değildir. Yalnızca bilgilendirme amaçlıdır."
+}

@@ -1,0 +1,69 @@
+{
+  "page": {
+    "name": "TexnoVaxt",
+    "handle": "@texnovaxt"
+  },
+  "theme": {
+    "bg": "#0B2342",
+    "fg": "#FFFFFF",
+    "accent": "#F5B400",
+    "muted": "#8FA3BF",
+    "mark": [
+      "texno",
+      "vaxt",
+      1
+    ]
+  },
+  "swipe": "Sürüşdür →",
+  "story": {
+    "label": "YENİ PAYLAŞIM",
+    "cta": "Davamı profildə ↑"
+  },
+  "closing_title": "Daha çoxu üçün izləyin",
+  "closing_sub": "Hər gün texnologiya xəbərləri",
+  "style": "photo",
+  "stories": [
+    {
+      "tag": "PULSUZ OYUN",
+      "headline": "Epic-də bu günün sirli oyunu *Dungeon Clawler* pulsuzdur",
+      "image": "assets/photos/shared/pexels_7915357.jpg",
+      "source_short": "Epic Games",
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "sub": "Pəncə maşını mexanikasını roguelike deste yığımı ilə birləşdirən oyun bu gün Bakı vaxtı ilə 20:00-dək kitabxanaya əlavə oluna bilər."
+    },
+    {
+      "tag": "KOSMOS",
+      "headline": "SpaceX *Starship*-in hər iki pilləsini qüllə ilə tutdu",
+      "image": "assets/photos/texnovaxt/2026-12-23/nasa_super_heavy_booster.jpg",
+      "source_short": "Report",
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "points": [
+        "16-cı sınaq uçuşunda Super Heavy V3 və Starship Texasdakı start qülləsinin manipulyatorları ilə tutuldu",
+        "Gəmi orbitdə təxminən 22 saat qalıb və Yer ətrafında 14 dövrə vurub",
+        "Uçuş zamanı 24 Starlink V3 peyki orbitə çıxarılıb"
+      ]
+    },
+    {
+      "tag": "AZƏRBAYCAN",
+      "headline": "Azərbaycan *Qlobal İnnovasiya İndeksində* mövqeyini yaxşılaşdırmağa çalışır",
+      "image": "assets/photos/shared/pexels_373543.jpg",
+      "source_short": "Report",
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "points": [
+        "Əlaqələndirmə qrupunun iclası iqtisadiyyat nazirinin birinci müavini Elnur Əliyevin sədrliyi ilə keçirilib",
+        "Görülən işlər və 2027-ci il üzrə işçi qruplarından gözləntilər müzakirə olunub",
+        "İndeksin göstəriciləri 'Qlobal İnnovasiya İndeksi 2026' hesabatına uyğun yenidən bölüşdürülür"
+      ]
+    }
+  ],
+  "caption": "Epic Games Store-un il sonu kampaniyasında bu günün sirli oyunu Dungeon Clawler pulsuzdur. Pəncə maşını mexanikasını roguelike deste yığımı ilə birləşdirən oyunu Bakı vaxtı ilə 20:00-dək kitabxananıza əlavə edə bilərsiniz. Növbəti sirli oyun eyni saatda açılacaq.\n\n\"SpaceX\" Starship-in 16-cı sınaq uçuşunda həm Super Heavy daşıyıcısını, həm də gəmini Texasdakı qüllənin manipulyatorları ilə tutdu. Report xəbər verir ki, gəmi orbitdə təxminən 22 saat qalıb, Yer ətrafında 14 dövrə vurub və 24 Starlink V3 peyki buraxıb.\n\nReport-un İqtisadiyyat Nazirliyinə istinadən yazdığına görə, Qlobal İnnovasiya İndeksi üzrə əlaqələndirmə qrupunun iclasında Azərbaycanın mövqeyinin yaxşılaşdırılması istiqamətində görülən işlər və 2027-ci il üçün gözləntilər müzakirə olunub.\n\nRaketi havada tutmaq sizcə kosmosa uçuşu ucuzlaşdıracaq?\n\n#epicgames #pulsuzoyun #starship #spacex #innovasiya #texnologiya"
+}

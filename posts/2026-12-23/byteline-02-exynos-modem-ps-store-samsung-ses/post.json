@@ -1,0 +1,65 @@
+{
+  "page": {
+    "name": "Byteline",
+    "handle": "@byteline.daily"
+  },
+  "theme": {
+    "bg": "#111111",
+    "fg": "#FFFFFF",
+    "accent": "#FF5A1F",
+    "muted": "#8C8C8C"
+  },
+  "swipe": "Kaydır →",
+  "story": {
+    "label": "YENİ PAYLAŞIM",
+    "cta": "Devamı profilde ↑"
+  },
+  "closing_title": "Daha fazlası için takipte kalın",
+  "closing_sub": "Her gün teknoloji haberleri",
+  "style": "photo",
+  "stories": [
+    {
+      "tag": "MODEM",
+      "headline": "Samsung'un yeni modemi *uydudan 5G* getiriyor",
+      "image": "assets/photos/shared/pexels_1432675.jpg",
+      "source_short": "DonanımHaber",
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "sub": "Exynos Modem 2700 seri üretimde; uydu üzerinden 5G ve LTE destekliyor, paketi bir önceki modele göre yüzde 16'ya kadar küçük.",
+      "layout": "magazine"
+    },
+    {
+      "tag": "OYUN İNDİRİMİ",
+      "headline": "PlayStation Store'da *yılbaşı indirimleri* başladı",
+      "image": "assets/photos/shared/pexels_3165335.jpg",
+      "source_short": "DonanımHaber",
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "points": [
+        "Türkiye mağazasında EA Sports FC 27 3.999 TL'den 1.599,60 TL'ye, Red Dead Redemption 2 2.099 TL'den 524,75 TL'ye düştü",
+        "Battlefield 6 yüzde 75 indirimle 725 TL; Resident Evil 4 349,75 TL",
+        "Kampanya 21 Ocak'a kadar sürüyor, birçok oyunda indirim 9 Ocak'ta bitiyor"
+      ]
+    },
+    {
+      "tag": "HATA",
+      "headline": "Bazı Samsung telefonlar *kendi kendine müzik* çalıyor",
+      "image": "assets/photos/shared/pexels_47261.jpg",
+      "source_short": "DonanımHaber",
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "points": [
+        "Kullanıcılar, hiçbir uygulama açık değilken telefondan gitar melodisi veya kesintisiz düşük bir ses geldiğini bildiriyor",
+        "Şikâyetler Galaxy S26 Ultra, S23+, A56 ve F serisinden geliyor; One UI 9.5 beta'dan kaynaklandığı düşünülüyor",
+        "Samsung sorunun kaynağını araştırıyor; henüz belirli bir uygulama suçlanmıyor"
+      ]
+    }
+  ],
+  "caption": "DonanımHaber'e göre Samsung, Exynos Modem 2700'ü tanıttı ve seri üretime geçti. Modem, uydu üzerinden 5G ve LTE bağlantısını destekliyor; paketi selefine göre yüzde 16'ya kadar küçük. Galaxy S27'nin bazı modellerinde kullanılması bekleniyor.\n\nPlayStation Store'da yılbaşı indirimleri başladı. Türkiye mağazasında EA Sports FC 27 1.599,60 TL'ye, Red Dead Redemption 2 524,75 TL'ye, Battlefield 6 ise yüzde 75 indirimle 725 TL'ye düştü. Birçok oyunda indirim 9 Ocak'a kadar geçerli.\n\nBazı Samsung kullanıcıları telefonlarından kendi kendine müzik veya ses geldiğini söylüyor. Şikâyetler One UI 9.5 beta ile ilişkilendiriliyor ama farklı sürümlerden de geliyor. Samsung konuyu inceliyor.\n\nTelefonunuzda hiç açıklayamadığınız bir ses çıktı mı?\n\n#samsung #exynos #playstation #indirim #onui #mobil"
+}

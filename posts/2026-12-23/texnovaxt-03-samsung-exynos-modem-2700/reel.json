@@ -1,0 +1,52 @@
+{
+  "page": {
+    "name": "TexnoVaxt",
+    "handle": "@texnovaxt"
+  },
+  "theme": {
+    "bg": "#0B2342",
+    "fg": "#FFFFFF",
+    "accent": "#F5B400",
+    "muted": "#8FA3BF",
+    "mark": [
+      "texno",
+      "vaxt",
+      1
+    ]
+  },
+  "clips": [
+    {
+      "path": "assets/video/mixkit_242.mp4",
+      "seconds": 5.0,
+      "start": 1
+    },
+    {
+      "path": "assets/video/mixkit_29991.mp4",
+      "seconds": 5.0,
+      "start": 1
+    },
+    {
+      "path": "assets/video/mixkit_20858.mp4",
+      "seconds": 5.0,
+      "start": 1
+    }
+  ],
+  "label": "*Peykdən 5G*: Samsung yeni modem təqdim etdi",
+  "subs": [
+    [
+      0.8,
+      "Samsung Exynos Modem 2700-ü təqdim etdi və seriya istehsalına başladı"
+    ],
+    [
+      4.8,
+      "Modem peyk üzərindən 5G (NR-NTN) və LTE bağlantısını dəstəkləyir"
+    ],
+    [
+      9.2,
+      "Paket ölçüsü əvvəlki modelə görə 16%-ə qədər kiçilib"
+    ]
+  ],
+  "mark": "© DonanımHaber",
+  "date": "2026-12-23",
+  "caption": "Samsung Exynos Modem 2700-ü təqdim etdi və modem artıq seriya istehsalındadır. DonanımHaber-in yazdığına görə modem peyk üzərindən 5G (NR-NTN) və LTE bağlantısını dəstəkləyir, yəni mobil şəbəkənin olmadığı yerlərdə də əlaqə mümkün ola bilər. Paket ölçüsü əvvəlki nəslə görə 16%-ə qədər kiçilib. Modelin gələn il təqdim olunacaq Galaxy S27 telefonlarının bəzilərində istifadə olunması gözlənilir.\n\nTelefonunuzun peykdən internetə qoşulması sizə nə qədər vacibdir?\n\n#samsung #exynos #5g #peyk #galaxys27 #texnologiya"
+}

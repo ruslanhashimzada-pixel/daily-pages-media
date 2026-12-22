@@ -1,0 +1,70 @@
+{
+  "page": {
+    "name": "TexnoVaxt",
+    "handle": "@texnovaxt"
+  },
+  "theme": {
+    "bg": "#0B2342",
+    "fg": "#FFFFFF",
+    "accent": "#F5B400",
+    "muted": "#8FA3BF",
+    "mark": [
+      "texno",
+      "vaxt",
+      1
+    ]
+  },
+  "swipe": "Sürüşdür →",
+  "story": {
+    "label": "YENİ PAYLAŞIM",
+    "cta": "Davamı profildə ↑"
+  },
+  "closing_title": "Daha çoxu üçün izləyin",
+  "closing_sub": "Hər gün texnologiya xəbərləri",
+  "style": "photo",
+  "stories": [
+    {
+      "tag": "SÜNİ İNTELLEKT",
+      "headline": "*Claude*-da istifadə limitləri il sonuna qədər 2 dəfə artırıldı",
+      "image": "assets/photos/shared/pexels_8294606.jpg",
+      "source_short": "Webtekno",
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "sub": "Anthropic-in 'Holiday 2026' kampaniyasında hər əməliyyat kvotadan adətən çıxılanın yarısını götürür; kampaniya 4 yanvar 04:00-dək (Bakı vaxtı) davam edir.",
+      "layout": "magazine"
+    },
+    {
+      "tag": "XBOX",
+      "headline": "Xbox hesablarına giriş problemi *4,5 saat* davam etdi",
+      "image": "assets/photos/shared/pexels_6804581.jpg",
+      "source_short": "DonanımHaber",
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "points": [
+        "Kəsinti hesab və profil xidmətlərini əhatə edib, girişi tələb edən oyun və tətbiqlərin çoxu təsirlənib",
+        "Series X/S, One, PC, bulud oyunları və mobil cihazlar problemdən təsirlənib",
+        "Microsoft səbəbi serverlərdəki sinxronizasiya xətası kimi izah edib"
+      ]
+    },
+    {
+      "tag": "APPLE",
+      "headline": "Apple Yaponiyada *üçüncü tərəf saatlara* iPhone funksiyalarını açır",
+      "image": "assets/photos/shared/pexels_699122.jpg",
+      "source_short": "Webtekno",
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "points": [
+        "Yaponiya Ədalətli Ticarət Komissiyasının hesabatına görə, Apple dəyişiklikləri könüllü tətbiq edəcək",
+        "Apple Watch-dan başqa saatlar iPhone bildirişlərinə birbaşa cavab verə biləcək",
+        "Üçüncü tərəf qulaqlıq və aksesuarlar iPhone yaxınlığında avtomatik qoşulacaq"
+      ]
+    }
+  ],
+  "caption": "Webtekno-nun yazdığına görə, Anthropic Claude üçün \"Holiday 2026\" kampaniyası başladıb. Bakı vaxtı ilə 4 yanvar 04:00-dək hər əməliyyat kvotadan adətən çıxılanın yarısını götürür. Claude Code da daxildir; pulsuz hesablar və API kampaniyadan kənardadır.\n\nXbox-da hesaba giriş problemi təxminən 4,5 saat davam etdi. Microsoft səbəbi serverlərdəki sinxronizasiya xətası kimi izah edib. Series X/S, One, PC, bulud oyunları və mobil cihazlar təsirlənib.\n\nYaponiya Ədalətli Ticarət Komissiyasının hesabatına əsasən, Apple üçüncü tərəf saatlara iPhone bildirişlərinə cavab vermək imkanı verəcək. Qulaqlıq kimi aksesuarlar da iPhone-a yaxın olanda avtomatik qoşulacaq.\n\nSiz limitləri 2 dəfə çox olan Claude-da ilk nəyi sınayardınız?\n\n#claude #anthropic #xbox #apple #iphone #süniintellekt"
+}
