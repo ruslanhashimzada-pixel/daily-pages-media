@@ -103,7 +103,14 @@
         "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-22-02-muse-eynek-nadella-ios-yamaq/slide_04.jpg"
       ],
       "publish_at": "2026-12-22T18:00:00+04:00",
-      "status": "pending"
+      "status": "done",
+      "result": {
+        "post": {
+          "id": "18015955623006790",
+          "link": "https://www.instagram.com/p/DhQO3tmHyIO/"
+        }
+      },
+      "at": "2026-12-22T14:08:59+00:00"
     },
     {
       "id": "texnovaxt-03-antigravity-mobil-tetbiq",
