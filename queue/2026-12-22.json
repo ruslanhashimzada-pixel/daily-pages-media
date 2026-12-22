@@ -236,7 +236,14 @@
         "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/portfel/2026-12-22-02-strateji-neft-saudiyye-uolton/slide_04.jpg"
       ],
       "publish_at": "2026-12-22T18:00:00+04:00",
-      "status": "pending"
+      "status": "done",
+      "result": {
+        "post": {
+          "id": "17885497188543731",
+          "link": "https://www.instagram.com/p/DhQQu_9m__H/"
+        }
+      },
+      "at": "2026-12-22T14:25:15+00:00"
     },
     {
       "id": "portfel-03-socar-roma-yanacaqdoldurma",
