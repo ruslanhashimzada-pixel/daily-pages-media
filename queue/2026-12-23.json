@@ -59,7 +59,18 @@
       ],
       "story": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-23-01-starship-epic-claude-limit/story.jpg",
       "publish_at": "2026-12-23T09:00:00+03:00",
-      "status": "pending"
+      "status": "done",
+      "result": {
+        "post": {
+          "id": "18091453526563336",
+          "link": "https://www.instagram.com/p/DhR8fw0DnWQ/"
+        },
+        "story": {
+          "id": "18393226954233715",
+          "link": "https://www.instagram.com/stories/byteline.daily/4058291454702651832"
+        }
+      },
+      "at": "2026-12-23T06:07:58+00:00"
     },
     {
       "id": "byteline-02-exynos-modem-ps-store-samsung-ses",
