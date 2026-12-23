@@ -160,7 +160,18 @@
       ],
       "story": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-23-01-epic-starship-innovasiya/story.jpg",
       "publish_at": "2026-12-23T09:00:00+04:00",
-      "status": "pending"
+      "status": "done",
+      "result": {
+        "post": {
+          "id": "18085799354754946",
+          "link": "https://www.instagram.com/p/DhR3aToDvxa/"
+        },
+        "story": {
+          "id": "17868715644696303",
+          "link": "https://www.instagram.com/stories/texnovaxt/4058269157438521777"
+        }
+      },
+      "at": "2026-12-23T05:23:31+00:00"
     },
     {
       "id": "texnovaxt-02-claude-xbox-yaponiya-saat",
