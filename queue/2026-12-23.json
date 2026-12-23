@@ -14,7 +14,18 @@
       ],
       "story": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/bullbyte/2026-12-23-01-nvidia-notu-bitcoin-is-bankasi/story.jpg",
       "publish_at": "2026-12-23T09:00:00+03:00",
-      "status": "pending"
+      "status": "done",
+      "result": {
+        "post": {
+          "id": "18129544750701785",
+          "link": "https://www.instagram.com/p/DhR9V8gDvTQ/"
+        },
+        "story": {
+          "id": "17928703446445712",
+          "link": "https://www.instagram.com/stories/bullbyte.daily/4058295161846634395"
+        }
+      },
+      "at": "2026-12-23T06:15:18+00:00"
     },
     {
       "id": "bullbyte-02-asgari-ucret-altin-ethereum",
