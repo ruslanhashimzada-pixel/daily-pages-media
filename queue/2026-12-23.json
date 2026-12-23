@@ -229,7 +229,14 @@
         "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-23-02-claude-xbox-yaponiya-saat/slide_04.jpg"
       ],
       "publish_at": "2026-12-23T18:00:00+04:00",
-      "status": "pending"
+      "status": "done",
+      "result": {
+        "post": {
+          "id": "18476371648137235",
+          "link": "https://www.instagram.com/p/DhSz20HHBeO/"
+        }
+      },
+      "at": "2026-12-23T14:10:38+00:00"
     },
     {
       "id": "texnovaxt-03-samsung-exynos-modem-2700",
