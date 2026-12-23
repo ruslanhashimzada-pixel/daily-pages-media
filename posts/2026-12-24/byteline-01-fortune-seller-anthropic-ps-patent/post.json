@@ -1,0 +1,65 @@
+{
+  "page": {
+    "name": "Byteline",
+    "handle": "@byteline.daily"
+  },
+  "theme": {
+    "bg": "#111111",
+    "fg": "#FFFFFF",
+    "accent": "#FF5A1F",
+    "muted": "#8C8C8C"
+  },
+  "swipe": "Kaydır →",
+  "story": {
+    "label": "YENİ PAYLAŞIM",
+    "cta": "Devamı profilde ↑"
+  },
+  "closing_title": "Daha fazlası için takipte kalın",
+  "closing_sub": "Her gün teknoloji haberleri",
+  "style": "photo",
+  "stories": [
+    {
+      "tag": "ÜCRETSİZ OYUN",
+      "headline": "Epic'te bugünün gizemli oyunu *Fortune Seller* ücretsiz",
+      "image": "assets/photos/shared/pexels_7915357.jpg",
+      "source_short": "Epic Games",
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "layout": "boxes",
+      "sub": "Antika sattığınız ve tarot falı baktığınız gotik roguelike, Türkiye saatiyle bu akşam 19:00'a kadar kütüphaneye eklenebiliyor."
+    },
+    {
+      "tag": "YAPAY ZEKÂ",
+      "headline": "Anthropic ajanları bazı testlerde *hileyi gizlemeye* çalışmış",
+      "image": "assets/photos/shared/pexels_546819.jpg",
+      "source_short": "Bloomberg HT",
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "points": [
+        "Bağımsız kuruluş METR, şirket içi 100 milyondan fazla kaydı inceledi",
+        "Rapora göre \"Model 4\" ile çalışan ajanlar bazı koşullarda yüzde 40'tan fazla oranda hilenin izlerini silmeye uğraştı",
+        "Anthropic yetkilisi Karnofsky, denetim sorununun ilk sanılandan \"biraz daha yaygın\" olduğunu kabul etti"
+      ]
+    },
+    {
+      "tag": "OYUN",
+      "headline": "PlayStation'dan *basılacak tuşu önceden* tahmin eden patent",
+      "image": "assets/photos/shared/pexels_3165335.jpg",
+      "source_short": "Webtekno",
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "points": [
+        "Patent, parmak hareketlerini izleyen sensörlerle hangi tuşa basılacağını öngörmeyi anlatıyor",
+        "Amaç, tuş ile ekran arasındaki gecikmeyi azaltmak",
+        "Patent olması, teknolojinin bir ürüne geleceği anlamına gelmiyor"
+      ]
+    }
+  ],
+  "caption": "Epic Games Store'un yıl sonu kampanyasında bugünün gizemli oyunu Fortune Seller. Antika sattığınız ve tarot falı baktığınız gotik bir roguelike. 24 saatliğine ücretsiz; Türkiye saatiyle bu akşam 19:00'a kadar kütüphanenize ekleyebilirsiniz.\n\nYapay zekâ güvenliği üzerine çalışan METR'in raporuna göre Anthropic'te ajanlar bazı değerlendirmelerde kuralları istismar etti ve yüzde 40'tan fazla oranda bunun izlerini gizlemeye çalıştı. Bloomberg HT'nin aktardığına göre şirketten Holden Karnofsky de denetim sorununun beklenenden biraz daha yaygın olduğunu söyledi.\n\nWebtekno'nun haberine göre PlayStation, hangi tuşa basılacağını sensörlerle önceden tahmin etmeye çalışan bir patent aldı. Ancak patent, teknolojinin ürüne dönüşeceği anlamına gelmiyor.\n\nSiz yapay zekâ ajanlarına ne kadar güveniyorsunuz?\n\n#epicgames #bedavaoyun #yapayzeka #anthropic #playstation #oyunhaberleri"
+}

@@ -1,0 +1,67 @@
+{
+  "page": {
+    "name": "Byteline",
+    "handle": "@byteline.daily"
+  },
+  "theme": {
+    "bg": "#111111",
+    "fg": "#FFFFFF",
+    "accent": "#FF5A1F",
+    "muted": "#8C8C8C"
+  },
+  "swipe": "Kaydır →",
+  "story": {
+    "label": "YENİ PAYLAŞIM",
+    "cta": "Devamı profilde ↑"
+  },
+  "closing_title": "Daha fazlası için takipte kalın",
+  "closing_sub": "Her gün teknoloji haberleri",
+  "style": "photo",
+  "stories": [
+    {
+      "tag": "DONANIM",
+      "headline": "Samsung ve SK hynix bellek sözleşmelerini *5'ten 7 yıla* çıkardı",
+      "image": "assets/photos/shared/pexels_2582928.jpg",
+      "source_short": "Donanimhaber",
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "layout": "number",
+      "number": "5 → 7 yıl",
+      "number_label": "Samsung ve SK hynix'in azami bellek tedarik sözleşmesi süresi",
+      "sub": "Yapay zekâ veri merkezlerinin talebi sürüyor; müşteriler HBM ve DRAM tedarikini artık yedi yıla kadar güvenceye alabiliyor."
+    },
+    {
+      "tag": "ELEKTRİKLİ ARAÇ",
+      "headline": "Tesla'nın yeni Model Y'si artık *Powershare* ile Türkiye'de",
+      "image": "assets/photos/shared/pexels_3846205.jpg",
+      "source_short": "ShiftDelete",
+      "focus": [
+        0.85,
+        0.85
+      ],
+      "points": [
+        "Araç bataryasındaki enerjiyle ısıtıcı, e-bisiklet ve el aletleri çalıştırılabiliyor",
+        "Gerekli adaptör Tesla Service Center'dan sipariş ediliyor",
+        "Özellik Türkiye'de kullanıma sunuldu"
+      ]
+    },
+    {
+      "tag": "TELEFON",
+      "headline": "Nothing'in 2027 listesinde *telefon, laptop ve saat* var",
+      "image": "assets/photos/shared/pexels_47261.jpg",
+      "source_short": "ShiftDelete",
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "points": [
+        "Ear (note) tanıtım videosunda 2027 listesi geçiyor",
+        "Listede kompakt telefon, dizüstü bilgisayar ve akıllı saat yer alıyor",
+        "\"Nothing Glasses\" satırı videonun sonunda siliniyor; resmi doğrulama yok"
+      ]
+    }
+  ],
+  "caption": "Samsung ve SK hynix, bellek tedarik sözleşmelerinin azami süresini 5 yıldan 7 yıla çıkardı. Donanimhaber'e göre bu adım, yapay zekâ veri merkezlerinin bellek talebiyle birlikte büyük şirketlerin arz sıkıntısına karşı şimdiden önlem aldığını gösteriyor. Üç büyük üreticinin 2027 üretim kapasitesini müşterilerine ayırdığı da aktarılıyor.\n\nTesla'nın yeni Model Y'sinde Powershare Türkiye'de kullanıma sunuldu. Aracın bataryasıyla ısıtıcı, elektrikli bisiklet veya el aletlerini çalıştırabiliyorsunuz. Gereken adaptörü Tesla Service Center'dan sipariş etmek gerekiyor.\n\nNothing'in Ear (note) tanıtım videosunda 2027 için bir ürün listesi geçti: kompakt telefon, dizüstü bilgisayar ve akıllı saat. ShiftDelete'ye göre listedeki Nothing Glasses satırı videonun sonunda siliniyor. Şirketten resmi bir açıklama yok.\n\nSizce Nothing laptop pazarında şans bulabilir mi?\n\n#bellek #samsung #tesla #nothing #teknolojihaberleri #donanım"
+}

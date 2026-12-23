@@ -1,0 +1,52 @@
+{
+  "page": {
+    "name": "TexnoVaxt",
+    "handle": "@texnovaxt"
+  },
+  "theme": {
+    "bg": "#0B2342",
+    "fg": "#FFFFFF",
+    "accent": "#F5B400",
+    "muted": "#8FA3BF",
+    "mark": [
+      "texno",
+      "vaxt",
+      1
+    ]
+  },
+  "clips": [
+    {
+      "path": "assets/video/mixkit_21921.mp4",
+      "seconds": 5.0,
+      "start": 1
+    },
+    {
+      "path": "assets/video/mixkit_242.mp4",
+      "seconds": 5.0,
+      "start": 1
+    },
+    {
+      "path": "assets/video/pexels_7140931_device_closeup.mp4",
+      "seconds": 5.0,
+      "start": 1
+    }
+  ],
+  "label": "Motorola boyuna taxılan *AI cihazı* hazırlayır",
+  "subs": [
+    [
+      0.8,
+      "Sızan ilk görüntülərə görə cihazın adı Moto AI Pin-dir"
+    ],
+    [
+      5.0,
+      "Kulon kimi boyuna taxılan süni intellekt cihazı üzərində işlənilir"
+    ],
+    [
+      9.4,
+      "Rəsmi təqdimat və qiymət barədə məlumat yoxdur"
+    ]
+  ],
+  "mark": "© Webtekno",
+  "date": "2026-12-24",
+  "caption": "Webtekno-nun yazdığına görə Motorola boyuna kulon kimi taxıla bilən süni intellekt cihazı hazırlayır. Cihazın Moto AI Pin adlandırıldığı sızan ilk görüntülərdə göstərilir. Gizmodo isə onun 4K kameralı olduğunu qeyd edir. Rəsmi təqdimat, qiymət və buraxılış tarixi barədə hələlik məlumat yoxdur.\n\nBoyunda daimi kamera gəzdirən cihazdan istifadə edərdinizmi?\n\n#motorola #süniintellekt #gadget #texnologiya #wearable"
+}

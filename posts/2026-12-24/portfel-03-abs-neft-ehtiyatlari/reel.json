@@ -1,0 +1,53 @@
+{
+  "page": {
+    "name": "Portfel",
+    "handle": "@portfel.news"
+  },
+  "theme": {
+    "bg": "#0B3A2B",
+    "fg": "#F8F8F0",
+    "accent": "#D6A419",
+    "muted": "#9BB3A8",
+    "mark": [
+      "port",
+      "fel",
+      1
+    ],
+    "note": "Maliyyə məsləhəti deyil"
+  },
+  "clips": [
+    {
+      "path": "assets/video/mixkit_13935.mp4",
+      "seconds": 5.0,
+      "start": 1
+    },
+    {
+      "path": "assets/video/mixkit_20857.mp4",
+      "seconds": 5.0,
+      "start": 1
+    },
+    {
+      "path": "assets/video/mixkit_20858.mp4",
+      "seconds": 5.0,
+      "start": 1
+    }
+  ],
+  "label": "ABŞ-da xam neft ehtiyatları *gözlənilməz artdı*",
+  "subs": [
+    [
+      0.8,
+      "EIA: ehtiyatlar 828 min barel artaraq 423,3 milyon bareli keçdi"
+    ],
+    [
+      5.0,
+      "Analitiklər 764 min barellik azalma gözləyirdi"
+    ],
+    [
+      9.4,
+      "Benzin ehtiyatları 900 min barel artıb, 227,2 milyon barel olub"
+    ]
+  ],
+  "mark": "© Bloomberg HT",
+  "date": "2026-12-24",
+  "caption": "ABŞ Enerji Məlumat İdarəsinin (EIA) verdiyi rəqəmlərə görə, 18 dekabrda bitən həftədə xam neft ehtiyatları 828 min barel artaraq 423,3 milyon barelə çatıb. Gözlənti 764 min barellik azalma idi. Bloomberg HT yazır ki, Cushing mərkəzində ehtiyatlar 1,2 milyon, benzin ehtiyatları isə 900 min barel artıb.\n\nSizcə neft qiymətləri bu verilənlərə necə reaksiya verəcək?\n\n#neft #eia #abş #enerji #bazar\n\n⚠️ Maliyyə məsləhəti deyil. Yalnız məlumat xarakterlidir."
+}

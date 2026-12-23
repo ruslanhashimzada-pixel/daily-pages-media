@@ -1,0 +1,71 @@
+{
+  "page": {
+    "name": "Portfel",
+    "handle": "@portfel.news"
+  },
+  "theme": {
+    "bg": "#0B3A2B",
+    "fg": "#F8F8F0",
+    "accent": "#D6A419",
+    "muted": "#9BB3A8",
+    "mark": [
+      "port",
+      "fel",
+      1
+    ],
+    "note": "Maliyyə məsləhəti deyil"
+  },
+  "swipe": "Sürüşdür →",
+  "story": {
+    "label": "YENİ PAYLAŞIM",
+    "cta": "Davamı profildə ↑"
+  },
+  "closing_title": "Daha çoxu üçün izləyin",
+  "closing_sub": "Hər gün bazar xəbərləri",
+  "finance": true,
+  "style": "photo",
+  "stories": [
+    {
+      "tag": "TİCARƏT",
+      "headline": "ABŞ və Çin ticarət razılaşmasını *6 ay* uzadıb",
+      "image": "assets/photos/shared/pexels_1105766.jpg",
+      "source_short": "Bloomberg HT",
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "sub": "ABŞ Xəzinədarlıq naziri Bessentə görə razılaşma 10 iyul 2027-ci ilədək qüvvədə qalacaq."
+    },
+    {
+      "tag": "KRİPTO",
+      "headline": "Anthropic-in kvant qeydləri *Bitcoin-i 7%-dən çox* qaldırdı",
+      "image": "assets/photos/shared/pexels_730547.jpg",
+      "source_short": "Bloomberg HT",
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "points": [
+        "Qeydlər kriptovalyuta cüzdanlarının kvant təhdidindən qorunması ilə bağlıdır",
+        "Bitcoin 10 dekabrdan bəri ilk dəfə 49 min dolları aşdı",
+        "Zcash 30%-dən çox artdı"
+      ]
+    },
+    {
+      "tag": "ƏMLAK",
+      "headline": "ABŞ-da yeni mənzil satışları *4 ilin ən aşağı* həddindədir",
+      "image": "assets/photos/shared/pexels_6770610.jpg",
+      "source_short": "Bloomberg HT",
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "points": [
+        "Noyabrda satışlar aylıq 11,1% azalaraq 562 min oldu; gözlənti 655 min idi",
+        "Bu, 2022-ci ilin sentyabrından bəri ən aşağı göstəricidir",
+        "Satılan yeni evlərin median qiyməti illik 2,3% artıb, 411 800 dollar"
+      ]
+    }
+  ],
+  "caption": "ABŞ Xəzinədarlıq naziri Skott Bessent Çinlə Busan razılaşmasının müddətinin 6 ay uzadıldığını açıqlayıb. Bloomberg HT yazır ki, razılaşma 10 iyul 2027-ci ilədək qüvvədə qalacaq.\n\nAnthropic GitHub-da kriptovalyuta cüzdanlarının kvant hesablama təhdidinə qarşı necə qorunması ilə bağlı qeydlər dərc edib. Bloomberg HT-yə görə bundan sonra Bitcoin 7%-dən çox qalxıb və 10 dekabrdan bəri ilk dəfə 49 min dollardan yuxarı çıxıb.\n\nABŞ Ticarət Nazirliyinin məlumatına görə noyabrda yeni mənzil satışları aylıq 11,1% azalıb və 2022-ci ilin sentyabrından bəri ən aşağı səviyyəyə düşüb. Satılan evlərin median qiyməti isə illik 2,3% artıb.\n\nSizcə kvant təhdidi kriptovalyutalar üçün nə qədər real riskdir?\n\n#bitcoin #kvant #abşçin #mənzil #iqtisadiyyat #bazar\n\n⚠️ Maliyyə məsləhəti deyil. Yalnız məlumat xarakterlidir."
+}

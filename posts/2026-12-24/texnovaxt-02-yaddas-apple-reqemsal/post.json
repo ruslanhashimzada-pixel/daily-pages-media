@@ -1,0 +1,69 @@
+{
+  "page": {
+    "name": "TexnoVaxt",
+    "handle": "@texnovaxt"
+  },
+  "theme": {
+    "bg": "#0B2342",
+    "fg": "#FFFFFF",
+    "accent": "#F5B400",
+    "muted": "#8FA3BF",
+    "mark": [
+      "texno",
+      "vaxt",
+      1
+    ]
+  },
+  "swipe": "Sürüşdür →",
+  "story": {
+    "label": "YENİ PAYLAŞIM",
+    "cta": "Davamı profildə ↑"
+  },
+  "closing_title": "Daha çoxu üçün izləyin",
+  "closing_sub": "Hər gün texnologiya xəbərləri",
+  "style": "photo",
+  "stories": [
+    {
+      "tag": "HARDWARE",
+      "headline": "Samsung və SK hynix yaddaş müqavilələrini *7 ilə* qədər uzatdı",
+      "image": "assets/photos/shared/pexels_2582937.jpg",
+      "source_short": "Donanimhaber",
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "sub": "Süni intellekt mərkəzlərinin tələbi böyüdükcə alıcılar HBM və DRAM tədarükünü daha uzun müddətə təmin etməyə çalışır."
+    },
+    {
+      "tag": "KİBERTƏHLÜKƏSİZLİK",
+      "headline": "SafePay Apple-ın *daxili sənədlərini* ələ keçirdiyini iddia edir",
+      "image": "assets/photos/apple_park.jpg",
+      "source_short": "ShiftDelete",
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "points": [
+        "Qrupun iddiasına görə, çıxmamış məhsulların cizgiləri, hissə siyahıları və 5 mindən çox Radar qeydi var",
+        "İddialar təsdiqlənməyib",
+        "Qrupun saydığı məlumatlar arasında istifadəçi hesabları yoxdur; fidyə tələb olunur"
+      ]
+    },
+    {
+      "tag": "AZƏRBAYCAN",
+      "headline": "Büdcə və satınalmada *elektron mexanizmlər* genişlənir",
+      "image": "assets/photos/shared/pexels_6804581.jpg",
+      "source_short": "Report",
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "points": [
+        "Nazirlər Kabineti büdcə sistemi, mühasibat uçotu və dövlət satınalmaları üzrə qərarlara dəyişiklik edib",
+        "Qərar Prezidentin 2026-cı il 2 mart tarixli 610 nömrəli fərmanının icrası üçündür",
+        "Elektron sistemlərin funksiyaları qanunvericiliyin yeni tələblərinə uyğunlaşdırılır"
+      ]
+    }
+  ],
+  "caption": "Samsung və SK hynix yaddaş tədarükü müqavilələrinin maksimum müddətini 5 ildən 7 ilə qədər uzadıb. Donanimhaber yazır ki, bu, süni intellekt mərkəzlərinin yaddaşa artan tələbi fonunda alıcıların tədarükü əvvəlcədən təmin etməyə çalışdığını göstərir.\n\nShiftDelete-nin yazdığına görə, SafePay adlı haker qrupu Apple-ın şirkətdaxili sənədlərini ələ keçirdiyini və fidyə tələb etdiyini iddia edir. İddialar hələ təsdiqlənməyib, qrupun sadaladığı məlumatlar arasında istifadəçi hesabları yoxdur.\n\nReport-un məlumatına görə, Nazirlər Kabineti büdcə sistemi, mühasibat uçotu və dövlət satınalmaları sahəsində elektron mexanizmlərlə bağlı qərarlara dəyişiklik edib. Dəyişikliklər Prezidentin 610 nömrəli fərmanının icrası üçündür.\n\nBöyük şirkətlərin daxili məlumatlarının sızması istifadəçilərə də təsir edə bilər, sizcə?\n\n#yaddaş #samsung #apple #kibertəhlükəsizlik #rəqəmsal #texnologiya"
+}

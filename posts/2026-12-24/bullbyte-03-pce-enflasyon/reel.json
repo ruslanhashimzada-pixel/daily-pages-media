@@ -1,0 +1,53 @@
+{
+  "page": {
+    "name": "BullByte",
+    "handle": "@bullbyte.daily"
+  },
+  "theme": {
+    "bg": "#0F1B2D",
+    "fg": "#F5F5F0",
+    "accent": "#2DB563",
+    "muted": "#8C96A3",
+    "mark": [
+      "bull",
+      "byte",
+      0
+    ],
+    "note": "Yatırım tavsiyesi değildir"
+  },
+  "clips": [
+    {
+      "path": "assets/video/mixkit_45661.mp4",
+      "seconds": 5.0,
+      "start": 1
+    },
+    {
+      "path": "assets/video/mixkit_12748.mp4",
+      "seconds": 5.0,
+      "start": 1
+    },
+    {
+      "path": "assets/video/mixkit_14114.mp4",
+      "seconds": 5.0,
+      "start": 1
+    }
+  ],
+  "label": "ABD'de *çekirdek PCE* aylık yüzde 0,2 arttı",
+  "subs": [
+    [
+      0.8,
+      "Fed'in takip ettiği çekirdek PCE Kasım'da aylık yüzde 0,2 arttı; beklentiye paralel"
+    ],
+    [
+      5.0,
+      "Genel PCE yıllık yüzde 3,8, çekirdek yüzde 3,4 arttı"
+    ],
+    [
+      9.4,
+      "Çekirdek göstergedeki yıllık artış 2023 sonundan bu yana en yüksek"
+    ]
+  ],
+  "mark": "© Bloomberg HT",
+  "date": "2026-12-24",
+  "caption": "ABD Ekonomik Analiz Bürosu'na göre Fed'in takip ettiği çekirdek PCE fiyat endeksi Kasım'da aylık yüzde 0,2 arttı ve beklentilere paralel geldi. Bloomberg HT'nin aktardığına göre genel PCE yıllık yüzde 3,8, çekirdek PCE ise yüzde 3,4 yükseldi; çekirdekteki yıllık artış 2023 sonundan bu yana en yüksek seviyede. Kişisel gelirler aylık 0,3, harcamalar 0,4 arttı.\n\nSizce enflasyon verisi Fed'in sonraki adımını nasıl etkiler?\n\n#pce #enflasyon #fed #abd #ekonomi\n\n⚠️ Yatırım tavsiyesi değildir. Yalnızca bilgilendirme amaçlıdır."
+}

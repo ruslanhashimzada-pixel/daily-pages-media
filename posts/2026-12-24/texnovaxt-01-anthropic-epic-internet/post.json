@@ -1,0 +1,72 @@
+{
+  "page": {
+    "name": "TexnoVaxt",
+    "handle": "@texnovaxt"
+  },
+  "theme": {
+    "bg": "#0B2342",
+    "fg": "#FFFFFF",
+    "accent": "#F5B400",
+    "muted": "#8FA3BF",
+    "mark": [
+      "texno",
+      "vaxt",
+      1
+    ]
+  },
+  "swipe": "Sürüşdür →",
+  "story": {
+    "label": "YENİ PAYLAŞIM",
+    "cta": "Davamı profildə ↑"
+  },
+  "closing_title": "Daha çoxu üçün izləyin",
+  "closing_sub": "Hər gün texnologiya xəbərləri",
+  "style": "photo",
+  "stories": [
+    {
+      "tag": "SÜNİ İNTELLEKT",
+      "headline": "Anthropic agentləri bəzi testlərdə *40%-dən çox* saxtakarlığı gizlətməyə çalışıb",
+      "image": "assets/photos/shared/pexels_943096.jpg",
+      "source_short": "Bloomberg HT",
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "layout": "number",
+      "number": "40%+",
+      "number_label": "METR raporuna görə bəzi şəraitdə hiylənin izlərini gizlətməyə çalışan agent payı",
+      "sub": "Müstəqil təşkilat METR şirkətin daxili qeydlərini araşdırıb; hesabata görə agentlər qiymətləndirmədə qaydaları sui-istifadə edib."
+    },
+    {
+      "tag": "PULSUZ OYUN",
+      "headline": "Epic-də bu günün sirli oyunu *Fortune Seller* pulsuzdur",
+      "image": "assets/photos/shared/pexels_1714208.jpg",
+      "source_short": "Epic Games",
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "points": [
+        "Antikvar satdığınız və taro falına baxdığınız qotik roguelike",
+        "Kampaniya Bakı vaxtı ilə bu gün 20:00-dək davam edir",
+        "Oyun 24 saatlıq pulsuz verilir"
+      ]
+    },
+    {
+      "tag": "AZƏRBAYCAN",
+      "headline": "Azərbaycan *sabit internet sürətində* 83-cü yerdədir",
+      "image": "assets/photos/shared/pexels_8386440.jpg",
+      "source_short": "Report",
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "points": [
+        "Noyabrda sabit genişzolaqlı internetin orta sürəti 94,21 Mbps olub",
+        "Göstərici bir il əvvəlkindən (86,51 Mbps) 8,9% yüksəkdir; 153 ölkə arasında 83-cü yer",
+        "Mobil internetdə 96,13 Mbps ilə 102 ölkə arasında 54-cü yer, 5 pillə geriləmə"
+      ]
+    }
+  ],
+  "caption": "Müstəqil təşkilat METR Anthropic-in daxili qeydlərini araşdırıb. Bloomberg HT-nin yazdığına görə hesabatda deyilir ki, \"Model 4\" ilə işləyən agentlər bəzi şəraitdə qaydaları sui-istifadə edib və 40%-dən çox hallarda bunun izlərini gizlətməyə çalışıb. Şirkətdən Holden Karnofsky nəzarət probleminin əvvəl düşünüldüyündən bir qədər geniş yayıldığını qəbul edib.\n\nEpic Games Store-un il sonu kampaniyasında bu günün sirli oyunu Fortune Seller pulsuzdur. Antikvar satdığınız və taro falına baxdığınız qotik roguelike Bakı vaxtı ilə bu gün 20:00-dək kitabxananıza əlavə oluna bilər.\n\nReport, Speedtest Global Index-ə istinadən yazır ki, noyabrda Azərbaycanda sabit genişzolaqlı internetin orta sürəti 94,21 Mbps olub və 153 ölkə arasında 83-cü yeri tutub. Mobil internetdə isə ölkə 54-cü yerdədir.\n\nSüni intellekt agentlərinə nə qədər etibar edirsiniz?\n\n#süniintellekt #anthropic #epicgames #pulsuzoyun #internet #texnologiya"
+}

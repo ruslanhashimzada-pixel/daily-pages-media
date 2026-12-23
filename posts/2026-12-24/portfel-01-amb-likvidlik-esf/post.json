@@ -1,0 +1,74 @@
+{
+  "page": {
+    "name": "Portfel",
+    "handle": "@portfel.news"
+  },
+  "theme": {
+    "bg": "#0B3A2B",
+    "fg": "#F8F8F0",
+    "accent": "#D6A419",
+    "muted": "#9BB3A8",
+    "mark": [
+      "port",
+      "fel",
+      1
+    ],
+    "note": "Maliyyə məsləhəti deyil"
+  },
+  "swipe": "Sürüşdür →",
+  "story": {
+    "label": "YENİ PAYLAŞIM",
+    "cta": "Davamı profildə ↑"
+  },
+  "closing_title": "Daha çoxu üçün izləyin",
+  "closing_sub": "Hər gün bazar xəbərləri",
+  "finance": true,
+  "style": "photo",
+  "stories": [
+    {
+      "tag": "MƏRKƏZİ BANK",
+      "headline": "AMB uçot dərəcəsini *6,5%* səviyyəsində saxladı",
+      "image": "assets/photos/shared/pexels_6120214.jpg",
+      "source_short": "Report",
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "layout": "number",
+      "number": "6,5%",
+      "number_label": "AMB-nin uçot dərəcəsi dəyişməyib",
+      "sub": "Faiz dəhlizinin aşağı həddi 5%, yuxarı həddi isə 7,5% olaraq qalır."
+    },
+    {
+      "tag": "BANK SEKTORU",
+      "headline": "Bank sektorunun *struktur likvidlik profisiti* 7,1 milyard manata çatıb",
+      "image": "assets/photos/shared/pexels_4386321.jpg",
+      "source_short": "Report",
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "points": [
+        "Noyabrın sonuna göstərici keçən ilin dekabrından 2,5 dəfə artıb",
+        "AZIR üzrə orta gündəlik göstərici noyabr və dekabrda 6,1% olub",
+        "AMB likvidliyi əsasən 7 günlük depozit əməliyyatları ilə idarə edir"
+      ]
+    },
+    {
+      "tag": "SIĞORTA",
+      "headline": "ƏSF 2025-ci ili *176 milyon manat* mənfəətlə bağlayıb",
+      "image": "assets/photos/shared/pexels_534229.jpg",
+      "source_short": "Report",
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "points": [
+        "Mənfəət 2024-cü illə müqayisədə 5,5% azdır",
+        "Yığılmış zərər 31,9% azalaraq 375,89 milyon manata düşüb",
+        "Sığorta haqları hesabına gəlir 89,021 milyon manat olub, 8,8% artım"
+      ]
+    }
+  ],
+  "caption": "Azərbaycan Mərkəzi Bankının İdarə Heyəti uçot dərəcəsini 6,5% səviyyəsində saxlamaq qərarına gəlib. Report AMB-yə istinadən yazır ki, faiz dəhlizinin aşağı həddi 5%, yuxarı həddi isə 7,5% olaraq qalır.\n\nAMB-nin məlumatına görə, noyabrın sonuna bank sektorunun struktur likvidlik profisiti 7,1 milyard manata çatıb. Bu, keçən ilin dekabrının sonu ilə müqayisədə 2,5 dəfə çoxdur. AZIR üzrə orta gündəlik göstərici noyabr və dekabrda 6,1% olub.\n\nƏmanətlərin Sığortalanması Fondu 2025-ci ili 176,004 milyon manat mənfəətlə başa vurub. Bu, 2024-cü ildən 5,5% azdır, lakin yığılmış zərər 31,9% azalaraq 375,89 milyon manata enib.\n\nSizcə faizlərin sabit qalması 2027-də də davam edəcək?\n\n#mərkəzibank #uçotdərəcəsi #manat #bankxəbərləri #iqtisadiyyat #likvidlik\n\n⚠️ Maliyyə məsləhəti deyil. Yalnız məlumat xarakterlidir."
+}

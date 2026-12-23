@@ -1,0 +1,47 @@
+{
+  "page": {
+    "name": "Byteline",
+    "handle": "@byteline.daily"
+  },
+  "theme": {
+    "bg": "#111111",
+    "fg": "#FFFFFF",
+    "accent": "#FF5A1F",
+    "muted": "#8C8C8C"
+  },
+  "clips": [
+    {
+      "path": "assets/video/mixkit_31497.mp4",
+      "seconds": 5.0,
+      "start": 1
+    },
+    {
+      "path": "assets/video/mixkit_23282.mp4",
+      "seconds": 5.0,
+      "start": 1
+    },
+    {
+      "path": "assets/video/pexels_1085656_blue_cables.mp4",
+      "seconds": 5.0,
+      "start": 1
+    }
+  ],
+  "label": "Samsung CES 2027'de *yeni AI yoldaşını* tanıtacak",
+  "subs": [
+    [
+      0.8,
+      "CEO TM Roh, Las Vegas'taki The First Look sahnesinde yeni bir yoldaş tanıtılacağını doğruladı"
+    ],
+    [
+      5.0,
+      "Samsung televizyonları da gelecek yıl ajan tabanlı yapay zekâyla gelecek"
+    ],
+    [
+      9.4,
+      "Bespoke AI ev aletleri de CES 2027'de sergilenecek"
+    ]
+  ],
+  "mark": "© ShiftDelete",
+  "date": "2026-12-24",
+  "caption": "Samsung CEO'su TM Roh, CES 2027'de Las Vegas'taki The First Look sahnesinde yeni bir yapay zekâ yoldaşının tanıtılacağını doğruladı. ShiftDelete'nin aktardığına göre Samsung televizyonları da gelecek yıl ajan tabanlı yapay zekâyla gelecek. Webtekno'ya göre şirket Bespoke AI serisindeki yeni ev aletlerini de fuarda sergileyecek. Yoldaşın tam olarak ne olduğu henüz belli değil.\n\nSizce Samsung bu yoldaşı hangi cihaz olarak getirir?\n\n#samsung #ces2027 #yapayzeka #akıllıev #teknolojihaberleri"
+}
