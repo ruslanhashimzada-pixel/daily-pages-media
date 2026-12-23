@@ -166,7 +166,14 @@
         "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/portfel/2026-12-23-02-nvidia-bitcoin-qizil/slide_04.jpg"
       ],
       "publish_at": "2026-12-23T18:00:00+04:00",
-      "status": "pending"
+      "status": "done",
+      "result": {
+        "post": {
+          "id": "18026527301959292",
+          "link": "https://www.instagram.com/p/DhS2MNgnwrf/"
+        }
+      },
+      "at": "2026-12-23T14:31:02+00:00"
     },
     {
       "id": "portfel-03-socar-yaponiya-lng",
