@@ -110,7 +110,14 @@
       "cover": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-23-03-redmi-note-18-pro-max/cover.jpg",
       "music": "B",
       "publish_at": "2026-12-23T13:30:00+03:00",
-      "status": "pending"
+      "status": "done",
+      "result": {
+        "reel": {
+          "id": "18408749305164091",
+          "link": "https://www.instagram.com/reel/DhScWEQscG4/"
+        }
+      },
+      "at": "2026-12-23T10:45:16+00:00"
     },
     {
       "id": "portfel-01-baki-birja-tunis-isdb",
