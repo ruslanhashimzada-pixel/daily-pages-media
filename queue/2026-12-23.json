@@ -229,7 +229,14 @@
       "cover": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-23-03-samsung-exynos-modem-2700/cover.jpg",
       "music": "C",
       "publish_at": "2026-12-23T13:30:00+04:00",
-      "status": "pending"
+      "status": "done",
+      "result": {
+        "reel": {
+          "id": "18112870631211274",
+          "link": "https://www.instagram.com/reel/DhSWLFshb78/"
+        }
+      },
+      "at": "2026-12-23T09:51:18+00:00"
     }
   ]
 }
