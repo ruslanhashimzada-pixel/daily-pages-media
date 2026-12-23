@@ -110,7 +110,14 @@
         "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-23-02-exynos-modem-ps-store-samsung-ses/slide_04.jpg"
       ],
       "publish_at": "2026-12-23T18:00:00+03:00",
-      "status": "pending"
+      "status": "done",
+      "result": {
+        "post": {
+          "id": "18612215818071965",
+          "link": "https://www.instagram.com/p/DhS7pR8mc3n/"
+        }
+      },
+      "at": "2026-12-23T15:18:46+00:00"
     },
     {
       "id": "byteline-03-redmi-note-18-pro-max",
