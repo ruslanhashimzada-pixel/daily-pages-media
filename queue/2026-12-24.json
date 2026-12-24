@@ -158,7 +158,14 @@
       "cover": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/bullbyte/2026-12-24-03-pce-enflasyon/cover.jpg",
       "music": "A",
       "publish_at": "2026-12-24T13:30:00+03:00",
-      "status": "pending"
+      "status": "done",
+      "result": {
+        "reel": {
+          "id": "18150628087588638",
+          "link": "https://www.instagram.com/reel/DhU_t0ShLRW/"
+        }
+      },
+      "at": "2026-12-24T10:32:53+00:00"
     },
     {
       "id": "bullbyte-02-busan-petrol-tav",
