@@ -1,13 +1,22 @@
 {
   "day": "2026-12-23",
   "done": [
-    "p1"
+    "p1",
+    "reel"
   ],
   "last_upload": "2026-12-23T18:40:12Z",
   "used": [
-    "SpaceX Starship-in hər iki pilləsini qüllə ilə tutdu"
+    "SpaceX Starship-in hər iki pilləsini qüllə ilə tutdu",
+    "Peykdən 5G: Samsung yeni modem təqdim etdi"
   ],
   "extra": [
     "p1 posted by hand in the evening; reel, p2, p3 missed: Chrome was closed at 09:00"
+  ],
+  "status": "done",
+  "scheduled": [
+    {
+      "slot": "reel",
+      "scheduled_for": "2026-12-25 08:00"
+    }
   ]
 }
