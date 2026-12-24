@@ -194,7 +194,14 @@
         "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/bullbyte/2026-12-24-02-busan-petrol-tav/slide_04.jpg"
       ],
       "publish_at": "2026-12-24T18:00:00+03:00",
-      "status": "pending"
+      "status": "done",
+      "result": {
+        "post": {
+          "id": "18230949859340986",
+          "link": "https://www.instagram.com/p/DhVek31kRLh/"
+        }
+      },
+      "at": "2026-12-24T15:02:33+00:00"
     },
     {
       "id": "portfel-01-amb-likvidlik-esf",
