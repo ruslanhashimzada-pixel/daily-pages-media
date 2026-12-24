@@ -207,7 +207,14 @@
       "cover": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/portfel/2026-12-24-03-abs-neft-ehtiyatlari/cover.jpg",
       "music": "B",
       "publish_at": "2026-12-24T13:30:00+04:00",
-      "status": "pending"
+      "status": "done",
+      "result": {
+        "reel": {
+          "id": "18037547750916474",
+          "link": "https://www.instagram.com/reel/DhU4pmXAMvO/"
+        }
+      },
+      "at": "2026-12-24T09:31:01+00:00"
     },
     {
       "id": "portfel-02-busan-bitcoin-menzil",
