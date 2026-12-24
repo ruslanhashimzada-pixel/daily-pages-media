@@ -61,7 +61,14 @@
         "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-24-02-bellek-tesla-nothing/slide_04.jpg"
       ],
       "publish_at": "2026-12-24T18:00:00+03:00",
-      "status": "pending"
+      "status": "done",
+      "result": {
+        "post": {
+          "id": "18049708265837085",
+          "link": "https://www.instagram.com/p/DhVe91gkUxP/"
+        }
+      },
+      "at": "2026-12-24T15:05:55+00:00"
     },
     {
       "id": "texnovaxt-01-anthropic-epic-internet",
