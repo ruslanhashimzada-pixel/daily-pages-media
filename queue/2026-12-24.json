@@ -39,7 +39,14 @@
       "cover": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-24-03-samsung-ces-yoldas/cover.jpg",
       "music": "C",
       "publish_at": "2026-12-24T13:30:00+03:00",
-      "status": "pending"
+      "status": "done",
+      "result": {
+        "reel": {
+          "id": "18116796443302742",
+          "link": "https://www.instagram.com/reel/DhVCqy-B4uS/"
+        }
+      },
+      "at": "2026-12-24T10:58:36+00:00"
     },
     {
       "id": "byteline-02-bellek-tesla-nothing",
