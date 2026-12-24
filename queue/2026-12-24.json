@@ -124,7 +124,14 @@
         "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-24-02-yaddas-apple-reqemsal/slide_04.jpg"
       ],
       "publish_at": "2026-12-24T18:00:00+04:00",
-      "status": "pending"
+      "status": "done",
+      "result": {
+        "post": {
+          "id": "18183253144454283",
+          "link": "https://www.instagram.com/p/DhVYOBAkeba/"
+        }
+      },
+      "at": "2026-12-24T14:06:59+00:00"
     },
     {
       "id": "bullbyte-01-bitcoin-altin-amb",
