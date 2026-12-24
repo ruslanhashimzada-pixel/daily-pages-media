@@ -59,7 +59,18 @@
       ],
       "story": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-24-01-anthropic-epic-internet/story.jpg",
       "publish_at": "2026-12-24T09:00:00+04:00",
-      "status": "pending"
+      "status": "done",
+      "result": {
+        "post": {
+          "id": "18511799857109582",
+          "link": "https://www.instagram.com/p/DhUaMlcjtuv/"
+        },
+        "story": {
+          "id": "18143467123650146",
+          "link": "https://www.instagram.com/stories/texnovaxt/4058985015962132980"
+        }
+      },
+      "at": "2026-12-24T05:05:49+00:00"
     },
     {
       "id": "texnovaxt-03-motorola-ai-kolye",
