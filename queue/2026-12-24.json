@@ -14,7 +14,18 @@
       ],
       "story": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-24-01-fortune-seller-anthropic-ps-patent/story.jpg",
       "publish_at": "2026-12-24T09:00:00+03:00",
-      "status": "pending"
+      "status": "done",
+      "result": {
+        "post": {
+          "id": "18039810722916579",
+          "link": "https://www.instagram.com/p/DhUhkg6Donl/"
+        },
+        "story": {
+          "id": "18054131951827015",
+          "link": "https://www.instagram.com/stories/byteline.daily/4059017384387244906"
+        }
+      },
+      "at": "2026-12-24T06:10:06+00:00"
     },
     {
       "id": "byteline-03-samsung-ces-yoldas",
