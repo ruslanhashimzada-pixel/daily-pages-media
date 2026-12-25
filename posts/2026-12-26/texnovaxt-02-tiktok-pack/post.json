@@ -1,0 +1,87 @@
+{
+ "page": {
+  "name": "TexnoVaxt",
+  "handle": "@texnovaxt"
+ },
+ "theme": {
+  "bg": "#0B2342",
+  "fg": "#FFFFFF",
+  "accent": "#F5B400",
+  "muted": "#8FA3BF",
+  "mark": [
+   "texno",
+   "vaxt",
+   1
+  ]
+ },
+ "swipe": "Sürüşdür →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Davamı profildə ↑"
+ },
+ "closing_title": "Daha çoxu üçün izləyin",
+ "closing_sub": "Hər gün texnologiya xəbərləri",
+ "style": "photo",
+ "caption": "Webtekno-nun yazdığına görə X-də paylaşılan sızıntıda Galaxy S27, S27+, S27 Pro və S27 Ultra adlı dörd modelin əsas xüsusiyyətləri göstərilib. Rəsmi təsdiq yoxdur.\n\nEpic Games Store-un il sonu kampaniyasında bu günün oyunu DEATHLOOP-dur. Bakı vaxtı ilə 26 dekabr 20:00-dək pulsuz əlavə etmək olar.\n\nDonanımHaber-in yazdığına görə The Information Nvidia serverlərinin hurda kimi Çinə daşındığı iddia olunan sxemi yazıb; iddialar təsdiqlənməyib.\n\nReport-un məlumatına görə Elm və Təhsil Nazirliyinin rəsmisi Azərbaycanda internetə qoşulmayan təhsil müəssisəsi qalmadığını deyib.\n\nHansı xəbər sizi daha çox maraqlandırdı?\n\n#galaxys27 #epicgames #nvidia #internet #texnologiya #pulsuzoyun",
+ "stories": [
+  {
+   "tag": "SMARTFON",
+   "headline": "Galaxy S27 seriyası *dörd modellə* gələ bilər",
+   "image": "assets/photos/shared/pexels_47261.jpg",
+   "source_short": "Webtekno",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "layout": "number",
+   "number": "4",
+   "number_label": "sızıntıya görə Galaxy S27 seriyasındakı model sayı",
+   "sub": "X-də paylaşılan sızıntıya görə S27, S27+, S27 Pro və S27 Ultra gözlənilir; rəsmi təsdiq yoxdur."
+  },
+  {
+   "tag": "PULSUZ OYUN",
+   "headline": "Epic-də bu günün oyunu *DEATHLOOP* pulsuzdur",
+   "image": "assets/photos/shared/pexels_7915357.jpg",
+   "source_short": "Epic Games",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "points": [
+    "Arkane Studios-un yaratdığı zaman döngüsü oyunu",
+    "Normal qiyməti 539 TL (Tamindir-ə görə)",
+    "Bakı vaxtı ilə 26 dekabr 20:00-dək kitabxanaya əlavə etmək olar"
+   ]
+  },
+  {
+   "tag": "ÇİP",
+   "headline": "Nvidia çipləri *hurda kimi* Çinə daşınıb iddiası",
+   "image": "assets/photos/shared/pexels_1432675.jpg",
+   "source_short": "DonanımHaber",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "points": [
+    "The Information-ın yazdığına görə serverlər əvvəl Cənubi Koreyadakı mərkəzlərə qurulur",
+    "Sonra yanğın kimi səbəblərlə sıradan çıxmış elan edilir",
+    "İddiaya görə logolar çıxarılır və cihazlar elektron tullantı kimi göndərilir"
+   ]
+  },
+  {
+   "tag": "AZƏRBAYCAN",
+   "headline": "Azərbaycanda internetə qoşulmayan *təhsil müəssisəsi qalmayıb*",
+   "image": "assets/photos/shared/pexels_325229.jpg",
+   "source_short": "Report",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "points": [
+    "Nazirliyin rəsmisi Vüsal Xanlarov \"AI Academy\"nin məzun günündə açıqlayıb",
+    "Bütün təhsil müəssisələrində İT otaqları var",
+    "Elm və Təhsil Nazirliyinin 60-a yaxın elektron xidməti \"myGov\" üzərindədir"
+   ]
+  }
+ ]
+}

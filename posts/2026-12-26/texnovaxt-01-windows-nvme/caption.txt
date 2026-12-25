@@ -1,0 +1,5 @@
+Microsoft yerli NVMe arxitekturasını Windows 11-in istehlakçı versiyalarına da gətirəcəyini təsdiqləyib. DonanımHaber-in yazdığına görə yeni quruluş NVMe əmrlərinin köhnə SCSI tərcümə qatından keçməsinə son qoyur, prosessor yükünü və gecikməni azaldır. Windows Server testlərində təsadüfi oxuma sürəti saniyədə 10 milyondan 13,4 milyon IOPS-a, yəni təxminən 34% yüksəlib. Webtekno-ya görə Windows 11 üçün ilk testlər isə daha böyük artım göstərir. Çıxış tarixi hələ məlum deyil.
+
+Sizin kompüterinizdə NVMe SSD var?
+
+#windows11 #microsoft #ssd #nvme #texnologiya

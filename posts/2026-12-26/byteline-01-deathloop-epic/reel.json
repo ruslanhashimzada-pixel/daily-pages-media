@@ -1,0 +1,47 @@
+{
+ "page": {
+  "name": "Byteline",
+  "handle": "@byteline.daily"
+ },
+ "theme": {
+  "bg": "#111111",
+  "fg": "#FFFFFF",
+  "accent": "#FF5A1F",
+  "muted": "#8C8C8C"
+ },
+ "clips": [
+  {
+   "path": "assets/video/mixkit_31497.mp4",
+   "seconds": 5.0,
+   "start": 1
+  },
+  {
+   "path": "assets/video/mixkit_242.mp4",
+   "seconds": 5.0,
+   "start": 1
+  },
+  {
+   "path": "assets/video/mixkit_12748.mp4",
+   "seconds": 5.0,
+   "start": 1
+  }
+ ],
+ "label": "Epic'te *DEATHLOOP* bugün ücretsiz",
+ "subs": [
+  [
+   0.8,
+   "Epic Games Store'un yıl sonu kampanyasında bugünün ücretsiz oyunu DEATHLOOP"
+  ],
+  [
+   5.0,
+   "Normalde 539 TL olan oyun Türkiye saatiyle 26 Aralık 19:00'a kadar ücretsiz"
+  ],
+  [
+   9.4,
+   "Kütüphanenize eklediğinizde oyun sonsuza dek sizin"
+  ]
+ ],
+ "mark": "© Epic Games",
+ "date": "2026-12-26",
+ "caption": "Epic Games Store'un yıl sonu kampanyasında bugünün ücretsiz oyunu Arkane Studios imzalı DEATHLOOP. Tamindir'e göre normal fiyatı 539 TL olan oyun, Türkiye saatiyle 26 Aralık 19:00'a kadar ücretsiz. O saate kadar kütüphanenize eklerseniz oyun sonsuza dek sizin olur. Epic yarın da yeni bir gizemli oyun açacak.\n\nSizce DEATHLOOP'u bitirmeye zamanınız olur mu?\n\n#deathloop #epicgames #bedavaoyun #oyun #ücretsizoyun"
+}

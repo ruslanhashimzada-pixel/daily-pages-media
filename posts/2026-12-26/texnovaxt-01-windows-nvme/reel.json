@@ -1,0 +1,52 @@
+{
+ "page": {
+  "name": "TexnoVaxt",
+  "handle": "@texnovaxt"
+ },
+ "theme": {
+  "bg": "#0B2342",
+  "fg": "#FFFFFF",
+  "accent": "#F5B400",
+  "muted": "#8FA3BF",
+  "mark": [
+   "texno",
+   "vaxt",
+   1
+  ]
+ },
+ "clips": [
+  {
+   "path": "assets/video/mixkit_23282.mp4",
+   "seconds": 5.0,
+   "start": 1
+  },
+  {
+   "path": "assets/video/pexels_7140931_device_closeup.mp4",
+   "seconds": 5.0,
+   "start": 1
+  },
+  {
+   "path": "assets/video/pexels_1085656_blue_cables.mp4",
+   "seconds": 5.0,
+   "start": 1
+  }
+ ],
+ "label": "Windows 11-ə *yerli NVMe* dəstəyi gəlir",
+ "subs": [
+  [
+   0.8,
+   "Microsoft yerli NVMe dəstəyini Windows 11-in istehlakçı versiyalarına da gətirəcəyini təsdiqləyib"
+  ],
+  [
+   5.0,
+   "Köhnə SCSI tərcümə qatı aradan qalxır, SSD ilə əlaqə daha birbaşa olur"
+  ],
+  [
+   9.4,
+   "Windows Server testlərində təsadüfi oxuma sürəti təxminən 34% artıb"
+  ]
+ ],
+ "mark": "© DonanımHaber",
+ "date": "2026-12-26",
+ "caption": "Microsoft yerli NVMe arxitekturasını Windows 11-in istehlakçı versiyalarına da gətirəcəyini təsdiqləyib. DonanımHaber-in yazdığına görə yeni quruluş NVMe əmrlərinin köhnə SCSI tərcümə qatından keçməsinə son qoyur, prosessor yükünü və gecikməni azaldır. Windows Server testlərində təsadüfi oxuma sürəti saniyədə 10 milyondan 13,4 milyon IOPS-a, yəni təxminən 34% yüksəlib. Webtekno-ya görə Windows 11 üçün ilk testlər isə daha böyük artım göstərir. Çıxış tarixi hələ məlum deyil.\n\nSizin kompüterinizdə NVMe SSD var?\n\n#windows11 #microsoft #ssd #nvme #texnologiya"
+}
