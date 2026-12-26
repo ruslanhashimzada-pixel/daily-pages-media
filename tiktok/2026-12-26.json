@@ -1,13 +1,15 @@
 ﻿{
-    "last_upload":  "2026-12-26T05:13:11Z",
+    "last_upload":  "2026-12-26T05:14:38Z",
     "done":  [
                  "p1",
-                 "reel"
+                 "reel",
+                 "p2"
              ],
     "day":  "2026-12-26",
     "used":  [
                  "Epic-də bu günün oyunu DEATHLOOP pulsuzdur",
-                 "Microsoft yerli NVMe Windows 11"
+                 "Microsoft yerli NVMe Windows 11",
+                 "Azərbaycanda internetə qoşulmayan təhsil müəssisəsi qalmayıb"
              ],
     "scheduled":  [
                       {
@@ -17,6 +19,10 @@
                       {
                           "slot":  "reel",
                           "scheduled_for":  "2026-12-26 14:30"
+                      },
+                      {
+                          "slot":  "p2",
+                          "scheduled_for":  "2026-12-26 17:30"
                       }
                   ],
     "status":  "done"
