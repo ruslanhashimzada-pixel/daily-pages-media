@@ -1,0 +1,52 @@
+{
+ "page": {
+  "name": "TexnoVaxt",
+  "handle": "@texnovaxt"
+ },
+ "theme": {
+  "bg": "#0B2342",
+  "fg": "#FFFFFF",
+  "accent": "#F5B400",
+  "muted": "#8FA3BF",
+  "mark": [
+   "texno",
+   "vaxt",
+   1
+  ]
+ },
+ "clips": [
+  {
+   "path": "assets/video/mixkit_31497.mp4",
+   "seconds": 5.0,
+   "start": 1
+  },
+  {
+   "path": "assets/video/mixkit_23282.mp4",
+   "seconds": 5.0,
+   "start": 1
+  },
+  {
+   "path": "assets/video/mixkit_20970.mp4",
+   "seconds": 5.0,
+   "start": 1
+  }
+ ],
+ "label": "ASUS-dan *holoqrafik fanlı* 15 min avroluq PC",
+ "subs": [
+  [
+   0.8,
+   "ASUS ROG-un 20 illiyi üçün ROG G1000 Edition 20 oyun kompüterini təqdim edib"
+  ],
+  [
+   5.0,
+   "Ryzen 9 9950X3D2, RTX 5090, 64 GB RAM və 104 litrlik korpus"
+  ],
+  [
+   9.4,
+   "Almaniyada qiyməti 14 999 avro, çəkisi isə təxminən 40 kq"
+  ]
+ ],
+ "mark": "© ASUS",
+ "date": "2026-12-27",
+ "caption": "ASUS ROG markasının 20 illiyi üçün ROG G1000 Edition 20 oyun kompüterini təqdim edib. DonanımHaber-in yazdığına görə sistemdə AMD Ryzen 9 9950X3D2 prosessoru, RTX 5090 video kartı, 64 GB DDR5 RAM və 4 TB SSD var. Kompüterin ən diqqətçəkən xüsusiyyəti korpusdakı holoqrafik fanlardır: onlar video və şəkil göstərə bilir. VideoCardz-ın məlumatına görə qiyməti Avropada 14 999 avrodur.\n\nSizcə oyun kompüterinə bu qədər pul verməyə dəyər?\n\n#asus #rog #oyunkompüteri #rtx5090 #texnologiya"
+}

@@ -1,0 +1,53 @@
+{
+ "page": {
+  "name": "BullByte",
+  "handle": "@bullbyte.daily"
+ },
+ "theme": {
+  "bg": "#0F1B2D",
+  "fg": "#F5F5F0",
+  "accent": "#2DB563",
+  "muted": "#8C96A3",
+  "mark": [
+   "bull",
+   "byte",
+   0
+  ],
+  "note": "Yatırım tavsiyesi değildir"
+ },
+ "clips": [
+  {
+   "path": "assets/video/mixkit_18249.mp4",
+   "seconds": 5.0,
+   "start": 1
+  },
+  {
+   "path": "assets/video/mixkit_45661.mp4",
+   "seconds": 5.0,
+   "start": 1
+  },
+  {
+   "path": "assets/video/mixkit_12748.mp4",
+   "seconds": 5.0,
+   "start": 1
+  }
+ ],
+ "label": "2026'nın en çok *kaybeden milyarderi* Arnault",
+ "subs": [
+  [
+   0.8,
+   "Bloomberg Milyarderler Endeksi'ne göre Bernard Arnault'nun serveti 2026'da 84,9 milyar dolar eridi"
+  ],
+  [
+   5.0,
+   "Larry Ellison 82,5 milyar dolar, Jensen Huang ise 35,8 milyar dolar kaybetti"
+  ],
+  [
+   9.4,
+   "Arnault'nun serveti hâlâ 122,9 milyar dolar seviyesinde"
+  ]
+ ],
+ "mark": "© Bloomberg HT",
+ "date": "2026-12-27",
+ "caption": "Bloomberg HT'nin aktardığına göre Bloomberg Milyarderler Endeksi'ndeki yıl sonu listesinin başında LVMH'nin sahibi Bernard Arnault var: serveti 2026'da 84,9 milyar dolar azaldı ve 122,9 milyar dolara geriledi. İkinci sırada Oracle'ın kurucu ortağı Larry Ellison (82,5 milyar dolar kayıp, mevcut servet 164,9 milyar dolar), üçüncü sırada Nvidia CEO'su Jensen Huang (35,8 milyar dolar kayıp, mevcut servet 118,6 milyar dolar) yer alıyor.\n\nSizce bu kayıplar önümüzdeki yıl telafi edilir mi?\n\n#milyarder #bloomberg #servet #ekonomi #borsa\n\n⚠️ Yatırım tavsiyesi değildir. Yalnızca bilgilendirme amaçlıdır."
+}

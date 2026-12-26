@@ -1,0 +1,145 @@
+{
+ "page": {
+  "name": "TexnoVaxt",
+  "handle": "@texnovaxt"
+ },
+ "theme": {
+  "bg": "#0B2342",
+  "fg": "#FFFFFF",
+  "accent": "#F5B400",
+  "muted": "#8FA3BF",
+  "mark": [
+   "texno",
+   "vaxt",
+   1
+  ]
+ },
+ "swipe": "Sürüşdür →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Davamı profildə ↑"
+ },
+ "closing_title": "Daha çoxu üçün izləyin",
+ "closing_sub": "Hər gün texnologiya xəbərləri",
+ "style": "photo",
+ "safe_right": 110,
+ "caption": "Steam Qış Endirimində Baldur's Gate 3 35% ucuz, 19,49 dollardır, Elden Ring isə 25,99 dollara düşüb. Resident Evil Requiem 29,91, Forza Horizon 6 isə 36,74 dollardır. Qiymətlər Steam səhifəsindəndir, kampaniya Nacionale-nin yazdığına görə 4 yanvaradək davam edir.\n\nLexar SD və microSD formatında dünyanın ilk SD 9.0 kartlarını təqdim edib. PCIe Gen4 ilə nəzəri sürət 1,97 GB/s-dir, amma DonanımHaber xəbərdarlıq edir ki, real oxuma-yazma sürəti bundan aşağı olacaq. Əsas yenilik kartdan birbaşa yükləmə və əlavə təhlükəsizlik funksiyalarıdır.\n\nUlefone 100 dollarlıq Armor Watch 2 Pro ağıllı saatını təqdim edib. Şirkət gözləmə rejimində 52 günə qədər, normal istifadədə 7 günə qədər batareya vəd edir. Saat oflayn xəritə, ürək döyüntüsü və SpO2 ölçməsi təklif edir.\n\nReport-un məlumatına görə AMEA vitse-prezidenti Rasim Əliquliyev bildirib ki, Azərbaycanda süni intellektin sürətinə uyğun çevik təhsil modelləri üzərində işləmək lazımdır.\n\nHansı yenilik sizi daha çox maraqlandırdı?\n\n#steam #oyun #lexar #smartwatch #süni_intellekt #texnologiya",
+ "stories": [
+  {
+   "tag": "ENDİRİM",
+   "headline": "Steam Qış Endirimində *Baldur's Gate 3* və *Elden Ring* ucuzlaşıb",
+   "image": "assets/photos/shared/pexels_7915357.jpg",
+   "source_short": "Steam",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "sub": "Endirimlər 4 yanvaradək davam edir."
+  },
+  {
+   "tag": "ENDİRİM",
+   "headline": "Steam Qış Endirimi: *BG3* və *Elden Ring*",
+   "image": "assets/photos/shared/pexels_3165335.jpg",
+   "source_short": "Steam",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "points": [
+    "Baldur's Gate 3: 35% endirimlə 19,49 dollar (əvvəl 29,99)",
+    "Elden Ring: 35% endirimlə 25,99 dollar (əvvəl 39,99)",
+    "Qiymətlər Steam-in dollar məzənnəsi ilə göstərilib"
+   ]
+  },
+  {
+   "tag": "ENDİRİM",
+   "headline": "Steam-də yeni oyunlar da *ucuzlaşıb*",
+   "image": "assets/photos/shared/pexels_442576.jpg",
+   "source_short": "Steam",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "points": [
+    "Resident Evil Requiem: 43% endirimlə 29,91 dollar",
+    "Forza Horizon 6: 25% endirimlə 36,74 dollar",
+    "Endirim kampaniyası 4 yanvaradək davam edir (Nacionale)"
+   ]
+  },
+  {
+   "tag": "YADDAŞ",
+   "headline": "Lexar dünyanın *ilk SD 9.0* yaddaş kartlarını təqdim etdi",
+   "image": "assets/photos/shared/pexels_2582937.jpg",
+   "source_short": "Lexar",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "points": [
+    "Tam ölçülü SD və microSD formatında təqdim olunub",
+    "PCIe Gen4 ilə nəzəri sürət 1,97 GB/s-ə çatır",
+    "Hədəf süni intellekt sistemləri, IoT və robot cihazlarıdır"
+   ]
+  },
+  {
+   "tag": "YADDAŞ",
+   "headline": "SD 9.0-un *əsas yeniliyi* sürət deyil, təhlükəsizlikdir",
+   "image": "assets/photos/shared/pexels_1432675.jpg",
+   "source_short": "Lexar",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "points": [
+    "Uyğun cihaz əməliyyat sistemini birbaşa kartdan yükləyə bilir",
+    "TCG Storage və RPMB məlumata girişi nəzarətdə saxlayır",
+    "Real sürət naməlumdur: indiki microSD Express kartları 800-880 MB/s verir"
+   ]
+  },
+  {
+   "tag": "GEYİLƏN CİHAZ",
+   "headline": "Ulefone-dan *100 dollarlıq* dayanıqlı ağıllı saat",
+   "image": "assets/photos/shared/pexels_1092644.jpg",
+   "source_short": "Ulefone",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "points": [
+    "Armor Watch 2 Pro: 1,43 düymlük AMOLED ekran, Gorilla Glass 3",
+    "MIL-STD-810H hərbi dayanıqlıq və 5 ATM su qoruması",
+    "Qayışsız çəkisi təxminən 57 qramdır"
+   ]
+  },
+  {
+   "tag": "GEYİLƏN CİHAZ",
+   "headline": "Armor Watch 2 Pro *52 gün* gözləmə rejimi vəd edir",
+   "image": "assets/photos/shared/pexels_1229861.jpg",
+   "source_short": "Ulefone",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "points": [
+    "Normal istifadədə batareya 7 günə qədər davam edir",
+    "Yüklənmiş xəritələrlə internetsiz GPS izləmə mümkündür",
+    "Ürək döyüntüsü və SpO2 ölçür, Bluetooth zəngi dəstəkləyir"
+   ]
+  },
+  {
+   "tag": "AZƏRBAYCAN",
+   "headline": "Əliquliyev: təhsil modelləri *süni intellektə uyğunlaşmalıdır*",
+   "image": "assets/photos/shared/pexels_2148222.jpg",
+   "source_short": "Report",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "points": [
+    "AMEA vitse-prezidenti AI Academy-nin Məzun Günündə danışıb",
+    "4 il bakalavr və 2 il magistr süni intellektin inkişaf tempinə uyğun deyil",
+    "Süni intellekt üzrə Azərbaycan dilində keyfiyyətli tədris resursu çatışmır"
+   ]
+  }
+ ]
+}

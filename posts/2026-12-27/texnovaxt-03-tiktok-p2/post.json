@@ -1,0 +1,145 @@
+{
+ "page": {
+  "name": "TexnoVaxt",
+  "handle": "@texnovaxt"
+ },
+ "theme": {
+  "bg": "#0B2342",
+  "fg": "#FFFFFF",
+  "accent": "#F5B400",
+  "muted": "#8FA3BF",
+  "mark": [
+   "texno",
+   "vaxt",
+   1
+  ]
+ },
+ "swipe": "Sürüşdür →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Davamı profildə ↑"
+ },
+ "closing_title": "Daha çoxu üçün izləyin",
+ "closing_sub": "Hər gün texnologiya xəbərləri",
+ "style": "photo",
+ "safe_right": 110,
+ "caption": "DonanımHaber-in yazdığına görə Çinli GAC 25 dekabrda bərk hallı batareya hüceyrələrinin avtomobil üçün seriya istehsalı meyarlarına hələ çatmadığını etiraf edib. Şirkət 60 Ah-dan böyük hüceyrələri istehsal edə bilir, amma dövr ömrü və hüceyrələr arasında uyğunluqda problem var. 2026 sonuna planlanan sınaqlar üçün yeni tarix verilməyib.\n\nÇinli Hebei Zhongzeng yalnız 5 mm qalınlığında aerogel lövhə təqdim edib. Nümayişdə material 1000 dərəcədən yüksək istiliyə davam gətirib. Şirkət tərkibini açıqlamayıb.\n\nAndroid Authority-nin məlumatına görə Samsung Galaxy Store üçün süni intellekt dəstəkli tətbiq xülasələri hazırlayır. Funksiya One UI 9.5 beta versiyasında tapılıb.\n\nCNBC-nin yazdığına görə Amsterdam məhkəməsi Meta-nın ağıllı eynəklərinin Hollandiyada satışının dayandırılmasına dair müvəqqəti qərar çıxarıb. Meta qərarla razılaşmır.\n\nSiz ağıllı eynək taxardınız?\n\n#batareya #aerogel #samsung #meta #texnologiya #elektrikliavtomobil",
+ "stories": [
+  {
+   "tag": "BATAREYA",
+   "headline": "Çinli GAC: bərk hallı batareya *hələ hazır deyil*",
+   "image": "assets/photos/shared/pexels_3846205.jpg",
+   "source_short": "DonanımHaber",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "sub": "Şirkət seriya istehsalı meyarlarına hələ çatmadığını etiraf edib."
+  },
+  {
+   "tag": "BATAREYA",
+   "headline": "GAC bərk hallı batareyada *çatışmazlıqları* etiraf etdi",
+   "image": "assets/photos/shared/pexels_681335.jpg",
+   "source_short": "DonanımHaber",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "points": [
+    "25 dekabrda investor sualına cavab: 60 Ah-dan böyük hüceyrələr fasiləsiz istehsal olunur",
+    "Lakin avtomobil üçün seriya istehsalı meyarları hələ ödənmir",
+    "Pilot xəttdə dövr ömrü və hüceyrələr arası uyğunluqda çatışmazlıq aşkarlanıb"
+   ]
+  },
+  {
+   "tag": "BATAREYA",
+   "headline": "GAC *1000 km* vədini hələ tarixsiz saxlayır",
+   "image": "assets/photos/shared/pexels_1036936.jpg",
+   "source_short": "DonanımHaber",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "points": [
+    "2024-də 400 Wh/kq-dan yüksək enerji sıxlığı elan edilmişdi",
+    "Vəd: menzil 500 km-dən 1000 km-ə çıxa bilər",
+    "2026 sonuna planlı sınaqlar üçün yeni tarix açıqlanmayıb"
+   ]
+  },
+  {
+   "tag": "MATERİAL",
+   "headline": "5 mm-lik lövhə *1000 dərəcədən çox* istiliyə dözür",
+   "image": "assets/photos/shared/pexels_247763.jpg",
+   "source_short": "DonanımHaber",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "points": [
+    "Çinli Hebei Zhongzeng yeni aerogel izolyasiya lövhəsini təqdim edib",
+    "Nümayişdə alovla təmas edən səth 1046 dərəcədən çox qızıb",
+    "Materialın 90%-dən çoxu boşluqdan ibarətdir"
+   ]
+  },
+  {
+   "tag": "MATERİAL",
+   "headline": "Aerogel kosmosda da *istifadə olunur*",
+   "image": "assets/photos/shared/pexels_2800832.jpg",
+   "source_short": "DonanımHaber",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "points": [
+    "Şirkət tam kimyəvi tərkibi və istehsal formulunu açıqlamayıb",
+    "Aerogellər Tianwen-1, Chang'e-4 və Long March 5 layihələrində işlənir",
+    "İlk aerogeli 1931-ci ildə Samuel Kistler hazırlayıb"
+   ]
+  },
+  {
+   "tag": "SAMSUNG",
+   "headline": "Galaxy Store-a *süni intellekt xülasəsi* gəlir",
+   "image": "assets/photos/shared/pexels_47261.jpg",
+   "source_short": "Android Authority",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "points": [
+    "One UI 9.5 beta versiyasında aşkarlanıb",
+    "Uzun tətbiq təsvirlərini qısa izahlara çevirəcək",
+    "Funksiyanın 2027-nin əvvəlində Galaxy S27 ilə gələ biləcəyi güman edilir"
+   ]
+  },
+  {
+   "tag": "GİZLİLİK",
+   "headline": "Hollandiyada *Meta ağıllı eynəklərinin* satışı dayandırılıb",
+   "image": "assets/photos/shared/pexels_5380642.jpg",
+   "source_short": "CNBC",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "points": [
+    "Amsterdam məhkəməsi 24 dekabrda müvəqqəti qərar verib",
+    "Meta Hollandiyada çəkilən görüntü və səsləri süni intellekti öyrətmək üçün işlədə bilməz",
+    "Qərara əməl üçün 18 yanvaradək vaxt var, sonra gündə 100 min avro cərimə"
+   ]
+  },
+  {
+   "tag": "GİZLİLİK",
+   "headline": "Məhkəmə *LED işığı* kifayət görmədi",
+   "image": "assets/photos/shared/pexels_1181271.jpg",
+   "source_short": "DonanımHaber",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "points": [
+    "Qeydiyyatı göstərən LED işığın yetərincə təsirli olmadığı vurğulanıb",
+    "Eynək adi eynəkdən çətin seçilir, insanlar gizli çəkildiyini bilməyə bilər",
+    "Meta qərarla razı deyil və etiraz edəcək"
+   ]
+  }
+ ]
+}

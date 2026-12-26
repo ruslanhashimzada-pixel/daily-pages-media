@@ -1,0 +1,145 @@
+{
+ "page": {
+  "name": "TexnoVaxt",
+  "handle": "@texnovaxt"
+ },
+ "theme": {
+  "bg": "#0B2342",
+  "fg": "#FFFFFF",
+  "accent": "#F5B400",
+  "muted": "#8FA3BF",
+  "mark": [
+   "texno",
+   "vaxt",
+   1
+  ]
+ },
+ "swipe": "Sürüşdür →",
+ "story": {
+  "label": "YENİ PAYLAŞIM",
+  "cta": "Davamı profildə ↑"
+ },
+ "closing_title": "Daha çoxu üçün izləyin",
+ "closing_sub": "Hər gün texnologiya xəbərləri",
+ "style": "photo",
+ "safe_right": 110,
+ "caption": "Game Pass-ə yanvarda ən azı altı birinci gün oyunu gəlir: Armatus 7 yanvarda, Nubby's Number Factory 14-də, Stranger Than Heaven 15-də, Frostrail 21-də, Tropico 7 və Witchbrook isə 28 yanvarda. VideoGamer-ın yazdığına görə tam siyahı yanvarın əvvəlində rəsmi açıqlanacaq.\n\nDonanımHaber-in məlumatına görə Avropada Proximus, Yunanıstanın DIAS sistemi və Fransa Daxili İşlər Nazirliyi kiberhücum hədəfi olub. Belçikada Federal Maliyyə İdarəsi 600 mingə yaxın insanın məlumatının oğurlandığını bildirib. Hücumların bir-biri ilə əlaqəsi hələ məlum deyil.\n\nHonor Çində 7,5 düymlük Tablet X10 Note planşetini təqdim edib. Qiyməti 1899 yuandan başlayır, batareyası 9000 mAh-dır.\n\nNepalın Ampixa Labs şirkəti mətndən səsə çevirən sanoTTS modelini cəmi 2795 baytlıq QR koda sığdırıb. Hardware Busters-ə görə model təxminən doqquz sözdən birini səhv deyir.\n\nSizcə QR koda daha nələr sığdırmaq olar?\n\n#gamepass #xbox #kiberhücum #honor #süni_intellekt #texnologiya",
+ "stories": [
+  {
+   "tag": "OYUN",
+   "headline": "Game Pass-ə yanvarda *6 oyun* gəlir",
+   "image": "assets/photos/shared/pexels_1714208.jpg",
+   "source_short": "VideoGamer",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "sub": "Tam yanvar siyahısı hələ elan olunmayıb."
+  },
+  {
+   "tag": "OYUN",
+   "headline": "Game Pass-in yanvar oyunları: *ilk üçü*",
+   "image": "assets/photos/shared/pexels_2582928.jpg",
+   "source_short": "VideoGamer",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "points": [
+    "Armatus: 7 yanvar (Xbox Series X|S, PC, bulud)",
+    "Nubby's Number Factory: 14 yanvar (konsol və PC)",
+    "Stranger Than Heaven: 15 yanvar (Xbox Series X|S, PC)"
+   ]
+  },
+  {
+   "tag": "OYUN",
+   "headline": "Yanvarın *son üç oyunu*",
+   "image": "assets/photos/shared/pexels_6804581.jpg",
+   "source_short": "VideoGamer",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "points": [
+    "Frostrail: 21 yanvar (yalnız PC)",
+    "Tropico 7 və Witchbrook: 28 yanvar",
+    "Birinci gün oyunları Ultimate və ya PC Game Pass tələb edir"
+   ]
+  },
+  {
+   "tag": "KİBER",
+   "headline": "Avropada *kritik infrastruktura* kiberhücum altındadır",
+   "image": "assets/photos/shared/pexels_207580.jpg",
+   "source_short": "DonanımHaber",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "points": [
+    "Belçikanın ən böyük operatoru Proximus 22 dekabrda hücumu aşkarlayıb",
+    "Yunanıstanın DIAS banklararası ödəniş sistemi hücuma məruz qalıb",
+    "Fransa Daxili İşlər Nazirliyinin IT sistemi də hədəf olub"
+   ]
+  },
+  {
+   "tag": "KİBER",
+   "headline": "Belçikada *kiberhücumlar* ardıcıl davam edir",
+   "image": "assets/photos/shared/pexels_1105766.jpg",
+   "source_short": "DonanımHaber",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "points": [
+    "Federal Maliyyə İdarəsi 18 dekabrda 600 mingə yaxın insanın məlumatının oğurlandığını açıqlayıb",
+    "TotalEnergies-in Belçika qolu da müştəri məlumatlarına icazəsiz girişi təsdiqləyib",
+    "Proximus müştəriləri saxta mesaj və hesablara qarşı ehtiyatlı olmağa çağırıb"
+   ]
+  },
+  {
+   "tag": "PLANŞET",
+   "headline": "Honor-un *9000 mAh* batareyalı kiçik planşeti",
+   "image": "assets/photos/shared/pexels_699122.jpg",
+   "source_short": "DonanımHaber",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "points": [
+    "Tablet X10 Note: 7,5 düymlük 120 Hz ekran, Snapdragon 4 Gen 4",
+    "45 vatt sürətli şarj, 278 qram çəki, IP69K qoruması",
+    "Çində ön sifarişə açılıb, qiyməti 1899 yuandan başlayır"
+   ]
+  },
+  {
+   "tag": "SÜNİ İNTELLEKT",
+   "headline": "Səs modeli *bir QR koda* sığdırıldı",
+   "image": "assets/photos/shared/pexels_8294606.jpg",
+   "source_short": "DonanımHaber",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "points": [
+    "Nepalın Ampixa Labs şirkəti sanoTTS modelini 2795 bayta qədər kiçiltdi",
+    "Modelin 8979 parametri var, ilk ölçüsü 18,3 KB idi",
+    "QR kodla açılan səhifədə mətn endirmə olmadan səsləndirilir"
+   ]
+  },
+  {
+   "tag": "SÜNİ İNTELLEKT",
+   "headline": "sanoTTS *necə işləyir* və haradan büdrəyir",
+   "image": "assets/photos/shared/pexels_373543.jpg",
+   "source_short": "Hardware Busters",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "points": [
+    "Rəqəmləri 16 bit əvəzinə orta hesabla 2,5 bitlə saxlayan sıxma işlənib",
+    "Model səsi birbaşa yaratmır, ayrı sintez proqramına məlumat ötürür",
+    "Hardware Busters-ə görə təxminən doqquz sözdən birini səhv deyir"
+   ]
+  }
+ ]
+}

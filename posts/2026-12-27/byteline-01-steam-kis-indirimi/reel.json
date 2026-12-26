@@ -1,0 +1,47 @@
+{
+ "page": {
+  "name": "Byteline",
+  "handle": "@byteline.daily"
+ },
+ "theme": {
+  "bg": "#111111",
+  "fg": "#FFFFFF",
+  "accent": "#FF5A1F",
+  "muted": "#8C8C8C"
+ },
+ "clips": [
+  {
+   "path": "assets/video/mixkit_242.mp4",
+   "seconds": 5.0,
+   "start": 1
+  },
+  {
+   "path": "assets/video/mixkit_29991.mp4",
+   "seconds": 5.0,
+   "start": 1
+  },
+  {
+   "path": "assets/video/mixkit_14114.mp4",
+   "seconds": 5.0,
+   "start": 1
+  }
+ ],
+ "label": "Steam'de *kış indirimi* sürüyor",
+ "subs": [
+  [
+   0.8,
+   "Cyberpunk 2077 yüzde 70 indirimle 8,99 dolara düştü"
+  ],
+  [
+   5.0,
+   "Sons Of The Forest yüzde 73 indirimle 3,91 dolar, GTA V Enhanced ise yarı fiyatına 14,99 dolar"
+  ],
+  [
+   9.4,
+   "İndirimler 4 Ocak'a kadar sürüyor"
+  ]
+ ],
+ "mark": "© Steam",
+ "date": "2026-12-27",
+ "caption": "Steam Kış İndirimi sürüyor. Steam mağaza sayfasındaki dolar fiyatlarına göre Cyberpunk 2077 yüzde 70 indirimle 29,99 dolardan 8,99 dolara, Sons Of The Forest yüzde 73 indirimle 3,91 dolara, GTA V Enhanced ise yüzde 50 indirimle 14,99 dolara düşmüş durumda. Nacionale'nin yazdığına göre kampanya 4 Ocak'a kadar devam ediyor. Türkiye'deki fiyatlar farklı olabilir, satın almadan önce mağaza sayfasına bakın.\n\nİndirimdeki hangi oyunu sepete atardınız?\n\n#steam #kışindirimi #cyberpunk2077 #oyun #indirim #gta5"
+}
