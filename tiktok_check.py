@@ -26,5 +26,5 @@ print(f"Bu gün ({day}) TikTok-a video yüklənmədi (kompüter açıq deyildi v
 print("Telefondan 1 dəqiqəlik iş:")
 print(f"1. Videonu yüklə: {reel['media'][0]}")
 print(f"2. Açıqlama: {RAW}{reel['caption']}")
-print("3. TikTok-da + → Upload → videonu seç, açıqlamanı yapışdır, Post.")
+print("3. TikTok-da + → Upload → videonu seç, videonun öz səsini 0-a endir, Add sound ilə TikTok-dan musiqi seç, açıqlamanı yapışdır, Post.")
 print("\n(Səhv bir şey varsa Claude-a yaz.)")
