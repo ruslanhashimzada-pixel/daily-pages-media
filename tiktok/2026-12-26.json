@@ -1,0 +1,16 @@
+﻿{
+    "last_upload":  "2026-12-26T05:11:32Z",
+    "done":  [
+                 "p1"
+             ],
+    "day":  "2026-12-26",
+    "used":  [
+                 "Epic-də bu günün oyunu DEATHLOOP pulsuzdur"
+             ],
+    "scheduled":  [
+                      {
+                          "slot":  "p1",
+                          "scheduled_for":  "2026-12-26 10:30"
+                      }
+                  ]
+}
