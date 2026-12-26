@@ -1,15 +1,17 @@
 ﻿{
-    "last_upload":  "2026-12-26T05:14:38Z",
+    "last_upload":  "2026-12-26T05:16:27Z",
     "done":  [
                  "p1",
                  "reel",
-                 "p2"
+                 "p2",
+                 "p3"
              ],
     "day":  "2026-12-26",
     "used":  [
                  "Epic-də bu günün oyunu DEATHLOOP pulsuzdur",
                  "Microsoft yerli NVMe Windows 11",
-                 "Azərbaycanda internetə qoşulmayan təhsil müəssisəsi qalmayıb"
+                 "Azərbaycanda internetə qoşulmayan təhsil müəssisəsi qalmayıb",
+                 "Nvidia çipləri hurda kimi Çinə daşınıb iddiası"
              ],
     "scheduled":  [
                       {
@@ -23,6 +25,10 @@
                       {
                           "slot":  "p2",
                           "scheduled_for":  "2026-12-26 17:30"
+                      },
+                      {
+                          "slot":  "p3",
+                          "scheduled_for":  "2026-12-26 21:30"
                       }
                   ],
     "status":  "done"
