@@ -33,7 +33,14 @@
       "cover": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/bullbyte/2026-12-27-01-en-cok-kaybeden-milyarderler/cover.jpg",
       "music": "D",
       "publish_at": "2026-12-27T13:30:00+03:00",
-      "status": "pending"
+      "status": "done",
+      "result": {
+        "reel": {
+          "id": "18206232955381910",
+          "link": "https://www.instagram.com/reel/Dhcw63itcxV/"
+        }
+      },
+      "at": "2026-12-27T10:57:35+00:00"
     },
     {
       "id": "texnovaxt-01-asus-rog-g1000",
