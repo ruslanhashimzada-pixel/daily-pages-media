@@ -1,7 +1,8 @@
 {
  "day": "2026-12-27",
  "done": [
-  "p1"
+  "p1",
+  "reel"
  ],
  "used": [
   "Yeni telefonunda işlənmiş RAM ola bilər (Counterpoint, 50 mln+)",
@@ -14,7 +15,8 @@
   "SD 9.0-un əsas yeniliyi sürət deyil, təhlükəsizlikdir",
   "Ulefone-dan 100 dollarlıq dayanıqlı ağıllı saat",
   "Armor Watch 2 Pro 52 gün gözləmə rejimi vəd edir",
-  "Əliquliyev: təhsil modelləri süni intellektə uyğunlaşmalıdır"
+  "Əliquliyev: təhsil modelləri süni intellektə uyğunlaşmalıdır",
+  "ASUS ROG G1000 Edition 20 oyun kompüteri"
  ],
  "extra": [
   "these 4 stories went out in a test swipe post on 2026-12-26 evening; do not post them again on TikTok"
@@ -25,10 +27,17 @@
    "scheduled_for": "2026-12-27 10:30",
    "format": "photos",
    "photos": 8
+  },
+  {
+   "slot": "reel",
+   "scheduled_for": "2026-12-27 14:30",
+   "format": "video"
   }
  ],
- "last_upload": "2026-12-27T05:11:00Z",
+ "last_upload": "2026-12-27T05:15:38Z",
  "sounds": [
-  "Technology - FlyFlyMusic"
- ]
+  "Technology - FlyFlyMusic",
+  "Powerful dark futuristic science fiction film music - Azure Glitch"
+ ],
+ "status": "done"
 }
