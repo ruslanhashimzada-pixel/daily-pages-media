@@ -1,133 +1,140 @@
 {
- "items": [
-  {
-   "id": "byteline-01-steam-kis-indirimi",
-   "page": "@byteline.daily",
-   "kind": "reel",
-   "post": "posts/2026-12-27/byteline-01-steam-kis-indirimi/reel.json",
-   "caption": "posts/2026-12-27/byteline-01-steam-kis-indirimi/caption.txt",
-   "media": [
-    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-27-01-steam-kis-indirimi/reel.mp4"
-   ],
-   "cover": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-27-01-steam-kis-indirimi/cover.jpg",
-   "music": "B",
-   "publish_at": "2026-12-27T13:30:00+03:00",
-   "status": "pending"
-  },
-  {
-   "id": "bullbyte-01-en-cok-kaybeden-milyarderler",
-   "page": "@bullbyte.daily",
-   "kind": "reel",
-   "post": "posts/2026-12-27/bullbyte-01-en-cok-kaybeden-milyarderler/reel.json",
-   "caption": "posts/2026-12-27/bullbyte-01-en-cok-kaybeden-milyarderler/caption.txt",
-   "media": [
-    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/bullbyte/2026-12-27-01-en-cok-kaybeden-milyarderler/reel.mp4"
-   ],
-   "cover": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/bullbyte/2026-12-27-01-en-cok-kaybeden-milyarderler/cover.jpg",
-   "music": "D",
-   "publish_at": "2026-12-27T13:30:00+03:00",
-   "status": "pending"
-  },
-  {
-   "id": "texnovaxt-01-asus-rog-g1000",
-   "page": "@texnovaxt",
-   "kind": "reel",
-   "post": "posts/2026-12-27/texnovaxt-01-asus-rog-g1000/reel.json",
-   "caption": "posts/2026-12-27/texnovaxt-01-asus-rog-g1000/caption.txt",
-   "media": [
-    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-27-01-asus-rog-g1000/reel.mp4"
-   ],
-   "cover": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-27-01-asus-rog-g1000/cover.jpg",
-   "music": "C",
-   "publish_at": "2026-12-27T13:30:00+04:00",
-   "status": "pending"
-  },
-  {
-   "id": "texnovaxt-02-tiktok-p1",
-   "page": "@texnovaxt",
-   "kind": "photos",
-   "tiktok_slot": "p1",
-   "stories": [
-    "Steam Qış Endirimi: BG3 və Elden Ring",
-    "Steam-də yeni oyunlar da ucuzlaşıb",
-    "Lexar dünyanın ilk SD 9.0 yaddaş kartlarını təqdim etdi",
-    "SD 9.0-un əsas yeniliyi sürət deyil, təhlükəsizlikdir",
-    "Ulefone-dan 100 dollarlıq dayanıqlı ağıllı saat",
-    "Armor Watch 2 Pro 52 gün gözləmə rejimi vəd edir",
-    "Əliquliyev: təhsil modelləri süni intellektə uyğunlaşmalıdır"
-   ],
-   "post": "posts/2026-12-27/texnovaxt-02-tiktok-p1/post.json",
-   "caption": "posts/2026-12-27/texnovaxt-02-tiktok-p1/caption.txt",
-   "media": [
-    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-27-02-tiktok-p1/slide_01.jpg",
-    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-27-02-tiktok-p1/slide_02.jpg",
-    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-27-02-tiktok-p1/slide_03.jpg",
-    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-27-02-tiktok-p1/slide_04.jpg",
-    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-27-02-tiktok-p1/slide_05.jpg",
-    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-27-02-tiktok-p1/slide_06.jpg",
-    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-27-02-tiktok-p1/slide_07.jpg",
-    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-27-02-tiktok-p1/slide_08.jpg"
-   ],
-   "publish_at": "2026-12-27T10:30:00+04:00",
-   "status": "tiktok_only"
-  },
-  {
-   "id": "texnovaxt-03-tiktok-p2",
-   "page": "@texnovaxt",
-   "kind": "photos",
-   "tiktok_slot": "p2",
-   "stories": [
-    "GAC bərk hallı batareyada çatışmazlıqları etiraf etdi",
-    "GAC 1000 km vədini hələ tarixsiz saxlayır",
-    "5 mm-lik lövhə 1000 dərəcədən çox istiliyə dözür",
-    "Aerogel kosmosda da istifadə olunur",
-    "Galaxy Store-a süni intellekt xülasəsi gəlir",
-    "Hollandiyada Meta ağıllı eynəklərinin satışı dayandırılıb",
-    "Məhkəmə LED işığı kifayət görmədi"
-   ],
-   "post": "posts/2026-12-27/texnovaxt-03-tiktok-p2/post.json",
-   "caption": "posts/2026-12-27/texnovaxt-03-tiktok-p2/caption.txt",
-   "media": [
-    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-27-03-tiktok-p2/slide_01.jpg",
-    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-27-03-tiktok-p2/slide_02.jpg",
-    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-27-03-tiktok-p2/slide_03.jpg",
-    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-27-03-tiktok-p2/slide_04.jpg",
-    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-27-03-tiktok-p2/slide_05.jpg",
-    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-27-03-tiktok-p2/slide_06.jpg",
-    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-27-03-tiktok-p2/slide_07.jpg",
-    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-27-03-tiktok-p2/slide_08.jpg"
-   ],
-   "publish_at": "2026-12-27T17:30:00+04:00",
-   "status": "tiktok_only"
-  },
-  {
-   "id": "texnovaxt-04-tiktok-p3",
-   "page": "@texnovaxt",
-   "kind": "photos",
-   "tiktok_slot": "p3",
-   "stories": [
-    "Game Pass-in yanvar oyunları: ilk üçü",
-    "Yanvarın son üç oyunu",
-    "Avropada kritik infrastruktura kiberhücum altındadır",
-    "Belçikada kiberhücumlar ardıcıl davam edir",
-    "Honor-un 9000 mAh batareyalı kiçik planşeti",
-    "Səs modeli bir QR koda sığdırıldı",
-    "sanoTTS necə işləyir və haradan büdrəyir"
-   ],
-   "post": "posts/2026-12-27/texnovaxt-04-tiktok-p3/post.json",
-   "caption": "posts/2026-12-27/texnovaxt-04-tiktok-p3/caption.txt",
-   "media": [
-    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-27-04-tiktok-p3/slide_01.jpg",
-    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-27-04-tiktok-p3/slide_02.jpg",
-    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-27-04-tiktok-p3/slide_03.jpg",
-    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-27-04-tiktok-p3/slide_04.jpg",
-    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-27-04-tiktok-p3/slide_05.jpg",
-    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-27-04-tiktok-p3/slide_06.jpg",
-    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-27-04-tiktok-p3/slide_07.jpg",
-    "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-27-04-tiktok-p3/slide_08.jpg"
-   ],
-   "publish_at": "2026-12-27T21:30:00+04:00",
-   "status": "tiktok_only"
-  }
- ]
+  "items": [
+    {
+      "id": "byteline-01-steam-kis-indirimi",
+      "page": "@byteline.daily",
+      "kind": "reel",
+      "post": "posts/2026-12-27/byteline-01-steam-kis-indirimi/reel.json",
+      "caption": "posts/2026-12-27/byteline-01-steam-kis-indirimi/caption.txt",
+      "media": [
+        "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-27-01-steam-kis-indirimi/reel.mp4"
+      ],
+      "cover": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/byteline/2026-12-27-01-steam-kis-indirimi/cover.jpg",
+      "music": "B",
+      "publish_at": "2026-12-27T13:30:00+03:00",
+      "status": "pending"
+    },
+    {
+      "id": "bullbyte-01-en-cok-kaybeden-milyarderler",
+      "page": "@bullbyte.daily",
+      "kind": "reel",
+      "post": "posts/2026-12-27/bullbyte-01-en-cok-kaybeden-milyarderler/reel.json",
+      "caption": "posts/2026-12-27/bullbyte-01-en-cok-kaybeden-milyarderler/caption.txt",
+      "media": [
+        "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/bullbyte/2026-12-27-01-en-cok-kaybeden-milyarderler/reel.mp4"
+      ],
+      "cover": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/bullbyte/2026-12-27-01-en-cok-kaybeden-milyarderler/cover.jpg",
+      "music": "D",
+      "publish_at": "2026-12-27T13:30:00+03:00",
+      "status": "pending"
+    },
+    {
+      "id": "texnovaxt-01-asus-rog-g1000",
+      "page": "@texnovaxt",
+      "kind": "reel",
+      "post": "posts/2026-12-27/texnovaxt-01-asus-rog-g1000/reel.json",
+      "caption": "posts/2026-12-27/texnovaxt-01-asus-rog-g1000/caption.txt",
+      "media": [
+        "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-27-01-asus-rog-g1000/reel.mp4"
+      ],
+      "cover": "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-27-01-asus-rog-g1000/cover.jpg",
+      "music": "C",
+      "publish_at": "2026-12-27T13:30:00+04:00",
+      "status": "done",
+      "result": {
+        "reel": {
+          "id": "18087091736724618",
+          "link": "https://www.instagram.com/reel/DhcpfHBMp1d/"
+        }
+      },
+      "at": "2026-12-27T09:52:30+00:00"
+    },
+    {
+      "id": "texnovaxt-02-tiktok-p1",
+      "page": "@texnovaxt",
+      "kind": "photos",
+      "tiktok_slot": "p1",
+      "stories": [
+        "Steam Qış Endirimi: BG3 və Elden Ring",
+        "Steam-də yeni oyunlar da ucuzlaşıb",
+        "Lexar dünyanın ilk SD 9.0 yaddaş kartlarını təqdim etdi",
+        "SD 9.0-un əsas yeniliyi sürət deyil, təhlükəsizlikdir",
+        "Ulefone-dan 100 dollarlıq dayanıqlı ağıllı saat",
+        "Armor Watch 2 Pro 52 gün gözləmə rejimi vəd edir",
+        "Əliquliyev: təhsil modelləri süni intellektə uyğunlaşmalıdır"
+      ],
+      "post": "posts/2026-12-27/texnovaxt-02-tiktok-p1/post.json",
+      "caption": "posts/2026-12-27/texnovaxt-02-tiktok-p1/caption.txt",
+      "media": [
+        "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-27-02-tiktok-p1/slide_01.jpg",
+        "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-27-02-tiktok-p1/slide_02.jpg",
+        "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-27-02-tiktok-p1/slide_03.jpg",
+        "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-27-02-tiktok-p1/slide_04.jpg",
+        "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-27-02-tiktok-p1/slide_05.jpg",
+        "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-27-02-tiktok-p1/slide_06.jpg",
+        "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-27-02-tiktok-p1/slide_07.jpg",
+        "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-27-02-tiktok-p1/slide_08.jpg"
+      ],
+      "publish_at": "2026-12-27T10:30:00+04:00",
+      "status": "tiktok_only"
+    },
+    {
+      "id": "texnovaxt-03-tiktok-p2",
+      "page": "@texnovaxt",
+      "kind": "photos",
+      "tiktok_slot": "p2",
+      "stories": [
+        "GAC bərk hallı batareyada çatışmazlıqları etiraf etdi",
+        "GAC 1000 km vədini hələ tarixsiz saxlayır",
+        "5 mm-lik lövhə 1000 dərəcədən çox istiliyə dözür",
+        "Aerogel kosmosda da istifadə olunur",
+        "Galaxy Store-a süni intellekt xülasəsi gəlir",
+        "Hollandiyada Meta ağıllı eynəklərinin satışı dayandırılıb",
+        "Məhkəmə LED işığı kifayət görmədi"
+      ],
+      "post": "posts/2026-12-27/texnovaxt-03-tiktok-p2/post.json",
+      "caption": "posts/2026-12-27/texnovaxt-03-tiktok-p2/caption.txt",
+      "media": [
+        "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-27-03-tiktok-p2/slide_01.jpg",
+        "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-27-03-tiktok-p2/slide_02.jpg",
+        "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-27-03-tiktok-p2/slide_03.jpg",
+        "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-27-03-tiktok-p2/slide_04.jpg",
+        "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-27-03-tiktok-p2/slide_05.jpg",
+        "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-27-03-tiktok-p2/slide_06.jpg",
+        "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-27-03-tiktok-p2/slide_07.jpg",
+        "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-27-03-tiktok-p2/slide_08.jpg"
+      ],
+      "publish_at": "2026-12-27T17:30:00+04:00",
+      "status": "tiktok_only"
+    },
+    {
+      "id": "texnovaxt-04-tiktok-p3",
+      "page": "@texnovaxt",
+      "kind": "photos",
+      "tiktok_slot": "p3",
+      "stories": [
+        "Game Pass-in yanvar oyunları: ilk üçü",
+        "Yanvarın son üç oyunu",
+        "Avropada kritik infrastruktura kiberhücum altındadır",
+        "Belçikada kiberhücumlar ardıcıl davam edir",
+        "Honor-un 9000 mAh batareyalı kiçik planşeti",
+        "Səs modeli bir QR koda sığdırıldı",
+        "sanoTTS necə işləyir və haradan büdrəyir"
+      ],
+      "post": "posts/2026-12-27/texnovaxt-04-tiktok-p3/post.json",
+      "caption": "posts/2026-12-27/texnovaxt-04-tiktok-p3/caption.txt",
+      "media": [
+        "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-27-04-tiktok-p3/slide_01.jpg",
+        "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-27-04-tiktok-p3/slide_02.jpg",
+        "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-27-04-tiktok-p3/slide_03.jpg",
+        "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-27-04-tiktok-p3/slide_04.jpg",
+        "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-27-04-tiktok-p3/slide_05.jpg",
+        "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-27-04-tiktok-p3/slide_06.jpg",
+        "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-27-04-tiktok-p3/slide_07.jpg",
+        "https://raw.githubusercontent.com/ruslanhashimzada-pixel/daily-pages-media/main/texnovaxt/2026-12-27-04-tiktok-p3/slide_08.jpg"
+      ],
+      "publish_at": "2026-12-27T21:30:00+04:00",
+      "status": "tiktok_only"
+    }
+  ]
 }
