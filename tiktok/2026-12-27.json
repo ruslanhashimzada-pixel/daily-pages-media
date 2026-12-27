@@ -2,7 +2,8 @@
  "day": "2026-12-27",
  "done": [
   "p1",
-  "reel"
+  "reel",
+  "p2"
  ],
  "used": [
   "Yeni telefonunda işlənmiş RAM ola bilər (Counterpoint, 50 mln+)",
@@ -16,7 +17,14 @@
   "Ulefone-dan 100 dollarlıq dayanıqlı ağıllı saat",
   "Armor Watch 2 Pro 52 gün gözləmə rejimi vəd edir",
   "Əliquliyev: təhsil modelləri süni intellektə uyğunlaşmalıdır",
-  "ASUS ROG G1000 Edition 20 oyun kompüteri"
+  "ASUS ROG G1000 Edition 20 oyun kompüteri",
+  "GAC bərk hallı batareyada çatışmazlıqları etiraf etdi",
+  "GAC 1000 km vədini hələ tarixsiz saxlayır",
+  "5 mm-lik lövhə 1000 dərəcədən çox istiliyə dözür",
+  "Aerogel kosmosda da istifadə olunur",
+  "Galaxy Store-a süni intellekt xülasəsi gəlir",
+  "Hollandiyada Meta ağıllı eynəklərinin satışı dayandırılıb",
+  "Məhkəmə LED işığı kifayət görmədi"
  ],
  "extra": [
   "these 4 stories went out in a test swipe post on 2026-12-26 evening; do not post them again on TikTok"
@@ -32,12 +40,19 @@
    "slot": "reel",
    "scheduled_for": "2026-12-27 14:30",
    "format": "video"
+  },
+  {
+   "slot": "p2",
+   "scheduled_for": "2026-12-27 17:30",
+   "format": "photos",
+   "photos": 8
   }
  ],
- "last_upload": "2026-12-27T05:15:38Z",
+ "last_upload": "2026-12-27T05:18:21Z",
  "sounds": [
   "Technology - FlyFlyMusic",
-  "Powerful dark futuristic science fiction film music - Azure Glitch"
+  "Powerful dark futuristic science fiction film music - Azure Glitch",
+  "News, news, seriousness, tension - Lyrebirds music"
  ],
  "status": "done"
 }
